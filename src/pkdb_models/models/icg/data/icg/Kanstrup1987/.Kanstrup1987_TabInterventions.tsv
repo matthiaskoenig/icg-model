@@ -1,0 +1,4 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Kanstrup1987	ergotamine	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	ergotamine	0.5	mg	Group A: ergotamine 0.5 mg i.v.; period II 8 - 32 min, period III 140 - 160 min after the injection.
+Kanstrup1987	food	NA	NA	NA	NA	NA	NA	NA	metabolic challenge	NA	NA	NA	NA	NA
+Kanstrup1987	icg_infusion	0.0	NA	hr	NA	NA	iv	constant infusion	qualitative dosing	solution	indocyanine green	NA	µmol/min	Infusion rate 0.2 - 0.3 µmol/min (printed as a range, no mean), after a priming dose of 1.6 - 5.2 µmol, given throughout the entire study.

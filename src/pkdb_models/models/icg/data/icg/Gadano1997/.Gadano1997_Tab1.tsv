@@ -1,10 +1,10 @@
-study	group	measurement	tissue	intervention	substance	mean	se	unit
-Gadano1997	Controls	concentration_ss	plasma	MEP	bilirubin	14	18	micromol/l
-Gadano1997	Controls	concentration_ss	plasma	MEP	albumin	41	8	g/l
-Gadano1997	Controls	plasma thromboplastin activity	plasma	MEP	NA	79	27	percent
-Gadano1997	Hepatic Fibrosis	concentration_ss	plasma	MEP	bilirubin	21	18	micromol/l
-Gadano1997	Hepatic Fibrosis	concentration_ss	plasma	MEP	albumin	33	6	g/l
-Gadano1997	Hepatic Fibrosis	plasma thromboplastin activity	plasma	MEP	NA	71	18	percent
-Gadano1997	Cirrhosis	concentration_ss	plasma	MEP	bilirubin	40	50	micromol/l
-Gadano1997	Cirrhosis	concentration_ss	plasma	MEP	albumin	32	7	g/l
-Gadano1997	Cirrhosis	plasma thromboplastin activity	plasma	MEP	NA	56	16	percent
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Gadano1997	Cirrhosis	NA	356	MEP	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_MEP_Cirrhosis	NA	NA	NA	32.0	NA	132.07573584879245	7.0	4.127366745274764	NA	NA	NA	NA	NA	g/l	NA
+Gadano1997	Cirrhosis	NA	356	MEP	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_MEP_Cirrhosis	NA	NA	NA	40.0	NA	943.3981132056604	50.0	23.58495283014151	NA	NA	NA	NA	NA	micromol/l	NA
+Gadano1997	Cirrhosis	NA	356	MEP	plasma thromboplastin activity	sample mean	NA	NA	plasma	NA	plasma_thromboplastin_activity_plasma_MEP_Cirrhosis	NA	NA	NA	56.0	NA	301.8873962258113	16.0	5.3908463611752016	NA	NA	NA	NA	NA	percent	NA
+Gadano1997	Controls	NA	59	MEP	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_MEP_Controls	NA	NA	NA	41.0	NA	61.44916598294886	8.0	1.498760145925582	NA	NA	NA	NA	NA	g/l	NA
+Gadano1997	Controls	NA	59	MEP	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_MEP_Controls	NA	NA	NA	14.0	NA	138.26062346163494	18.0	9.87575881868821	NA	NA	NA	NA	NA	micromol/l	NA
+Gadano1997	Controls	NA	59	MEP	plasma thromboplastin activity	sample mean	NA	NA	plasma	NA	plasma_thromboplastin_activity_plasma_MEP_Controls	NA	NA	NA	79.0	NA	207.39093519245242	27.0	2.625201711296866	NA	NA	NA	NA	NA	percent	NA
+Gadano1997	Hepatic Fibrosis	NA	36	MEP	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_MEP_Hepatic_Fibrosis	NA	NA	NA	33.0	NA	36.0	6.0	1.0909090909090908	NA	NA	NA	NA	NA	g/l	NA
+Gadano1997	Hepatic Fibrosis	NA	36	MEP	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_MEP_Hepatic_Fibrosis	NA	NA	NA	21.0	NA	108.0	18.0	5.142857142857143	NA	NA	NA	NA	NA	micromol/l	NA
+Gadano1997	Hepatic Fibrosis	NA	36	MEP	plasma thromboplastin activity	sample mean	NA	NA	plasma	NA	plasma_thromboplastin_activity_plasma_MEP_Hepatic_Fibrosis	NA	NA	NA	71.0	NA	108.0	18.0	1.5211267605633803	NA	NA	NA	NA	NA	percent	NA

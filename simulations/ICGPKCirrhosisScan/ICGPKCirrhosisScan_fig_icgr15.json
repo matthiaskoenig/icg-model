@@ -1,0 +1,839 @@
+{
+  "contract": "figure/1",
+  "width": 432.0,
+  "height": 432.0,
+  "fonts": {
+    "label": 18.0,
+    "label_weight": "bold",
+    "title": 18.0,
+    "title_weight": "bold",
+    "plot_title": 18.0,
+    "tick": 15.0,
+    "legend": 13.0
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Degree of cirrhosis [-]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "ICG-R15 [%]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "legend_order": [
+        "Scan: cirrhosis",
+        "Control",
+        "Mild cirrhosis",
+        "Moderate cirrhosis",
+        "Severe cirrhosis",
+        "Scan: shunts",
+        "Scan: tissue loss"
+      ],
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Scan: cirrhosis",
+          "legend": "Scan: cirrhosis",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "none",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.04736842105263158,
+            0.09473684210526316,
+            0.14210526315789473,
+            0.18947368421052632,
+            0.2368421052631579,
+            0.28421052631578947,
+            0.3315789473684211,
+            0.37894736842105264,
+            0.4263157894736842,
+            0.4736842105263158,
+            0.5210526315789474,
+            0.5684210526315789,
+            0.6157894736842106,
+            0.6631578947368422,
+            0.7105263157894737,
+            0.7578947368421053,
+            0.8052631578947369,
+            0.8526315789473684,
+            0.9
+          ],
+          "y": [
+            6.840967286528348,
+            7.634119175846614,
+            8.477869693894286,
+            9.462829936193689,
+            10.73420285790551,
+            11.990114125438625,
+            13.640762796009298,
+            15.402933040564532,
+            17.37840197118975,
+            19.69251926752899,
+            22.617770763271512,
+            25.596690346613055,
+            29.281707016111923,
+            33.7841817509196,
+            38.070198446281765,
+            44.05103531209558,
+            50.348726374571726,
+            57.36929163049156,
+            65.82552634800511,
+            75.3275477467146
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Scan: shunts",
+          "legend": "Scan: shunts",
+          "axis": "y",
+          "style": {
+            "color": "#008000",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 4.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.04736842105263158,
+            0.09473684210526316,
+            0.14210526315789473,
+            0.18947368421052632,
+            0.2368421052631579,
+            0.28421052631578947,
+            0.3315789473684211,
+            0.37894736842105264,
+            0.4263157894736842,
+            0.4736842105263158,
+            0.5210526315789474,
+            0.5684210526315789,
+            0.6157894736842106,
+            0.6631578947368422,
+            0.7105263157894737,
+            0.7578947368421053,
+            0.8052631578947369,
+            0.8526315789473684,
+            0.9
+          ],
+          "y": [
+            6.840967286528348,
+            7.369164329447525,
+            7.888427560793099,
+            8.744640533577664,
+            9.44963707171974,
+            10.570671975973374,
+            11.554237611860614,
+            13.092364176928783,
+            14.506316840789157,
+            16.44222766281187,
+            18.482328892180245,
+            21.375368948637103,
+            24.109797153962116,
+            27.877902898426516,
+            32.28594127902168,
+            37.414778718325366,
+            43.495452642114266,
+            50.81044624796874,
+            59.59884404745828,
+            70.04718519415975
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "Scan: tissue loss",
+          "legend": "Scan: tissue loss",
+          "axis": "y",
+          "style": {
+            "color": "#ffa500",
+            "opacity": 1.0,
+            "line": {
+              "type": "dashed",
+              "width": 1.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 4.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0,
+            0.04736842105263158,
+            0.09473684210526316,
+            0.14210526315789473,
+            0.18947368421052632,
+            0.2368421052631579,
+            0.28421052631578947,
+            0.3315789473684211,
+            0.37894736842105264,
+            0.4263157894736842,
+            0.4736842105263158,
+            0.5210526315789474,
+            0.5684210526315789,
+            0.6157894736842106,
+            0.6631578947368422,
+            0.7105263157894737,
+            0.7578947368421053,
+            0.8052631578947369,
+            0.8526315789473684,
+            0.9
+          ],
+          "y": [
+            6.840967286528348,
+            7.00797926729742,
+            7.311312167072826,
+            7.645990531389596,
+            8.027170620224524,
+            8.314475073706529,
+            8.730177392505697,
+            9.2831109122529,
+            9.833529006100461,
+            10.619808814198112,
+            11.400421025473298,
+            12.218887285179784,
+            13.493694822696407,
+            14.830664674047899,
+            16.733810089630563,
+            18.860861664444798,
+            22.102007520153418,
+            26.410822914062535,
+            33.10932253258992,
+            43.572354175702884
+          ]
+        },
+        {
+          "id": "e3",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#0000ff",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            6.840967286528348
+          ]
+        },
+        {
+          "id": "e4",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#0000ff",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.04736842105263158
+          ],
+          "y": [
+            7.634119175846614
+          ]
+        },
+        {
+          "id": "e5",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#0000ff",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.09473684210526316
+          ],
+          "y": [
+            8.477869693894286
+          ]
+        },
+        {
+          "id": "e6",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2000df",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.14210526315789473
+          ],
+          "y": [
+            9.462829936193689
+          ]
+        },
+        {
+          "id": "e7",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#2000df",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.18947368421052632
+          ],
+          "y": [
+            10.73420285790551
+          ]
+        },
+        {
+          "id": "e8",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#4000bf",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.2368421052631579
+          ],
+          "y": [
+            11.990114125438625
+          ]
+        },
+        {
+          "id": "e9",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#4000bf",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.28421052631578947
+          ],
+          "y": [
+            13.640762796009298
+          ]
+        },
+        {
+          "id": "e10",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#60009f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.3315789473684211
+          ],
+          "y": [
+            15.402933040564532
+          ]
+        },
+        {
+          "id": "e11",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#60009f",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.37894736842105264
+          ],
+          "y": [
+            17.37840197118975
+          ]
+        },
+        {
+          "id": "e12",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#800080",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.4263157894736842
+          ],
+          "y": [
+            19.69251926752899
+          ]
+        },
+        {
+          "id": "e13",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#800080",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.4736842105263158
+          ],
+          "y": [
+            22.617770763271512
+          ]
+        },
+        {
+          "id": "e14",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#9f0060",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5210526315789474
+          ],
+          "y": [
+            25.596690346613055
+          ]
+        },
+        {
+          "id": "e15",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#9f0060",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5684210526315789
+          ],
+          "y": [
+            29.281707016111923
+          ]
+        },
+        {
+          "id": "e16",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#bf0040",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.6157894736842106
+          ],
+          "y": [
+            33.7841817509196
+          ]
+        },
+        {
+          "id": "e17",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#bf0040",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.6631578947368422
+          ],
+          "y": [
+            38.070198446281765
+          ]
+        },
+        {
+          "id": "e18",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#df0020",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.7105263157894737
+          ],
+          "y": [
+            44.05103531209558
+          ]
+        },
+        {
+          "id": "e19",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#df0020",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.7578947368421053
+          ],
+          "y": [
+            50.348726374571726
+          ]
+        },
+        {
+          "id": "e20",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#ff0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.8052631578947369
+          ],
+          "y": [
+            57.36929163049156
+          ]
+        },
+        {
+          "id": "e21",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#ff0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.8526315789473684
+          ],
+          "y": [
+            65.82552634800511
+          ]
+        },
+        {
+          "id": "e22",
+          "kind": "curve",
+          "axis": "y",
+          "style": {
+            "color": "#ff0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.9
+          ],
+          "y": [
+            75.3275477467146
+          ]
+        },
+        {
+          "id": "e23",
+          "kind": "curve",
+          "label": "Control",
+          "legend": "Control",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "star",
+              "size": 20.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.0
+          ],
+          "y": [
+            6.840967286528348
+          ]
+        },
+        {
+          "id": "e24",
+          "kind": "curve",
+          "label": "Mild cirrhosis",
+          "legend": "Mild cirrhosis",
+          "axis": "y",
+          "style": {
+            "color": "#0000ff",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "star",
+              "size": 20.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.3994897959183674
+          ],
+          "y": [
+            18.381973247663403
+          ]
+        },
+        {
+          "id": "e25",
+          "kind": "curve",
+          "label": "Moderate cirrhosis",
+          "legend": "Moderate cirrhosis",
+          "axis": "y",
+          "style": {
+            "color": "#800080",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "star",
+              "size": 20.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.6979591836734694
+          ],
+          "y": [
+            42.46428267422661
+          ]
+        },
+        {
+          "id": "e26",
+          "kind": "curve",
+          "label": "Severe cirrhosis",
+          "legend": "Severe cirrhosis",
+          "axis": "y",
+          "style": {
+            "color": "#ff0000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "marker": {
+              "type": "star",
+              "size": 20.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.8127551020408164
+          ],
+          "y": [
+            58.70675732560849
+          ]
+        }
+      ]
+    }
+  ]
+}

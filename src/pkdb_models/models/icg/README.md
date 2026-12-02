@@ -9,6 +9,7 @@ The published version of the model is [icg-model](https://github.com/matthiaskoe
 - `__init__.py`: the paths of the model and its model object `MODEL` with its release metadata and its adopted fit, which the commands below run (pkpdsim).
 - `models/`: the liver model (`model_liver.py`) and the whole-body model (`model_body.py`). `models/factory.py` creates the SBML models, the flattened whole-body model which is simulated, the ODEs and the COMBINE archive in `models/output/`; the fitted values come from the adopted fit (`models/fits.py`, `models/output/fits/`).
 - `experiments/`: the simulation experiments of the clinical studies (`studies/`, the hepatectomies in `studies/hepatectomy/`) and the scans of dose, body weight, cirrhosis, resection, hepatic blood flow and cardiac output, liver volume, bilirubin and OATP1B3, the mapping of the Child-Turcotte-Pugh classes on the degree of cirrhosis and the reference timecourse (`misc/`). The fit mappings are described with the vocabulary of `pkpdsim.metadata`.
+- `panels.py`: the interactive panels of the web app (`models/output/models/icg_app.html`), the liver function test after the bolus of 0.5 mg/kg under cirrhosis, resection, hepatic blood flow and body weight with the plasma data of the studies; the factory writes them into the flat model.
 - `fitting/`: the fit problem of the pharmacokinetics (`PK`), its parameters and the selection of the training, validation, outlier and excluded data.
 - `sensitivity/`: the sensitivity analysis of the pharmacokinetics and the liver function test.
 - `icg_pk.py`: the pharmacokinetic parameters of the scans, the liver function test (the log-linear regression of the plasma curve in the window of a study, 2 - 15 min by default) and the non-compartmental analysis of `pkpdutils`.
@@ -35,7 +36,7 @@ run_report pkdb_models.models.icg --subset=PK results/fit/PK_<fit id>/parameters
 run_identifiability pkdb_models.models.icg --subset=PK results/fit/PK_<fit id>/parameters.json
 
 # sensitivity analysis (local by default)
-python -m pkdb_models.models.icg.sensitivity.sensitivity_analysis
+run_sensitivity pkdb_models.models.icg
 
 # classification of the survival after a hepatectomy (after two runs of ClassificationData)
 python -m pkdb_models.models.icg.classification.classification

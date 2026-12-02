@@ -1,45 +1,45 @@
-study	individual	intervention	measurement_type	substance	tissue	value	unit
-Marigold1981	gly1	gly	clearance	glycocholic acid	plasma	676.24524	ml/min/m^2
-Marigold1981	gly1	gly, Meal	clearance	glycocholic acid	plasma	687.73944	ml/min/m^2
-Marigold1981	gly2	gly	clearance	glycocholic acid	plasma	611.1111	ml/min/m^2
-Marigold1981	gly2	gly, Meal	clearance	glycocholic acid	plasma	1975.0958	ml/min/m^2
-Marigold1981	gly3	gly	clearance	glycocholic acid	plasma	565.1341	ml/min/m^2
-Marigold1981	gly3	gly, Meal	clearance	glycocholic acid	plasma	1017.2414	ml/min/m^2
-Marigold1981	gly4	gly	clearance	glycocholic acid	plasma	524.90424	ml/min/m^2
-Marigold1981	gly4	gly, Meal	clearance	glycocholic acid	plasma	921.45593	ml/min/m^2
-Marigold1981	gly5	gly	clearance	glycocholic acid	plasma	463.60153	ml/min/m^2
-Marigold1981	gly5	gly, Meal	clearance	glycocholic acid	plasma	1475.0958	ml/min/m^2
-Marigold1981	gly6	gly	clearance	glycocholic acid	plasma	450.19156	ml/min/m^2
-Marigold1981	gly6	gly, Meal	clearance	glycocholic acid	plasma	716.4751	ml/min/m^2
-Marigold1981	gly7	gly	clearance	glycocholic acid	plasma	432.9502	ml/min/m^2
-Marigold1981	gly7	gly, Meal	clearance	glycocholic acid	plasma	559.38696	ml/min/m^2
-Marigold1981	gly8	gly	clearance	glycocholic acid	plasma	388.8889	ml/min/m^2
-Marigold1981	gly8	gly, Meal	clearance	glycocholic acid	plasma	524.90424	ml/min/m^2
-Marigold1981	gly9	gly	clearance	glycocholic acid	plasma	367.8161	ml/min/m^2
-Marigold1981	gly9	gly, Meal	clearance	glycocholic acid	plasma	542.14557	ml/min/m^2
-Marigold1981	icg1	icg	clearance	indocyanine green	plasma	470.59036	ml/min/m^2
-Marigold1981	icg1	icg, Meal	clearance	indocyanine green	plasma	990.3238	ml/min/m^2
-Marigold1981	icg2	icg	clearance	indocyanine green	plasma	470.5881	ml/min/m^2
-Marigold1981	icg2	icg, Meal	clearance	indocyanine green	plasma	677.0215	ml/min/m^2
-Marigold1981	icg3	icg	clearance	indocyanine green	plasma	445.95795	ml/min/m^2
-Marigold1981	icg3	icg, Meal	clearance	indocyanine green	plasma	485.88022	ml/min/m^2
-Marigold1981	icg4	icg	clearance	indocyanine green	plasma	432.1628	ml/min/m^2
-Marigold1981	icg4	icg, Meal	clearance	indocyanine green	plasma	443.51862	ml/min/m^2
-Marigold1981	icg5	icg	clearance	indocyanine green	plasma	372.06525	ml/min/m^2
-Marigold1981	icg5	icg, Meal	clearance	indocyanine green	plasma	457.30923	ml/min/m^2
-Marigold1981	icg6	icg	clearance	indocyanine green	plasma	362.2109	ml/min/m^2
-Marigold1981	icg6	icg, Meal	clearance	indocyanine green	plasma	794.2587	ml/min/m^2
-Marigold1981	icg7	icg	clearance	indocyanine green	plasma	356.30194	ml/min/m^2
-Marigold1981	icg7	icg, Meal	clearance	indocyanine green	plasma	387.3596	ml/min/m^2
-Marigold1981	icg8	icg	clearance	indocyanine green	plasma	344.48398	ml/min/m^2
-Marigold1981	icg8	icg, Meal	clearance	indocyanine green	plasma	421.8441	ml/min/m^2
-Marigold1981	icg9	icg	clearance	indocyanine green	plasma	309.0143	ml/min/m^2
-Marigold1981	icg9	icg, Meal	clearance	indocyanine green	plasma	435.63696	ml/min/m^2
-Marigold1981	icg10	icg	clearance	indocyanine green	plasma	316.8937	ml/min/m^2
-Marigold1981	icg10	icg, Meal	clearance	indocyanine green	plasma	398.19913	ml/min/m^2
-Marigold1981	icg11	icg	clearance	indocyanine green	plasma	300.14743	ml/min/m^2
-Marigold1981	icg11	icg, Meal	clearance	indocyanine green	plasma	374.55417	ml/min/m^2
-Marigold1981	icg12	icg	clearance	indocyanine green	plasma	276.49573	ml/min/m^2
-Marigold1981	icg12	icg, Meal	clearance	indocyanine green	plasma	361.7465	ml/min/m^2
-Marigold1981	icg13	icg	clearance	indocyanine green	plasma	225.27403	ml/min/m^2
-Marigold1981	icg13	icg, Meal	clearance	indocyanine green	plasma	357.80566	ml/min/m^2
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Marigold1981	GLY	gly1	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly1	NA	NA	676.24524	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly1	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly1	NA	NA	687.73944	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly2	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly2	NA	NA	611.1111	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly2	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly2	NA	NA	1975.0958	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly3	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly3	NA	NA	565.1341	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly3	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly3	NA	NA	1017.2414	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly4	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly4	NA	NA	524.90424	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly4	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly4	NA	NA	921.45593	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly5	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly5	NA	NA	463.60153	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly5	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly5	NA	NA	1475.0958	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly6	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly6	NA	NA	450.19156	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly6	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly6	NA	NA	716.4751	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly7	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly7	NA	NA	432.9502	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly7	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly7	NA	NA	559.38696	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly8	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly8	NA	NA	388.8889	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly8	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly8	NA	NA	524.90424	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly9	1	gly	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_gly9	NA	NA	367.8161	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	GLY	gly9	1	gly,Meal	clearance	NA	NA	glycocholic acid	plasma	NA	clearance_glycocholic_acid_plasma_gly_Meal_gly9	NA	NA	542.14557	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg1	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg1	NA	NA	470.59036	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg1	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg1	NA	NA	990.3238	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg2	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg2	NA	NA	470.5881	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg2	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg2	NA	NA	677.0215	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg3	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg3	NA	NA	445.95795	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg3	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg3	NA	NA	485.88022	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg4	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg4	NA	NA	432.1628	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg4	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg4	NA	NA	443.51862	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg5	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg5	NA	NA	372.06525	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg5	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg5	NA	NA	457.30923	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg6	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg6	NA	NA	362.2109	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg6	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg6	NA	NA	794.2587	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg7	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg7	NA	NA	356.30194	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg7	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg7	NA	NA	387.3596	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg8	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg8	NA	NA	344.48398	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg8	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg8	NA	NA	421.8441	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg9	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg9	NA	NA	309.0143	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg9	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg9	NA	NA	435.63696	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg10	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg10	NA	NA	316.8937	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg10	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg10	NA	NA	398.19913	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg11	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg11	NA	NA	300.14743	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg11	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg11	NA	NA	374.55417	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg12	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg12	NA	NA	276.49573	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg12	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg12	NA	NA	361.7465	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg13	1	icg	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_icg13	NA	NA	225.27403	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Marigold1981	ICGALL	icg13	1	icg,Meal	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_Meal_icg13	NA	NA	357.80566	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA

@@ -4,18 +4,16 @@ from typing import NamedTuple, override
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
-from matplotlib.figure import Figure
-from mpl_toolkits.axes_grid1.inset_locator import inset_axes
-from pkpdsim.scan import point_band, point_timecourse
 from sbmlsim import Q
 from sbmlsim.data import Data
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.result import ScanResult
+from sbmlsim.result.scan import point_band, point_timecourse
 from sbmlsim.simulation import Scan, Simulation
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import INCH, base_chart
 from pkdb_models.models.icg.icg_pk import PK_SELECTIONS
 
 #: the label of the reference point of a local design (`sampling.local`), the
@@ -54,22 +52,29 @@ class Sensitivity(NamedTuple):
     min: np.ndarray
     max: np.ndarray
 
-    def fill(self, ax: Axes, t_vec: np.ndarray, color: str) -> None:
+    def fill(self, plot: ChartPlot, t_vec: np.ndarray, color: str) -> None:
         """Fill the mean +- SD and the minimum to maximum of the sensitivity.
 
         Args:
-            ax: the axes to plot in.
+            plot: the panel to plot in.
             t_vec: the time of the timecourse.
             color: the color of the timecourse.
         """
-        ax.fill_between(
-            x=t_vec,
-            y1=self.mean - self.sd,
-            y2=self.mean + self.sd,
-            color=color,
-            alpha=0.1,
-        )
-        ax.fill_between(x=t_vec, y1=self.min, y2=self.max, color=color, alpha=0.1)
+        for low, high in [
+            (self.mean - self.sd, self.mean + self.sd),
+            (self.min, self.max),
+        ]:
+            plot.band(t_vec, low, high, color=color, fill_opacity=0.1, line="none")
+
+
+class Line(NamedTuple):
+    """A timecourse of a panel with the range of its sensitivity."""
+
+    time: np.ndarray
+    values: np.ndarray
+    band: Sensitivity
+    color: str
+    label: str | None
 
 
 class ReferenceTimecourse(ICGSimulationExperiment):
@@ -125,7 +130,7 @@ class ReferenceTimecourse(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         figures = self.figure_inset()
         self.write_reference_pk_parameters()
         return figures
@@ -168,124 +173,136 @@ class ReferenceTimecourse(ICGSimulationExperiment):
             ),
         }
 
-    def figure_inset(self) -> dict[str, Figure]:
+    def figure_inset(self) -> dict[str, Chart]:
         """Plot the timecourses with the range of the parameter sensitivity.
 
-        The panels of the liver and the bile excretion have an inset.
+        The panels of the liver and the bile excretion have an inset with the
+        whole timecourse.
 
         Returns:
             The figures by id, `<simulation>_<panel>`.
         """
-        figures = {}
-
-        panels = self.panels()
-        labels = {"[Car_icg]": "Arterial ICG", "[Chv_icg]": "Hepatic venous ICG"}
+        figures: dict[str, Chart] = {}
 
         for sim_key in ["icg_iv", "icg_inf"]:
-            xres = self._results[f"task_{sim_key}"]
-            # the perturbed points of the sensitivity scan, as sbmlsim 0.8 had
-            # them; without a sensitivity scan in a run over the draws
-            xres_sens = (
-                perturbed_points(self._results[f"task_{sim_key}_sensitivity"])
-                if self.uncertainty is None
-                else None
-            )
-            uinfo = xres.units
-
-            for plot, panel in panels.items():
-                f, ax = base_figure()
-                # set xlims for all panels
-                ax.set_xlim(left=-1, right=30)
-
-                if plot == "plot3":
-                    ax.set_ylim(bottom=0, top=1)
-
-                # define insets for bile excretion and liver icg
-                inset_ax: Axes | None = None
-                if plot == "plot4":
-                    inset_ax = inset_axes(
-                        ax,
-                        width=3,
-                        height=1.7,
-                        bbox_to_anchor=(0.1, 0.6),
-                        bbox_transform=ax.transAxes,
-                        loc=3,
-                    )
-                    ax.set_ylim(bottom=0, top=50)
-                if plot == "plot5":
-                    inset_ax = inset_axes(
-                        ax,
-                        width=3,
-                        height=1.7,
-                        bbox_to_anchor=(0.11, 0.6),
-                        bbox_transform=ax.transAxes,
-                        loc=3,
-                    )
-                    ax.set_xlabel("Time [min]", font=self.font)
-                    ax.set_ylim(bottom=0, top=0.1)
-
-                # squared subplots
-                ax.tick_params(axis="x", labelsize=self.tick_font_size)
-                ax.tick_params(axis="y", labelsize=self.tick_font_size)
-
-                # ylabels only on iv plot because they are next to each other in thesis
-                if sim_key == "icg_iv":
-                    ax.set_ylabel(panel.label, font=self.font)
-
-                for key, color in zip(panel.keys, panel.colors, strict=True):
-                    run = self.uncertainty
-                    if run is None:
-                        time, values = point_timecourse(xres, key)
-                    else:
-                        time, lower, values, upper = point_band(
-                            xres, key, across=run.id, quantiles=run.quantiles
-                        )
-                    # the time in the unit of the model [min]
-                    t_vec = np.asarray(time, dtype=float)
-
-                    key_vec = _convert(values, uinfo[key], panel.unit)
-                    ax.plot(t_vec, key_vec, color=color, label=labels.get(key))
-
-                    if xres_sens is None:
-                        # the band of the draws of the fitted parameters
-                        band = Sensitivity(
-                            key_vec,
-                            key_vec * 0,
-                            _convert(lower, uinfo[key], panel.unit),
-                            _convert(upper, uinfo[key], panel.unit),
-                        )
-                    else:
-                        # mean, sd, min and max of the sensitivity simulations
-                        # over the sensitivity dimension at every time of the
-                        # reference, interpolated between their own steps
-                        sens_values = (
-                            xres_sens.interpolate(time)[key]
-                            .transpose("time", "dim_sens")
-                            .values
-                        )
-                        band = Sensitivity(
-                            *(
-                                _convert(v, uinfo[key], panel.unit)
-                                for v in (
-                                    sens_values.mean(axis=1),
-                                    sens_values.std(axis=1),
-                                    sens_values.min(axis=1),
-                                    sens_values.max(axis=1),
-                                )
-                            )
-                        )
-                    band.fill(ax, t_vec=t_vec, color=color)
-
-                    # plot data in insets
-                    if inset_ax is not None:
-                        inset_ax.plot(t_vec, key_vec, color=color)
-                        band.fill(inset_ax, t_vec=t_vec, color=color)
-
-                # legend for arterial and hv icg
-                if plot == "plot2":
-                    ax.legend(fontsize=self.legend_font_size)
-                figures[f"{sim_key}_{plot}"] = f
+            for plot_key, panel in self.panels().items():
+                lines = self._lines(sim_key, panel)
+                # the y labels only on the bolus, the panels of the infusion
+                # are next to them in the thesis
+                ylabel = panel.label if sim_key == "icg_iv" else None
+                figures[f"{sim_key}_{plot_key}"] = self._chart(plot_key, ylabel, lines)
         return figures
+
+    def _lines(self, sim_key: str, panel: Panel) -> list[Line]:
+        """Get the timecourses of a panel with the range of their sensitivity.
+
+        Args:
+            sim_key: the simulation, `icg_iv` or `icg_inf`.
+            panel: the panel.
+
+        Returns:
+            The timecourses of the keys of the panel.
+        """
+        labels = {"[Car_icg]": "Arterial ICG", "[Chv_icg]": "Hepatic venous ICG"}
+        xres = self._results[f"task_{sim_key}"]
+        # the perturbed points of the sensitivity scan, as sbmlsim 0.8 had
+        # them; without a sensitivity scan in a run over the draws
+        xres_sens = (
+            perturbed_points(self._results[f"task_{sim_key}_sensitivity"])
+            if self.uncertainty is None
+            else None
+        )
+        uinfo = xres.units
+        lines = []
+        for key, color in zip(panel.keys, panel.colors, strict=True):
+            run = self.uncertainty
+            if run is None:
+                time, values = point_timecourse(xres, key)
+            else:
+                time, lower, values, upper = point_band(
+                    xres, key, across=run.id, quantiles=run.quantiles
+                )
+            # the time in the unit of the model [min]
+            t_vec = np.asarray(time, dtype=float)
+            key_vec = _convert(values, uinfo[key], panel.unit)
+
+            if xres_sens is None:
+                # the band of the draws of the fitted parameters
+                band = Sensitivity(
+                    key_vec,
+                    key_vec * 0,
+                    _convert(lower, uinfo[key], panel.unit),
+                    _convert(upper, uinfo[key], panel.unit),
+                )
+            else:
+                # mean, sd, min and max of the sensitivity simulations over
+                # the sensitivity dimension at every time of the reference,
+                # interpolated between their own steps
+                sens_values = (
+                    xres_sens.interpolate(time)[key]
+                    .transpose("time", "dim_sens")
+                    .values
+                )
+                band = Sensitivity(
+                    *(
+                        _convert(v, uinfo[key], panel.unit)
+                        for v in (
+                            sens_values.mean(axis=1),
+                            sens_values.std(axis=1),
+                            sens_values.min(axis=1),
+                            sens_values.max(axis=1),
+                        )
+                    )
+                )
+            lines.append(Line(t_vec, key_vec, band, color, labels.get(key)))
+        return lines
+
+    def _chart(self, plot_key: str, ylabel: str | None, lines: list[Line]) -> Chart:
+        """Get the chart of a panel, the first 30 min of the timecourses.
+
+        The panels of the liver (`plot4`) and the bile excretion (`plot5`)
+        have an inset of 3 x 1.7 inches in their upper part with the whole
+        timecourses.
+
+        Args:
+            plot_key: the panel, `plot1` to `plot5`.
+            ylabel: the label of the y axis, `None` for none.
+            lines: the timecourses of the panel.
+
+        Returns:
+            The chart.
+        """
+        y_max = {"plot3": 1.0, "plot4": 50.0, "plot5": 0.1}.get(plot_key)
+        chart, plot = base_chart(
+            x=ChartAxis(
+                label="Time [min]" if plot_key == "plot5" else None, min=-1, max=30
+            ),
+            y=ChartAxis(label=ylabel, min=None if y_max is None else 0.0, max=y_max),
+            # the legend of the arterial and the hepatic venous ICG
+            legend=plot_key == "plot2",
+        )
+        plots = [plot]
+        if plot_key in ("plot4", "plot5"):
+            # the inset in fractions of the panel of 4.65 x 4.62 inches (the
+            # axes of a figure of 6 x 6 inches) from its lower left corner
+            x0 = 0.1 if plot_key == "plot4" else 0.11
+            panel_width, panel_height = 0.775 * 6 * INCH, 0.77 * 6 * INCH
+            rect = (x0, 0.6, 3 * INCH / panel_width, 1.7 * INCH / panel_height)
+            # the frame of all four sides of matplotlib's inset axes
+            plots.append(
+                chart.plot(inset=(plot, rect), legend=False, frame_color="black")
+            )
+        for line in lines:
+            for target in plots:
+                target.curve(
+                    line.time,
+                    line.values,
+                    color=line.color,
+                    width=1.5,
+                    label=line.label if target is plot else None,
+                )
+                line.band.fill(target, t_vec=line.time, color=line.color)
+        return chart
 
     def write_reference_pk_parameters(self) -> None:
         """Write the pharmacokinetic parameters of the reference.

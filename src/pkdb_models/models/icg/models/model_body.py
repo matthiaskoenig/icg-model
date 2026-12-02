@@ -328,14 +328,12 @@ for cid in COMPARTMENTS_BODY:
 _m.replaced_elements = [
     # liver
     ReplacedElement(
-        sid="Vli_tissue_RE",
         metaId="Vli_tissue_RE",
         elementRef="Vli_tissue",
         submodelRef=SUBMODEL_SID_DICT["li"],
         portRef=f"Vli{PORT_SUFFIX}",
     ),
     ReplacedElement(
-        sid="Vli_plasma_RE",
         metaId="Vli_plasma_RE",
         elementRef="Vli_plasma",
         submodelRef=SUBMODEL_SID_DICT["li"],
@@ -343,7 +341,6 @@ _m.replaced_elements = [
     ),
     # bile
     ReplacedElement(
-        sid="Vbi_RE",
         metaId="Vbi_RE",
         elementRef="Vbi",
         submodelRef=SUBMODEL_SID_DICT["li"],
@@ -351,7 +348,6 @@ _m.replaced_elements = [
     ),
     # feces
     ReplacedElement(
-        sid="Vfeces_RE",
         metaId="Vfeces_RE",
         elementRef="Vfeces",
         submodelRef=SUBMODEL_SID_DICT["li"],
@@ -416,7 +412,6 @@ for tkey, skey_list in replaced_species.items():
         _m.replaced_elements.extend(
             [
                 ReplacedElement(
-                    sid=f"C{tkey}_plasma_{skey}_RE",
                     metaId=f"C{tkey}_plasma_{skey}_RE",
                     elementRef=f"C{tkey}_plasma_{skey}",
                     submodelRef=SUBMODEL_SID_DICT[tkey],
@@ -428,7 +423,6 @@ for tkey, skey_list in replaced_species.items():
 # replace ICG in feces
 _m.replaced_elements.append(
     ReplacedElement(
-        sid="Afeces_icg_RE",
         metaId="Afeces_icg_RE",
         elementRef="Afeces_icg",
         submodelRef=SUBMODEL_SID_DICT["li"],
@@ -451,7 +445,7 @@ _m.parameters = [
         annotations=[
             (BQB.IS, "efo/0004338"),
             (BQB.IS, "ncit/C25208"),
-            (BQB.IS, "cmo/CMO:0000012"),
+            (BQB.IS, "https://bioregistry.io/CMO:0000012"),
         ],
     ),
     Parameter(
@@ -524,7 +518,7 @@ _m.parameters = [
         "Fblood",
         0.02,
         U.dimensionless,
-        constant=False,
+        constant=True,
         name="blood fraction of organ volume",
         sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         notes="""
@@ -846,6 +840,58 @@ for sid, sdict in SUBSTANCES_BODY.items():
 # -------------------------------------------------------------------------------------------------
 # AssignmentRules
 # -------------------------------------------------------------------------------------------------
+_m.parameters.extend(
+    [
+        Parameter(
+            "Qlu",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="blood flow lung",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "Qre",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="blood flow rest of body",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "Qh",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="blood flow hepatic (venous side)",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "Qgi",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="blood flow gastrointestinal tract",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "Qpo",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="blood flow portal vein",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "Qha",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="blood flow hepatic artery",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+    ]
+)
 _m.rules = [
     AssignmentRule(
         "FVre",
@@ -930,22 +976,20 @@ _m.rules = [
         name="volume hepatic venous plasma",
     ),
     # blood flows
-    AssignmentRule("Qlu", "QC*FQlu", U.l_per_min, name="blood flow lung"),
-    AssignmentRule("Qre", "QC*FQre", U.l_per_min, name="blood flow rest of body"),
+    AssignmentRule("Qlu", "QC*FQlu", U.l_per_min),
+    AssignmentRule("Qre", "QC*FQre", U.l_per_min),
     AssignmentRule(
         "Qh",
         "QC*FQh*f_bloodflow",
         U.l_per_min,
-        name="blood flow hepatic (venous side)",
     ),
     AssignmentRule(
         "Qgi",
         "QC*FQgi*f_bloodflow",
         U.l_per_min,
-        name="blood flow gastrointestinal tract",
     ),
-    AssignmentRule("Qpo", "Qgi", U.l_per_min, name="blood flow portal vein"),
-    AssignmentRule("Qha", "Qh - Qpo", U.l_per_min, name="blood flow hepatic artery"),
+    AssignmentRule("Qpo", "Qgi", U.l_per_min),
+    AssignmentRule("Qha", "Qh - Qpo", U.l_per_min),
 ]
 
 # plasma flows: indocyanine green is confined to the plasma, so its convective
@@ -1027,20 +1071,38 @@ for sid, sdict in SUBSTANCES_BODY.items():
         )
 
 
+_m.parameters.extend(
+    [
+        Parameter(
+            "ER_icg",
+            None,
+            U.dimensionless,
+            constant=False,
+            name="extraction ratio ICG",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+        Parameter(
+            "CLinfusion_icg",
+            None,
+            U.l_per_min,
+            constant=False,
+            name="infusion clearance (steady state)",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+    ]
+)
 _m.rules.extend(
     [
         AssignmentRule(
             "ER_icg",
             "(Car_icg - Chv_icg)/(Car_icg + 1E-12 mM)",
             U.dimensionless,
-            name="extraction ratio ICG",
             notes="""handling division by zero with very small offset""",
         ),
         AssignmentRule(
             "CLinfusion_icg",
             "(Ri_icg/Mr_icg) / (Cve_icg + 1E-12 mM)",
             U.l_per_min,
-            name="infusion clearance (steady state)",
             notes="""
             Clearance calculated during steady state in continuous infusion.
             handling division by zero with very small offset
@@ -1280,7 +1342,7 @@ model_body: Model = _m
 
 
 if __name__ == "__main__":
-    from sbmlode import OdeSystem
+    from sbmlsim_core import OdeSystem
 
     from pkdb_models.models.icg import MODEL_BASE_PATH
 

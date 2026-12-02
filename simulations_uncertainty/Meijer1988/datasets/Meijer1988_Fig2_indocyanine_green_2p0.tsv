@@ -1,12 +1,12 @@
-study	group	count	intervention	measurement_type	tissue	substance	label	time	time_unit	mean	mean_unit	count_unit
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	2.0	min	40.14793	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	4.0	min	29.338516	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	6.0	min	21.524218	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	8.0	min	12.825919	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	10.0	min	11.907784	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	15.0	min	6.2610645	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	20.0	min	4.085094	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	30.0	min	2.0586617	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	40.0	min	1.7347885	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	50.0	min	1.4503894	nmol/ml	dimensionless
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	60.0	min	1.2963006	nmol/ml	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	2.0	min		nmol/ml				nmol/ml		nmol/ml				40.14793	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	4.0	min		nmol/ml				nmol/ml		nmol/ml				29.338516	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	6.0	min		nmol/ml				nmol/ml		nmol/ml				21.524218	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	8.0	min		nmol/ml				nmol/ml		nmol/ml				12.825919	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	10.0	min		nmol/ml				nmol/ml		nmol/ml				11.907784	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	15.0	min		nmol/ml				nmol/ml		nmol/ml				6.2610645	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	20.0	min		nmol/ml				nmol/ml		nmol/ml				4.085094	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	30.0	min		nmol/ml				nmol/ml		nmol/ml				2.0586617	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	40.0	min		nmol/ml				nmol/ml		nmol/ml				1.7347885	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	50.0	min		nmol/ml				nmol/ml		nmol/ml				1.4503894	nmol/ml		dimensionless		
+Meijer1988	ICG2.0		4	dimensionless	2.0icg	concentration	geometric mean		indocyanine green	plasma		fig2_2.0icg_concentration	60.0	min		nmol/ml				nmol/ml		nmol/ml				1.2963006	nmol/ml		dimensionless		

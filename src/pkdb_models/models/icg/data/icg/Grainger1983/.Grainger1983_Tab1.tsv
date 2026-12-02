@@ -1,6 +1,7 @@
-study	subject	intervention	measurement	substance	tissue	time	time_unit	value	unit	count
-Grainger1983	2	ICG	extraction_ratio	indocyanine green	plasma	6	min	0.73	dimensionless	1
-Grainger1983	1	ICG	extraction_ratio	indocyanine green	plasma	7	min	0.73	dimensionless	1
-Grainger1983	5	ICG	extraction_ratio	indocyanine green	plasma	7	min	0.82	dimensionless	1
-Grainger1983	3	ICG	extraction_ratio	indocyanine green	plasma	9	min	0.69	dimensionless	1
-Grainger1983	4	ICG	extraction_ratio	indocyanine green	plasma	10	min	0.79	dimensionless	1
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Grainger1983	all	NA	5	ICG	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_all	8.0	min	NA	0.752	NA	0.0521536192416212	0.023323807579381205	0.06935321707662394	NA	NA	NA	NA	NA	dimensionless	NA
+Grainger1983	all	1	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_1	7.0	min	0.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Grainger1983	all	2	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_2	6.0	min	0.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Grainger1983	all	3	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_3	9.0	min	0.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Grainger1983	all	4	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_4	10.0	min	0.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Grainger1983	all	5	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_5	7.0	min	0.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA

@@ -8,8 +8,8 @@ are not zero (`sbmlsim.simulation.sampling.parameters_of` and `references`).
 from collections.abc import Mapping
 from pprint import pprint
 
-from sbmlsim.model import RoadrunnerSBMLModel
 from sbmlsim.simulation.sampling import parameters_of, references
+from sbmlsim.simulator import Simulator
 
 from pkdb_models.models.icg import MODEL_PATH
 from pkdb_models.models.icg.experiments.base_experiment import exclude_parameters_icg
@@ -23,7 +23,7 @@ def magnitudes(values: Mapping[str, object]) -> dict[str, object]:
 def main() -> None:
     """Print the reference values of the parameters and species."""
     print("Loading model")
-    model = RoadrunnerSBMLModel(MODEL_PATH)
+    model = Simulator(n_workers=1).load(MODEL_PATH)
 
     print("Reference dict")
     parameters = parameters_of(model, exclude=exclude_parameters_icg)

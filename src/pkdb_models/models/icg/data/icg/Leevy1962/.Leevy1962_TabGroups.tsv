@@ -1,9 +1,9 @@
-study	name	group_count	parent	measurement	mean	unit	choice	count
-Leevy1962	all	62	NA	species	NA	NA	homo sapiens	62
-Leevy1962	all	62	NA	sex	NA	NA	MF	62
-Leevy1962	all	62	NA	healthy	NA	NA	Y	28
-Leevy1962	all	62	NA	healthy	NA	NA	N	34
-Leevy1962	controls	28	all	healthy	NA	NA	Y	28
-Leevy1962	patients	34	all	healthy	NA	NA	N	34
-Leevy1962	patients	34	all	disease	NA	NA	liver disease	34
-Leevy1962	ER_controls	14	controls	body surface area	1.78357142857143	m^2	NA	14
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Leevy1962	all	62	NA	healthy	34	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Leevy1962	all	62	NA	healthy	28	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Leevy1962	all	62	NA	sex	62	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Leevy1962	all	62	NA	species	62	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Leevy1962	controls	28	all	healthy	28	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Leevy1962	ER_controls	14	controls	body surface area	14	NA	NA	1.78357142857143	NA	NA	NA	NA	NA	m^2	NA
+Leevy1962	patients	34	all	disease	34	NA	liver disease	NA	NA	NA	NA	NA	NA	NA	NA
+Leevy1962	patients	34	all	healthy	34	NA	N	NA	NA	NA	NA	NA	NA	NA	NA

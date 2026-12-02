@@ -1,5 +1,5 @@
-study	name	substance	measurement_type	choice	time	time_unit	route	form	value	unit	application
-Marigold1981	Meal	na	metabolic challenge	mixed meal	-100	min	oral	NR	NA	NA	single dose
-Marigold1981	gly	glycocholic acid	dosing	NA	0	min	iv	solution	5.0	microCi	single dose
-Marigold1981	icg	indocyanine green	dosing	NA	0	min	iv	solution	0.25	mg/kg	single dose
-Marigold1981	evans	evans blue	dosing	NA	0	min	iv	solution	25.0	mg	single dose
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Marigold1981	evans	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	evans blue	25.0	mg	NA
+Marigold1981	gly	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	glycocholic acid	5.0	microCi	NA
+Marigold1981	icg	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.25	mg/kg	NA
+Marigold1981	Meal	-100.0	NA	min	NA	NA	oral	single dose	metabolic challenge	NR	NA	NA	NA	NA

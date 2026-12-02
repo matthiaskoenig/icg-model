@@ -1,0 +1,24 @@
+{
+  "study": "Burns1991",
+  "collected": "2020-05-11",
+  "dating": "git",
+  "dating_commit": "49fa743b4bfee594add6eb68e85000b991f201c5",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00388",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Burns1991_Fig1.tsv": "1333f5432c0eee6e28f045f0b9d9435b0256425178ebcae0334a4faf6c392168",
+    ".Burns1991_Fig2.tsv": "0996461bb1915686c07af1f971465584a3a3d04570677040174c65000a022d19",
+    ".Burns1991_Fig3.tsv": "26d231f530b979e958eaf7481aa6d0762eee54195f38b5d5766c7d1df184cc66",
+    ".Burns1991_Tab1.tsv": "2cca42729b168c745ebc260001b6c829d552651586bafa960e32f9e398e13402",
+    ".Burns1991_Tab2.tsv": "95c9b1a91f82ff88b01c3357d8059e4dc15f716c0200c90c770b65b0972717b7",
+    ".Burns1991_Tab3.tsv": "e438bbd774d8549905b83cf5e998a56b994bd9ff95b8757f94b3ec23359389c9",
+    ".Burns1991_TabGroups.tsv": "9895c671255ef2fd5157b250f98392fc653112bc429d5e4bc044e70f17a2c188",
+    ".Burns1991_TabIndividuals.tsv": "e315f6766bc0e55e00842ba04c9b8eda4cd646777bf4ad9cd7c25a04eb374ee9",
+    ".Burns1991_TabInterventions.tsv": "23f9c40c2d89d0c0874da9bd23e23c5e78d850e517bb33212684cb6d6a227c7b"
+  },
+  "versions": {}
+}

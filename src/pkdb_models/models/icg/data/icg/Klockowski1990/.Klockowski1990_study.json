@@ -1,0 +1,21 @@
+{
+  "study": "Klockowski1990",
+  "collected": "2020-05-25",
+  "dating": "git",
+  "dating_commit": "b101d43df8431b748875c03fd0c79743344c20cf",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00403",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Klockowski1990_Fig3.tsv": "577e83c3e441535e49c9c99269a5ec7a146685e399582fe0423ce328e35ab2e4",
+    ".Klockowski1990_Fig4.tsv": "5cfc295c91515493586523bbd541a54b43abcba1e84a413b8d30fb8a14baf662",
+    ".Klockowski1990_Tab2.tsv": "c0c739ad4a05cd2e5bf69e375f34faeda44bc8ca02dd41a69c97e58a1f53f33d",
+    ".Klockowski1990_TabGroups.tsv": "ec7ac00731fe69cb6809c650391f4f737576919186bf5989bfbdfecc12f96e0b",
+    ".Klockowski1990_TabIndividuals.tsv": "b12ca938d5fac74e60a09018394a6ea951518a37355392eccf4b6727fdf50e99",
+    ".Klockowski1990_TabInterventions.tsv": "e306af0a496c0443d3f95679613fd713d352a698368c3d21f5aa8fb285b52c96"
+  },
+  "versions": {}
+}

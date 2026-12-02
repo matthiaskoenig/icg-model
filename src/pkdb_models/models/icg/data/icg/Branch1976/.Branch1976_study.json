@@ -1,0 +1,20 @@
+{
+  "study": "Branch1976",
+  "collected": "2020-11-16",
+  "dating": "git",
+  "dating_commit": "a4941c10fe4e420d13c2d5dc98127746cf6c25bc",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00387",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Branch1976_Tab1A.tsv": "4b688e714b3852b0d3a732990a74675830b649fb57ab5e1d8932c484d8e9ee40",
+    ".Branch1976_Tab2.tsv": "7545613d32e9253736da04e70fa42f9d2d866cf71718bc1ef2131407fee6d904",
+    ".Branch1976_TabGroups.tsv": "b25b8daffdc4f8db07c7d2a674d88c099d1b75df38eeb29ba9227ce4b5bee810",
+    ".Branch1976_TabIndividuals.tsv": "935885faeaaab416ba21792dc7f0a8427c212a7cb3619f38aa0f2cb9d6fd903c",
+    ".Branch1976_TabInterventions.tsv": "ea541fd2a3537c241b6e2fa7ff8f362d2228007a394836a6dea3183cf37ac787"
+  },
+  "versions": {}
+}

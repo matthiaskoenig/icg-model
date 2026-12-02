@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	tissue	substance	count	mean	mean_sd	mean_unit	count_unit
-Klockowski1990	all	ICG	thalf	plasma	indocyanine green	18	3.61	0.73	min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Klockowski1990	all		18	dimensionless	ICG	thalf	sample mean		indocyanine green	plasma		thalf_indocyanine_green_plasma_ICG_all				min	3.61	0.73	0.17206265008872657	min		min	0.20221606648199447				min		dimensionless		

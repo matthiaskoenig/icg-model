@@ -1,38 +1,95 @@
-study	individual	label	measurement_type	substance	tissue	intervention	time	time_unit	value	unit
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.09104961	min	8.158796	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.12245576	min	8.584748	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.15155883	min	6.625847	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.18004486	min	4.332756	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.20906064	min	2.9282825	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.2400674	min	1.6377729	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.26896238	min	1.0003842	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.32996067	min	0.61427844	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.38891897	min	0.42559934	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.44980484	min	0.75341433	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.5099948	min	1.2483035	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.5708639	min	1.6824472	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.6297863	min	1.7216152	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.6907655	min	1.4570278	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.74839526	min	1.1999675	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.811369	min	1.0265596	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	0.98950535	min	0.9542181	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	1.1910601	min	1.0038698	microg/ml
-Niemann2000	I1	Control Short	concentration	indocyanine green	arterial blood	ICG, APY, FEN	1.3913065	min	0.8560269	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.043990612	min	0.8211446	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.07437317	min	3.4951742	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.10729557	min	7.0502663	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.13770683	min	9.542018	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.16636865	min	10.385635	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.19604449	min	9.041935	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.2566123	min	7.1368346	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.3159604	min	4.4722176	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.37584662	min	2.643053	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.4342907	min	1.4670233	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.49396288	min	0.9973463	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.554264	min	0.78590965	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.6151834	min	0.9010674	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.6753865	min	1.3124127	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.73559195	min	1.7085682	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	0.91634595	min	2.023621	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	1.1153308	min	1.3820823	microg/ml
-Niemann2000	I1	Propranolol Short	concentration	indocyanine green	arterial blood	PROP, ICG, APY, FEN	1.3162829	min	1.006406	microg/ml
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.028193219	min	0.80926144	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.08722713	min	8.067434	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.15355319	min	6.382228	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.19972132	min	4.1526113	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.2241059	min	2.7911923	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.249791	min	1.5633357	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.2748258	min	0.95921886	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.321412	min	0.5885828	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.39934975	min	0.41413176	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.44937298	min	0.711195	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.5210869	min	1.1977794	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.5513702	min	1.5954382	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.648026	min	1.6702875	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.6914538	min	1.5960207	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.7030655	min	1.4194907	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.75829077	min	1.1753271	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	0.81337667	min	0.9923647	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	1.0079424	min	0.91225564	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	1.2014399	min	0.97414565	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	1.4071528	min	0.8500629	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	1.6010219	min	0.8616445	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	1.7848119	min	0.7920657	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	2.2917325	min	0.74309856	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	2.788156	min	0.67041963	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	3.2840223	min	0.65402216	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	3.7913144	min	0.5824349	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	4.794705	min	0.4897835	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	5.775476	min	0.47840816	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	7.793683	min	0.30883127	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control	9.78955	min	0.22269422	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.09104961	min	8.158796	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.12245576	min	8.584748	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.15155883	min	6.625847	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.18004486	min	4.332756	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.20906064	min	2.9282825	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.2400674	min	1.6377729	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.26896238	min	1.0003842	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.32996067	min	0.61427844	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.38891897	min	0.42559934	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.44980484	min	0.75341433	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.5099948	min	1.2483035	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.5708639	min	1.6824472	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.6297863	min	1.7216152	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.6907655	min	1.4570278	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.74839526	min	1.1999675	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.811369	min	1.0265596	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	0.98950535	min	0.9542181	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	1.1910601	min	1.0038698	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG	concentration	NA	NA	indocyanine green	arterial blood	NA	Control Short	1.3913065	min	0.8560269	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.060891777	min	0.7682369	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.082721785	min	3.3483992	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.12949373	min	9.071985	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.17199257	min	9.874732	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.20520204	min	8.725995	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.26084533	min	6.813686	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.31811425	min	4.2358613	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.38648397	min	2.5160084	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.43376684	min	1.4001359	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.50116116	min	0.9535533	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.54588944	min	0.7592526	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.62029725	min	0.8764051	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.6822573	min	1.2789325	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.7343242	min	1.6490401	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	0.9271714	min	1.9290413	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	1.113098	min	1.3141668	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	1.30915	min	0.9807868	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	1.5131909	min	1.0820268	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	1.7295402	min	0.9628614	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	2.2368789	min	0.8519026	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	2.700418	min	0.83099633	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	3.2071064	min	0.8054308	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	3.7249885	min	0.7362249	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	4.7065954	min	0.6395681	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	5.708407	min	0.6711541	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	7.7045517	min	0.4654116	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol	9.7006035	min	0.32697135	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.043990612	min	0.8211446	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.07437317	min	3.4951742	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.10729557	min	7.0502663	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.13770683	min	9.542018	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.16636865	min	10.385635	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.19604449	min	9.041935	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.2566123	min	7.1368346	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.3159604	min	4.4722176	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.37584662	min	2.643053	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.4342907	min	1.4670233	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.49396288	min	0.9973463	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.554264	min	0.78590965	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.6151834	min	0.9010674	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.6753865	min	1.3124127	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.73559195	min	1.7085682	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	0.91634595	min	2.023621	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	1.1153308	min	1.3820823	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Niemann2000	all	I1	1	APY,FEN,ICG,PROP	concentration	NA	NA	indocyanine green	arterial blood	NA	Propranolol Short	1.3162829	min	1.006406	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA

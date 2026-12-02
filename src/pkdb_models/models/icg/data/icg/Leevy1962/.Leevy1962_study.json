@@ -1,0 +1,24 @@
+{
+  "study": "Leevy1962",
+  "collected": "2020-07-29",
+  "dating": "git",
+  "dating_commit": "f4cb780f68e05d05f94926cec19e173c307d10ff",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00404",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Leevy1962_Fig1.tsv": "c9fa362f87feb7997985133a3bec9052894b34cb548bbaf43240e8a3b3cd9748",
+    ".Leevy1962_Tab1.tsv": "55ffbe771c8dc7305ac9c747da112e6d94f70b853b65e1b44ede31501b6b9fd7",
+    ".Leevy1962_Tab2.tsv": "e3d7e643d102c10609c9aa5437c048e4ddc79c96b65cfacdf475614e1a5d161c",
+    ".Leevy1962_Tab4.tsv": "a5e1b129ec51772df4b759b033eb597f8befeeefe535760c6d2079ac8764d5df",
+    ".Leevy1962_Tab6.tsv": "fb8174f59d031e58b59f098d3b6348ee17a0af861179a0ebe82bc37c032c703d",
+    ".Leevy1962_Tab9.tsv": "61c24fe4f27f6d42555505cb98f973874ae4ab8ce8670817bb87d7b720cf74d9",
+    ".Leevy1962_TabGroups.tsv": "a50700d6ce764ee0386befa77c10df0fd6cf362cc0d363827278b4d0d4ed08eb",
+    ".Leevy1962_TabIndividuals.tsv": "2960099eaaa16132394df992fb5bbbb483a63294a7bdf1eadef40baa13006965",
+    ".Leevy1962_TabInterventions.tsv": "c52e2a96e062ce31f9b3decc1de3e0326d6866d6cec73184411df4ad87aec297"
+  },
+  "versions": {}
+}

@@ -1,2 +1,2 @@
-study	group	count	substance	intervention	measurement	tissue	mean	mean_sd	time	time_unit	mean_unit	count_unit
-Caesar1961	Cirrhosis	7	indocyanine green	ICG_inf	extraction_ratio	plasma	49.0	20.9341370788981	60.0	min	percent	dimensionless
+time	time_unit	count	count_unit	mean	mean_sd	mean_unit
+60.0	min	7	dimensionless	48.714285714285715	20.934137078898075	percent

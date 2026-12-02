@@ -4,14 +4,13 @@ from typing import ClassVar, override
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -39,7 +38,8 @@ class Martin1975(ICGSimulationExperiment):
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
         for df in self.load_dataframes_by_substance("Tab1").values():
-            dset = DataSet.from_df(df, self.ureg)
+            # the dose of every row from its intervention
+            dset = DataSet.from_df(self.with_doses(df), self.ureg)
             for group in df.group.unique():
                 dsets[self.to_sid(f"Tab1_ICGkel_{group}")] = dset[dset.group == group]
         df = self.load_dataframe("Fig2")
@@ -64,17 +64,17 @@ class Martin1975(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(window=self.window)
         return {**self._figure_icgkel_vs_dose(), **self._figure_cl_vs_dose()}
 
     def _plot_scan(
-        self, ax: Axes, key: str, unit: str, per: str = "dimensionless"
+        self, plot: ChartPlot, key: str, unit: str, per: str = "dimensionless"
     ) -> None:
         """Plot a parameter of the dose scan, with the band of the draws.
 
         Args:
-            ax: the axes.
+            plot: the panel.
             key: the parameter of `calculate_icg_pk`.
             unit: the unit of the figure.
             per: the unit of the body weight for a parameter per body weight
@@ -97,59 +97,62 @@ class Martin1975(ICGSimulationExperiment):
                 convert(summary[column].to_numpy())
                 for column in ["median", "lower", "upper"]
             )
-            ax.fill_between(x, lower, upper, color="black", alpha=0.2, linewidth=0)
-        ax.plot(
-            x, y, marker="o", linestyle="-", color="black", label="Scan: dose", ms=4
+            plot.band(x, lower, upper, color="black", fill_opacity=0.2, line="none")
+        plot.curve(
+            x,
+            y,
+            marker="circle",
+            width=1.5,
+            color="black",
+            label="Scan: dose",
+            size=4,
         )
 
-    def _figure_icgkel_vs_dose(self) -> dict[str, FigureMPL]:
+    def _figure_icgkel_vs_dose(self) -> dict[str, Chart]:
         """Elimination rate of indocyanine green (5 - 12 min) vs dose."""
-        f, ax = base_figure()
-        ax.set_xlabel("Dose [mg/kg]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['kel']} [1/min]", fontdict=self.font)
-        self._plot_scan(ax, key="kel", unit="1/min")
+        chart, plot = base_chart(
+            x=ChartAxis(label="Dose [mg/kg]"),
+            y=ChartAxis(label=f"{self.pk_labels['kel']} [1/min]", min=0, max=0.4),
+        )
+        self._plot_scan(plot, key="kel", unit="1/min")
 
         # data: marker and label of the groups
         groups = {
-            "allWomen": ("s", "Martin 1975 women (n=33)"),
-            "allMen": ("*", "Martin 1975 men (n=18)"),
-            "additionalWomen": ("D", "Martin 1975 women (n=10)"),
-            "additionalMen": ("^", "Martin 1975 men (n=9)"),
+            "allWomen": ("square", "Martin 1975 women (n=33)"),
+            "allMen": ("star", "Martin 1975 men (n=18)"),
+            "additionalWomen": ("diamond", "Martin 1975 women (n=10)"),
+            "additionalMen": ("triangle", "Martin 1975 men (n=9)"),
         }
         for group, (marker, label) in groups.items():
             dset = self._datasets[self.to_sid(f"Tab1_ICGkel_{group}")]
-            ax.errorbar(
+            errorbar(
+                plot,
                 dset.get_quantity("dose").magnitude,
                 dset.get_quantity("mean").magnitude,
                 yerr=dset["mean_se"].values,
                 marker=marker,
-                linestyle="",
                 color="black",
                 label=label,
             )
+        return {"fig_kel": chart}
 
-        ax.set_ylim(bottom=0, top=0.4)
-        ax.legend(fontsize=self.legend_font_size)
-        return {"fig_kel": f}
-
-    def _figure_cl_vs_dose(self) -> dict[str, FigureMPL]:
+    def _figure_cl_vs_dose(self) -> dict[str, Chart]:
         """Clearance of indocyanine green per body weight (k * V) vs dose."""
-        f, ax = base_figure()
-        ax.set_xlabel("Dose [mg/kg]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['clperbw']} [ml/min/kg]", fontdict=self.font)
-        self._plot_scan(ax, key="cl_kel", unit="ml/min/kg", per="kg")
+        chart, plot = base_chart(
+            x=ChartAxis(label="Dose [mg/kg]"),
+            y=ChartAxis(label=f"{self.pk_labels['clperbw']} [ml/min/kg]", min=0),
+        )
+        self._plot_scan(plot, key="cl_kel", unit="ml/min/kg", per="kg")
 
         # data: the clearance after 0.5 mg/kg
         dset = self._datasets["Fig2_ICGcl"]
-        ax.errorbar(
+        errorbar(
+            plot,
             [0.5],
             dset.get_quantity("mean").to("ml/min/kg").magnitude,
             yerr=dset["mean_se"].values,
-            marker="s",
-            linestyle="",
+            marker="square",
             color="black",
             label="Martin 1975 (n=51)",
         )
-        ax.set_ylim(bottom=0)
-        ax.legend(fontsize=self.legend_font_size)
-        return {"fig_cl": f}
+        return {"fig_cl": chart}

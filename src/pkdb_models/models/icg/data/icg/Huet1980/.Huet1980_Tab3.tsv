@@ -1,16 +1,14 @@
-study	individual	measurement_type	substance	tissue	intervention	value	unit
-Huet1980	I10	hbf	na	blood	Lidor, Lidiv	34.66	ml/min/kg
-Huet1980	I11	hbf	na	blood	Lidor, Lidiv	35.78	ml/min/kg
-Huet1980	I13	hbf	na	blood	Lidor, Lidiv	20.78	ml/min/kg
-Huet1980	I14	hbf	na	blood	Lidor, Lidiv	20.83	ml/min/kg
-Huet1980	I15	hbf	na	blood	Lidor, Lidiv	35.3	ml/min/kg
-Huet1980	I10	hbf	na	blood	ICG	32.04	ml/min/kg
-Huet1980	I11	hbf	na	blood	ICG	32.28	ml/min/kg
-Huet1980	I13	hbf	na	blood	ICG	19.17	ml/min/kg
-Huet1980	I14	hbf	na	blood	ICG	23.24	ml/min/kg
-Huet1980	I15	hbf	na	blood	ICG	35.65	ml/min/kg
-Huet1980	I10	extraction_ratio	indocyanine green	plasma	ICG	0.53	dimensionless
-Huet1980	I11	extraction_ratio	indocyanine green	plasma	ICG	0.62	dimensionless
-Huet1980	I13	extraction_ratio	indocyanine green	plasma	ICG	0.53	dimensionless
-Huet1980	I14	extraction_ratio	indocyanine green	plasma	ICG	0.47	dimensionless
-Huet1980	I15	extraction_ratio	indocyanine green	plasma	ICG	0.59	dimensionless
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Huet1980	patients	NA	5	ICG	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_patients	NA	NA	NA	0.55	NA	0.0670820393249937	0.03	0.12196734422726126	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1980	patients	NA	5	ICG	hbf	sample mean	NA	NA	blood	NA	hbf_blood_ICG_patients	NA	NA	NA	28.5	NA	6.954171410024346	3.11	0.24400601438681915	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	NA	5	Lidiv,Lidor	hbf	sample mean	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_patients_Tab3	NA	NA	NA	29.47	NA	7.915680640349256	3.54	0.26860131117574676	NA	NA	NA	NA	NA	ml/min/kg	"mean of the 5 catheterized patients; their individual ""Q"" values are mapped from Tab2"
+Huet1980	patients	I10	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_I10	NA	NA	0.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1980	patients	I10	1	ICG	hbf	NA	NA	NA	blood	NA	hbf_blood_ICG_I10	NA	NA	32.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I11	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_I11	NA	NA	0.62	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1980	patients	I11	1	ICG	hbf	NA	NA	NA	blood	NA	hbf_blood_ICG_I11	NA	NA	32.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I13	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_I13	NA	NA	0.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1980	patients	I13	1	ICG	hbf	NA	NA	NA	blood	NA	hbf_blood_ICG_I13	NA	NA	19.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I14	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_I14	NA	NA	0.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1980	patients	I14	1	ICG	hbf	NA	NA	NA	blood	NA	hbf_blood_ICG_I14	NA	NA	23.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I15	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_I15	NA	NA	0.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1980	patients	I15	1	ICG	hbf	NA	NA	NA	blood	NA	hbf_blood_ICG_I15	NA	NA	35.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA

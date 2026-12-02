@@ -1,11 +1,7 @@
-study	group	intervention	measurement	tissue	substance	label	mean	sd	min	max	unit	time_start	time_end	time	time_unit
-Chijiiwa2000	all	ICG	concentration	bile	indocyanine green	concentration	1.8	2.4	0.0	8.2	mg/dl	0	1	0.5	hr
-Chijiiwa2000	all	ICG	concentration	bile	indocyanine green	concentration	9.7	9.4	0.0	34.5	mg/dl	1	2	1.5	hr
-Chijiiwa2000	all	ICG	concentration	bile	indocyanine green	concentration	19.0	13.6	2.9	57.8	mg/dl	2	3	2.5	hr
-Chijiiwa2000	all	ICG	concentration	bile	indocyanine green	concentration	16.7	13.2	0.8	49.5	mg/dl	3	4	3.5	hr
-Chijiiwa2000	all	ICG	concentration	bile	indocyanine green	concentration	11.5	8.6	0.3	30.5	mg/dl	4	5	4.5	hr
-Chijiiwa2000	all	ICG	amount	bile	indocyanine green	amount	0.378	0.504	0.0	1.722	mg	0	1	0.5	hr
-Chijiiwa2000	all	ICG	amount	bile	indocyanine green	amount	2.037	1.974	0.0	7.245	mg	1	2	1.5	hr
-Chijiiwa2000	all	ICG	amount	bile	indocyanine green	amount	3.99	2.856	0.609	12.138	mg	2	3	2.5	hr
-Chijiiwa2000	all	ICG	amount	bile	indocyanine green	amount	3.507	2.772	0.168	10.395	mg	3	4	3.5	hr
-Chijiiwa2000	all	ICG	amount	bile	indocyanine green	amount	2.415	1.806	0.063	6.405	mg	4	5	4.5	hr
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Chijiiwa2000	all	NA	14	ICG	retention ratio	sample mean	NA	indocyanine green	serum	NA	retention_ratio_indocyanine_green_serum_ICG_all	15.0	min	NA	11.5	NA	4.7	1.2561278369883946	0.40869565217391307	4.2	20.5	NA	NA	NA	percent	ICG-R15, serum ICG retention rate at 15 minutes (serum at 5, 10 and 15 min, least square method).
+Chijiiwa2000	all	NA	14	ICG	concentration	sample mean	NA	indocyanine green	bile	NA	concentration	0.5	hr	NA	1.8	NA	2.4	0.6414269805898185	1.3333333333333333	0.0	8.2	NA	NA	NA	mg/dl	NA
+Chijiiwa2000	all	NA	14	ICG	concentration	sample mean	NA	indocyanine green	bile	NA	concentration	1.5	hr	NA	9.7	NA	9.4	2.512255673976789	0.9690721649484537	0.0	34.5	NA	NA	NA	mg/dl	NA
+Chijiiwa2000	all	NA	14	ICG	concentration	sample mean	NA	indocyanine green	bile	NA	concentration	2.5	hr	NA	19.0	NA	13.6	3.6347528900089716	0.7157894736842105	2.9	57.8	NA	NA	NA	mg/dl	NA
+Chijiiwa2000	all	NA	14	ICG	concentration	sample mean	NA	indocyanine green	bile	NA	concentration	3.5	hr	NA	16.7	NA	13.2	3.527848393244002	0.7904191616766467	0.8	49.5	NA	NA	NA	mg/dl	NA
+Chijiiwa2000	all	NA	14	ICG	concentration	sample mean	NA	indocyanine green	bile	NA	concentration	4.5	hr	NA	11.5	NA	8.6	2.2984466804468497	0.7478260869565218	0.3	30.5	NA	NA	NA	mg/dl	NA

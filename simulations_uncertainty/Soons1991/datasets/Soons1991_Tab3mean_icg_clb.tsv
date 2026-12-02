@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	mean_unit
-Soons1991	all	ICG_0.5	clearance	blood	indocyanine green	17.0	2.3	ml/min/kg
-Soons1991	all	ICG_1.0	clearance	blood	indocyanine green	16.1	2.1	ml/min/kg
-Soons1991	all	ICG_2.0	clearance	blood	indocyanine green	16.5	1.8	ml/min/kg
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Soons1991	all		6	dimensionless	ICG_0.5	clearance	sample mean		indocyanine green	blood		clearance_indocyanine_green_blood_ICG_0_5_all				ml/min/kg	17.0	2.3	0.9389710680668849	ml/min/kg		ml/min/kg	0.13529411764705881				ml/min/kg		dimensionless		
+Soons1991	all		6	dimensionless	ICG_1.0	clearance	sample mean		indocyanine green	blood		clearance_indocyanine_green_blood_ICG_1_0_all				ml/min/kg	16.1	2.1	0.8573214099741124	ml/min/kg		ml/min/kg	0.13043478260869565				ml/min/kg		dimensionless		
+Soons1991	all		6	dimensionless	ICG_2.0	clearance	sample mean		indocyanine green	blood		clearance_indocyanine_green_blood_ICG_2_0_all				ml/min/kg	16.5	1.8	0.7348469228349536	ml/min/kg		ml/min/kg	0.1090909090909091				ml/min/kg		dimensionless		

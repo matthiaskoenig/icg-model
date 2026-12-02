@@ -3,7 +3,7 @@
 from typing import ClassVar, override
 
 import numpy as np
-from matplotlib.axes import Axes
+import pandas as pd
 from pkpdsim.metadata import (
     ApplicationForm,
     DataType,
@@ -15,17 +15,17 @@ from pkpdsim.metadata import (
     Route,
     Tissue,
 )
-from pkpdsim.scan import end_values
 from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
+from sbmlsim.result.scan import end_values
 from sbmlsim.simulation import Dimension, Scan, Simulation
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 
 
 class Leevy1962(ICGSimulationExperiment):
@@ -52,8 +52,8 @@ class Leevy1962(ICGSimulationExperiment):
       samples every 2 min for 14 min; the time of the extraction ratio is
       not reported (8 min, the middle of the samples). The body weight is
       not reported, the model's 75 kg are used.
-    - Fig 1: one healthy subject, 0.3 mg/m^2/min; the concentrations of the
-      figure are 10 times below the axis of the curation and 45 times below
+    - Fig 1: one healthy subject, 0.3 mg/m^2/min; the concentrations as
+      printed on the axis of the figure (mg%) are about 45 times below
       Table I: the scale is unknown.
     """
 
@@ -66,15 +66,31 @@ class Leevy1962(ICGSimulationExperiment):
     doses: ClassVar[list[float]] = [0.15, 0.25, 0.5]
     #: the body weight of the boluses [kg]
     bodyweight: ClassVar[float] = 75.0
+    #: the time of the steady state of the infusions of Tables I, II and IV,
+    #: not reported, assumed within the steady state of 45 - 60 min [min]
+    steady_state: ClassVar[float] = 50.0
+    #: the time of the extraction ratio of Table IX, not reported: the middle
+    #: of the samples every 2 min for 14 min [min]
+    time_tab9: ClassVar[float] = 8.0
+    #: the groups of Table IV and their groups in the study
+    groups_tab4: ClassVar[dict[str, str]] = {
+        "Controls": "controls",
+        "Cirrhosis": "patients",
+    }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         # a dataset has a single unit: the tables are split by measurement
         dsets = {}
 
-        df = self.load_dataframe("Tab1Mean")
-        for measurement in df.measurement.unique():
-            dset = DataSet.from_df(df[(df.measurement == measurement)], self.ureg)
+        # Table I: the means of the 14 subjects (at the time of 50 min which
+        # the curation assumes within the steady state of 45 - 60 min)
+        df = self.load_dataframe("Tab1")
+        df_mean = df[df.individual.isna()]
+        for measurement in df_mean.measurement_type.unique():
+            dset = DataSet.from_df(
+                df_mean[df_mean.measurement_type == measurement], self.ureg
+            )
             if measurement == "concentration_ss":
                 # [mg/dl] = [mg%]
                 dset.unit_conversion("mean", 1 / self.Mr.icg)
@@ -82,7 +98,8 @@ class Leevy1962(ICGSimulationExperiment):
                 dset.unit_conversion("mean", 1 / Q(100, "percent"))
             dsets[self.to_sid(f"Tab1Mean_{measurement}")] = dset
 
-        # Table I and II by measurement and substance
+        # Table I and II by measurement and substance, the subjects at the
+        # time of the steady state
         data_map = {
             ("concentration_ss", "albumin"): "alb",
             ("concentration_ss", "bilirubin"): "bil",
@@ -92,9 +109,12 @@ class Leevy1962(ICGSimulationExperiment):
         }
         for fig_id in ["Tab1", "Tab2"]:
             df = self.load_dataframe(fig_id)
+            df = df[df.individual.notna()].assign(
+                time=self.steady_state, time_unit="min"
+            )
             for (measurement, substance), key in data_map.items():
                 df_subset = df[
-                    (df.measurement == measurement) & (df.substance == substance)
+                    (df.measurement_type == measurement) & (df.substance == substance)
                 ]
                 if df_subset.empty:
                     continue
@@ -110,16 +130,22 @@ class Leevy1962(ICGSimulationExperiment):
             dset.unit_conversion("value", 1 / self.Mr.icg)
             dsets[self.to_sid(f"Fig1_icg_{label}")] = dset
 
+        # Table IX: the extraction ratio of the boluses, at the middle of the
+        # samples (the time is not reported)
         df = self.load_dataframe("Tab9")
+        df = df[df.measurement_type == "extraction_ratio"].assign(
+            time=self.time_tab9, time_unit="min"
+        )
         for intervention in df.intervention.unique():
             dset = DataSet.from_df(df[df.intervention == intervention], self.ureg)
             dsets[self.to_sid(f"Tab9_ER_{intervention}")] = dset
 
-        df = self.load_dataframe("Tab4")
-        for measurement in df.measurement.unique():
-            for group in df.group.unique():
+        # Table IV: the subjects at the time of the steady state
+        df = self.load_dataframe("Tab4").assign(time=self.steady_state, time_unit="min")
+        for measurement in df.measurement_type.unique():
+            for group, pkdb_group in self.groups_tab4.items():
                 dset = DataSet.from_df(
-                    df[(df.measurement == measurement) & (df.group == group)],
+                    df[(df.measurement_type == measurement) & (df.group == pkdb_group)],
                     self.ureg,
                 )
                 if measurement == "concentration_ss":
@@ -129,25 +155,24 @@ class Leevy1962(ICGSimulationExperiment):
                     dset.unit_conversion("value", 1 / Q(100, "percent"))
                 dsets[self.to_sid(f"Tab4_{measurement}_{group}")] = dset
 
-        # extraction ratio and bilirubin of Caesar1961
+        # the extraction ratio and the bilirubin of the patients of Caesar1961
+        # (Table 3)
         df_caesar = self.load_dataframe("Tab3", study="Caesar1961")
-        caesar_groups = ["Cirrhosis", "Controls"]
-        for measurement in df_caesar.measurement.unique():
-            for group in caesar_groups:
-                df_subset = df_caesar[
-                    (df_caesar.measurement == measurement)
-                    & (df_caesar.group == group)
-                    & (df_caesar.substance == "indocyanine green")
-                ]
-                dset = DataSet.from_df(df_subset, self.ureg)
-                dsets[self.to_sid(f"Caesar1961_Tab3_ICG_{measurement}_{group}")] = dset
-        for group in caesar_groups:
-            df_subset = df_caesar[
-                (df_caesar.group == group) & (df_caesar.substance == "bilirubin")
+        for group in ["Cirrhosis", "Controls"]:
+            df_group = df_caesar[df_caesar.group == group]
+            frames = [
+                df_group[mask][["individual", "value", "unit"]]
+                .rename(columns={"value": key, "unit": f"{key}_unit"})
+                .set_index("individual")
+                for key, mask in {
+                    "bilirubin": df_group.substance == "bilirubin",
+                    "er": (df_group.substance == "indocyanine green")
+                    & (df_group.measurement_type == "extraction_ratio"),
+                }.items()
             ]
-            dset = DataSet.from_df(df_subset, self.ureg)
-            dsets[self.to_sid(f"Caesar1961_Tab3_bilirubin_{group}")] = dset
-
+            dsets[f"Caesar1961_Tab3_{group}"] = DataSet.from_df(
+                pd.concat(frames, axis=1, join="inner").reset_index(), self.ureg
+            )
         return dsets
 
     def _infusion(self, rate: float, bsa: float, **changes: Quantity) -> Simulation:
@@ -322,7 +347,7 @@ class Leevy1962(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         return {
             **self._figure_er_vs_hbf(),
             **self._figure_er_vs_bil(),
@@ -519,25 +544,46 @@ class Leevy1962(ICGSimulationExperiment):
             np.asarray(er.quantile(high, dim=across).values, dtype=float),
         )
 
-    def _plot_er(self, ax: Axes, x: np.ndarray, sim_key: str, key: str) -> None:
+    def _plot_er(self, plot: ChartPlot, x: np.ndarray, sim_key: str, key: str) -> None:
         """Plot the extraction ratio of a scan of a stage of cirrhosis."""
         y, lower, upper = self._er_end(sim_key)
         color = self.cirrhosis_colors[key]
         if self.uncertainty is not None:
-            ax.fill_between(x, lower, upper, color=color, alpha=0.2, linewidth=0)
-        ax.plot(x, y, marker="o", linestyle="-", color=color, label=key)
+            plot.band(x, lower, upper, color=color, fill_opacity=0.2, line="none")
+        plot.curve(x, y, marker="circle", width=1.5, color=color, label=key)
 
-    def _figure_er_vs_hbf(self) -> dict[str, FigureMPL]:
+    def _er_chart(self, x: ChartAxis) -> tuple[Chart, ChartPlot]:
+        """Get the chart of the extraction ratio against `x`.
+
+        The legend in two columns in the upper right, above the data, in a
+        smaller font.
+        """
+        chart = Chart(
+            6 * INCH,
+            6 * INCH,
+            fonts={**FONTS, "legend": self.legend_font_size - 2},
+        )
+        plot = chart.plot(
+            x=x,
+            y=ChartAxis(label="ICG extraction ratio [-]", min=0, max=1.4),
+            legend_loc="upper right",
+            legend_columns=2,
+        )
+        return chart, plot
+
+    def _figure_er_vs_hbf(self) -> dict[str, Chart]:
         """Extraction ratio of indocyanine green vs hepatic blood flow."""
-        f, ax = base_figure()
-        ax.set_xlabel("Hepatic blood flow/BSA\n[l/min/m$^2$]", fontdict=self.font)
-        ax.set_ylabel("ICG extraction ratio [-]", fontdict=self.font)
+        chart, plot = self._er_chart(
+            ChartAxis(label="Hepatic blood flow/BSA\n[l/min/m²]")
+        )
         # the hepatic blood flow of the model
         bsa = Q(self.bsa, "m^2")
-        ax.axvline(
-            x=(self.hepatic_bloodflow() / bsa).to("l/min/m^2").magnitude,
+        plot.rule(
+            (self.hepatic_bloodflow() / bsa).to("l/min/m^2").magnitude,
+            orientation="vertical",
             color="grey",
-            linestyle="--",
+            line="dashed",
+            width=1.5,
         )
         # the hepatic blood flow of the points of the scan
         f_bloodflow = self.bloodflow_scan_changes()["f_bloodflow"].magnitude
@@ -550,7 +596,7 @@ class Leevy1962(ICGSimulationExperiment):
             ]
         )
         for key in self.cirrhosis_map:
-            self._plot_er(ax, x, f"scan_bloodflow_{key}", key)
+            self._plot_er(plot, x, f"scan_bloodflow_{key}", key)
 
         # data: percent -> dimensionless, ml -> l
         for fig_id, color, label in [
@@ -559,27 +605,24 @@ class Leevy1962(ICGSimulationExperiment):
         ]:
             ydset = self._datasets[self.to_sid(f"{fig_id}_ER")]
             xdset = self._datasets[self.to_sid(f"{fig_id}_HBF")]
-            ax.plot(
+            plot.curve(
                 xdset.get_quantity("value").to("l/min/m^2").magnitude,
                 ydset.get_quantity("value").to("dimensionless").magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
+                line="none",
                 color=color,
                 label=label,
             )
-        # the legend above the data
-        ax.set_ylim(bottom=0, top=1.4)
-        ax.legend(fontsize=self.legend_font_size - 2, loc="upper right", ncols=2)
 
-        return {"fig_hbf": f}
+        return {"fig_hbf": chart}
 
-    def _figure_er_vs_bil(self) -> dict[str, FigureMPL]:
+    def _figure_er_vs_bil(self) -> dict[str, Chart]:
         """Extraction ratio of indocyanine green vs plasma bilirubin."""
-        f, ax = base_figure()
-        ax.set_xlabel("Plasma bilirubin [mmole/l]", fontdict=self.font)
-        ax.set_ylabel("ICG extraction ratio [-]", fontdict=self.font)
+        chart, plot = self._er_chart(
+            ChartAxis(label="Plasma bilirubin [mmole/l]", scale="log")
+        )
         # the bilirubin of the model
-        ax.axvline(x=0.01, color="grey", linestyle="--")
+        plot.rule(0.01, orientation="vertical", color="grey", line="dashed", width=1.5)
 
         x = (
             self.bilirubin_scan_changes()["[LI__bil_ext]"]
@@ -587,43 +630,49 @@ class Leevy1962(ICGSimulationExperiment):
             .magnitude
         )
         for key in self.cirrhosis_map:
-            self._plot_er(ax, x, f"scan_bilirubin_{key}", key)
+            self._plot_er(plot, x, f"scan_bilirubin_{key}", key)
 
-        # data: datasets of bilirubin (x) and extraction ratio (y), marker, color
+        # data: the data set and column of the bilirubin (x) and of the
+        # extraction ratio (y), marker, color
         plot_map = {
-            "Leevy 1962 cirrhosis": ("Tab2_bil", "Tab2_ER", "s", "purple"),
+            "Leevy 1962 cirrhosis": (
+                ("Tab2_bil", "value"),
+                ("Tab2_ER", "value"),
+                "square",
+                "purple",
+            ),
             "Caesar 1961 healthy": (
-                "Caesar1961_Tab3_bilirubin_Controls",
-                "Caesar1961_Tab3_ICG_extraction_ratio_Controls",
-                "D",
+                ("Caesar1961_Tab3_Controls", "bilirubin"),
+                ("Caesar1961_Tab3_Controls", "er"),
+                "diamond",
                 "black",
             ),
             "Caesar 1961 cirrhosis": (
-                "Caesar1961_Tab3_bilirubin_Cirrhosis",
-                "Caesar1961_Tab3_ICG_extraction_ratio_Cirrhosis",
-                "D",
+                ("Caesar1961_Tab3_Cirrhosis", "bilirubin"),
+                ("Caesar1961_Tab3_Cirrhosis", "er"),
+                "diamond",
                 "purple",
             ),
         }
-        for label, (xdset_key, ydset_key, marker, color) in plot_map.items():
+        for label, (
+            (xdset_key, xcolumn),
+            (ydset_key, ycolumn),
+            marker,
+            color,
+        ) in plot_map.items():
             xdset = self._datasets[self.to_sid(xdset_key)]
             ydset = self._datasets[self.to_sid(ydset_key)]
-            bilirubin = xdset.get_quantity("value")
+            bilirubin = xdset.get_quantity(xcolumn)
             x_data = self.bilirubin_mM(bilirubin.magnitude, str(bilirubin.units)).to(
                 self.unit_bilirubin
             )
-            ax.plot(
+            plot.curve(
                 x_data.magnitude,
-                ydset.get_quantity("value").to("dimensionless").magnitude,
+                ydset.get_quantity(ycolumn).to("dimensionless").magnitude,
                 marker=marker,
-                linestyle="",
+                line="none",
                 color=color,
                 label=label,
             )
 
-        ax.set_xscale("log")
-        # the legend above the data
-        ax.set_ylim(bottom=0, top=1.4)
-        ax.legend(fontsize=self.legend_font_size - 2, loc="upper right", ncols=2)
-
-        return {"fig_bil": f}
+        return {"fig_bil": chart}

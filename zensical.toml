@@ -15,6 +15,7 @@ repo_name = "matthiaskoenig/icg-model"
 
 nav = [
   { "Home" = "index.md" },
+  { "App" = "app.md" },
   { "Running the model" = "running.md" },
   { "Models" = "models.md" },
   { "Simulations" = "simulations.md" },

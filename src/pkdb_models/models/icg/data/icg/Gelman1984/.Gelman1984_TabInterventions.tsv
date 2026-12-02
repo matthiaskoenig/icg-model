@@ -1,6 +1,6 @@
-study	name	substance	measurement_type	time	time_unit	route	value	unit	application
-Gelman1984	ICG	indocyanine green	qualitative dosing	0	min	iv	5	mg/kg	single dose
-Gelman1984	HAL1	halothane	qualitative dosing	0	min	inhalation	1	mg/min	constant infusion
-Gelman1984	ISO1	isoflurane	qualitative dosing	0	min	inhalation	1	count	constant infusion
-Gelman1984	HAL2	halothane	qualitative dosing	0	min	inhalation	2	count	constant infusion
-Gelman1984	ISO2	isoflurane	qualitative dosing	0	min	inhalation	2	count	constant infusion
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Gelman1984	HAL1	0.0	NA	min	NA	NA	inhalation	constant infusion	qualitative dosing	NA	halothane	1.0	mg/min	NA
+Gelman1984	HAL2	0.0	NA	min	NA	NA	inhalation	constant infusion	qualitative dosing	NA	halothane	2.0	count	NA
+Gelman1984	ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	5.0	mg/kg	NA
+Gelman1984	ISO1	0.0	NA	min	NA	NA	inhalation	constant infusion	qualitative dosing	NA	isoflurane	1.0	count	NA
+Gelman1984	ISO2	0.0	NA	min	NA	NA	inhalation	constant infusion	qualitative dosing	NA	isoflurane	2.0	count	NA

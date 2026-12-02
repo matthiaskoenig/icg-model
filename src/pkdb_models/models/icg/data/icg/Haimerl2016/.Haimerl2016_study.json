@@ -1,0 +1,19 @@
+{
+  "study": "Haimerl2016",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "9fa171ddd181c59c2ec2357f60bb7c7b79bcac06",
+  "updated": "2026-10-25",
+  "released": "2021-08-11",
+  "pkdb_id": "PKDB00502",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Haimerl2016_Tab1.tsv": "afed44f39e1b486db5b23393ef942b244d6bc87744013892129a16ff501efff3",
+    ".Haimerl2016_TabGroups.tsv": "b710ab38144eb06a34fd1c078c052b354d40650d7946e5dfb812ebd6b7847c7b",
+    ".Haimerl2016_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Haimerl2016_TabInterventions.tsv": "ba337c9b835580a5dab4c21d51437f0fcaf24ce522308304e243c46c8baab744"
+  },
+  "versions": {}
+}

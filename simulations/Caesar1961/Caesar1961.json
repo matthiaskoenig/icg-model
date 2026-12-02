@@ -1,8 +1,9 @@
 {
   "experiment_id": "Caesar1961",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -5934,7 +5935,7 @@
             },
             "yaxis": {
               "sid": "Fig_infusion__plot0_yaxis",
-              "name": "ICG arterial plasma [\u00b5mol/l]",
+              "name": "ICG arterial plasma [\u03bcmol/l]",
               "label": "ICG arterial plasma",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -5979,6 +5980,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -6011,6 +6014,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -6043,6 +6048,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -6075,11 +6082,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_infusion__plot0_curve4",
-                "name": "Caesar 1961 controls\u00b1SD (n=4)",
+                "name": "Caesar 1961 controls \u00b1 SD (n=4)",
                 "x": "Tab3_Car_Controls__time",
                 "y": "Tab3_Car_Controls__mean",
                 "xerr": null,
@@ -6107,11 +6116,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_infusion__plot0_curve5",
-                "name": "Caesar 1961 cirrhosis\u00b1SD (n=7)",
+                "name": "Caesar 1961 cirrhosis \u00b1 SD (n=7)",
                 "x": "Tab3_Car_Cirrhosis__time",
                 "y": "Tab3_Car_Cirrhosis__mean",
                 "xerr": null,
@@ -6139,11 +6150,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -6170,7 +6185,7 @@
             },
             "yaxis": {
               "sid": "Fig_infusion__plot1_yaxis",
-              "name": "ICG hepatic venous plasma [\u00b5mol/l]",
+              "name": "ICG hepatic venous plasma [\u03bcmol/l]",
               "label": "ICG hepatic venous plasma",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -6215,6 +6230,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -6247,6 +6264,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -6279,6 +6298,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -6311,11 +6332,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_infusion__plot1_curve4",
-                "name": "Caesar 1961 controls\u00b1SD (n=4)",
+                "name": "Caesar 1961 controls \u00b1 SD (n=4)",
                 "x": "Tab3_Chv_Controls__time",
                 "y": "Tab3_Chv_Controls__mean",
                 "xerr": null,
@@ -6343,11 +6366,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_infusion__plot1_curve5",
-                "name": "Caesar 1961 cirrhosis\u00b1SD (n=7)",
+                "name": "Caesar 1961 cirrhosis \u00b1 SD (n=7)",
                 "x": "Tab3_Chv_Cirrhosis__time",
                 "y": "Tab3_Chv_Cirrhosis__mean",
                 "xerr": null,
@@ -6375,11 +6400,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -6451,6 +6480,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -6483,6 +6514,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -6515,6 +6548,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -6547,11 +6582,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_infusion__plot2_curve4",
-                "name": "Caesar 1961 controls\u00b1SD (n=4)",
+                "name": "Caesar 1961 controls \u00b1 SD (n=4)",
                 "x": "Tab3_ER_Controls__time",
                 "y": "Tab3_ER_Controls__mean",
                 "xerr": null,
@@ -6579,11 +6616,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig_infusion__plot2_curve5",
-                "name": "Caesar 1961 cirrhosis\u00b1SD (n=7)",
+                "name": "Caesar 1961 cirrhosis \u00b1 SD (n=7)",
                 "x": "Tab3_ER_Cirrhosis__time",
                 "y": "Tab3_ER_Cirrhosis__mean",
                 "xerr": null,
@@ -6611,18 +6650,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

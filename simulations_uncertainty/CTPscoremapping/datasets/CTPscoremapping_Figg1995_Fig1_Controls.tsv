@@ -1,11 +1,11 @@
-study	individual	intervention	x_measurement	y_measurement	x_tissue	y_tissue	x_label	y_label	substance	x	y	x_unit	y_unit	group
-Figg1995	Control1	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	19.831652	dimensionless	ml/kg/min	Controls
-Figg1995	Control2	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	14.794002	dimensionless	ml/kg/min	Controls
-Figg1995	Control3	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	10.968759	dimensionless	ml/kg/min	Controls
-Figg1995	Control4	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	10.059791	dimensionless	ml/kg/min	Controls
-Figg1995	Control5	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	9.18735	dimensionless	ml/kg/min	Controls
-Figg1995	Control6	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	8.089013	dimensionless	ml/kg/min	Controls
-Figg1995	Control7	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	7.4081836	dimensionless	ml/kg/min	Controls
-Figg1995	Control8	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	6.8405266	dimensionless	ml/kg/min	Controls
-Figg1995	Control9	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	6.3472714	dimensionless	ml/kg/min	Controls
-Figg1995	Control10	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	5	5.81704	dimensionless	ml/kg/min	Controls
+study	individual	group	count	count_unit	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Figg1995	Control1	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	19.831652	19.831652	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control2	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	14.794002	14.794002	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control3	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	10.968759	10.968759	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control4	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	10.059791	10.059791	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control5	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	9.18735	9.18735	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control6	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	8.089013	8.089013	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control7	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	7.4081836	7.4081836	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control8	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	6.8405266	6.8405266	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control9	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	6.3472714	6.3472714	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	
+Figg1995	Control10	Controls	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	5.81704	5.81704	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	5.0	5.0	dimensionless	

@@ -1,391 +1,196 @@
-study	individual	intervention	measurement	substance	tissue	value	unit	label
-Sakka2006	S1	ICG	clearance	indocyanine green	blood	40.25754	ml/min/m^2	Fig1_cl
-Sakka2006	S2	ICG	clearance	indocyanine green	blood	51.461807	ml/min/m^2	Fig1_cl
-Sakka2006	S3	ICG	clearance	indocyanine green	blood	103.95378	ml/min/m^2	Fig1_cl
-Sakka2006	S4	ICG	clearance	indocyanine green	blood	107.33218	ml/min/m^2	Fig1_cl
-Sakka2006	S5	ICG	clearance	indocyanine green	blood	129.60376	ml/min/m^2	Fig1_cl
-Sakka2006	S6	ICG	clearance	indocyanine green	blood	134.08081	ml/min/m^2	Fig1_cl
-Sakka2006	S7	ICG	clearance	indocyanine green	blood	139.67827	ml/min/m^2	Fig1_cl
-Sakka2006	S8	ICG	clearance	indocyanine green	blood	148.66347	ml/min/m^2	Fig1_cl
-Sakka2006	S9	ICG	clearance	indocyanine green	blood	158.62747	ml/min/m^2	Fig1_cl
-Sakka2006	S10	ICG	clearance	indocyanine green	blood	163.09052	ml/min/m^2	Fig1_cl
-Sakka2006	S11	ICG	clearance	indocyanine green	blood	172.06949	ml/min/m^2	Fig1_cl
-Sakka2006	S12	ICG	clearance	indocyanine green	blood	163.22433	ml/min/m^2	Fig1_cl
-Sakka2006	S13	ICG	clearance	indocyanine green	blood	173.2646	ml/min/m^2	Fig1_cl
-Sakka2006	S14	ICG	clearance	indocyanine green	blood	166.83615	ml/min/m^2	Fig1_cl
-Sakka2006	S15	ICG	clearance	indocyanine green	blood	188.90544	ml/min/m^2	Fig1_cl
-Sakka2006	S16	ICG	clearance	indocyanine green	blood	191.1572	ml/min/m^2	Fig1_cl
-Sakka2006	S17	ICG	clearance	indocyanine green	blood	201.10408	ml/min/m^2	Fig1_cl
-Sakka2006	S18	ICG	clearance	indocyanine green	blood	203.34961	ml/min/m^2	Fig1_cl
-Sakka2006	S19	ICG	clearance	indocyanine green	blood	224.54434	ml/min/m^2	Fig1_cl
-Sakka2006	S20	ICG	clearance	indocyanine green	blood	220.1529	ml/min/m^2	Fig1_cl
-Sakka2006	S21	ICG	clearance	indocyanine green	blood	220.17468	ml/min/m^2	Fig1_cl
-Sakka2006	S22	ICG	clearance	indocyanine green	blood	204.63031	ml/min/m^2	Fig1_cl
-Sakka2006	S23	ICG	clearance	indocyanine green	blood	245.84178	ml/min/m^2	Fig1_cl
-Sakka2006	S24	ICG	clearance	indocyanine green	blood	256.9698	ml/min/m^2	Fig1_cl
-Sakka2006	S25	ICG	clearance	indocyanine green	blood	252.4912	ml/min/m^2	Fig1_cl
-Sakka2006	S26	ICG	clearance	indocyanine green	blood	249.11902	ml/min/m^2	Fig1_cl
-Sakka2006	S27	ICG	clearance	indocyanine green	blood	256.94644	ml/min/m^2	Fig1_cl
-Sakka2006	S28	ICG	clearance	indocyanine green	blood	270.38068	ml/min/m^2	Fig1_cl
-Sakka2006	S29	ICG	clearance	indocyanine green	blood	273.73105	ml/min/m^2	Fig1_cl
-Sakka2006	S30	ICG	clearance	indocyanine green	blood	300.45944	ml/min/m^2	Fig1_cl
-Sakka2006	S31	ICG	clearance	indocyanine green	blood	297.11996	ml/min/m^2	Fig1_cl
-Sakka2006	S32	ICG	clearance	indocyanine green	blood	291.56763	ml/min/m^2	Fig1_cl
-Sakka2006	S33	ICG	clearance	indocyanine green	blood	259.31335	ml/min/m^2	Fig1_cl
-Sakka2006	S34	ICG	clearance	indocyanine green	blood	301.639	ml/min/m^2	Fig1_cl
-Sakka2006	S35	ICG	clearance	indocyanine green	blood	302.40308	ml/min/m^2	Fig1_cl
-Sakka2006	S36	ICG	clearance	indocyanine green	blood	289.0368	ml/min/m^2	Fig1_cl
-Sakka2006	S37	ICG	clearance	indocyanine green	blood	299.45056	ml/min/m^2	Fig1_cl
-Sakka2006	S38	ICG	clearance	indocyanine green	blood	325.46207	ml/min/m^2	Fig1_cl
-Sakka2006	S39	ICG	clearance	indocyanine green	blood	325.48386	ml/min/m^2	Fig1_cl
-Sakka2006	S40	ICG	clearance	indocyanine green	blood	286.104	ml/min/m^2	Fig1_cl
-Sakka2006	S41	ICG	clearance	indocyanine green	blood	266.83368	ml/min/m^2	Fig1_cl
-Sakka2006	S42	ICG	clearance	indocyanine green	blood	334.41614	ml/min/m^2	Fig1_cl
-Sakka2006	S43	ICG	clearance	indocyanine green	blood	376.7465	ml/min/m^2	Fig1_cl
-Sakka2006	S44	ICG	clearance	indocyanine green	blood	387.8999	ml/min/m^2	Fig1_cl
-Sakka2006	S45	ICG	clearance	indocyanine green	blood	463.66772	ml/min/m^2	Fig1_cl
-Sakka2006	S46	ICG	clearance	indocyanine green	blood	380.49265	ml/min/m^2	Fig1_cl
-Sakka2006	S47	ICG	clearance	indocyanine green	blood	384.24713	ml/min/m^2	Fig1_cl
-Sakka2006	S48	ICG	clearance	indocyanine green	blood	348.57397	ml/min/m^2	Fig1_cl
-Sakka2006	S49	ICG	clearance	indocyanine green	blood	333.7221	ml/min/m^2	Fig1_cl
-Sakka2006	S50	ICG	clearance	indocyanine green	blood	333.72937	ml/min/m^2	Fig1_cl
-Sakka2006	S51	ICG	clearance	indocyanine green	blood	333.75012	ml/min/m^2	Fig1_cl
-Sakka2006	S52	ICG	clearance	indocyanine green	blood	288.44547	ml/min/m^2	Fig1_cl
-Sakka2006	S53	ICG	clearance	indocyanine green	blood	331.62546	ml/min/m^2	Fig1_cl
-Sakka2006	S54	ICG	clearance	indocyanine green	blood	370.9763	ml/min/m^2	Fig1_cl
-Sakka2006	S55	ICG	clearance	indocyanine green	blood	396.25436	ml/min/m^2	Fig1_cl
-Sakka2006	S56	ICG	clearance	indocyanine green	blood	398.45474	ml/min/m^2	Fig1_cl
-Sakka2006	S57	ICG	clearance	indocyanine green	blood	413.32425	ml/min/m^2	Fig1_cl
-Sakka2006	S58	ICG	clearance	indocyanine green	blood	416.2965	ml/min/m^2	Fig1_cl
-Sakka2006	S59	ICG	clearance	indocyanine green	blood	397.68497	ml/min/m^2	Fig1_cl
-Sakka2006	S60	ICG	clearance	indocyanine green	blood	391.70624	ml/min/m^2	Fig1_cl
-Sakka2006	S61	ICG	clearance	indocyanine green	blood	415.50183	ml/min/m^2	Fig1_cl
-Sakka2006	S62	ICG	clearance	indocyanine green	blood	445.9546	ml/min/m^2	Fig1_cl
-Sakka2006	S63	ICG	clearance	indocyanine green	blood	474.24017	ml/min/m^2	Fig1_cl
-Sakka2006	S64	ICG	clearance	indocyanine green	blood	518.8456	ml/min/m^2	Fig1_cl
-Sakka2006	S65	ICG	clearance	indocyanine green	blood	487.00577	ml/min/m^2	Fig1_cl
-Sakka2006	S66	ICG	clearance	indocyanine green	blood	461.7215	ml/min/m^2	Fig1_cl
-Sakka2006	S67	ICG	clearance	indocyanine green	blood	462.4643	ml/min/m^2	Fig1_cl
-Sakka2006	S68	ICG	clearance	indocyanine green	blood	431.24692	ml/min/m^2	Fig1_cl
-Sakka2006	S69	ICG	clearance	indocyanine green	blood	428.27884	ml/min/m^2	Fig1_cl
-Sakka2006	S70	ICG	clearance	indocyanine green	blood	416.3795	ml/min/m^2	Fig1_cl
-Sakka2006	S71	ICG	clearance	indocyanine green	blood	353.28394	ml/min/m^2	Fig1_cl
-Sakka2006	S72	ICG	clearance	indocyanine green	blood	418.68674	ml/min/m^2	Fig1_cl
-Sakka2006	S73	ICG	clearance	indocyanine green	blood	444.70035	ml/min/m^2	Fig1_cl
-Sakka2006	S74	ICG	clearance	indocyanine green	blood	455.13586	ml/min/m^2	Fig1_cl
-Sakka2006	S75	ICG	clearance	indocyanine green	blood	451.425	ml/min/m^2	Fig1_cl
-Sakka2006	S76	ICG	clearance	indocyanine green	blood	468.4897	ml/min/m^2	Fig1_cl
-Sakka2006	S77	ICG	clearance	indocyanine green	blood	490.06412	ml/min/m^2	Fig1_cl
-Sakka2006	S78	ICG	clearance	indocyanine green	blood	490.7986	ml/min/m^2	Fig1_cl
-Sakka2006	S79	ICG	clearance	indocyanine green	blood	502.70004	ml/min/m^2	Fig1_cl
-Sakka2006	S80	ICG	clearance	indocyanine green	blood	524.26825	ml/min/m^2	Fig1_cl
-Sakka2006	S81	ICG	clearance	indocyanine green	blood	538.4012	ml/min/m^2	Fig1_cl
-Sakka2006	S82	ICG	clearance	indocyanine green	blood	464.0837	ml/min/m^2	Fig1_cl
-Sakka2006	S83	ICG	clearance	indocyanine green	blood	487.1168	ml/min/m^2	Fig1_cl
-Sakka2006	S84	ICG	clearance	indocyanine green	blood	499.75168	ml/min/m^2	Fig1_cl
-Sakka2006	S85	ICG	clearance	indocyanine green	blood	527.2789	ml/min/m^2	Fig1_cl
-Sakka2006	S86	ICG	clearance	indocyanine green	blood	551.09106	ml/min/m^2	Fig1_cl
-Sakka2006	S87	ICG	clearance	indocyanine green	blood	557.76276	ml/min/m^2	Fig1_cl
-Sakka2006	S88	ICG	clearance	indocyanine green	blood	591.2117	ml/min/m^2	Fig1_cl
-Sakka2006	S89	ICG	clearance	indocyanine green	blood	603.12036	ml/min/m^2	Fig1_cl
-Sakka2006	S90	ICG	clearance	indocyanine green	blood	534.0222	ml/min/m^2	Fig1_cl
-Sakka2006	S91	ICG	clearance	indocyanine green	blood	507.98782	ml/min/m^2	Fig1_cl
-Sakka2006	S92	ICG	clearance	indocyanine green	blood	487.89487	ml/min/m^2	Fig1_cl
-Sakka2006	S93	ICG	clearance	indocyanine green	blood	455.971	ml/min/m^2	Fig1_cl
-Sakka2006	S94	ICG	clearance	indocyanine green	blood	457.45453	ml/min/m^2	Fig1_cl
-Sakka2006	S95	ICG	clearance	indocyanine green	blood	425.49643	ml/min/m^2	Fig1_cl
-Sakka2006	S96	ICG	clearance	indocyanine green	blood	413.5722	ml/min/m^2	Fig1_cl
-Sakka2006	S97	ICG	clearance	indocyanine green	blood	381.60892	ml/min/m^2	Fig1_cl
-Sakka2006	S98	ICG	clearance	indocyanine green	blood	428.70523	ml/min/m^2	Fig1_cl
-Sakka2006	S99	ICG	clearance	indocyanine green	blood	455.51245	ml/min/m^2	Fig1_cl
-Sakka2006	S100	ICG	clearance	indocyanine green	blood	450.97266	ml/min/m^2	Fig1_cl
-Sakka2006	S101	ICG	clearance	indocyanine green	blood	482.96185	ml/min/m^2	Fig1_cl
-Sakka2006	S102	ICG	clearance	indocyanine green	blood	502.2581	ml/min/m^2	Fig1_cl
-Sakka2006	S103	ICG	clearance	indocyanine green	blood	517.1297	ml/min/m^2	Fig1_cl
-Sakka2006	S104	ICG	clearance	indocyanine green	blood	523.10425	ml/min/m^2	Fig1_cl
-Sakka2006	S105	ICG	clearance	indocyanine green	blood	509.62698	ml/min/m^2	Fig1_cl
-Sakka2006	S106	ICG	clearance	indocyanine green	blood	527.4366	ml/min/m^2	Fig1_cl
-Sakka2006	S107	ICG	clearance	indocyanine green	blood	524.4488	ml/min/m^2	Fig1_cl
-Sakka2006	S108	ICG	clearance	indocyanine green	blood	549.7569	ml/min/m^2	Fig1_cl
-Sakka2006	S109	ICG	clearance	indocyanine green	blood	574.3814	ml/min/m^2	Fig1_cl
-Sakka2006	S110	ICG	clearance	indocyanine green	blood	608.56165	ml/min/m^2	Fig1_cl
-Sakka2006	S111	ICG	clearance	indocyanine green	blood	609.2899	ml/min/m^2	Fig1_cl
-Sakka2006	S112	ICG	clearance	indocyanine green	blood	627.13275	ml/min/m^2	Fig1_cl
-Sakka2006	S113	ICG	clearance	indocyanine green	blood	621.14777	ml/min/m^2	Fig1_cl
-Sakka2006	S114	ICG	clearance	indocyanine green	blood	589.9003	ml/min/m^2	Fig1_cl
-Sakka2006	S115	ICG	clearance	indocyanine green	blood	602.50824	ml/min/m^2	Fig1_cl
-Sakka2006	S116	ICG	clearance	indocyanine green	blood	624.83276	ml/min/m^2	Fig1_cl
-Sakka2006	S117	ICG	clearance	indocyanine green	blood	615.1317	ml/min/m^2	Fig1_cl
-Sakka2006	S118	ICG	clearance	indocyanine green	blood	621.80347	ml/min/m^2	Fig1_cl
-Sakka2006	S119	ICG	clearance	indocyanine green	blood	596.4974	ml/min/m^2	Fig1_cl
-Sakka2006	S120	ICG	clearance	indocyanine green	blood	670.1042	ml/min/m^2	Fig1_cl
-Sakka2006	S121	ICG	clearance	indocyanine green	blood	686.4541	ml/min/m^2	Fig1_cl
-Sakka2006	S122	ICG	clearance	indocyanine green	blood	701.3433	ml/min/m^2	Fig1_cl
-Sakka2006	S123	ICG	clearance	indocyanine green	blood	666.40784	ml/min/m^2	Fig1_cl
-Sakka2006	S124	ICG	clearance	indocyanine green	blood	669.41327	ml/min/m^2	Fig1_cl
-Sakka2006	S125	ICG	clearance	indocyanine green	blood	640.4907	ml/min/m^2	Fig1_cl
-Sakka2006	S126	ICG	clearance	indocyanine green	blood	575.9822	ml/min/m^2	Fig1_cl
-Sakka2006	S127	ICG	clearance	indocyanine green	blood	639.2178	ml/min/m^2	Fig1_cl
-Sakka2006	S128	ICG	clearance	indocyanine green	blood	679.9546	ml/min/m^2	Fig1_cl
-Sakka2006	S129	ICG	clearance	indocyanine green	blood	678.42334	ml/min/m^2	Fig1_cl
-Sakka2006	S130	ICG	clearance	indocyanine green	blood	694.8013	ml/min/m^2	Fig1_cl
-Sakka2006	S131	ICG	clearance	indocyanine green	blood	707.4154	ml/min/m^2	Fig1_cl
-Sakka2006	S132	ICG	clearance	indocyanine green	blood	708.1489	ml/min/m^2	Fig1_cl
-Sakka2006	S133	ICG	clearance	indocyanine green	blood	719.25665	ml/min/m^2	Fig1_cl
-Sakka2006	S134	ICG	clearance	indocyanine green	blood	746.7517	ml/min/m^2	Fig1_cl
-Sakka2006	S135	ICG	clearance	indocyanine green	blood	755.7027	ml/min/m^2	Fig1_cl
-Sakka2006	S136	ICG	clearance	indocyanine green	blood	780.21826	ml/min/m^2	Fig1_cl
-Sakka2006	S137	ICG	clearance	indocyanine green	blood	827.7824	ml/min/m^2	Fig1_cl
-Sakka2006	S138	ICG	clearance	indocyanine green	blood	750.5508	ml/min/m^2	Fig1_cl
-Sakka2006	S139	ICG	clearance	indocyanine green	blood	747.58997	ml/min/m^2	Fig1_cl
-Sakka2006	S140	ICG	clearance	indocyanine green	blood	744.60944	ml/min/m^2	Fig1_cl
-Sakka2006	S141	ICG	clearance	indocyanine green	blood	773.616	ml/min/m^2	Fig1_cl
-Sakka2006	S142	ICG	clearance	indocyanine green	blood	790.72327	ml/min/m^2	Fig1_cl
-Sakka2006	S143	ICG	clearance	indocyanine green	blood	827.91003	ml/min/m^2	Fig1_cl
-Sakka2006	S144	ICG	clearance	indocyanine green	blood	836.1389	ml/min/m^2	Fig1_cl
-Sakka2006	S145	ICG	clearance	indocyanine green	blood	832.4125	ml/min/m^2	Fig1_cl
-Sakka2006	S146	ICG	clearance	indocyanine green	blood	709.73615	ml/min/m^2	Fig1_cl
-Sakka2006	S147	ICG	clearance	indocyanine green	blood	712.71985	ml/min/m^2	Fig1_cl
-Sakka2006	S148	ICG	clearance	indocyanine green	blood	734.3181	ml/min/m^2	Fig1_cl
-Sakka2006	S149	ICG	clearance	indocyanine green	blood	772.21136	ml/min/m^2	Fig1_cl
-Sakka2006	S150	ICG	clearance	indocyanine green	blood	825.776	ml/min/m^2	Fig1_cl
-Sakka2006	S151	ICG	clearance	indocyanine green	blood	892.63226	ml/min/m^2	Fig1_cl
-Sakka2006	S152	ICG	clearance	indocyanine green	blood	827.28864	ml/min/m^2	Fig1_cl
-Sakka2006	S153	ICG	clearance	indocyanine green	blood	779.71924	ml/min/m^2	Fig1_cl
-Sakka2006	S154	ICG	clearance	indocyanine green	blood	778.99097	ml/min/m^2	Fig1_cl
-Sakka2006	S155	ICG	clearance	indocyanine green	blood	718.046	ml/min/m^2	Fig1_cl
-Sakka2006	S156	ICG	clearance	indocyanine green	blood	721.7756	ml/min/m^2	Fig1_cl
-Sakka2006	S157	ICG	clearance	indocyanine green	blood	741.89655	ml/min/m^2	Fig1_cl
-Sakka2006	S158	ICG	clearance	indocyanine green	blood	802.8353	ml/min/m^2	Fig1_cl
-Sakka2006	S159	ICG	clearance	indocyanine green	blood	862.2594	ml/min/m^2	Fig1_cl
-Sakka2006	S160	ICG	clearance	indocyanine green	blood	883.8121	ml/min/m^2	Fig1_cl
-Sakka2006	S161	ICG	clearance	indocyanine green	blood	923.22095	ml/min/m^2	Fig1_cl
-Sakka2006	S162	ICG	clearance	indocyanine green	blood	942.5992	ml/min/m^2	Fig1_cl
-Sakka2006	S163	ICG	clearance	indocyanine green	blood	923.28217	ml/min/m^2	Fig1_cl
-Sakka2006	S164	ICG	clearance	indocyanine green	blood	857.1604	ml/min/m^2	Fig1_cl
-Sakka2006	S165	ICG	clearance	indocyanine green	blood	810.338	ml/min/m^2	Fig1_cl
-Sakka2006	S166	ICG	clearance	indocyanine green	blood	794.789	ml/min/m^2	Fig1_cl
-Sakka2006	S167	ICG	clearance	indocyanine green	blood	707.1104	ml/min/m^2	Fig1_cl
-Sakka2006	S168	ICG	clearance	indocyanine green	blood	742.85205	ml/min/m^2	Fig1_cl
-Sakka2006	S169	ICG	clearance	indocyanine green	blood	753.30206	ml/min/m^2	Fig1_cl
-Sakka2006	S170	ICG	clearance	indocyanine green	blood	900.3933	ml/min/m^2	Fig1_cl
-Sakka2006	S171	ICG	clearance	indocyanine green	blood	908.52576	ml/min/m^2	Fig1_cl
-Sakka2006	S172	ICG	clearance	indocyanine green	blood	913.7077	ml/min/m^2	Fig1_cl
-Sakka2006	S173	ICG	clearance	indocyanine green	blood	970.90753	ml/min/m^2	Fig1_cl
-Sakka2006	S174	ICG	clearance	indocyanine green	blood	1020.0507	ml/min/m^2	Fig1_cl
-Sakka2006	S175	ICG	clearance	indocyanine green	blood	975.464	ml/min/m^2	Fig1_cl
-Sakka2006	S176	ICG	clearance	indocyanine green	blood	991.83777	ml/min/m^2	Fig1_cl
-Sakka2006	S177	ICG	clearance	indocyanine green	blood	1001.5429	ml/min/m^2	Fig1_cl
-Sakka2006	S178	ICG	clearance	indocyanine green	blood	1014.9351	ml/min/m^2	Fig1_cl
-Sakka2006	S179	ICG	clearance	indocyanine green	blood	1037.9515	ml/min/m^2	Fig1_cl
-Sakka2006	S180	ICG	clearance	indocyanine green	blood	1124.2015	ml/min/m^2	Fig1_cl
-Sakka2006	S181	ICG	clearance	indocyanine green	blood	1058.832	ml/min/m^2	Fig1_cl
-Sakka2006	S182	ICG	clearance	indocyanine green	blood	1038.047	ml/min/m^2	Fig1_cl
-Sakka2006	S183	ICG	clearance	indocyanine green	blood	920.62427	ml/min/m^2	Fig1_cl
-Sakka2006	S184	ICG	clearance	indocyanine green	blood	1088.0056	ml/min/m^2	Fig1_cl
-Sakka2006	S185	ICG	clearance	indocyanine green	blood	1138.459	ml/min/m^2	Fig1_cl
-Sakka2006	S186	ICG	clearance	indocyanine green	blood	1204.8318	ml/min/m^2	Fig1_cl
-Sakka2006	S187	ICG	clearance	indocyanine green	blood	1273.8221	ml/min/m^2	Fig1_cl
-Sakka2006	S188	ICG	clearance	indocyanine green	blood	1344.328	ml/min/m^2	Fig1_cl
-Sakka2006	S189	ICG	clearance	indocyanine green	blood	1357.1486	ml/min/m^2	Fig1_cl
-Sakka2006	S190	ICG	clearance	indocyanine green	blood	1374.373	ml/min/m^2	Fig1_cl
-Sakka2006	S191	ICG	clearance	indocyanine green	blood	1443.3685	ml/min/m^2	Fig1_cl
-Sakka2006	S192	ICG	clearance	indocyanine green	blood	1560.9584	ml/min/m^2	Fig1_cl
-Sakka2006	S193	ICG	clearance	indocyanine green	blood	1592.4838	ml/min/m^2	Fig1_cl
-Sakka2006	S194	ICG	clearance	indocyanine green	blood	1432.0574	ml/min/m^2	Fig1_cl
-Sakka2006	S195	ICG	clearance	indocyanine green	blood	1162.738	ml/min/m^2	Fig1_cl
-Sakka2006	S1	ICG	pdr	indocyanine green	plasma	1.1361768	percent/min	Fig1_pdr
-Sakka2006	S2	ICG	pdr	indocyanine green	plasma	2.5613694	percent/min	Fig1_pdr
-Sakka2006	S3	ICG	pdr	indocyanine green	plasma	4.126695	percent/min	Fig1_pdr
-Sakka2006	S4	ICG	pdr	indocyanine green	plasma	5.0770664	percent/min	Fig1_pdr
-Sakka2006	S5	ICG	pdr	indocyanine green	plasma	3.7449422	percent/min	Fig1_pdr
-Sakka2006	S6	ICG	pdr	indocyanine green	plasma	4.172434	percent/min	Fig1_pdr
-Sakka2006	S7	ICG	pdr	indocyanine green	plasma	4.7424445	percent/min	Fig1_pdr
-Sakka2006	S8	ICG	pdr	indocyanine green	plasma	6.547998	percent/min	Fig1_pdr
-Sakka2006	S9	ICG	pdr	indocyanine green	plasma	4.170975	percent/min	Fig1_pdr
-Sakka2006	S10	ICG	pdr	indocyanine green	plasma	4.17071	percent/min	Fig1_pdr
-Sakka2006	S11	ICG	pdr	indocyanine green	plasma	5.7861495	percent/min	Fig1_pdr
-Sakka2006	S12	ICG	pdr	indocyanine green	plasma	8.2581625	percent/min	Fig1_pdr
-Sakka2006	S13	ICG	pdr	indocyanine green	plasma	8.210037	percent/min	Fig1_pdr
-Sakka2006	S14	ICG	pdr	indocyanine green	plasma	16.337812	percent/min	Fig1_pdr
-Sakka2006	S15	ICG	pdr	indocyanine green	plasma	8.826981	percent/min	Fig1_pdr
-Sakka2006	S16	ICG	pdr	indocyanine green	plasma	9.444718	percent/min	Fig1_pdr
-Sakka2006	S17	ICG	pdr	indocyanine green	plasma	6.5448823	percent/min	Fig1_pdr
-Sakka2006	S18	ICG	pdr	indocyanine green	plasma	6.9725065	percent/min	Fig1_pdr
-Sakka2006	S19	ICG	pdr	indocyanine green	plasma	6.8286614	percent/min	Fig1_pdr
-Sakka2006	S20	ICG	pdr	indocyanine green	plasma	9.015239	percent/min	Fig1_pdr
-Sakka2006	S21	ICG	pdr	indocyanine green	plasma	9.680637	percent/min	Fig1_pdr
-Sakka2006	S22	ICG	pdr	indocyanine green	plasma	12.010463	percent/min	Fig1_pdr
-Sakka2006	S23	ICG	pdr	indocyanine green	plasma	9.821698	percent/min	Fig1_pdr
-Sakka2006	S24	ICG	pdr	indocyanine green	plasma	8.917994	percent/min	Fig1_pdr
-Sakka2006	S25	ICG	pdr	indocyanine green	plasma	8.442974	percent/min	Fig1_pdr
-Sakka2006	S26	ICG	pdr	indocyanine green	plasma	7.6827164	percent/min	Fig1_pdr
-Sakka2006	S27	ICG	pdr	indocyanine green	plasma	8.205066	percent/min	Fig1_pdr
-Sakka2006	S28	ICG	pdr	indocyanine green	plasma	9.582598	percent/min	Fig1_pdr
-Sakka2006	S29	ICG	pdr	indocyanine green	plasma	9.677456	percent/min	Fig1_pdr
-Sakka2006	S30	ICG	pdr	indocyanine green	plasma	8.154952	percent/min	Fig1_pdr
-Sakka2006	S31	ICG	pdr	indocyanine green	plasma	8.392794	percent/min	Fig1_pdr
-Sakka2006	S32	ICG	pdr	indocyanine green	plasma	9.20111	percent/min	Fig1_pdr
-Sakka2006	S33	ICG	pdr	indocyanine green	plasma	12.339914	percent/min	Fig1_pdr
-Sakka2006	S34	ICG	pdr	indocyanine green	plasma	10.103555	percent/min	Fig1_pdr
-Sakka2006	S35	ICG	pdr	indocyanine green	plasma	10.721382	percent/min	Fig1_pdr
-Sakka2006	S36	ICG	pdr	indocyanine green	plasma	11.419262	percent/min	Fig1_pdr
-Sakka2006	S37	ICG	pdr	indocyanine green	plasma	11.418643	percent/min	Fig1_pdr
-Sakka2006	S38	ICG	pdr	indocyanine green	plasma	10.720012	percent/min	Fig1_pdr
-Sakka2006	S39	ICG	pdr	indocyanine green	plasma	11.385411	percent/min	Fig1_pdr
-Sakka2006	S40	ICG	pdr	indocyanine green	plasma	12.718552	percent/min	Fig1_pdr
-Sakka2006	S41	ICG	pdr	indocyanine green	plasma	14.842641	percent/min	Fig1_pdr
-Sakka2006	S42	ICG	pdr	indocyanine green	plasma	11.574995	percent/min	Fig1_pdr
-Sakka2006	S43	ICG	pdr	indocyanine green	plasma	9.481221	percent/min	Fig1_pdr
-Sakka2006	S44	ICG	pdr	indocyanine green	plasma	9.353815	percent/min	Fig1_pdr
-Sakka2006	S45	ICG	pdr	indocyanine green	plasma	6.18074	percent/min	Fig1_pdr
-Sakka2006	S46	ICG	pdr	indocyanine green	plasma	10.304828	percent/min	Fig1_pdr
-Sakka2006	S47	ICG	pdr	indocyanine green	plasma	11.38192	percent/min	Fig1_pdr
-Sakka2006	S48	ICG	pdr	indocyanine green	plasma	12.334611	percent/min	Fig1_pdr
-Sakka2006	S49	ICG	pdr	indocyanine green	plasma	13.095951	percent/min	Fig1_pdr
-Sakka2006	S50	ICG	pdr	indocyanine green	plasma	13.317751	percent/min	Fig1_pdr
-Sakka2006	S51	ICG	pdr	indocyanine green	plasma	13.951465	percent/min	Fig1_pdr
-Sakka2006	S52	ICG	pdr	indocyanine green	plasma	16.0771	percent/min	Fig1_pdr
-Sakka2006	S53	ICG	pdr	indocyanine green	plasma	17.215221	percent/min	Fig1_pdr
-Sakka2006	S54	ICG	pdr	indocyanine green	plasma	14.994883	percent/min	Fig1_pdr
-Sakka2006	S55	ICG	pdr	indocyanine green	plasma	14.613152	percent/min	Fig1_pdr
-Sakka2006	S56	ICG	pdr	indocyanine green	plasma	13.662449	percent/min	Fig1_pdr
-Sakka2006	S57	ICG	pdr	indocyanine green	plasma	13.439765	percent/min	Fig1_pdr
-Sakka2006	S58	ICG	pdr	indocyanine green	plasma	13.344532	percent/min	Fig1_pdr
-Sakka2006	S59	ICG	pdr	indocyanine green	plasma	12.870351	percent/min	Fig1_pdr
-Sakka2006	S60	ICG	pdr	indocyanine green	plasma	12.015191	percent/min	Fig1_pdr
-Sakka2006	S61	ICG	pdr	indocyanine green	plasma	11.791978	percent/min	Fig1_pdr
-Sakka2006	S62	ICG	pdr	indocyanine green	plasma	10.427682	percent/min	Fig1_pdr
-Sakka2006	S63	ICG	pdr	indocyanine green	plasma	11.02803	percent/min	Fig1_pdr
-Sakka2006	S64	ICG	pdr	indocyanine green	plasma	10.264922	percent/min	Fig1_pdr
-Sakka2006	S65	ICG	pdr	indocyanine green	plasma	14.702818	percent/min	Fig1_pdr
-Sakka2006	S66	ICG	pdr	indocyanine green	plasma	14.894434	percent/min	Fig1_pdr
-Sakka2006	S67	ICG	pdr	indocyanine green	plasma	14.862704	percent/min	Fig1_pdr
-Sakka2006	S68	ICG	pdr	indocyanine green	plasma	15.593331	percent/min	Fig1_pdr
-Sakka2006	S69	ICG	pdr	indocyanine green	plasma	15.815308	percent/min	Fig1_pdr
-Sakka2006	S70	ICG	pdr	indocyanine green	plasma	15.879386	percent/min	Fig1_pdr
-Sakka2006	S71	ICG	pdr	indocyanine green	plasma	19.875538	percent/min	Fig1_pdr
-Sakka2006	S72	ICG	pdr	indocyanine green	plasma	18.192308	percent/min	Fig1_pdr
-Sakka2006	S73	ICG	pdr	indocyanine green	plasma	17.557047	percent/min	Fig1_pdr
-Sakka2006	S74	ICG	pdr	indocyanine green	plasma	18.221828	percent/min	Fig1_pdr
-Sakka2006	S75	ICG	pdr	indocyanine green	plasma	18.475534	percent/min	Fig1_pdr
-Sakka2006	S76	ICG	pdr	indocyanine green	plasma	17.143719	percent/min	Fig1_pdr
-Sakka2006	S77	ICG	pdr	indocyanine green	plasma	17.237495	percent/min	Fig1_pdr
-Sakka2006	S78	ICG	pdr	indocyanine green	plasma	16.95228	percent/min	Fig1_pdr
-Sakka2006	S79	ICG	pdr	indocyanine green	plasma	16.951572	percent/min	Fig1_pdr
-Sakka2006	S80	ICG	pdr	indocyanine green	plasma	16.855234	percent/min	Fig1_pdr
-Sakka2006	S81	ICG	pdr	indocyanine green	plasma	16.854395	percent/min	Fig1_pdr
-Sakka2006	S82	ICG	pdr	indocyanine green	plasma	18.886698	percent/min	Fig1_pdr
-Sakka2006	S83	ICG	pdr	indocyanine green	plasma	18.093185	percent/min	Fig1_pdr
-Sakka2006	S84	ICG	pdr	indocyanine green	plasma	17.775578	percent/min	Fig1_pdr
-Sakka2006	S85	ICG	pdr	indocyanine green	plasma	17.932371	percent/min	Fig1_pdr
-Sakka2006	S86	ICG	pdr	indocyanine green	plasma	18.216127	percent/min	Fig1_pdr
-Sakka2006	S87	ICG	pdr	indocyanine green	plasma	17.518644	percent/min	Fig1_pdr
-Sakka2006	S88	ICG	pdr	indocyanine green	plasma	16.787886	percent/min	Fig1_pdr
-Sakka2006	S89	ICG	pdr	indocyanine green	plasma	17.008978	percent/min	Fig1_pdr
-Sakka2006	S90	ICG	pdr	indocyanine green	plasma	19.4212	percent/min	Fig1_pdr
-Sakka2006	S91	ICG	pdr	indocyanine green	plasma	19.422747	percent/min	Fig1_pdr
-Sakka2006	S92	ICG	pdr	indocyanine green	plasma	19.13877	percent/min	Fig1_pdr
-Sakka2006	S93	ICG	pdr	indocyanine green	plasma	21.010124	percent/min	Fig1_pdr
-Sakka2006	S94	ICG	pdr	indocyanine green	plasma	20.883293	percent/min	Fig1_pdr
-Sakka2006	S95	ICG	pdr	indocyanine green	plasma	21.70902	percent/min	Fig1_pdr
-Sakka2006	S96	ICG	pdr	indocyanine green	plasma	21.012642	percent/min	Fig1_pdr
-Sakka2006	S97	ICG	pdr	indocyanine green	plasma	21.679941	percent/min	Fig1_pdr
-Sakka2006	S98	ICG	pdr	indocyanine green	plasma	28.838121	percent/min	Fig1_pdr
-Sakka2006	S99	ICG	pdr	indocyanine green	plasma	29.72373	percent/min	Fig1_pdr
-Sakka2006	S100	ICG	pdr	indocyanine green	plasma	27.379253	percent/min	Fig1_pdr
-Sakka2006	S101	ICG	pdr	indocyanine green	plasma	27.504097	percent/min	Fig1_pdr
-Sakka2006	S102	ICG	pdr	indocyanine green	plasma	26.17215	percent/min	Fig1_pdr
-Sakka2006	S103	ICG	pdr	indocyanine green	plasma	26.012836	percent/min	Fig1_pdr
-Sakka2006	S104	ICG	pdr	indocyanine green	plasma	26.741255	percent/min	Fig1_pdr
-Sakka2006	S105	ICG	pdr	indocyanine green	plasma	24.048767	percent/min	Fig1_pdr
-Sakka2006	S106	ICG	pdr	indocyanine green	plasma	22.748594	percent/min	Fig1_pdr
-Sakka2006	S107	ICG	pdr	indocyanine green	plasma	22.368542	percent/min	Fig1_pdr
-Sakka2006	S108	ICG	pdr	indocyanine green	plasma	22.905697	percent/min	Fig1_pdr
-Sakka2006	S109	ICG	pdr	indocyanine green	plasma	25.280664	percent/min	Fig1_pdr
-Sakka2006	S110	ICG	pdr	indocyanine green	plasma	24.169632	percent/min	Fig1_pdr
-Sakka2006	S111	ICG	pdr	indocyanine green	plasma	23.694304	percent/min	Fig1_pdr
-Sakka2006	S112	ICG	pdr	indocyanine green	plasma	23.408072	percent/min	Fig1_pdr
-Sakka2006	S113	ICG	pdr	indocyanine green	plasma	22.362797	percent/min	Fig1_pdr
-Sakka2006	S114	ICG	pdr	indocyanine green	plasma	22.17454	percent/min	Fig1_pdr
-Sakka2006	S115	ICG	pdr	indocyanine green	plasma	21.033104	percent/min	Fig1_pdr
-Sakka2006	S116	ICG	pdr	indocyanine green	plasma	21.316948	percent/min	Fig1_pdr
-Sakka2006	S117	ICG	pdr	indocyanine green	plasma	20.366953	percent/min	Fig1_pdr
-Sakka2006	S118	ICG	pdr	indocyanine green	plasma	19.66947	percent/min	Fig1_pdr
-Sakka2006	S119	ICG	pdr	indocyanine green	plasma	19.195688	percent/min	Fig1_pdr
-Sakka2006	S120	ICG	pdr	indocyanine green	plasma	18.17737	percent/min	Fig1_pdr
-Sakka2006	S121	ICG	pdr	indocyanine green	plasma	17.7328	percent/min	Fig1_pdr
-Sakka2006	S122	ICG	pdr	indocyanine green	plasma	18.112143	percent/min	Fig1_pdr
-Sakka2006	S123	ICG	pdr	indocyanine green	plasma	18.874678	percent/min	Fig1_pdr
-Sakka2006	S124	ICG	pdr	indocyanine green	plasma	19.793385	percent/min	Fig1_pdr
-Sakka2006	S125	ICG	pdr	indocyanine green	plasma	22.456705	percent/min	Fig1_pdr
-Sakka2006	S126	ICG	pdr	indocyanine green	plasma	28.734314	percent/min	Fig1_pdr
-Sakka2006	S127	ICG	pdr	indocyanine green	plasma	29.015728	percent/min	Fig1_pdr
-Sakka2006	S128	ICG	pdr	indocyanine green	plasma	23.690104	percent/min	Fig1_pdr
-Sakka2006	S129	ICG	pdr	indocyanine green	plasma	22.359394	percent/min	Fig1_pdr
-Sakka2006	S130	ICG	pdr	indocyanine green	plasma	22.770336	percent/min	Fig1_pdr
-Sakka2006	S131	ICG	pdr	indocyanine green	plasma	21.819014	percent/min	Fig1_pdr
-Sakka2006	S132	ICG	pdr	indocyanine green	plasma	21.502113	percent/min	Fig1_pdr
-Sakka2006	S133	ICG	pdr	indocyanine green	plasma	19.980537	percent/min	Fig1_pdr
-Sakka2006	S134	ICG	pdr	indocyanine green	plasma	19.155075	percent/min	Fig1_pdr
-Sakka2006	S135	ICG	pdr	indocyanine green	plasma	19.915	percent/min	Fig1_pdr
-Sakka2006	S136	ICG	pdr	indocyanine green	plasma	18.962973	percent/min	Fig1_pdr
-Sakka2006	S137	ICG	pdr	indocyanine green	plasma	17.692717	percent/min	Fig1_pdr
-Sakka2006	S138	ICG	pdr	indocyanine green	plasma	21.594652	percent/min	Fig1_pdr
-Sakka2006	S139	ICG	pdr	indocyanine green	plasma	22.038427	percent/min	Fig1_pdr
-Sakka2006	S140	ICG	pdr	indocyanine green	plasma	21.880177	percent/min	Fig1_pdr
-Sakka2006	S141	ICG	pdr	indocyanine green	plasma	21.783396	percent/min	Fig1_pdr
-Sakka2006	S142	ICG	pdr	indocyanine green	plasma	21.750694	percent/min	Fig1_pdr
-Sakka2006	S143	ICG	pdr	indocyanine green	plasma	21.590055	percent/min	Fig1_pdr
-Sakka2006	S144	ICG	pdr	indocyanine green	plasma	23.015425	percent/min	Fig1_pdr
-Sakka2006	S145	ICG	pdr	indocyanine green	plasma	22.793846	percent/min	Fig1_pdr
-Sakka2006	S146	ICG	pdr	indocyanine green	plasma	24.54385	percent/min	Fig1_pdr
-Sakka2006	S147	ICG	pdr	indocyanine green	plasma	24.79716	percent/min	Fig1_pdr
-Sakka2006	S148	ICG	pdr	indocyanine green	plasma	25.619705	percent/min	Fig1_pdr
-Sakka2006	S149	ICG	pdr	indocyanine green	plasma	24.318338	percent/min	Fig1_pdr
-Sakka2006	S150	ICG	pdr	indocyanine green	plasma	24.568642	percent/min	Fig1_pdr
-Sakka2006	S151	ICG	pdr	indocyanine green	plasma	21.839697	percent/min	Fig1_pdr
-Sakka2006	S152	ICG	pdr	indocyanine green	plasma	25.32901	percent/min	Fig1_pdr
-Sakka2006	S153	ICG	pdr	indocyanine green	plasma	26.440836	percent/min	Fig1_pdr
-Sakka2006	S154	ICG	pdr	indocyanine green	plasma	26.916166	percent/min	Fig1_pdr
-Sakka2006	S155	ICG	pdr	indocyanine green	plasma	28.440702	percent/min	Fig1_pdr
-Sakka2006	S156	ICG	pdr	indocyanine green	plasma	28.757338	percent/min	Fig1_pdr
-Sakka2006	S157	ICG	pdr	indocyanine green	plasma	29.89683	percent/min	Fig1_pdr
-Sakka2006	S158	ICG	pdr	indocyanine green	plasma	28.182178	percent/min	Fig1_pdr
-Sakka2006	S159	ICG	pdr	indocyanine green	plasma	25.64379	percent/min	Fig1_pdr
-Sakka2006	S160	ICG	pdr	indocyanine green	plasma	25.072166	percent/min	Fig1_pdr
-Sakka2006	S161	ICG	pdr	indocyanine green	plasma	24.626225	percent/min	Fig1_pdr
-Sakka2006	S162	ICG	pdr	indocyanine green	plasma	25.797445	percent/min	Fig1_pdr
-Sakka2006	S163	ICG	pdr	indocyanine green	plasma	26.49568	percent/min	Fig1_pdr
-Sakka2006	S164	ICG	pdr	indocyanine green	plasma	28.93941	percent/min	Fig1_pdr
-Sakka2006	S165	ICG	pdr	indocyanine green	plasma	30.14625	percent/min	Fig1_pdr
-Sakka2006	S166	ICG	pdr	indocyanine green	plasma	32.33349	percent/min	Fig1_pdr
-Sakka2006	S167	ICG	pdr	indocyanine green	plasma	35.2221	percent/min	Fig1_pdr
-Sakka2006	S168	ICG	pdr	indocyanine green	plasma	36.360664	percent/min	Fig1_pdr
-Sakka2006	S169	ICG	pdr	indocyanine green	plasma	37.469044	percent/min	Fig1_pdr
-Sakka2006	S170	ICG	pdr	indocyanine green	plasma	31.6935	percent/min	Fig1_pdr
-Sakka2006	S171	ICG	pdr	indocyanine green	plasma	30.172102	percent/min	Fig1_pdr
-Sakka2006	S172	ICG	pdr	indocyanine green	plasma	29.411335	percent/min	Fig1_pdr
-Sakka2006	S173	ICG	pdr	indocyanine green	plasma	27.09488	percent/min	Fig1_pdr
-Sakka2006	S174	ICG	pdr	indocyanine green	plasma	28.612875	percent/min	Fig1_pdr
-Sakka2006	S175	ICG	pdr	indocyanine green	plasma	29.946325	percent/min	Fig1_pdr
-Sakka2006	S176	ICG	pdr	indocyanine green	plasma	30.230524	percent/min	Fig1_pdr
-Sakka2006	S177	ICG	pdr	indocyanine green	plasma	31.307262	percent/min	Fig1_pdr
-Sakka2006	S178	ICG	pdr	indocyanine green	plasma	31.401524	percent/min	Fig1_pdr
-Sakka2006	S179	ICG	pdr	indocyanine green	plasma	30.10104	percent/min	Fig1_pdr
-Sakka2006	S180	ICG	pdr	indocyanine green	plasma	29.0186	percent/min	Fig1_pdr
-Sakka2006	S181	ICG	pdr	indocyanine green	plasma	31.715773	percent/min	Fig1_pdr
-Sakka2006	S182	ICG	pdr	indocyanine green	plasma	33.016125	percent/min	Fig1_pdr
-Sakka2006	S183	ICG	pdr	indocyanine green	plasma	36.191673	percent/min	Fig1_pdr
-Sakka2006	S184	ICG	pdr	indocyanine green	plasma	36.720387	percent/min	Fig1_pdr
-Sakka2006	S185	ICG	pdr	indocyanine green	plasma	32.82004	percent/min	Fig1_pdr
-Sakka2006	S186	ICG	pdr	indocyanine green	plasma	38.044247	percent/min	Fig1_pdr
-Sakka2006	S187	ICG	pdr	indocyanine green	plasma	32.336716	percent/min	Fig1_pdr
-Sakka2006	S188	ICG	pdr	indocyanine green	plasma	27.484608	percent/min	Fig1_pdr
-Sakka2006	S189	ICG	pdr	indocyanine green	plasma	32.838737	percent/min	Fig1_pdr
-Sakka2006	S190	ICG	pdr	indocyanine green	plasma	36.386517	percent/min	Fig1_pdr
-Sakka2006	S191	ICG	pdr	indocyanine green	plasma	30.837412	percent/min	Fig1_pdr
-Sakka2006	S192	ICG	pdr	indocyanine green	plasma	32.763256	percent/min	Fig1_pdr
-Sakka2006	S193	ICG	pdr	indocyanine green	plasma	41.443275	percent/min	Fig1_pdr
-Sakka2006	S194	ICG	pdr	indocyanine green	plasma	48.86727	percent/min	Fig1_pdr
-Sakka2006	S195	ICG	pdr	indocyanine green	plasma	47.362354	percent/min	Fig1_pdr
+study	individual	group	count	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Sakka2006	S1	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	40.25754	40.25754	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	1.1361768	1.1361768	percent/min	NA
+Sakka2006	S2	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	51.461807	51.461807	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	2.5613694	2.5613694	percent/min	NA
+Sakka2006	S3	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	103.95378	103.95378	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	4.126695	4.126695	percent/min	NA
+Sakka2006	S4	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	107.33218	107.33218	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	5.0770664	5.0770664	percent/min	NA
+Sakka2006	S5	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	129.60376	129.60376	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	3.7449422	3.7449422	percent/min	NA
+Sakka2006	S6	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	134.08081	134.08081	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	4.172434	4.172434	percent/min	NA
+Sakka2006	S7	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	139.67827	139.67827	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	4.7424445	4.7424445	percent/min	NA
+Sakka2006	S8	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	148.66347	148.66347	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	6.547998	6.547998	percent/min	NA
+Sakka2006	S9	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	158.62747	158.62747	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	4.170975	4.170975	percent/min	NA
+Sakka2006	S10	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	163.09052	163.09052	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	4.17071	4.17071	percent/min	NA
+Sakka2006	S11	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	172.06949	172.06949	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	5.7861495	5.7861495	percent/min	NA
+Sakka2006	S12	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	163.22433	163.22433	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.2581625	8.2581625	percent/min	NA
+Sakka2006	S13	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	173.2646	173.2646	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.210037	8.210037	percent/min	NA
+Sakka2006	S14	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	166.83615	166.83615	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.337812	16.337812	percent/min	NA
+Sakka2006	S15	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	188.90544	188.90544	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.826981	8.826981	percent/min	NA
+Sakka2006	S16	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	191.1572	191.1572	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.444718	9.444718	percent/min	NA
+Sakka2006	S17	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	201.10408	201.10408	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	6.5448823	6.5448823	percent/min	NA
+Sakka2006	S18	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	203.34961	203.34961	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	6.9725065	6.9725065	percent/min	NA
+Sakka2006	S19	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	224.54434	224.54434	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	6.8286614	6.8286614	percent/min	NA
+Sakka2006	S20	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	220.1529	220.1529	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.015239	9.015239	percent/min	NA
+Sakka2006	S21	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	220.17468	220.17468	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.680637	9.680637	percent/min	NA
+Sakka2006	S22	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	204.63031	204.63031	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	12.010463	12.010463	percent/min	NA
+Sakka2006	S23	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	245.84178	245.84178	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.821698	9.821698	percent/min	NA
+Sakka2006	S24	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	256.9698	256.9698	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.917994	8.917994	percent/min	NA
+Sakka2006	S25	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	252.4912	252.4912	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.442974	8.442974	percent/min	NA
+Sakka2006	S26	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	249.11902	249.11902	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	7.6827164	7.6827164	percent/min	NA
+Sakka2006	S27	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	256.94644	256.94644	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.205066	8.205066	percent/min	NA
+Sakka2006	S28	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	270.38068	270.38068	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.582598	9.582598	percent/min	NA
+Sakka2006	S29	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	273.73105	273.73105	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.677456	9.677456	percent/min	NA
+Sakka2006	S30	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	300.45944	300.45944	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.154952	8.154952	percent/min	NA
+Sakka2006	S31	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	297.11996	297.11996	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	8.392794	8.392794	percent/min	NA
+Sakka2006	S32	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	291.56763	291.56763	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.20111	9.20111	percent/min	NA
+Sakka2006	S33	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	259.31335	259.31335	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	12.339914	12.339914	percent/min	NA
+Sakka2006	S34	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	301.639	301.639	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	10.103555	10.103555	percent/min	NA
+Sakka2006	S35	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	302.40308	302.40308	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	10.721382	10.721382	percent/min	NA
+Sakka2006	S36	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	289.0368	289.0368	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.419262	11.419262	percent/min	NA
+Sakka2006	S37	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	299.45056	299.45056	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.418643	11.418643	percent/min	NA
+Sakka2006	S38	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	325.46207	325.46207	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	10.720012	10.720012	percent/min	NA
+Sakka2006	S39	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	325.48386	325.48386	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.385411	11.385411	percent/min	NA
+Sakka2006	S40	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	286.104	286.104	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	12.718552	12.718552	percent/min	NA
+Sakka2006	S41	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	266.83368	266.83368	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	14.842641	14.842641	percent/min	NA
+Sakka2006	S42	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	334.41614	334.41614	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.574995	11.574995	percent/min	NA
+Sakka2006	S43	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	376.7465	376.7465	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.481221	9.481221	percent/min	NA
+Sakka2006	S44	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	387.8999	387.8999	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	9.353815	9.353815	percent/min	NA
+Sakka2006	S45	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	463.66772	463.66772	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	6.18074	6.18074	percent/min	NA
+Sakka2006	S46	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	380.49265	380.49265	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	10.304828	10.304828	percent/min	NA
+Sakka2006	S47	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	384.24713	384.24713	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.38192	11.38192	percent/min	NA
+Sakka2006	S48	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	348.57397	348.57397	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	12.334611	12.334611	percent/min	NA
+Sakka2006	S49	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	333.7221	333.7221	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	13.095951	13.095951	percent/min	NA
+Sakka2006	S50	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	333.72937	333.72937	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	13.317751	13.317751	percent/min	NA
+Sakka2006	S51	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	333.75012	333.75012	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	13.951465	13.951465	percent/min	NA
+Sakka2006	S52	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	288.44547	288.44547	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.0771	16.0771	percent/min	NA
+Sakka2006	S53	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	331.62546	331.62546	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.215221	17.215221	percent/min	NA
+Sakka2006	S54	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	370.9763	370.9763	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	14.994883	14.994883	percent/min	NA
+Sakka2006	S55	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	396.25436	396.25436	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	14.613152	14.613152	percent/min	NA
+Sakka2006	S56	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	398.45474	398.45474	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	13.662449	13.662449	percent/min	NA
+Sakka2006	S57	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	413.32425	413.32425	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	13.439765	13.439765	percent/min	NA
+Sakka2006	S58	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	416.2965	416.2965	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	13.344532	13.344532	percent/min	NA
+Sakka2006	S59	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	397.68497	397.68497	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	12.870351	12.870351	percent/min	NA
+Sakka2006	S60	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	391.70624	391.70624	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	12.015191	12.015191	percent/min	NA
+Sakka2006	S61	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	415.50183	415.50183	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.791978	11.791978	percent/min	NA
+Sakka2006	S62	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	445.9546	445.9546	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	10.427682	10.427682	percent/min	NA
+Sakka2006	S63	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	474.24017	474.24017	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	11.02803	11.02803	percent/min	NA
+Sakka2006	S64	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	518.8456	518.8456	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	10.264922	10.264922	percent/min	NA
+Sakka2006	S65	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	487.00577	487.00577	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	14.702818	14.702818	percent/min	NA
+Sakka2006	S66	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	461.7215	461.7215	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	14.894434	14.894434	percent/min	NA
+Sakka2006	S67	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	462.4643	462.4643	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	14.862704	14.862704	percent/min	NA
+Sakka2006	S68	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	431.24692	431.24692	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	15.593331	15.593331	percent/min	NA
+Sakka2006	S69	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	428.27884	428.27884	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	15.815308	15.815308	percent/min	NA
+Sakka2006	S70	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	416.3795	416.3795	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	15.879386	15.879386	percent/min	NA
+Sakka2006	S71	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	353.28394	353.28394	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.875538	19.875538	percent/min	NA
+Sakka2006	S72	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	418.68674	418.68674	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.192308	18.192308	percent/min	NA
+Sakka2006	S73	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	444.70035	444.70035	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.557047	17.557047	percent/min	NA
+Sakka2006	S74	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	455.13586	455.13586	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.221828	18.221828	percent/min	NA
+Sakka2006	S75	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	451.425	451.425	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.475534	18.475534	percent/min	NA
+Sakka2006	S76	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	468.4897	468.4897	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.143719	17.143719	percent/min	NA
+Sakka2006	S77	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	490.06412	490.06412	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.237495	17.237495	percent/min	NA
+Sakka2006	S78	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	490.7986	490.7986	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.95228	16.95228	percent/min	NA
+Sakka2006	S79	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	502.70004	502.70004	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.951572	16.951572	percent/min	NA
+Sakka2006	S80	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	524.26825	524.26825	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.855234	16.855234	percent/min	NA
+Sakka2006	S81	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	538.4012	538.4012	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.854395	16.854395	percent/min	NA
+Sakka2006	S82	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	464.0837	464.0837	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.886698	18.886698	percent/min	NA
+Sakka2006	S83	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	487.1168	487.1168	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.093185	18.093185	percent/min	NA
+Sakka2006	S84	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	499.75168	499.75168	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.775578	17.775578	percent/min	NA
+Sakka2006	S85	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	527.2789	527.2789	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.932371	17.932371	percent/min	NA
+Sakka2006	S86	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	551.09106	551.09106	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.216127	18.216127	percent/min	NA
+Sakka2006	S87	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	557.76276	557.76276	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.518644	17.518644	percent/min	NA
+Sakka2006	S88	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	591.2117	591.2117	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	16.787886	16.787886	percent/min	NA
+Sakka2006	S89	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	603.12036	603.12036	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.008978	17.008978	percent/min	NA
+Sakka2006	S90	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	534.0222	534.0222	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.4212	19.4212	percent/min	NA
+Sakka2006	S91	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	507.98782	507.98782	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.422747	19.422747	percent/min	NA
+Sakka2006	S92	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	487.89487	487.89487	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.13877	19.13877	percent/min	NA
+Sakka2006	S93	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	455.971	455.971	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.010124	21.010124	percent/min	NA
+Sakka2006	S94	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	457.45453	457.45453	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	20.883293	20.883293	percent/min	NA
+Sakka2006	S95	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	425.49643	425.49643	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.70902	21.70902	percent/min	NA
+Sakka2006	S96	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	413.5722	413.5722	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.012642	21.012642	percent/min	NA
+Sakka2006	S97	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	381.60892	381.60892	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.679941	21.679941	percent/min	NA
+Sakka2006	S98	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	428.70523	428.70523	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.838121	28.838121	percent/min	NA
+Sakka2006	S99	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	455.51245	455.51245	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	29.72373	29.72373	percent/min	NA
+Sakka2006	S100	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	450.97266	450.97266	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	27.379253	27.379253	percent/min	NA
+Sakka2006	S101	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	482.96185	482.96185	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	27.504097	27.504097	percent/min	NA
+Sakka2006	S102	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	502.2581	502.2581	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	26.17215	26.17215	percent/min	NA
+Sakka2006	S103	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	517.1297	517.1297	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	26.012836	26.012836	percent/min	NA
+Sakka2006	S104	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	523.10425	523.10425	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	26.741255	26.741255	percent/min	NA
+Sakka2006	S105	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	509.62698	509.62698	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.048767	24.048767	percent/min	NA
+Sakka2006	S106	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	527.4366	527.4366	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.748594	22.748594	percent/min	NA
+Sakka2006	S107	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	524.4488	524.4488	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.368542	22.368542	percent/min	NA
+Sakka2006	S108	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	549.7569	549.7569	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.905697	22.905697	percent/min	NA
+Sakka2006	S109	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	574.3814	574.3814	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	25.280664	25.280664	percent/min	NA
+Sakka2006	S110	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	608.56165	608.56165	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.169632	24.169632	percent/min	NA
+Sakka2006	S111	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	609.2899	609.2899	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	23.694304	23.694304	percent/min	NA
+Sakka2006	S112	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	627.13275	627.13275	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	23.408072	23.408072	percent/min	NA
+Sakka2006	S113	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	621.14777	621.14777	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.362797	22.362797	percent/min	NA
+Sakka2006	S114	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	589.9003	589.9003	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.17454	22.17454	percent/min	NA
+Sakka2006	S115	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	602.50824	602.50824	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.033104	21.033104	percent/min	NA
+Sakka2006	S116	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	624.83276	624.83276	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.316948	21.316948	percent/min	NA
+Sakka2006	S117	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	615.1317	615.1317	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	20.366953	20.366953	percent/min	NA
+Sakka2006	S118	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	621.80347	621.80347	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.66947	19.66947	percent/min	NA
+Sakka2006	S119	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	596.4974	596.4974	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.195688	19.195688	percent/min	NA
+Sakka2006	S120	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	670.1042	670.1042	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.17737	18.17737	percent/min	NA
+Sakka2006	S121	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	686.4541	686.4541	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.7328	17.7328	percent/min	NA
+Sakka2006	S122	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	701.3433	701.3433	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.112143	18.112143	percent/min	NA
+Sakka2006	S123	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	666.40784	666.40784	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.874678	18.874678	percent/min	NA
+Sakka2006	S124	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	669.41327	669.41327	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.793385	19.793385	percent/min	NA
+Sakka2006	S125	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	640.4907	640.4907	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.456705	22.456705	percent/min	NA
+Sakka2006	S126	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	575.9822	575.9822	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.734314	28.734314	percent/min	NA
+Sakka2006	S127	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	639.2178	639.2178	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	29.015728	29.015728	percent/min	NA
+Sakka2006	S128	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	679.9546	679.9546	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	23.690104	23.690104	percent/min	NA
+Sakka2006	S129	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	678.42334	678.42334	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.359394	22.359394	percent/min	NA
+Sakka2006	S130	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	694.8013	694.8013	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.770336	22.770336	percent/min	NA
+Sakka2006	S131	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	707.4154	707.4154	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.819014	21.819014	percent/min	NA
+Sakka2006	S132	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	708.1489	708.1489	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.502113	21.502113	percent/min	NA
+Sakka2006	S133	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	719.25665	719.25665	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.980537	19.980537	percent/min	NA
+Sakka2006	S134	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	746.7517	746.7517	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.155075	19.155075	percent/min	NA
+Sakka2006	S135	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	755.7027	755.7027	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	19.915	19.915	percent/min	NA
+Sakka2006	S136	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	780.21826	780.21826	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	18.962973	18.962973	percent/min	NA
+Sakka2006	S137	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	827.7824	827.7824	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	17.692717	17.692717	percent/min	NA
+Sakka2006	S138	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	750.5508	750.5508	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.594652	21.594652	percent/min	NA
+Sakka2006	S139	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	747.58997	747.58997	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.038427	22.038427	percent/min	NA
+Sakka2006	S140	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	744.60944	744.60944	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.880177	21.880177	percent/min	NA
+Sakka2006	S141	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	773.616	773.616	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.783396	21.783396	percent/min	NA
+Sakka2006	S142	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	790.72327	790.72327	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.750694	21.750694	percent/min	NA
+Sakka2006	S143	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	827.91003	827.91003	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.590055	21.590055	percent/min	NA
+Sakka2006	S144	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	836.1389	836.1389	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	23.015425	23.015425	percent/min	NA
+Sakka2006	S145	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	832.4125	832.4125	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	22.793846	22.793846	percent/min	NA
+Sakka2006	S146	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	709.73615	709.73615	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.54385	24.54385	percent/min	NA
+Sakka2006	S147	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	712.71985	712.71985	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.79716	24.79716	percent/min	NA
+Sakka2006	S148	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	734.3181	734.3181	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	25.619705	25.619705	percent/min	NA
+Sakka2006	S149	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	772.21136	772.21136	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.318338	24.318338	percent/min	NA
+Sakka2006	S150	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	825.776	825.776	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.568642	24.568642	percent/min	NA
+Sakka2006	S151	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	892.63226	892.63226	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	21.839697	21.839697	percent/min	NA
+Sakka2006	S152	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	827.28864	827.28864	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	25.32901	25.32901	percent/min	NA
+Sakka2006	S153	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	779.71924	779.71924	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	26.440836	26.440836	percent/min	NA
+Sakka2006	S154	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	778.99097	778.99097	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	26.916166	26.916166	percent/min	NA
+Sakka2006	S155	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	718.046	718.046	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.440702	28.440702	percent/min	NA
+Sakka2006	S156	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	721.7756	721.7756	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.757338	28.757338	percent/min	NA
+Sakka2006	S157	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	741.89655	741.89655	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	29.89683	29.89683	percent/min	NA
+Sakka2006	S158	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	802.8353	802.8353	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.182178	28.182178	percent/min	NA
+Sakka2006	S159	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	862.2594	862.2594	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	25.64379	25.64379	percent/min	NA
+Sakka2006	S160	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	883.8121	883.8121	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	25.072166	25.072166	percent/min	NA
+Sakka2006	S161	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	923.22095	923.22095	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	24.626225	24.626225	percent/min	NA
+Sakka2006	S162	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	942.5992	942.5992	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	25.797445	25.797445	percent/min	NA
+Sakka2006	S163	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	923.28217	923.28217	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	26.49568	26.49568	percent/min	NA
+Sakka2006	S164	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	857.1604	857.1604	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.93941	28.93941	percent/min	NA
+Sakka2006	S165	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	810.338	810.338	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	30.14625	30.14625	percent/min	NA
+Sakka2006	S166	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	794.789	794.789	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	32.33349	32.33349	percent/min	NA
+Sakka2006	S167	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	707.1104	707.1104	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	35.2221	35.2221	percent/min	NA
+Sakka2006	S168	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	742.85205	742.85205	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	36.360664	36.360664	percent/min	NA
+Sakka2006	S169	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	753.30206	753.30206	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	37.469044	37.469044	percent/min	NA
+Sakka2006	S170	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	900.3933	900.3933	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	31.6935	31.6935	percent/min	NA
+Sakka2006	S171	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	908.52576	908.52576	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	30.172102	30.172102	percent/min	NA
+Sakka2006	S172	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	913.7077	913.7077	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	29.411335	29.411335	percent/min	NA
+Sakka2006	S173	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	970.90753	970.90753	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	27.09488	27.09488	percent/min	NA
+Sakka2006	S174	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1020.0507	1020.0507	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	28.612875	28.612875	percent/min	NA
+Sakka2006	S175	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	975.464	975.464	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	29.946325	29.946325	percent/min	NA
+Sakka2006	S176	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	991.83777	991.83777	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	30.230524	30.230524	percent/min	NA
+Sakka2006	S177	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1001.5429	1001.5429	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	31.307262	31.307262	percent/min	NA
+Sakka2006	S178	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1014.9351	1014.9351	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	31.401524	31.401524	percent/min	NA
+Sakka2006	S179	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1037.9515	1037.9515	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	30.10104	30.10104	percent/min	NA
+Sakka2006	S180	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1124.2015	1124.2015	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	29.0186	29.0186	percent/min	NA
+Sakka2006	S181	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1058.832	1058.832	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	31.715773	31.715773	percent/min	NA
+Sakka2006	S182	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1038.047	1038.047	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	33.016125	33.016125	percent/min	NA
+Sakka2006	S183	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	920.62427	920.62427	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	36.191673	36.191673	percent/min	NA
+Sakka2006	S184	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1088.0056	1088.0056	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	36.720387	36.720387	percent/min	NA
+Sakka2006	S185	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1138.459	1138.459	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	32.82004	32.82004	percent/min	NA
+Sakka2006	S186	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1204.8318	1204.8318	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	38.044247	38.044247	percent/min	NA
+Sakka2006	S187	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1273.8221	1273.8221	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	32.336716	32.336716	percent/min	NA
+Sakka2006	S188	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1344.328	1344.328	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	27.484608	27.484608	percent/min	NA
+Sakka2006	S189	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1357.1486	1357.1486	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	32.838737	32.838737	percent/min	NA
+Sakka2006	S190	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1374.373	1374.373	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	36.386517	36.386517	percent/min	NA
+Sakka2006	S191	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1443.3685	1443.3685	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	30.837412	30.837412	percent/min	NA
+Sakka2006	S192	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1560.9584	1560.9584	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	32.763256	32.763256	percent/min	NA
+Sakka2006	S193	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1592.4838	1592.4838	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	41.443275	41.443275	percent/min	NA
+Sakka2006	S194	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1432.0574	1432.0574	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	48.86727	48.86727	percent/min	NA
+Sakka2006	S195	NA	1	ICG	cl_vs_icgpdr	NA	NA	clearance	indocyanine green	blood	NA	cl_vs_icgpdr_x	1162.738	1162.738	ml/min/m^2	pdr	indocyanine green	plasma	NA	cl_vs_icgpdr_y	47.362354	47.362354	percent/min	NA

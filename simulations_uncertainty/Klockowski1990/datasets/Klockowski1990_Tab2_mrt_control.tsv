@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	tissue	substance	count	mean	mean_sd	mean_unit	count_unit
-Klockowski1990	all	ICG	mrt	plasma	indocyanine green	18	5.09	0.95	min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Klockowski1990	all		18	dimensionless	ICG	mrt	sample mean		indocyanine green	plasma		mrt_indocyanine_green_plasma_ICG_all				min	5.09	0.95	0.22391714737574006	min		min	0.18664047151277013				min		dimensionless		

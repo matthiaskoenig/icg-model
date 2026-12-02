@@ -1,0 +1,19 @@
+{
+  "study": "Grainger1983",
+  "collected": "2020-07-20",
+  "dating": "git",
+  "dating_commit": "4b3eb1c3e3c895e4f41a764fb4afc672c8d7b9aa",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00395",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Grainger1983_Tab1.tsv": "8a41417c44c3b4ce989b68d79a1a783d704dce19251700e84ca70c34fbc42eb2",
+    ".Grainger1983_TabGroups.tsv": "37933d984a98d73618760e727da3daa5460cb6633648a288b046af834919a0c3",
+    ".Grainger1983_TabIndividuals.tsv": "d11176156f19fa0d4e00e15a2639fd5a3fe7934fe5f977465f4aab0da646756b",
+    ".Grainger1983_TabInterventions.tsv": "c2ad8a3001d623790dbe57e85f74f5b3458436362caea6df2c6b4373f13df456"
+  },
+  "versions": {}
+}

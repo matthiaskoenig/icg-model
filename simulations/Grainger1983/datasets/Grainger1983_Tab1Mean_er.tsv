@@ -1,2 +1,2 @@
-study	group	intervention	measurement	substance	tissue	count	time	time_unit	mean	mean_sd	mean_unit	count_unit
-Grainger1983	all	ICG	extraction_ratio	indocyanine green	plasma	5	8	min	0.752	0.0521536192416212	dimensionless	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grainger1983	all		5	dimensionless	ICG	extraction_ratio	sample mean		indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_all	8.0	min		dimensionless	0.752	0.0521536192416212	0.023323807579381205	dimensionless		dimensionless	0.06935321707662394				dimensionless		dimensionless		

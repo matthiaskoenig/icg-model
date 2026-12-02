@@ -1,16 +1,16 @@
-study	group	intervention	measurement_type	tissue	substance	count	mean	sd	unit
-Klockowski1990	all	ICG	auc_inf	plasma	indocyanine green	18	63.9	11.6	microg*min/ml
-Klockowski1990	all	ICG	clearance	plasma	indocyanine green	18	560	102	ml/min
-Klockowski1990	all	ICG	thalf	plasma	indocyanine green	18	3.61	0.73	min
-Klockowski1990	all	ICG	vd_ss	plasma	indocyanine green	18	2.84	0.73	l
-Klockowski1990	all	ICG	mrt	plasma	indocyanine green	18	5.09	0.95	min
-Klockowski1990	all	ICG, I -48, I -36, I -24, I -12, I +0	auc_inf	plasma	indocyanine green	18	54.3	12.1	microg*min/ml
-Klockowski1990	all	ICG, I -48, I -36, I -24, I -12, I +0	clearance	plasma	indocyanine green	18	667	140	ml/min
-Klockowski1990	all	ICG, I -48, I -36, I -24, I -12, I +0	thalf	plasma	indocyanine green	18	2.95	0.56	min
-Klockowski1990	all	ICG, I -48, I -36, I -24, I -12, I +0	vd_ss	plasma	indocyanine green	18	2.82	0.76	l
-Klockowski1990	all	ICG, I -48, I -36, I -24, I -12, I +0	mrt	plasma	indocyanine green	18	4.25	0.84	min
-Klockowski1990	all	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	auc_inf	plasma	indocyanine green	18	55.6	7.5	microg*min/ml
-Klockowski1990	all	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	clearance	plasma	indocyanine green	18	638	97	ml/min
-Klockowski1990	all	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	thalf	plasma	indocyanine green	18	2.95	0.77	min
-Klockowski1990	all	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	vd_ss	plasma	indocyanine green	18	2.69	0.9	l
-Klockowski1990	all	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	mrt	plasma	indocyanine green	18	4.18	1.04	min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Klockowski1990	all	NA	18	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	auc_inf	sample mean	NA	indocyanine green	plasma	NA	auc_inf_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_all	NA	NA	NA	55.6	NA	7.5	1.7677669529663689	0.13489208633093525	NA	NA	NA	NA	NA	microg*min/ml	NA
+Klockowski1990	all	NA	18	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_all	NA	NA	NA	638.0	NA	97.0	22.86311925836504	0.15203761755485892	NA	NA	NA	NA	NA	ml/min	Table II also prints 9.17 ± 1.35 ml/min/kg.
+Klockowski1990	all	NA	18	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	mrt	sample mean	NA	indocyanine green	plasma	NA	mrt_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_all	NA	NA	NA	4.18	NA	1.04	0.2451303508113365	0.2488038277511962	NA	NA	NA	NA	NA	min	NA
+Klockowski1990	all	NA	18	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_all	NA	NA	NA	2.95	NA	0.77	0.18149074050454722	0.26101694915254237	NA	NA	NA	NA	NA	min	NA
+Klockowski1990	all	NA	18	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_all	NA	NA	NA	2.69	NA	0.9	0.21213203435596428	0.3345724907063197	NA	NA	NA	NA	NA	l	Table II also prints 0.038 ± 0.012 l/kg.
+Klockowski1990	all	NA	18	I +0,I -12,I -24,I -36,I -48,ICG	auc_inf	sample mean	NA	indocyanine green	plasma	NA	auc_inf_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_all	NA	NA	NA	54.3	NA	12.1	2.8519973507857417	0.22283609576427257	NA	NA	NA	NA	NA	microg*min/ml	NA
+Klockowski1990	all	NA	18	I +0,I -12,I -24,I -36,I -48,ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_all	NA	NA	NA	667.0	NA	140.0	32.99831645537222	0.2098950524737631	NA	NA	NA	NA	NA	ml/min	Table II also prints 9.57 ± 1.82 ml/min/kg.
+Klockowski1990	all	NA	18	I +0,I -12,I -24,I -36,I -48,ICG	mrt	sample mean	NA	indocyanine green	plasma	NA	mrt_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_all	NA	NA	NA	4.25	NA	0.84	0.19798989873223333	0.1976470588235294	NA	NA	NA	NA	NA	min	NA
+Klockowski1990	all	NA	18	I +0,I -12,I -24,I -36,I -48,ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_all	NA	NA	NA	2.95	NA	0.56	0.1319932658214889	0.18983050847457628	NA	NA	NA	NA	NA	min	NA
+Klockowski1990	all	NA	18	I +0,I -12,I -24,I -36,I -48,ICG	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_all	NA	NA	NA	2.82	NA	0.76	0.17913371790059207	0.2695035460992908	NA	NA	NA	NA	NA	l	Table II also prints 0.040 ± 0.009 l/kg.
+Klockowski1990	all	NA	18	ICG	auc_inf	sample mean	NA	indocyanine green	plasma	NA	auc_inf_indocyanine_green_plasma_ICG_all	NA	NA	NA	63.9	NA	11.6	2.734146220587984	0.18153364632237873	NA	NA	NA	NA	NA	microg*min/ml	NA
+Klockowski1990	all	NA	18	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_all	NA	NA	NA	560.0	NA	102.0	24.041630560342618	0.18214285714285713	NA	NA	NA	NA	NA	ml/min	Table II also prints 8.06 ± 1.45 ml/min/kg.
+Klockowski1990	all	NA	18	ICG	mrt	sample mean	NA	indocyanine green	plasma	NA	mrt_indocyanine_green_plasma_ICG_all	NA	NA	NA	5.09	NA	0.95	0.22391714737574006	0.18664047151277013	NA	NA	NA	NA	NA	min	NA
+Klockowski1990	all	NA	18	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_all	NA	NA	NA	3.61	NA	0.73	0.17206265008872657	0.20221606648199447	NA	NA	NA	NA	NA	min	NA
+Klockowski1990	all	NA	18	ICG	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_ICG_all	NA	NA	NA	2.84	NA	0.73	0.17206265008872657	0.25704225352112675	NA	NA	NA	NA	NA	l	Table II also prints 0.041 ± 0.008 l/kg.

@@ -1,0 +1,21 @@
+{
+  "study": "Kawasaki1988",
+  "collected": "2020-11-12",
+  "dating": "git",
+  "dating_commit": "037c24e8f27ae3d0b3231a49c7dc34fb581655cf",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00401",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kawasaki1988_Fig2.tsv": "28cd41d97d803660fe68f258b86c07ee4fcb61474ba94a25aff4c51a67e45f1d",
+    ".Kawasaki1988_Tab2.tsv": "6c8c69600daffad4a3ca9090ae54498e37fafee4c9a754fd7a4c76af9d2dd55a",
+    ".Kawasaki1988_Tab3.tsv": "4ff0801729e6127e899dfbea527a476df8a47f374ade61183fd6f9f7a8bd8e51",
+    ".Kawasaki1988_TabGroups.tsv": "95ed366052fd77e46d29528b175a77c582d1438004117b3e9f472130a3c0c14e",
+    ".Kawasaki1988_TabIndividuals.tsv": "6f38a27379fd688eef8522500e8cfa3215b20c14896e85e7ac518edcc4453433",
+    ".Kawasaki1988_TabInterventions.tsv": "f1f66ff8e76ffe30dd46c8cd2a57ca37ac128147c66165bd2bfba0ea0aa0426d"
+  },
+  "versions": {}
+}

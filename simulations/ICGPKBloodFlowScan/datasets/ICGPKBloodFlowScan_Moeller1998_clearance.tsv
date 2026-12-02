@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	min	max	ctp	count	mean_unit	count_unit
-Moeller1998	Child_A	ICG	clearance	plasma	indocyanine green	0.3	0.1275	0.09	0.6	A	41	l/min	dimensionless
-Moeller1998	Child_B	ICG	clearance	plasma	indocyanine green	0.23	0.1375	0.05	0.6	B	57	l/min	dimensionless
-Moeller1998	Child_C	ICG	clearance	plasma	indocyanine green	0.16	0.1675	0.01	0.68	C	44	l/min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Moeller1998	Child_A		41	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Child_A				l/min	0.3	0.1275	0.019912154640797274	l/min		l/min	0.42500000000000004	0.09	0.6		l/min		dimensionless		
+Moeller1998	Child_B		57	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Child_B				l/min	0.23	0.1375	0.018212319909644354	l/min		l/min	0.5978260869565217	0.05	0.6		l/min		dimensionless		
+Moeller1998	Child_C		44	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Child_C				l/min	0.16	0.1675	0.025251575108387707	l/min		l/min	1.046875	0.01	0.68		l/min		dimensionless		

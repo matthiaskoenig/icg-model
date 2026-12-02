@@ -1,444 +1,444 @@
-study	group	subject	intervention	y_substance	y_tissue	y_measurement	y	y_unit	x_tissue	x_measurement	x	x_unit
-Gadano1997	Controls	Controls 1	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	209.68195	ml/min	liver	hbf	0.5016624	l/min
-Gadano1997	Controls	Controls 2	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	170.0648	ml/min	liver	hbf	0.58458334	l/min
-Gadano1997	Controls	Controls 3	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	152.53383	ml/min	liver	hbf	0.7431558	l/min
-Gadano1997	Controls	Controls 4	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	179.04938	ml/min	liver	hbf	0.85322887	l/min
-Gadano1997	Controls	Controls 5	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	201.07915	ml/min	liver	hbf	0.83931375	l/min
-Gadano1997	Controls	Controls 6	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	260.4181	ml/min	liver	hbf	0.57713753	l/min
-Gadano1997	Controls	Controls 7	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	319.98264	ml/min	liver	hbf	0.67322767	l/min
-Gadano1997	Controls	Controls 8	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	304.62515	ml/min	liver	hbf	0.7835584	l/min
-Gadano1997	Controls	Controls 9	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	287.05078	ml/min	liver	hbf	0.8732335	l/min
-Gadano1997	Controls	Controls 10	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	293.658	ml/min	liver	hbf	0.8663031	l/min
-Gadano1997	Controls	Controls 11	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	302.4777	ml/min	liver	hbf	0.87313855	l/min
-Gadano1997	Controls	Controls 12	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	240.83078	ml/min	liver	hbf	0.96997464	l/min
-Gadano1997	Controls	Controls 13	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	254.17097	ml/min	liver	hbf	1.1559161	l/min
-Gadano1997	Controls	Controls 14	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	296.08307	ml/min	liver	hbf	1.2176661	l/min
-Gadano1997	Controls	Controls 15	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	315.8309	ml/min	liver	hbf	1.0797493	l/min
-Gadano1997	Controls	Controls 16	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	337.77393	ml/min	liver	hbf	0.92803943	l/min
-Gadano1997	Controls	Controls 17	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	344.30737	ml/min	liver	hbf	0.8039835	l/min
-Gadano1997	Controls	Controls 18	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	336.35965	ml/min	liver	hbf	1.0153185	l/min
-Gadano1997	Controls	Controls 19	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	345.18082	ml/min	liver	hbf	1.0244505	l/min
-Gadano1997	Controls	Controls 20	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	355.4741	ml/min	liver	hbf	1.0381668	l/min
-Gadano1997	Controls	Controls 21	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	370.2011	ml/min	liver	hbf	1.0931942	l/min
-Gadano1997	Controls	Controls 22	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	389.32132	ml/min	liver	hbf	1.1252288	l/min
-Gadano1997	Controls	Controls 23	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	409.88477	ml/min	liver	hbf	1.1159159	l/min
-Gadano1997	Controls	Controls 24	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	418.76376	ml/min	liver	hbf	1.2169111	l/min
-Gadano1997	Controls	Controls 25	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	434.90506	ml/min	liver	hbf	1.1846596	l/min
-Gadano1997	Controls	Controls 26	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	461.3512	ml/min	liver	hbf	1.1844968	l/min
-Gadano1997	Controls	Controls 27	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	486.34546	ml/min	liver	hbf	1.211902	l/min
-Gadano1997	Controls	Controls 28	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	550.9713	ml/min	liver	hbf	1.179352	l/min
-Gadano1997	Controls	Controls 29	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	681.74725	ml/min	liver	hbf	1.2015132	l/min
-Gadano1997	Controls	Controls 30	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	555.4484	ml/min	liver	hbf	1.2895608	l/min
-Gadano1997	Controls	Controls 31	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	445.25906	ml/min	liver	hbf	1.2948321	l/min
-Gadano1997	Controls	Controls 32	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	389.41678	ml/min	liver	hbf	1.276803	l/min
-Gadano1997	Controls	Controls 33	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	396.8063	ml/min	liver	hbf	1.3456552	l/min
-Gadano1997	Controls	Controls 34	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	389.4804	ml/min	liver	hbf	1.3778524	l/min
-Gadano1997	Controls	Controls 35	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	401.2487	ml/min	liver	hbf	1.400746	l/min
-Gadano1997	Controls	Controls 36	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	407.12274	ml/min	liver	hbf	1.3961166	l/min
-Gadano1997	Controls	Controls 37	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	420.3429	ml/min	liver	hbf	1.3914421	l/min
-Gadano1997	Controls	Controls 38	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	457.0592	ml/min	liver	hbf	1.3682503	l/min
-Gadano1997	Controls	Controls 39	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	515.8139	ml/min	liver	hbf	1.3449228	l/min
-Gadano1997	Controls	Controls 40	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	534.93994	ml/min	liver	hbf	1.3861437	l/min
-Gadano1997	Controls	Controls 41	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	555.5265	ml/min	liver	hbf	1.413576	l/min
-Gadano1997	Controls	Controls 42	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	554.066	ml/min	liver	hbf	1.4273646	l/min
-Gadano1997	Controls	Controls 43	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	486.52765	ml/min	liver	hbf	1.501271	l/min
-Gadano1997	Controls	Controls 44	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	423.38837	ml/min	liver	hbf	1.5613708	l/min
-Gadano1997	Controls	Controls 45	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	395.43253	ml/min	liver	hbf	1.4972384	l/min
-Gadano1997	Controls	Controls 46	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	373.55893	ml/min	liver	hbf	1.759184	l/min
-Gadano1997	Controls	Controls 47	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	401.53503	ml/min	liver	hbf	1.8554686	l/min
-Gadano1997	Controls	Controls 48	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	391.32562	ml/min	liver	hbf	1.974954	l/min
-Gadano1997	Controls	Controls 49	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	429.4012	ml/min	liver	hbf	1.7772131	l/min
-Gadano1997	Controls	Controls 50	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	439.65692	ml/min	liver	hbf	1.7312182	l/min
-Gadano1997	Controls	Controls 51	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	435.22897	ml/min	liver	hbf	1.6990932	l/min
-Gadano1997	Controls	Controls 52	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	580.5902	ml/min	liver	hbf	1.5512171	l/min
-Gadano1997	Controls	Controls 53	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	752.5421	ml/min	liver	hbf	1.632836	l/min
-Gadano1997	Controls	Controls 54	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	605.9691	ml/min	liver	hbf	2.1895123	l/min
-Gadano1997	Controls	Controls 55	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	422.4137	ml/min	liver	hbf	2.3468099	l/min
-Gadano1997	Controls	Controls 56	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	640.0882	ml/min	liver	hbf	2.7083313	l/min
-Gadano1997	Controls	Controls 57	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	555.1621	ml/min	liver	hbf	3.1681714	l/min
-Gadano1997	Controls	Controls 58	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	549.4587	ml/min	liver	hbf	3.443797	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 1	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	118.7384	ml/min	liver	hbf	0.3868421	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 2	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	92.02226	ml/min	liver	hbf	0.49276316	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 3	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	127.64378	ml/min	liver	hbf	0.6078947	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 4	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	161.78108	ml/min	liver	hbf	0.61710525	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 5	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	201.85529	ml/min	liver	hbf	0.52039474	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 6	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	175.13914	ml/min	liver	hbf	0.65394735	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 7	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	158.81262	ml/min	liver	hbf	0.73223686	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 8	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	105.38033	ml/min	liver	hbf	0.86118424	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 9	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	158.81262	ml/min	liver	hbf	0.9026316	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 10	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	194.43414	ml/min	liver	hbf	0.73223686	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 11	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	215.21336	ml/min	liver	hbf	0.7736842	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 12	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	267.1614	ml/min	liver	hbf	0.7782895	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 13	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	286.4564	ml/min	liver	hbf	0.69539475	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 14	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	339.88867	ml/min	liver	hbf	0.7782895	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 15	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	345.8256	ml/min	liver	hbf	0.9072368	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 16	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	400.74213	ml/min	liver	hbf	0.8842105	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 17	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	283.48795	ml/min	liver	hbf	0.99473685	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 18	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	216.69759	ml/min	liver	hbf	1.0131578	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 19	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	185.52876	ml/min	liver	hbf	1.0131578	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 20	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	164.74954	ml/min	liver	hbf	1.0131578	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 21	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	233.02412	ml/min	liver	hbf	1.1651316	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 22	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	284.97217	ml/min	liver	hbf	1.1236842	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 23	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	390.3525	ml/min	liver	hbf	1.1236842	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 24	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	442.30057	ml/min	liver	hbf	1.1282895	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 25	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	362.15213	ml/min	liver	hbf	1.1927632	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 26	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	247.86642	ml/min	liver	hbf	1.2664474	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 27	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	264.19296	ml/min	liver	hbf	1.2894737	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 28	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	302.78293	ml/min	liver	hbf	1.3815789	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 29	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	335.436	ml/min	liver	hbf	1.3585526	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 30	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	513.5436	ml/min	liver	hbf	1.3907895	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 31	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	240.44527	ml/min	liver	hbf	1.5335526	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 32	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	121.70686	ml/min	liver	hbf	1.7914474	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 33	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	515.02783	ml/min	liver	hbf	1.5842105	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 34	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	550.64935	ml/min	liver	hbf	1.6256579	l/min
-Gadano1997	Hepatic Fibrosis	Hepatic Fibrosis 35	MEP, Fib/Con Inf1, Fib/Con Inf2	indocyanine green	plasma	clearance	561.03894	ml/min	liver	hbf	1.7269737	l/min
-Gadano1997	Cirrhosis	Cirrhosis 1	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	80.79618	ml/min	liver	hbf	0.27300334	l/min
-Gadano1997	Cirrhosis	Cirrhosis 2	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	158.2572	ml/min	liver	hbf	0.2675079	l/min
-Gadano1997	Cirrhosis	Cirrhosis 3	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	122.60531	ml/min	liver	hbf	0.34784427	l/min
-Gadano1997	Cirrhosis	Cirrhosis 4	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	139.76656	ml/min	liver	hbf	0.37046945	l/min
-Gadano1997	Cirrhosis	Cirrhosis 5	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	147.20654	ml/min	liver	hbf	0.36353087	l/min
-Gadano1997	Cirrhosis	Cirrhosis 6	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	171.09497	ml/min	liver	hbf	0.4043402	l/min
-Gadano1997	Cirrhosis	Cirrhosis 7	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	209.10976	ml/min	liver	hbf	0.4244321	l/min
-Gadano1997	Cirrhosis	Cirrhosis 8	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	200.24998	ml/min	liver	hbf	0.4861822	l/min
-Gadano1997	Cirrhosis	Cirrhosis 9	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	192.87415	ml/min	liver	hbf	0.5433483	l/min
-Gadano1997	Cirrhosis	Cirrhosis 10	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	215.21744	ml/min	liver	hbf	0.5407972	l/min
-Gadano1997	Cirrhosis	Cirrhosis 11	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	229.3438	ml/min	liver	hbf	0.5200798	l/min
-Gadano1997	Cirrhosis	Cirrhosis 12	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	257.62567	ml/min	liver	hbf	0.5014757	l/min
-Gadano1997	Cirrhosis	Cirrhosis 13	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	224.2113	ml/min	liver	hbf	0.5840683	l/min
-Gadano1997	Cirrhosis	Cirrhosis 14	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	207.86198	ml/min	liver	hbf	0.61394477	l/min
-Gadano1997	Cirrhosis	Cirrhosis 15	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	182.55377	ml/min	liver	hbf	0.62794703	l/min
-Gadano1997	Cirrhosis	Cirrhosis 16	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	199.01097	ml/min	liver	hbf	0.6825441	l/min
-Gadano1997	Cirrhosis	Cirrhosis 17	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	170.46088	ml/min	liver	hbf	0.4911058	l/min
-Gadano1997	Cirrhosis	Cirrhosis 18	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.672264	ml/min	liver	hbf	0.41630062	l/min
-Gadano1997	Cirrhosis	Cirrhosis 19	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	126.498764	ml/min	liver	hbf	0.48021764	l/min
-Gadano1997	Cirrhosis	Cirrhosis 20	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	135.4664	ml/min	liver	hbf	0.50294113	l/min
-Gadano1997	Cirrhosis	Cirrhosis 21	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	119.86779	ml/min	liver	hbf	0.5373748	l/min
-Gadano1997	Cirrhosis	Cirrhosis 22	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	99.63959	ml/min	liver	hbf	0.4462933	l/min
-Gadano1997	Cirrhosis	Cirrhosis 23	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	78.02368	ml/min	liver	hbf	0.43513706	l/min
-Gadano1997	Cirrhosis	Cirrhosis 24	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	85.51323	ml/min	liver	hbf	0.46701068	l/min
-Gadano1997	Cirrhosis	Cirrhosis 25	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	101.21971	ml/min	liver	hbf	0.51705056	l/min
-Gadano1997	Cirrhosis	Cirrhosis 26	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	77.3925	ml/min	liver	hbf	0.5241857	l/min
-Gadano1997	Cirrhosis	Cirrhosis 27	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	83.37773	ml/min	liver	hbf	0.5446619	l/min
-Gadano1997	Cirrhosis	Cirrhosis 28	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	50.486683	ml/min	liver	hbf	0.45373225	l/min
-Gadano1997	Cirrhosis	Cirrhosis 29	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	46.113647	ml/min	liver	hbf	0.5291272	l/min
-Gadano1997	Cirrhosis	Cirrhosis 30	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	42.44467	ml/min	liver	hbf	0.5725502	l/min
-Gadano1997	Cirrhosis	Cirrhosis 31	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	68.60271	ml/min	liver	hbf	0.64072955	l/min
-Gadano1997	Cirrhosis	Cirrhosis 32	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	95.42398	ml/min	liver	hbf	0.644974	l/min
-Gadano1997	Cirrhosis	Cirrhosis 33	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	50.11206	ml/min	liver	hbf	0.7436911	l/min
-Gadano1997	Cirrhosis	Cirrhosis 34	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	119.27743	ml/min	liver	hbf	0.65838647	l/min
-Gadano1997	Cirrhosis	Cirrhosis 35	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	85.20566	ml/min	liver	hbf	0.80948013	l/min
-Gadano1997	Cirrhosis	Cirrhosis 36	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	88.22305	ml/min	liver	hbf	0.8391243	l/min
-Gadano1997	Cirrhosis	Cirrhosis 37	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	66.66545	ml/min	liver	hbf	0.8736295	l/min
-Gadano1997	Cirrhosis	Cirrhosis 38	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	77.853134	ml/min	liver	hbf	0.8849108	l/min
-Gadano1997	Cirrhosis	Cirrhosis 39	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	75.77011	ml/min	liver	hbf	1.0036572	l/min
-Gadano1997	Cirrhosis	Cirrhosis 40	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	64.66698	ml/min	liver	hbf	1.0585849	l/min
-Gadano1997	Cirrhosis	Cirrhosis 41	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	69.34612	ml/min	liver	hbf	1.2229124	l/min
-Gadano1997	Cirrhosis	Cirrhosis 42	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	72.424736	ml/min	liver	hbf	1.300501	l/min
-Gadano1997	Cirrhosis	Cirrhosis 43	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	94.77094	ml/min	liver	hbf	1.300233	l/min
-Gadano1997	Cirrhosis	Cirrhosis 44	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	333.6844	ml/min	liver	hbf	0.5644902	l/min
-Gadano1997	Cirrhosis	Cirrhosis 45	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	169.9988	ml/min	liver	hbf	0.7125725	l/min
-Gadano1997	Cirrhosis	Cirrhosis 46	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	183.42693	ml/min	liver	hbf	0.7283932	l/min
-Gadano1997	Cirrhosis	Cirrhosis 47	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	207.32994	ml/min	liver	hbf	0.78061783	l/min
-Gadano1997	Cirrhosis	Cirrhosis 48	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	208.05731	ml/min	liver	hbf	0.7669105	l/min
-Gadano1997	Cirrhosis	Cirrhosis 49	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	190.16286	ml/min	liver	hbf	0.7534265	l/min
-Gadano1997	Cirrhosis	Cirrhosis 50	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	178.40523	ml/min	liver	hbf	0.87913835	l/min
-Gadano1997	Cirrhosis	Cirrhosis 51	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	220.86302	ml/min	liver	hbf	0.878629	l/min
-Gadano1997	Cirrhosis	Cirrhosis 52	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	219.417	ml/min	liver	hbf	0.91289294	l/min
-Gadano1997	Cirrhosis	Cirrhosis 53	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	245.38846	ml/min	liver	hbf	0.8349558	l/min
-Gadano1997	Cirrhosis	Cirrhosis 54	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	247.66972	ml/min	liver	hbf	0.8714581	l/min
-Gadano1997	Cirrhosis	Cirrhosis 55	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	267.02768	ml/min	liver	hbf	0.8643766	l/min
-Gadano1997	Cirrhosis	Cirrhosis 56	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	281.98056	ml/min	liver	hbf	0.9075762	l/min
-Gadano1997	Cirrhosis	Cirrhosis 57	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	309.45633	ml/min	liver	hbf	0.84103656	l/min
-Gadano1997	Cirrhosis	Cirrhosis 58	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	313.20694	ml/min	liver	hbf	0.8615395	l/min
-Gadano1997	Cirrhosis	Cirrhosis 59	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	337.80234	ml/min	liver	hbf	0.87266	l/min
-Gadano1997	Cirrhosis	Cirrhosis 60	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	339.3008	ml/min	liver	hbf	0.8794913	l/min
-Gadano1997	Cirrhosis	Cirrhosis 61	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	236.63072	ml/min	liver	hbf	0.97661334	l/min
-Gadano1997	Cirrhosis	Cirrhosis 62	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	219.55695	ml/min	liver	hbf	1.0224802	l/min
-Gadano1997	Cirrhosis	Cirrhosis 63	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	237.48929	ml/min	liver	hbf	1.0656441	l/min
-Gadano1997	Cirrhosis	Cirrhosis 64	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	244.2398	ml/min	liver	hbf	1.1020929	l/min
-Gadano1997	Cirrhosis	Cirrhosis 65	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	257.76706	ml/min	liver	hbf	1.1955379	l/min
-Gadano1997	Cirrhosis	Cirrhosis 66	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	300.1374	ml/min	liver	hbf	1.1265365	l/min
-Gadano1997	Cirrhosis	Cirrhosis 67	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	378.30246	ml/min	liver	hbf	1.0890691	l/min
-Gadano1997	Cirrhosis	Cirrhosis 68	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	432.78027	ml/min	liver	hbf	1.1683242	l/min
-Gadano1997	Cirrhosis	Cirrhosis 69	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	512.2514	ml/min	liver	hbf	0.9870056	l/min
-Gadano1997	Cirrhosis	Cirrhosis 70	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	475.93338	ml/min	liver	hbf	1.1289937	l/min
-Gadano1997	Cirrhosis	Cirrhosis 71	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	429.22208	ml/min	liver	hbf	1.2985039	l/min
-Gadano1997	Cirrhosis	Cirrhosis 72	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	425.23242	ml/min	liver	hbf	1.0907892	l/min
-Gadano1997	Cirrhosis	Cirrhosis 73	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	302.29037	ml/min	liver	hbf	1.0625837	l/min
-Gadano1997	Cirrhosis	Cirrhosis 74	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	290.53568	ml/min	liver	hbf	1.1905786	l/min
-Gadano1997	Cirrhosis	Cirrhosis 75	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	229.28403	ml/min	liver	hbf	1.0566102	l/min
-Gadano1997	Cirrhosis	Cirrhosis 76	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	212.79185	ml/min	liver	hbf	0.9746162	l/min
-Gadano1997	Cirrhosis	Cirrhosis 77	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	202.38986	ml/min	liver	hbf	0.99528897	l/min
-Gadano1997	Cirrhosis	Cirrhosis 78	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	197.90605	ml/min	liver	hbf	0.98392725	l/min
-Gadano1997	Cirrhosis	Cirrhosis 79	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	199.3579	ml/min	liver	hbf	0.9542295	l/min
-Gadano1997	Cirrhosis	Cirrhosis 80	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	191.13805	ml/min	liver	hbf	0.93378013	l/min
-Gadano1997	Cirrhosis	Cirrhosis 81	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	192.06659	ml/min	liver	hbf	1.0776047	l/min
-Gadano1997	Cirrhosis	Cirrhosis 82	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	192.06659	ml/min	liver	hbf	1.0776047	l/min
-Gadano1997	Cirrhosis	Cirrhosis 83	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	214.4332	ml/min	liver	hbf	1.093318	l/min
-Gadano1997	Cirrhosis	Cirrhosis 84	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	201.86365	ml/min	liver	hbf	1.1665281	l/min
-Gadano1997	Cirrhosis	Cirrhosis 85	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	185.49974	ml/min	liver	hbf	1.1849893	l/min
-Gadano1997	Cirrhosis	Cirrhosis 86	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	186.26503	ml/min	liver	hbf	1.2009618	l/min
-Gadano1997	Cirrhosis	Cirrhosis 87	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	170.54398	ml/min	liver	hbf	1.1395066	l/min
-Gadano1997	Cirrhosis	Cirrhosis 88	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	169.0309	ml/min	liver	hbf	1.1212599	l/min
-Gadano1997	Cirrhosis	Cirrhosis 89	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	189.15997	ml/min	liver	hbf	1.1347171	l/min
-Gadano1997	Cirrhosis	Cirrhosis 90	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	178.06267	ml/min	liver	hbf	1.1942109	l/min
-Gadano1997	Cirrhosis	Cirrhosis 91	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	204.20613	ml/min	liver	hbf	1.2509749	l/min
-Gadano1997	Cirrhosis	Cirrhosis 92	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	212.40265	ml/min	liver	hbf	1.2531598	l/min
-Gadano1997	Cirrhosis	Cirrhosis 93	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	222.86003	ml/min	liver	hbf	1.2758653	l/min
-Gadano1997	Cirrhosis	Cirrhosis 94	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	239.20352	ml/min	liver	hbf	1.2414227	l/min
-Gadano1997	Cirrhosis	Cirrhosis 95	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	242.98912	ml/min	liver	hbf	1.2893225	l/min
-Gadano1997	Cirrhosis	Cirrhosis 96	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	235.52289	ml/min	liver	hbf	1.2757134	l/min
-Gadano1997	Cirrhosis	Cirrhosis 97	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	284.0388	ml/min	liver	hbf	1.352757	l/min
-Gadano1997	Cirrhosis	Cirrhosis 98	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	323.45294	ml/min	liver	hbf	1.3020558	l/min
-Gadano1997	Cirrhosis	Cirrhosis 99	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	376.60135	ml/min	liver	hbf	1.5068977	l/min
-Gadano1997	Cirrhosis	Cirrhosis 100	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	351.74066	ml/min	liver	hbf	1.2880179	l/min
-Gadano1997	Cirrhosis	Cirrhosis 101	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	339.2061	ml/min	liver	hbf	1.3886249	l/min
-Gadano1997	Cirrhosis	Cirrhosis 102	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	301.85162	ml/min	liver	hbf	1.302315	l/min
-Gadano1997	Cirrhosis	Cirrhosis 103	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	272.09457	ml/min	liver	hbf	1.3323523	l/min
-Gadano1997	Cirrhosis	Cirrhosis 104	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	244.58965	ml/min	liver	hbf	1.3760613	l/min
-Gadano1997	Cirrhosis	Cirrhosis 105	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	283.43677	ml/min	liver	hbf	1.4646363	l/min
-Gadano1997	Cirrhosis	Cirrhosis 106	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	253.65349	ml/min	liver	hbf	1.4741261	l/min
-Gadano1997	Cirrhosis	Cirrhosis 107	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	235.0025	ml/min	liver	hbf	1.4515188	l/min
-Gadano1997	Cirrhosis	Cirrhosis 108	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	231.37726	ml/min	liver	hbf	1.5291878	l/min
-Gadano1997	Cirrhosis	Cirrhosis 109	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	314.9955	ml/min	liver	hbf	1.6788696	l/min
-Gadano1997	Cirrhosis	Cirrhosis 110	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	420.7821	ml/min	liver	hbf	1.6890161	l/min
-Gadano1997	Cirrhosis	Cirrhosis 111	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	389.65485	ml/min	liver	hbf	1.8126771	l/min
-Gadano1997	Cirrhosis	Cirrhosis 112	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	428.7498	ml/min	liver	hbf	2.0953133	l/min
-Gadano1997	Cirrhosis	Cirrhosis 113	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	546.4675	ml/min	liver	hbf	2.6989238	l/min
-Gadano1997	Cirrhosis	Cirrhosis 114	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	507.73117	ml/min	liver	hbf	2.6971054	l/min
-Gadano1997	Cirrhosis	Cirrhosis 115	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	551.1219	ml/min	liver	hbf	2.2605119	l/min
-Gadano1997	Cirrhosis	Cirrhosis 116	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	468.41467	ml/min	liver	hbf	2.240956	l/min
-Gadano1997	Cirrhosis	Cirrhosis 117	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	482.3486	ml/min	liver	hbf	2.069556	l/min
-Gadano1997	Cirrhosis	Cirrhosis 118	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	438.37775	ml/min	liver	hbf	2.0518188	l/min
-Gadano1997	Cirrhosis	Cirrhosis 119	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	370.14966	ml/min	liver	hbf	2.287797	l/min
-Gadano1997	Cirrhosis	Cirrhosis 120	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	348.7845	ml/min	liver	hbf	2.4729848	l/min
-Gadano1997	Cirrhosis	Cirrhosis 121	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	368.91354	ml/min	liver	hbf	2.486442	l/min
-Gadano1997	Cirrhosis	Cirrhosis 122	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	302.52798	ml/min	liver	hbf	2.998654	l/min
-Gadano1997	Cirrhosis	Cirrhosis 123	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	218.94763	ml/min	liver	hbf	2.878652	l/min
-Gadano1997	Cirrhosis	Cirrhosis 124	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	218.83977	ml/min	liver	hbf	2.7941785	l/min
-Gadano1997	Cirrhosis	Cirrhosis 125	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	196.44691	ml/min	liver	hbf	2.7579174	l/min
-Gadano1997	Cirrhosis	Cirrhosis 126	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	185.93997	ml/min	liver	hbf	2.6963995	l/min
-Gadano1997	Cirrhosis	Cirrhosis 127	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	231.24023	ml/min	liver	hbf	2.58855	l/min
-Gadano1997	Cirrhosis	Cirrhosis 128	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	185.00269	ml/min	liver	hbf	2.5457258	l/min
-Gadano1997	Cirrhosis	Cirrhosis 129	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	131.93591	ml/min	liver	hbf	2.40481	l/min
-Gadano1997	Cirrhosis	Cirrhosis 130	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	182.52899	ml/min	liver	hbf	2.358541	l/min
-Gadano1997	Cirrhosis	Cirrhosis 131	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	192.86977	ml/min	liver	hbf	2.2899237	l/min
-Gadano1997	Cirrhosis	Cirrhosis 132	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	229.30734	ml/min	liver	hbf	2.2415414	l/min
-Gadano1997	Cirrhosis	Cirrhosis 133	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	218.06427	ml/min	liver	hbf	2.1868818	l/min
-Gadano1997	Cirrhosis	Cirrhosis 134	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	244.04448	ml/min	liver	hbf	2.115794	l/min
-Gadano1997	Cirrhosis	Cirrhosis 135	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	258.15918	ml/min	liver	hbf	2.0859442	l/min
-Gadano1997	Cirrhosis	Cirrhosis 136	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	307.94617	ml/min	liver	hbf	1.9917396	l/min
-Gadano1997	Cirrhosis	Cirrhosis 137	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	288.59695	ml/min	liver	hbf	2.0056703	l/min
-Gadano1997	Cirrhosis	Cirrhosis 138	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	251.98737	ml/min	liver	hbf	1.9193516	l/min
-Gadano1997	Cirrhosis	Cirrhosis 139	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	275.65714	ml/min	liver	hbf	1.7889305	l/min
-Gadano1997	Cirrhosis	Cirrhosis 140	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	269.70398	ml/min	liver	hbf	1.7935683	l/min
-Gadano1997	Cirrhosis	Cirrhosis 141	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	256.31958	ml/min	liver	hbf	1.8119936	l/min
-Gadano1997	Cirrhosis	Cirrhosis 142	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	244.20044	ml/min	liver	hbf	1.6546048	l/min
-Gadano1997	Cirrhosis	Cirrhosis 143	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	212.9041	ml/min	liver	hbf	1.6458478	l/min
-Gadano1997	Cirrhosis	Cirrhosis 144	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	214.55418	ml/min	liver	hbf	1.7713988	l/min
-Gadano1997	Cirrhosis	Cirrhosis 145	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	204.89706	ml/min	liver	hbf	1.7920625	l/min
-Gadano1997	Cirrhosis	Cirrhosis 146	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	213.91135	ml/min	liver	hbf	1.8513151	l/min
-Gadano1997	Cirrhosis	Cirrhosis 147	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	209.54414	ml/min	liver	hbf	1.9312762	l/min
-Gadano1997	Cirrhosis	Cirrhosis 148	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	212.5732	ml/min	liver	hbf	1.9700526	l/min
-Gadano1997	Cirrhosis	Cirrhosis 149	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	217.81938	ml/min	liver	hbf	1.9951038	l/min
-Gadano1997	Cirrhosis	Cirrhosis 150	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	190.9748	ml/min	liver	hbf	1.9725949	l/min
-Gadano1997	Cirrhosis	Cirrhosis 151	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	188.74309	ml/min	liver	hbf	1.9749048	l/min
-Gadano1997	Cirrhosis	Cirrhosis 152	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	212.74521	ml/min	liver	hbf	2.1047537	l/min
-Gadano1997	Cirrhosis	Cirrhosis 153	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	192.74733	ml/min	liver	hbf	2.1940348	l/min
-Gadano1997	Cirrhosis	Cirrhosis 154	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	190.43399	ml/min	liver	hbf	2.1324186	l/min
-Gadano1997	Cirrhosis	Cirrhosis 155	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	174.74208	ml/min	liver	hbf	2.093794	l/min
-Gadano1997	Cirrhosis	Cirrhosis 156	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	161.56758	ml/min	liver	hbf	2.2766006	l/min
-Gadano1997	Cirrhosis	Cirrhosis 157	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	156.9934	ml/min	liver	hbf	2.1944637	l/min
-Gadano1997	Cirrhosis	Cirrhosis 158	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	122.70589	ml/min	liver	hbf	2.1766102	l/min
-Gadano1997	Cirrhosis	Cirrhosis 159	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	129.30771	ml/min	liver	hbf	2.0966222	l/min
-Gadano1997	Cirrhosis	Cirrhosis 160	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	150.87697	ml/min	liver	hbf	2.0712495	l/min
-Gadano1997	Cirrhosis	Cirrhosis 161	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	100.98211	ml/min	liver	hbf	2.0809803	l/min
-Gadano1997	Cirrhosis	Cirrhosis 162	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	100.14977	ml/min	liver	hbf	2.0124972	l/min
-Gadano1997	Cirrhosis	Cirrhosis 163	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.50172	ml/min	liver	hbf	2.032741	l/min
-Gadano1997	Cirrhosis	Cirrhosis 164	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	141.8452	ml/min	liver	hbf	1.9982984	l/min
-Gadano1997	Cirrhosis	Cirrhosis 165	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.2472	ml/min	liver	hbf	1.9776256	l/min
-Gadano1997	Cirrhosis	Cirrhosis 166	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	132.07147	ml/min	liver	hbf	1.9276394	l/min
-Gadano1997	Cirrhosis	Cirrhosis 167	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	108.282166	ml/min	liver	hbf	1.9644544	l/min
-Gadano1997	Cirrhosis	Cirrhosis 168	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	96.2709	ml/min	liver	hbf	1.8915392	l/min
-Gadano1997	Cirrhosis	Cirrhosis 169	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	103.67298	ml/min	liver	hbf	1.8549207	l/min
-Gadano1997	Cirrhosis	Cirrhosis 170	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	54.333496	ml/min	liver	hbf	1.7162431	l/min
-Gadano1997	Cirrhosis	Cirrhosis 171	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	122.17529	ml/min	liver	hbf	1.7610915	l/min
-Gadano1997	Cirrhosis	Cirrhosis 172	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	121.43625	ml/min	liver	hbf	1.7656665	l/min
-Gadano1997	Cirrhosis	Cirrhosis 173	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	129.72899	ml/min	liver	hbf	1.8431926	l/min
-Gadano1997	Cirrhosis	Cirrhosis 174	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	164.77885	ml/min	liver	hbf	1.8747356	l/min
-Gadano1997	Cirrhosis	Cirrhosis 175	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	176.5598	ml/min	liver	hbf	1.7672883	l/min
-Gadano1997	Cirrhosis	Cirrhosis 176	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	160.93787	ml/min	liver	hbf	1.7834575	l/min
-Gadano1997	Cirrhosis	Cirrhosis 177	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	164.64183	ml/min	liver	hbf	1.7674313	l/min
-Gadano1997	Cirrhosis	Cirrhosis 178	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	158.60121	ml/min	liver	hbf	1.7035768	l/min
-Gadano1997	Cirrhosis	Cirrhosis 179	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	167.47264	ml/min	liver	hbf	1.650959	l/min
-Gadano1997	Cirrhosis	Cirrhosis 180	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	156.32286	ml/min	liver	hbf	1.6693575	l/min
-Gadano1997	Cirrhosis	Cirrhosis 181	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	150.37845	ml/min	liver	hbf	1.6808444	l/min
-Gadano1997	Cirrhosis	Cirrhosis 182	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	148.81874	ml/min	liver	hbf	1.6260686	l/min
-Gadano1997	Cirrhosis	Cirrhosis 183	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	153.29381	ml/min	liver	hbf	1.6305811	l/min
-Gadano1997	Cirrhosis	Cirrhosis 184	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.78888	ml/min	liver	hbf	1.6742901	l/min
-Gadano1997	Cirrhosis	Cirrhosis 185	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	145.91212	ml/min	liver	hbf	1.6831812	l/min
-Gadano1997	Cirrhosis	Cirrhosis 186	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	135.39352	ml/min	liver	hbf	1.6125311	l/min
-Gadano1997	Cirrhosis	Cirrhosis 187	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.02943	ml/min	liver	hbf	1.6628836	l/min
-Gadano1997	Cirrhosis	Cirrhosis 188	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	113.850494	ml/min	liver	hbf	1.6584516	l/min
-Gadano1997	Cirrhosis	Cirrhosis 189	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	107.84194	ml/min	liver	hbf	1.6197109	l/min
-Gadano1997	Cirrhosis	Cirrhosis 190	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	101.82173	ml/min	liver	hbf	1.5718379	l/min
-Gadano1997	Cirrhosis	Cirrhosis 191	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	103.2765	ml/min	liver	hbf	1.5444232	l/min
-Gadano1997	Cirrhosis	Cirrhosis 192	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	112.99192	ml/min	liver	hbf	1.5694208	l/min
-Gadano1997	Cirrhosis	Cirrhosis 193	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	116.72212	ml/min	liver	hbf	1.5739422	l/min
-Gadano1997	Cirrhosis	Cirrhosis 194	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	127.129944	ml/min	liver	hbf	1.5578357	l/min
-Gadano1997	Cirrhosis	Cirrhosis 195	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	136.04219	ml/min	liver	hbf	1.5371808	l/min
-Gadano1997	Cirrhosis	Cirrhosis 196	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	145.80717	ml/min	liver	hbf	1.6009905	l/min
-Gadano1997	Cirrhosis	Cirrhosis 197	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	124.095055	ml/min	liver	hbf	1.5144931	l/min
-Gadano1997	Cirrhosis	Cirrhosis 198	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	109.92205	ml/min	liver	hbf	1.4986813	l/min
-Gadano1997	Cirrhosis	Cirrhosis 199	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	102.4325	ml/min	liver	hbf	1.4668077	l/min
-Gadano1997	Cirrhosis	Cirrhosis 200	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	89.790054	ml/min	liver	hbf	1.4829412	l/min
-Gadano1997	Cirrhosis	Cirrhosis 201	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	99.391785	ml/min	liver	hbf	1.4188989	l/min
-Gadano1997	Cirrhosis	Cirrhosis 202	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	113.5677	ml/min	liver	hbf	1.4369937	l/min
-Gadano1997	Cirrhosis	Cirrhosis 203	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.45944	ml/min	liver	hbf	1.4163032	l/min
-Gadano1997	Cirrhosis	Cirrhosis 204	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	116.63757	ml/min	liver	hbf	1.5077332	l/min
-Gadano1997	Cirrhosis	Cirrhosis 205	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	108.306946	ml/min	liver	hbf	1.4005272	l/min
-Gadano1997	Cirrhosis	Cirrhosis 206	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	115.71487	ml/min	liver	hbf	1.3684748	l/min
-Gadano1997	Cirrhosis	Cirrhosis 207	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	110.427864	ml/min	liver	hbf	1.3114606	l/min
-Gadano1997	Cirrhosis	Cirrhosis 208	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	123.870575	ml/min	liver	hbf	1.3386967	l/min
-Gadano1997	Cirrhosis	Cirrhosis 209	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	117.13756	ml/min	liver	hbf	1.3159463	l/min
-Gadano1997	Cirrhosis	Cirrhosis 210	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	111.149414	ml/min	liver	hbf	1.2931871	l/min
-Gadano1997	Cirrhosis	Cirrhosis 211	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	118.58066	ml/min	liver	hbf	1.2793994	l/min
-Gadano1997	Cirrhosis	Cirrhosis 212	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	123.06739	ml/min	liver	hbf	1.2930442	l/min
-Gadano1997	Cirrhosis	Cirrhosis 213	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	135.76814	ml/min	liver	hbf	1.3225722	l/min
-Gadano1997	Cirrhosis	Cirrhosis 214	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	123.18692	ml/min	liver	hbf	1.3866501	l/min
-Gadano1997	Cirrhosis	Cirrhosis 215	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	126.18682	ml/min	liver	hbf	1.4025959	l/min
-Gadano1997	Cirrhosis	Cirrhosis 216	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	145.40776	ml/min	liver	hbf	1.28821	l/min
-Gadano1997	Cirrhosis	Cirrhosis 217	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	154.3754	ml/min	liver	hbf	1.3109335	l/min
-Gadano1997	Cirrhosis	Cirrhosis 218	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	156.56046	ml/min	liver	hbf	1.2720945	l/min
-Gadano1997	Cirrhosis	Cirrhosis 219	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	163.28181	ml/min	liver	hbf	1.2857125	l/min
-Gadano1997	Cirrhosis	Cirrhosis 220	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.82152	ml/min	liver	hbf	1.2607238	l/min
-Gadano1997	Cirrhosis	Cirrhosis 221	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	155.03282	ml/min	liver	hbf	1.2424325	l/min
-Gadano1997	Cirrhosis	Cirrhosis 222	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	160.97139	ml/min	liver	hbf	1.2263794	l/min
-Gadano1997	Cirrhosis	Cirrhosis 223	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.03	ml/min	liver	hbf	1.2242036	l/min
-Gadano1997	Cirrhosis	Cirrhosis 224	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	140.87439	ml/min	liver	hbf	1.238036	l/min
-Gadano1997	Cirrhosis	Cirrhosis 225	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	141.5901	ml/min	liver	hbf	1.2151964	l/min
-Gadano1997	Cirrhosis	Cirrhosis 226	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	114.760086	ml/min	liver	hbf	1.2041028	l/min
-Gadano1997	Cirrhosis	Cirrhosis 227	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	90.13553	ml/min	liver	hbf	1.1701516	l/min
-Gadano1997	Cirrhosis	Cirrhosis 228	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	90.20841	ml/min	liver	hbf	1.2272283	l/min
-Gadano1997	Cirrhosis	Cirrhosis 229	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	99.10899	ml/min	liver	hbf	1.1974412	l/min
-Gadano1997	Cirrhosis	Cirrhosis 230	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	116.91891	ml/min	liver	hbf	1.1447161	l/min
-Gadano1997	Cirrhosis	Cirrhosis 231	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	94.56396	ml/min	liver	hbf	1.138135	l/min
-Gadano1997	Cirrhosis	Cirrhosis 232	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	124.38805	ml/min	liver	hbf	1.1606083	l/min
-Gadano1997	Cirrhosis	Cirrhosis 233	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	116.08074	ml/min	liver	hbf	1.0716668	l/min
-Gadano1997	Cirrhosis	Cirrhosis 234	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	91.56697	ml/min	liver	hbf	1.1244723	l/min
-Gadano1997	Cirrhosis	Cirrhosis 235	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.78742	ml/min	liver	hbf	1.0898153	l/min
-Gadano1997	Cirrhosis	Cirrhosis 236	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	105.59421	ml/min	liver	hbf	1.0261306	l/min
-Gadano1997	Cirrhosis	Cirrhosis 237	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	128.72902	ml/min	liver	hbf	1.0600996	l/min
-Gadano1997	Cirrhosis	Cirrhosis 238	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	104.96886	ml/min	liver	hbf	1.1197454	l/min
-Gadano1997	Cirrhosis	Cirrhosis 239	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	98.197945	ml/min	liver	hbf	1.0673151	l/min
-Gadano1997	Cirrhosis	Cirrhosis 240	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	92.93427	ml/min	liver	hbf	1.0285655	l/min
-Gadano1997	Cirrhosis	Cirrhosis 241	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	114.49479	ml/min	liver	hbf	0.9963434	l/min
-Gadano1997	Cirrhosis	Cirrhosis 242	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.68538	ml/min	liver	hbf	1.0099077	l/min
-Gadano1997	Cirrhosis	Cirrhosis 243	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	132.38632	ml/min	liver	hbf	1.0075443	l/min
-Gadano1997	Cirrhosis	Cirrhosis 244	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	130.24208	ml/min	liver	hbf	1.0783463	l/min
-Gadano1997	Cirrhosis	Cirrhosis 245	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	143.60316	ml/min	liver	hbf	1.0416563	l/min
-Gadano1997	Cirrhosis	Cirrhosis 246	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	155.51239	ml/min	liver	hbf	1.0346642	l/min
-Gadano1997	Cirrhosis	Cirrhosis 247	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	160.68861	ml/min	liver	hbf	1.0049217	l/min
-Gadano1997	Cirrhosis	Cirrhosis 248	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	165.9173	ml/min	liver	hbf	1.0162745	l/min
-Gadano1997	Cirrhosis	Cirrhosis 249	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	171.11101	ml/min	liver	hbf	1.0002304	l/min
-Gadano1997	Cirrhosis	Cirrhosis 250	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	165.88814	ml/min	liver	hbf	0.9934437	l/min
-Gadano1997	Cirrhosis	Cirrhosis 251	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	145.77948	ml/min	liver	hbf	0.9959681	l/min
-Gadano1997	Cirrhosis	Cirrhosis 252	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.46294	ml/min	liver	hbf	0.9799062	l/min
-Gadano1997	Cirrhosis	Cirrhosis 253	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	150.37115	ml/min	liver	hbf	1.0918034	l/min
-Gadano1997	Cirrhosis	Cirrhosis 254	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	139.96042	ml/min	liver	hbf	1.105627	l/min
-Gadano1997	Cirrhosis	Cirrhosis 255	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	155.56487	ml/min	liver	hbf	1.0757594	l/min
-Gadano1997	Cirrhosis	Cirrhosis 256	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	180.92555	ml/min	liver	hbf	1.1028523	l/min
-Gadano1997	Cirrhosis	Cirrhosis 257	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	168.55278	ml/min	liver	hbf	0.7468364	l/min
-Gadano1997	Cirrhosis	Cirrhosis 258	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	168.25104	ml/min	liver	hbf	1.0938721	l/min
-Gadano1997	Cirrhosis	Cirrhosis 259	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	165.98727	ml/min	liver	hbf	1.0710682	l/min
-Gadano1997	Cirrhosis	Cirrhosis 260	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	178.60056	ml/min	liver	hbf	1.032104	l/min
-Gadano1997	Cirrhosis	Cirrhosis 261	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	182.28993	ml/min	liver	hbf	1.0046625	l/min
-Gadano1997	Cirrhosis	Cirrhosis 262	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	154.15675	ml/min	liver	hbf	1.1397032	l/min
-Gadano1997	Cirrhosis	Cirrhosis 263	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	149.00677	ml/min	liver	hbf	1.1899933	l/min
-Gadano1997	Cirrhosis	Cirrhosis 264	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	140.78693	ml/min	liver	hbf	1.169544	l/min
-Gadano1997	Cirrhosis	Cirrhosis 265	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.22824	ml/min	liver	hbf	1.3794523	l/min
-Gadano1997	Cirrhosis	Cirrhosis 266	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	171.62411	ml/min	liver	hbf	1.4020507	l/min
-Gadano1997	Cirrhosis	Cirrhosis 267	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	194.72685	ml/min	liver	hbf	1.410906	l/min
-Gadano1997	Cirrhosis	Cirrhosis 268	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	181.99695	ml/min	liver	hbf	1.3585473	l/min
-Gadano1997	Cirrhosis	Cirrhosis 269	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	164.82986	ml/min	liver	hbf	1.331356	l/min
-Gadano1997	Cirrhosis	Cirrhosis 270	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	179.63113	ml/min	liver	hbf	1.255836	l/min
-Gadano1997	Cirrhosis	Cirrhosis 271	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	187.11485	ml/min	liver	hbf	1.2831434	l/min
-Gadano1997	Cirrhosis	Cirrhosis 272	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	201.30243	ml/min	liver	hbf	1.3103706	l/min
-Gadano1997	Cirrhosis	Cirrhosis 273	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	216.97685	ml/min	liver	hbf	1.3352966	l/min
-Gadano1997	Cirrhosis	Cirrhosis 274	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	222.97083	ml/min	liver	hbf	1.362622	l/min
-Gadano1997	Cirrhosis	Cirrhosis 275	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	219.31642	ml/min	liver	hbf	1.4174603	l/min
-Gadano1997	Cirrhosis	Cirrhosis 276	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	211.20152	ml/min	liver	hbf	1.4792016	l/min
-Gadano1997	Cirrhosis	Cirrhosis 277	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	191.78818	ml/min	liver	hbf	1.4429047	l/min
-Gadano1997	Cirrhosis	Cirrhosis 278	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	201.41031	ml/min	liver	hbf	1.394844	l/min
-Gadano1997	Cirrhosis	Cirrhosis 279	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	173.29752	ml/min	liver	hbf	1.5458663	l/min
-Gadano1997	Cirrhosis	Cirrhosis 280	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	194.85512	ml/min	liver	hbf	1.5113611	l/min
-Gadano1997	Cirrhosis	Cirrhosis 281	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	137.4882	ml/min	liver	hbf	1.5029168	l/min
-Gadano1997	Cirrhosis	Cirrhosis 282	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	146.46458	ml/min	liver	hbf	1.5324895	l/min
-Gadano1997	Cirrhosis	Cirrhosis 283	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	154.69609	ml/min	liver	hbf	1.5620712	l/min
-Gadano1997	Cirrhosis	Cirrhosis 284	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	172.54245	ml/min	liver	hbf	0.95455116	l/min
-Gadano1997	Cirrhosis	Cirrhosis 285	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	161.36934	ml/min	liver	hbf	0.95468515	l/min
-Gadano1997	Cirrhosis	Cirrhosis 286	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	142.73584	ml/min	liver	hbf	0.9457763	l/min
-Gadano1997	Cirrhosis	Cirrhosis 287	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	127.11682	ml/min	liver	hbf	0.9642285	l/min
-Gadano1997	Cirrhosis	Cirrhosis 288	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	110.00222	ml/min	liver	hbf	0.9781324	l/min
-Gadano1997	Cirrhosis	Cirrhosis 289	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	97.33354	ml/min	liver	hbf	0.9737182	l/min
-Gadano1997	Cirrhosis	Cirrhosis 290	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	92.84098	ml/min	liver	hbf	0.9555073	l/min
-Gadano1997	Cirrhosis	Cirrhosis 291	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	102.50393	ml/min	liver	hbf	0.9394096	l/min
-Gadano1997	Cirrhosis	Cirrhosis 292	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	116.641945	ml/min	liver	hbf	0.9278245	l/min
-Gadano1997	Cirrhosis	Cirrhosis 293	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	132.25223	ml/min	liver	hbf	0.90252304	l/min
-Gadano1997	Cirrhosis	Cirrhosis 294	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	147.86833	ml/min	liver	hbf	0.8817878	l/min
-Gadano1997	Cirrhosis	Cirrhosis 295	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	162.7658	ml/min	liver	hbf	0.8816091	l/min
-Gadano1997	Cirrhosis	Cirrhosis 296	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	164.2643	ml/min	liver	hbf	0.88844043	l/min
-Gadano1997	Cirrhosis	Cirrhosis 297	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	147.16719	ml/min	liver	hbf	0.91604275	l/min
-Gadano1997	Cirrhosis	Cirrhosis 298	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	147.07681	ml/min	liver	hbf	0.8452676	l/min
-Gadano1997	Cirrhosis	Cirrhosis 299	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	159.75716	ml/min	liver	hbf	0.8588141	l/min
-Gadano1997	Cirrhosis	Cirrhosis 300	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	168.64316	ml/min	liver	hbf	0.81761163	l/min
-Gadano1997	Cirrhosis	Cirrhosis 301	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.96584	ml/min	liver	hbf	0.7904024	l/min
-Gadano1997	Cirrhosis	Cirrhosis 302	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	132.1706	ml/min	liver	hbf	0.8385971	l/min
-Gadano1997	Cirrhosis	Cirrhosis 303	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	120.30801	ml/min	liver	hbf	0.8821184	l/min
-Gadano1997	Cirrhosis	Cirrhosis 304	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	107.62183	ml/min	liver	hbf	0.86400574	l/min
-Gadano1997	Cirrhosis	Cirrhosis 305	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	100.944214	ml/min	liver	hbf	0.8846338	l/min
-Gadano1997	Cirrhosis	Cirrhosis 306	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	103.10012	ml/min	liver	hbf	0.8229641	l/min
-Gadano1997	Cirrhosis	Cirrhosis 307	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	118.00633	ml/min	liver	hbf	0.8296346	l/min
-Gadano1997	Cirrhosis	Cirrhosis 308	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	117.2119	ml/min	liver	hbf	0.7908313	l/min
-Gadano1997	Cirrhosis	Cirrhosis 309	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	107.5198	ml/min	liver	hbf	0.78409827	l/min
-Gadano1997	Cirrhosis	Cirrhosis 310	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	129.04825	ml/min	liver	hbf	0.7267624	l/min
-Gadano1997	Cirrhosis	Cirrhosis 311	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	135.05096	ml/min	liver	hbf	0.760937	l/min
-Gadano1997	Cirrhosis	Cirrhosis 312	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	127.65471	ml/min	liver	hbf	0.8021216	l/min
-Gadano1997	Cirrhosis	Cirrhosis 313	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	119.472755	ml/min	liver	hbf	0.81135213	l/min
-Gadano1997	Cirrhosis	Cirrhosis 314	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	135.83957	ml/min	liver	hbf	0.79517406	l/min
-Gadano1997	Cirrhosis	Cirrhosis 315	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	147.68758	ml/min	liver	hbf	0.7402374	l/min
-Gadano1997	Cirrhosis	Cirrhosis 316	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	174.54675	ml/min	liver	hbf	0.7741618	l/min
-Gadano1997	Cirrhosis	Cirrhosis 317	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	148.36249	ml/min	liver	hbf	0.6854348	l/min
-Gadano1997	Cirrhosis	Cirrhosis 318	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	137.20103	ml/min	liver	hbf	0.69470114	l/min
-Gadano1997	Cirrhosis	Cirrhosis 319	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	143.85243	ml/min	liver	hbf	0.6535255	l/min
-Gadano1997	Cirrhosis	Cirrhosis 320	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	148.32458	ml/min	liver	hbf	0.6557549	l/min
-Gadano1997	Cirrhosis	Cirrhosis 321	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	153.45998	ml/min	liver	hbf	0.59404945	l/min
-Gadano1997	Cirrhosis	Cirrhosis 322	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	162.4422	ml/min	liver	hbf	0.6281883	l/min
-Gadano1997	Cirrhosis	Cirrhosis 323	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	165.50331	ml/min	liver	hbf	0.69207853	l/min
-Gadano1997	Cirrhosis	Cirrhosis 324	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	150.58543	ml/min	liver	hbf	0.67627573	l/min
-Gadano1997	Cirrhosis	Cirrhosis 325	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	165.46542	ml/min	liver	hbf	0.6623986	l/min
-Gadano1997	Cirrhosis	Cirrhosis 326	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	175.89656	ml/min	liver	hbf	0.66455656	l/min
-Gadano1997	Cirrhosis	Cirrhosis 327	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	171.3486	ml/min	liver	hbf	0.60296726	l/min
-Gadano1997	Cirrhosis	Cirrhosis 328	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	167.60675	ml/min	liver	hbf	0.58931357	l/min
-Gadano1997	Cirrhosis	Cirrhosis 329	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	149.04904	ml/min	liver	hbf	0.6397645	l/min
-Gadano1997	Cirrhosis	Cirrhosis 330	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	129.68817	ml/min	liver	hbf	0.64456296	l/min
-Gadano1997	Cirrhosis	Cirrhosis 331	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	125.946304	ml/min	liver	hbf	0.6309092	l/min
-Gadano1997	Cirrhosis	Cirrhosis 332	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	111.15671	ml/min	liver	hbf	0.7155615	l/min
-Gadano1997	Cirrhosis	Cirrhosis 333	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	95.505615	ml/min	liver	hbf	0.7089	l/min
-Gadano1997	Cirrhosis	Cirrhosis 334	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	86.5788	ml/min	liver	hbf	0.71813947	l/min
-Gadano1997	Cirrhosis	Cirrhosis 335	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	84.44621	ml/min	liver	hbf	0.7980737	l/min
-Gadano1997	Cirrhosis	Cirrhosis 336	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	73.98008	ml/min	liver	hbf	0.7685189	l/min
-Gadano1997	Cirrhosis	Cirrhosis 337	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	84.30919	ml/min	liver	hbf	0.69076943	l/min
-Gadano1997	Cirrhosis	Cirrhosis 338	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	93.96047	ml/min	liver	hbf	0.6655395	l/min
-Gadano1997	Cirrhosis	Cirrhosis 339	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	112.576485	ml/min	liver	hbf	0.66075	l/min
-Gadano1997	Cirrhosis	Cirrhosis 340	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	102.29402	ml/min	liver	hbf	0.7750286	l/min
-Gadano1997	Cirrhosis	Cirrhosis 341	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	95.52311	ml/min	liver	hbf	0.7225984	l/min
-Gadano1997	Cirrhosis	Cirrhosis 342	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	96.32629	ml/min	liver	hbf	0.7682508	l/min
-Gadano1997	Cirrhosis	Cirrhosis 343	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	117.8868	ml/min	liver	hbf	0.73602873	l/min
-Gadano1997	Cirrhosis	Cirrhosis 344	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	117.84891	ml/min	liver	hbf	0.70634884	l/min
-Gadano1997	Cirrhosis	Cirrhosis 345	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	160.83875	ml/min	liver	hbf	0.53916645	l/min
-Gadano1997	Cirrhosis	Cirrhosis 346	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	157.9059	ml/min	liver	hbf	0.5757313	l/min
-Gadano1997	Cirrhosis	Cirrhosis 347	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	142.46764	ml/min	liver	hbf	1.9024005	l/min
-Gadano1997	Cirrhosis	Cirrhosis 348	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	149.18898	ml/min	liver	hbf	1.9160185	l/min
-Gadano1997	Cirrhosis	Cirrhosis 349	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	152.91919	ml/min	liver	hbf	1.92054	l/min
-Gadano1997	Cirrhosis	Cirrhosis 350	MEP, Cir Inf1, Cir Inf2	indocyanine green	plasma	clearance	148.49658	ml/min	liver	hbf	1.9571227	l/min
+study	individual	group	count	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Gadano1997	Cirrhosis 1	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.27300334	0.27300334	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	80.79618	80.79618	ml/min	NA
+Gadano1997	Cirrhosis 2	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.2675079	0.2675079	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	158.2572	158.2572	ml/min	NA
+Gadano1997	Cirrhosis 3	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.34784427	0.34784427	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	122.60531	122.60531	ml/min	NA
+Gadano1997	Cirrhosis 4	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.37046945	0.37046945	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	139.76656	139.76656	ml/min	NA
+Gadano1997	Cirrhosis 5	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.36353087	0.36353087	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	147.20654	147.20654	ml/min	NA
+Gadano1997	Cirrhosis 6	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.4043402	0.4043402	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	171.09497	171.09497	ml/min	NA
+Gadano1997	Cirrhosis 7	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.4244321	0.4244321	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	209.10976	209.10976	ml/min	NA
+Gadano1997	Cirrhosis 8	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.4861822	0.4861822	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	200.24998	200.24998	ml/min	NA
+Gadano1997	Cirrhosis 9	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5433483	0.5433483	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	192.87415	192.87415	ml/min	NA
+Gadano1997	Cirrhosis 10	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5407972	0.5407972	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	215.21744	215.21744	ml/min	NA
+Gadano1997	Cirrhosis 11	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5200798	0.5200798	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	229.3438	229.3438	ml/min	NA
+Gadano1997	Cirrhosis 12	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5014757	0.5014757	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	257.62567	257.62567	ml/min	NA
+Gadano1997	Cirrhosis 13	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5840683	0.5840683	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	224.2113	224.2113	ml/min	NA
+Gadano1997	Cirrhosis 14	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.61394477	0.61394477	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	207.86198	207.86198	ml/min	NA
+Gadano1997	Cirrhosis 15	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.62794703	0.62794703	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	182.55377	182.55377	ml/min	NA
+Gadano1997	Cirrhosis 16	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6825441	0.6825441	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	199.01097	199.01097	ml/min	NA
+Gadano1997	Cirrhosis 17	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.4911058	0.4911058	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	170.46088	170.46088	ml/min	NA
+Gadano1997	Cirrhosis 18	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.41630062	0.41630062	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.672264	125.672264	ml/min	NA
+Gadano1997	Cirrhosis 19	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.48021764	0.48021764	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	126.498764	126.498764	ml/min	NA
+Gadano1997	Cirrhosis 20	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.50294113	0.50294113	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	135.4664	135.4664	ml/min	NA
+Gadano1997	Cirrhosis 21	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5373748	0.5373748	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	119.86779	119.86779	ml/min	NA
+Gadano1997	Cirrhosis 22	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.4462933	0.4462933	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	99.63959	99.63959	ml/min	NA
+Gadano1997	Cirrhosis 23	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.43513706	0.43513706	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	78.02368	78.02368	ml/min	NA
+Gadano1997	Cirrhosis 24	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.46701068	0.46701068	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	85.51323	85.51323	ml/min	NA
+Gadano1997	Cirrhosis 25	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.51705056	0.51705056	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	101.21971	101.21971	ml/min	NA
+Gadano1997	Cirrhosis 26	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5241857	0.5241857	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	77.3925	77.3925	ml/min	NA
+Gadano1997	Cirrhosis 27	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5446619	0.5446619	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	83.37773	83.37773	ml/min	NA
+Gadano1997	Cirrhosis 28	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.45373225	0.45373225	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	50.486683	50.486683	ml/min	NA
+Gadano1997	Cirrhosis 29	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5291272	0.5291272	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	46.113647	46.113647	ml/min	NA
+Gadano1997	Cirrhosis 30	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5725502	0.5725502	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	42.44467	42.44467	ml/min	NA
+Gadano1997	Cirrhosis 31	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.64072955	0.64072955	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	68.60271	68.60271	ml/min	NA
+Gadano1997	Cirrhosis 32	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.644974	0.644974	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	95.42398	95.42398	ml/min	NA
+Gadano1997	Cirrhosis 33	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7436911	0.7436911	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	50.11206	50.11206	ml/min	NA
+Gadano1997	Cirrhosis 34	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.65838647	0.65838647	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	119.27743	119.27743	ml/min	NA
+Gadano1997	Cirrhosis 35	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.80948013	0.80948013	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	85.20566	85.20566	ml/min	NA
+Gadano1997	Cirrhosis 36	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8391243	0.8391243	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	88.22305	88.22305	ml/min	NA
+Gadano1997	Cirrhosis 37	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8736295	0.8736295	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	66.66545	66.66545	ml/min	NA
+Gadano1997	Cirrhosis 38	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8849108	0.8849108	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	77.853134	77.853134	ml/min	NA
+Gadano1997	Cirrhosis 39	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0036572	1.0036572	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	75.77011	75.77011	ml/min	NA
+Gadano1997	Cirrhosis 40	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0585849	1.0585849	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	64.66698	64.66698	ml/min	NA
+Gadano1997	Cirrhosis 41	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2229124	1.2229124	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	69.34612	69.34612	ml/min	NA
+Gadano1997	Cirrhosis 42	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.300501	1.300501	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	72.424736	72.424736	ml/min	NA
+Gadano1997	Cirrhosis 43	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.300233	1.300233	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	94.77094	94.77094	ml/min	NA
+Gadano1997	Cirrhosis 44	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5644902	0.5644902	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	333.6844	333.6844	ml/min	NA
+Gadano1997	Cirrhosis 45	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7125725	0.7125725	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	169.9988	169.9988	ml/min	NA
+Gadano1997	Cirrhosis 46	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7283932	0.7283932	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	183.42693	183.42693	ml/min	NA
+Gadano1997	Cirrhosis 47	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.78061783	0.78061783	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	207.32994	207.32994	ml/min	NA
+Gadano1997	Cirrhosis 48	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7669105	0.7669105	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	208.05731	208.05731	ml/min	NA
+Gadano1997	Cirrhosis 49	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7534265	0.7534265	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	190.16286	190.16286	ml/min	NA
+Gadano1997	Cirrhosis 50	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.87913835	0.87913835	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	178.40523	178.40523	ml/min	NA
+Gadano1997	Cirrhosis 51	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.878629	0.878629	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	220.86302	220.86302	ml/min	NA
+Gadano1997	Cirrhosis 52	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.91289294	0.91289294	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	219.417	219.417	ml/min	NA
+Gadano1997	Cirrhosis 53	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8349558	0.8349558	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	245.38846	245.38846	ml/min	NA
+Gadano1997	Cirrhosis 54	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8714581	0.8714581	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	247.66972	247.66972	ml/min	NA
+Gadano1997	Cirrhosis 55	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8643766	0.8643766	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	267.02768	267.02768	ml/min	NA
+Gadano1997	Cirrhosis 56	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9075762	0.9075762	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	281.98056	281.98056	ml/min	NA
+Gadano1997	Cirrhosis 57	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.84103656	0.84103656	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	309.45633	309.45633	ml/min	NA
+Gadano1997	Cirrhosis 58	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8615395	0.8615395	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	313.20694	313.20694	ml/min	NA
+Gadano1997	Cirrhosis 59	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.87266	0.87266	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	337.80234	337.80234	ml/min	NA
+Gadano1997	Cirrhosis 60	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8794913	0.8794913	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	339.3008	339.3008	ml/min	NA
+Gadano1997	Cirrhosis 61	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.97661334	0.97661334	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	236.63072	236.63072	ml/min	NA
+Gadano1997	Cirrhosis 62	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0224802	1.0224802	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	219.55695	219.55695	ml/min	NA
+Gadano1997	Cirrhosis 63	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0656441	1.0656441	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	237.48929	237.48929	ml/min	NA
+Gadano1997	Cirrhosis 64	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1020929	1.1020929	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	244.2398	244.2398	ml/min	NA
+Gadano1997	Cirrhosis 65	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1955379	1.1955379	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	257.76706	257.76706	ml/min	NA
+Gadano1997	Cirrhosis 66	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1265365	1.1265365	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	300.1374	300.1374	ml/min	NA
+Gadano1997	Cirrhosis 67	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0890691	1.0890691	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	378.30246	378.30246	ml/min	NA
+Gadano1997	Cirrhosis 68	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1683242	1.1683242	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	432.78027	432.78027	ml/min	NA
+Gadano1997	Cirrhosis 69	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9870056	0.9870056	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	512.2514	512.2514	ml/min	NA
+Gadano1997	Cirrhosis 70	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1289937	1.1289937	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	475.93338	475.93338	ml/min	NA
+Gadano1997	Cirrhosis 71	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2985039	1.2985039	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	429.22208	429.22208	ml/min	NA
+Gadano1997	Cirrhosis 72	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0907892	1.0907892	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	425.23242	425.23242	ml/min	NA
+Gadano1997	Cirrhosis 73	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0625837	1.0625837	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	302.29037	302.29037	ml/min	NA
+Gadano1997	Cirrhosis 74	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1905786	1.1905786	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	290.53568	290.53568	ml/min	NA
+Gadano1997	Cirrhosis 75	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0566102	1.0566102	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	229.28403	229.28403	ml/min	NA
+Gadano1997	Cirrhosis 76	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9746162	0.9746162	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	212.79185	212.79185	ml/min	NA
+Gadano1997	Cirrhosis 77	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.99528897	0.99528897	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	202.38986	202.38986	ml/min	NA
+Gadano1997	Cirrhosis 78	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.98392725	0.98392725	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	197.90605	197.90605	ml/min	NA
+Gadano1997	Cirrhosis 79	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9542295	0.9542295	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	199.3579	199.3579	ml/min	NA
+Gadano1997	Cirrhosis 80	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.93378013	0.93378013	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	191.13805	191.13805	ml/min	NA
+Gadano1997	Cirrhosis 81	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0776047	1.0776047	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	192.06659	192.06659	ml/min	NA
+Gadano1997	Cirrhosis 82	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0776047	1.0776047	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	192.06659	192.06659	ml/min	NA
+Gadano1997	Cirrhosis 83	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.093318	1.093318	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	214.4332	214.4332	ml/min	NA
+Gadano1997	Cirrhosis 84	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1665281	1.1665281	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	201.86365	201.86365	ml/min	NA
+Gadano1997	Cirrhosis 85	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1849893	1.1849893	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	185.49974	185.49974	ml/min	NA
+Gadano1997	Cirrhosis 86	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2009618	1.2009618	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	186.26503	186.26503	ml/min	NA
+Gadano1997	Cirrhosis 87	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1395066	1.1395066	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	170.54398	170.54398	ml/min	NA
+Gadano1997	Cirrhosis 88	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1212599	1.1212599	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	169.0309	169.0309	ml/min	NA
+Gadano1997	Cirrhosis 89	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1347171	1.1347171	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	189.15997	189.15997	ml/min	NA
+Gadano1997	Cirrhosis 90	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1942109	1.1942109	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	178.06267	178.06267	ml/min	NA
+Gadano1997	Cirrhosis 91	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2509749	1.2509749	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	204.20613	204.20613	ml/min	NA
+Gadano1997	Cirrhosis 92	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2531598	1.2531598	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	212.40265	212.40265	ml/min	NA
+Gadano1997	Cirrhosis 93	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2758653	1.2758653	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	222.86003	222.86003	ml/min	NA
+Gadano1997	Cirrhosis 94	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2414227	1.2414227	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	239.20352	239.20352	ml/min	NA
+Gadano1997	Cirrhosis 95	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2893225	1.2893225	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	242.98912	242.98912	ml/min	NA
+Gadano1997	Cirrhosis 96	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2757134	1.2757134	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	235.52289	235.52289	ml/min	NA
+Gadano1997	Cirrhosis 97	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.352757	1.352757	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	284.0388	284.0388	ml/min	NA
+Gadano1997	Cirrhosis 98	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3020558	1.3020558	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	323.45294	323.45294	ml/min	NA
+Gadano1997	Cirrhosis 99	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5068977	1.5068977	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	376.60135	376.60135	ml/min	NA
+Gadano1997	Cirrhosis 100	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2880179	1.2880179	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	351.74066	351.74066	ml/min	NA
+Gadano1997	Cirrhosis 101	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3886249	1.3886249	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	339.2061	339.2061	ml/min	NA
+Gadano1997	Cirrhosis 102	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.302315	1.302315	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	301.85162	301.85162	ml/min	NA
+Gadano1997	Cirrhosis 103	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3323523	1.3323523	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	272.09457	272.09457	ml/min	NA
+Gadano1997	Cirrhosis 104	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3760613	1.3760613	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	244.58965	244.58965	ml/min	NA
+Gadano1997	Cirrhosis 105	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4646363	1.4646363	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	283.43677	283.43677	ml/min	NA
+Gadano1997	Cirrhosis 106	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4741261	1.4741261	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	253.65349	253.65349	ml/min	NA
+Gadano1997	Cirrhosis 107	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4515188	1.4515188	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	235.0025	235.0025	ml/min	NA
+Gadano1997	Cirrhosis 108	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5291878	1.5291878	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	231.37726	231.37726	ml/min	NA
+Gadano1997	Cirrhosis 109	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6788696	1.6788696	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	314.9955	314.9955	ml/min	NA
+Gadano1997	Cirrhosis 110	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6890161	1.6890161	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	420.7821	420.7821	ml/min	NA
+Gadano1997	Cirrhosis 111	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8126771	1.8126771	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	389.65485	389.65485	ml/min	NA
+Gadano1997	Cirrhosis 112	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0953133	2.0953133	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	428.7498	428.7498	ml/min	NA
+Gadano1997	Cirrhosis 113	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.6989238	2.6989238	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	546.4675	546.4675	ml/min	NA
+Gadano1997	Cirrhosis 114	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.6971054	2.6971054	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	507.73117	507.73117	ml/min	NA
+Gadano1997	Cirrhosis 115	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.2605119	2.2605119	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	551.1219	551.1219	ml/min	NA
+Gadano1997	Cirrhosis 116	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.240956	2.240956	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	468.41467	468.41467	ml/min	NA
+Gadano1997	Cirrhosis 117	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.069556	2.069556	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	482.3486	482.3486	ml/min	NA
+Gadano1997	Cirrhosis 118	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0518188	2.0518188	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	438.37775	438.37775	ml/min	NA
+Gadano1997	Cirrhosis 119	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.287797	2.287797	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	370.14966	370.14966	ml/min	NA
+Gadano1997	Cirrhosis 120	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.4729848	2.4729848	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	348.7845	348.7845	ml/min	NA
+Gadano1997	Cirrhosis 121	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.486442	2.486442	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	368.91354	368.91354	ml/min	NA
+Gadano1997	Cirrhosis 122	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.998654	2.998654	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	302.52798	302.52798	ml/min	NA
+Gadano1997	Cirrhosis 123	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.878652	2.878652	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	218.94763	218.94763	ml/min	NA
+Gadano1997	Cirrhosis 124	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.7941785	2.7941785	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	218.83977	218.83977	ml/min	NA
+Gadano1997	Cirrhosis 125	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.7579174	2.7579174	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	196.44691	196.44691	ml/min	NA
+Gadano1997	Cirrhosis 126	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.6963995	2.6963995	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	185.93997	185.93997	ml/min	NA
+Gadano1997	Cirrhosis 127	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.58855	2.58855	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	231.24023	231.24023	ml/min	NA
+Gadano1997	Cirrhosis 128	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.5457258	2.5457258	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	185.00269	185.00269	ml/min	NA
+Gadano1997	Cirrhosis 129	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.40481	2.40481	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	131.93591	131.93591	ml/min	NA
+Gadano1997	Cirrhosis 130	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.358541	2.358541	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	182.52899	182.52899	ml/min	NA
+Gadano1997	Cirrhosis 131	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.2899237	2.2899237	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	192.86977	192.86977	ml/min	NA
+Gadano1997	Cirrhosis 132	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.2415414	2.2415414	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	229.30734	229.30734	ml/min	NA
+Gadano1997	Cirrhosis 133	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1868818	2.1868818	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	218.06427	218.06427	ml/min	NA
+Gadano1997	Cirrhosis 134	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.115794	2.115794	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	244.04448	244.04448	ml/min	NA
+Gadano1997	Cirrhosis 135	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0859442	2.0859442	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	258.15918	258.15918	ml/min	NA
+Gadano1997	Cirrhosis 136	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9917396	1.9917396	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	307.94617	307.94617	ml/min	NA
+Gadano1997	Cirrhosis 137	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0056703	2.0056703	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	288.59695	288.59695	ml/min	NA
+Gadano1997	Cirrhosis 138	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9193516	1.9193516	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	251.98737	251.98737	ml/min	NA
+Gadano1997	Cirrhosis 139	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7889305	1.7889305	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	275.65714	275.65714	ml/min	NA
+Gadano1997	Cirrhosis 140	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7935683	1.7935683	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	269.70398	269.70398	ml/min	NA
+Gadano1997	Cirrhosis 141	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8119936	1.8119936	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	256.31958	256.31958	ml/min	NA
+Gadano1997	Cirrhosis 142	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6546048	1.6546048	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	244.20044	244.20044	ml/min	NA
+Gadano1997	Cirrhosis 143	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6458478	1.6458478	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	212.9041	212.9041	ml/min	NA
+Gadano1997	Cirrhosis 144	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7713988	1.7713988	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	214.55418	214.55418	ml/min	NA
+Gadano1997	Cirrhosis 145	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7920625	1.7920625	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	204.89706	204.89706	ml/min	NA
+Gadano1997	Cirrhosis 146	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8513151	1.8513151	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	213.91135	213.91135	ml/min	NA
+Gadano1997	Cirrhosis 147	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9312762	1.9312762	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	209.54414	209.54414	ml/min	NA
+Gadano1997	Cirrhosis 148	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9700526	1.9700526	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	212.5732	212.5732	ml/min	NA
+Gadano1997	Cirrhosis 149	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9951038	1.9951038	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	217.81938	217.81938	ml/min	NA
+Gadano1997	Cirrhosis 150	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9725949	1.9725949	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	190.9748	190.9748	ml/min	NA
+Gadano1997	Cirrhosis 151	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9749048	1.9749048	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	188.74309	188.74309	ml/min	NA
+Gadano1997	Cirrhosis 152	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1047537	2.1047537	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	212.74521	212.74521	ml/min	NA
+Gadano1997	Cirrhosis 153	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1940348	2.1940348	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	192.74733	192.74733	ml/min	NA
+Gadano1997	Cirrhosis 154	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1324186	2.1324186	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	190.43399	190.43399	ml/min	NA
+Gadano1997	Cirrhosis 155	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.093794	2.093794	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	174.74208	174.74208	ml/min	NA
+Gadano1997	Cirrhosis 156	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.2766006	2.2766006	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	161.56758	161.56758	ml/min	NA
+Gadano1997	Cirrhosis 157	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1944637	2.1944637	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	156.9934	156.9934	ml/min	NA
+Gadano1997	Cirrhosis 158	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1766102	2.1766102	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	122.70589	122.70589	ml/min	NA
+Gadano1997	Cirrhosis 159	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0966222	2.0966222	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	129.30771	129.30771	ml/min	NA
+Gadano1997	Cirrhosis 160	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0712495	2.0712495	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	150.87697	150.87697	ml/min	NA
+Gadano1997	Cirrhosis 161	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0809803	2.0809803	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	100.98211	100.98211	ml/min	NA
+Gadano1997	Cirrhosis 162	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.0124972	2.0124972	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	100.14977	100.14977	ml/min	NA
+Gadano1997	Cirrhosis 163	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.032741	2.032741	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.50172	125.50172	ml/min	NA
+Gadano1997	Cirrhosis 164	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9982984	1.9982984	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	141.8452	141.8452	ml/min	NA
+Gadano1997	Cirrhosis 165	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9776256	1.9776256	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.2472	152.2472	ml/min	NA
+Gadano1997	Cirrhosis 166	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9276394	1.9276394	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	132.07147	132.07147	ml/min	NA
+Gadano1997	Cirrhosis 167	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9644544	1.9644544	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	108.282166	108.282166	ml/min	NA
+Gadano1997	Cirrhosis 168	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8915392	1.8915392	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	96.2709	96.2709	ml/min	NA
+Gadano1997	Cirrhosis 169	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8549207	1.8549207	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	103.67298	103.67298	ml/min	NA
+Gadano1997	Cirrhosis 170	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7162431	1.7162431	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	54.333496	54.333496	ml/min	NA
+Gadano1997	Cirrhosis 171	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7610915	1.7610915	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	122.17529	122.17529	ml/min	NA
+Gadano1997	Cirrhosis 172	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7656665	1.7656665	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	121.43625	121.43625	ml/min	NA
+Gadano1997	Cirrhosis 173	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8431926	1.8431926	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	129.72899	129.72899	ml/min	NA
+Gadano1997	Cirrhosis 174	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8747356	1.8747356	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	164.77885	164.77885	ml/min	NA
+Gadano1997	Cirrhosis 175	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7672883	1.7672883	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	176.5598	176.5598	ml/min	NA
+Gadano1997	Cirrhosis 176	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7834575	1.7834575	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	160.93787	160.93787	ml/min	NA
+Gadano1997	Cirrhosis 177	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7674313	1.7674313	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	164.64183	164.64183	ml/min	NA
+Gadano1997	Cirrhosis 178	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7035768	1.7035768	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	158.60121	158.60121	ml/min	NA
+Gadano1997	Cirrhosis 179	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.650959	1.650959	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	167.47264	167.47264	ml/min	NA
+Gadano1997	Cirrhosis 180	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6693575	1.6693575	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	156.32286	156.32286	ml/min	NA
+Gadano1997	Cirrhosis 181	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6808444	1.6808444	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	150.37845	150.37845	ml/min	NA
+Gadano1997	Cirrhosis 182	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6260686	1.6260686	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	148.81874	148.81874	ml/min	NA
+Gadano1997	Cirrhosis 183	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6305811	1.6305811	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	153.29381	153.29381	ml/min	NA
+Gadano1997	Cirrhosis 184	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6742901	1.6742901	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.78888	125.78888	ml/min	NA
+Gadano1997	Cirrhosis 185	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6831812	1.6831812	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	145.91212	145.91212	ml/min	NA
+Gadano1997	Cirrhosis 186	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6125311	1.6125311	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	135.39352	135.39352	ml/min	NA
+Gadano1997	Cirrhosis 187	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6628836	1.6628836	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.02943	125.02943	ml/min	NA
+Gadano1997	Cirrhosis 188	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6584516	1.6584516	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	113.850494	113.850494	ml/min	NA
+Gadano1997	Cirrhosis 189	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6197109	1.6197109	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	107.84194	107.84194	ml/min	NA
+Gadano1997	Cirrhosis 190	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5718379	1.5718379	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	101.82173	101.82173	ml/min	NA
+Gadano1997	Cirrhosis 191	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5444232	1.5444232	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	103.2765	103.2765	ml/min	NA
+Gadano1997	Cirrhosis 192	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5694208	1.5694208	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	112.99192	112.99192	ml/min	NA
+Gadano1997	Cirrhosis 193	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5739422	1.5739422	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	116.72212	116.72212	ml/min	NA
+Gadano1997	Cirrhosis 194	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5578357	1.5578357	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	127.129944	127.129944	ml/min	NA
+Gadano1997	Cirrhosis 195	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5371808	1.5371808	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	136.04219	136.04219	ml/min	NA
+Gadano1997	Cirrhosis 196	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6009905	1.6009905	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	145.80717	145.80717	ml/min	NA
+Gadano1997	Cirrhosis 197	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5144931	1.5144931	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	124.095055	124.095055	ml/min	NA
+Gadano1997	Cirrhosis 198	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4986813	1.4986813	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	109.92205	109.92205	ml/min	NA
+Gadano1997	Cirrhosis 199	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4668077	1.4668077	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	102.4325	102.4325	ml/min	NA
+Gadano1997	Cirrhosis 200	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4829412	1.4829412	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	89.790054	89.790054	ml/min	NA
+Gadano1997	Cirrhosis 201	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4188989	1.4188989	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	99.391785	99.391785	ml/min	NA
+Gadano1997	Cirrhosis 202	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4369937	1.4369937	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	113.5677	113.5677	ml/min	NA
+Gadano1997	Cirrhosis 203	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4163032	1.4163032	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.45944	125.45944	ml/min	NA
+Gadano1997	Cirrhosis 204	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5077332	1.5077332	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	116.63757	116.63757	ml/min	NA
+Gadano1997	Cirrhosis 205	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4005272	1.4005272	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	108.306946	108.306946	ml/min	NA
+Gadano1997	Cirrhosis 206	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3684748	1.3684748	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	115.71487	115.71487	ml/min	NA
+Gadano1997	Cirrhosis 207	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3114606	1.3114606	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	110.427864	110.427864	ml/min	NA
+Gadano1997	Cirrhosis 208	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3386967	1.3386967	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	123.870575	123.870575	ml/min	NA
+Gadano1997	Cirrhosis 209	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3159463	1.3159463	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	117.13756	117.13756	ml/min	NA
+Gadano1997	Cirrhosis 210	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2931871	1.2931871	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	111.149414	111.149414	ml/min	NA
+Gadano1997	Cirrhosis 211	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2793994	1.2793994	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	118.58066	118.58066	ml/min	NA
+Gadano1997	Cirrhosis 212	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2930442	1.2930442	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	123.06739	123.06739	ml/min	NA
+Gadano1997	Cirrhosis 213	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3225722	1.3225722	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	135.76814	135.76814	ml/min	NA
+Gadano1997	Cirrhosis 214	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3866501	1.3866501	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	123.18692	123.18692	ml/min	NA
+Gadano1997	Cirrhosis 215	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4025959	1.4025959	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	126.18682	126.18682	ml/min	NA
+Gadano1997	Cirrhosis 216	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.28821	1.28821	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	145.40776	145.40776	ml/min	NA
+Gadano1997	Cirrhosis 217	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3109335	1.3109335	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	154.3754	154.3754	ml/min	NA
+Gadano1997	Cirrhosis 218	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2720945	1.2720945	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	156.56046	156.56046	ml/min	NA
+Gadano1997	Cirrhosis 219	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2857125	1.2857125	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	163.28181	163.28181	ml/min	NA
+Gadano1997	Cirrhosis 220	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2607238	1.2607238	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.82152	152.82152	ml/min	NA
+Gadano1997	Cirrhosis 221	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2424325	1.2424325	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	155.03282	155.03282	ml/min	NA
+Gadano1997	Cirrhosis 222	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2263794	1.2263794	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	160.97139	160.97139	ml/min	NA
+Gadano1997	Cirrhosis 223	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2242036	1.2242036	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.03	152.03	ml/min	NA
+Gadano1997	Cirrhosis 224	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.238036	1.238036	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	140.87439	140.87439	ml/min	NA
+Gadano1997	Cirrhosis 225	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2151964	1.2151964	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	141.5901	141.5901	ml/min	NA
+Gadano1997	Cirrhosis 226	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2041028	1.2041028	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	114.760086	114.760086	ml/min	NA
+Gadano1997	Cirrhosis 227	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1701516	1.1701516	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	90.13553	90.13553	ml/min	NA
+Gadano1997	Cirrhosis 228	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2272283	1.2272283	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	90.20841	90.20841	ml/min	NA
+Gadano1997	Cirrhosis 229	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1974412	1.1974412	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	99.10899	99.10899	ml/min	NA
+Gadano1997	Cirrhosis 230	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1447161	1.1447161	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	116.91891	116.91891	ml/min	NA
+Gadano1997	Cirrhosis 231	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.138135	1.138135	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	94.56396	94.56396	ml/min	NA
+Gadano1997	Cirrhosis 232	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1606083	1.1606083	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	124.38805	124.38805	ml/min	NA
+Gadano1997	Cirrhosis 233	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0716668	1.0716668	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	116.08074	116.08074	ml/min	NA
+Gadano1997	Cirrhosis 234	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1244723	1.1244723	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	91.56697	91.56697	ml/min	NA
+Gadano1997	Cirrhosis 235	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0898153	1.0898153	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.78742	125.78742	ml/min	NA
+Gadano1997	Cirrhosis 236	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0261306	1.0261306	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	105.59421	105.59421	ml/min	NA
+Gadano1997	Cirrhosis 237	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0600996	1.0600996	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	128.72902	128.72902	ml/min	NA
+Gadano1997	Cirrhosis 238	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1197454	1.1197454	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	104.96886	104.96886	ml/min	NA
+Gadano1997	Cirrhosis 239	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0673151	1.0673151	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	98.197945	98.197945	ml/min	NA
+Gadano1997	Cirrhosis 240	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0285655	1.0285655	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	92.93427	92.93427	ml/min	NA
+Gadano1997	Cirrhosis 241	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9963434	0.9963434	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	114.49479	114.49479	ml/min	NA
+Gadano1997	Cirrhosis 242	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0099077	1.0099077	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.68538	125.68538	ml/min	NA
+Gadano1997	Cirrhosis 243	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0075443	1.0075443	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	132.38632	132.38632	ml/min	NA
+Gadano1997	Cirrhosis 244	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0783463	1.0783463	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	130.24208	130.24208	ml/min	NA
+Gadano1997	Cirrhosis 245	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0416563	1.0416563	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	143.60316	143.60316	ml/min	NA
+Gadano1997	Cirrhosis 246	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0346642	1.0346642	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	155.51239	155.51239	ml/min	NA
+Gadano1997	Cirrhosis 247	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0049217	1.0049217	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	160.68861	160.68861	ml/min	NA
+Gadano1997	Cirrhosis 248	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0162745	1.0162745	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	165.9173	165.9173	ml/min	NA
+Gadano1997	Cirrhosis 249	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0002304	1.0002304	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	171.11101	171.11101	ml/min	NA
+Gadano1997	Cirrhosis 250	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9934437	0.9934437	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	165.88814	165.88814	ml/min	NA
+Gadano1997	Cirrhosis 251	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9959681	0.9959681	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	145.77948	145.77948	ml/min	NA
+Gadano1997	Cirrhosis 252	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9799062	0.9799062	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.46294	152.46294	ml/min	NA
+Gadano1997	Cirrhosis 253	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0918034	1.0918034	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	150.37115	150.37115	ml/min	NA
+Gadano1997	Cirrhosis 254	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.105627	1.105627	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	139.96042	139.96042	ml/min	NA
+Gadano1997	Cirrhosis 255	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0757594	1.0757594	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	155.56487	155.56487	ml/min	NA
+Gadano1997	Cirrhosis 256	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1028523	1.1028523	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	180.92555	180.92555	ml/min	NA
+Gadano1997	Cirrhosis 257	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7468364	0.7468364	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	168.55278	168.55278	ml/min	NA
+Gadano1997	Cirrhosis 258	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0938721	1.0938721	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	168.25104	168.25104	ml/min	NA
+Gadano1997	Cirrhosis 259	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0710682	1.0710682	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	165.98727	165.98727	ml/min	NA
+Gadano1997	Cirrhosis 260	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.032104	1.032104	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	178.60056	178.60056	ml/min	NA
+Gadano1997	Cirrhosis 261	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0046625	1.0046625	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	182.28993	182.28993	ml/min	NA
+Gadano1997	Cirrhosis 262	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1397032	1.1397032	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	154.15675	154.15675	ml/min	NA
+Gadano1997	Cirrhosis 263	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1899933	1.1899933	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	149.00677	149.00677	ml/min	NA
+Gadano1997	Cirrhosis 264	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.169544	1.169544	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	140.78693	140.78693	ml/min	NA
+Gadano1997	Cirrhosis 265	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3794523	1.3794523	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.22824	152.22824	ml/min	NA
+Gadano1997	Cirrhosis 266	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4020507	1.4020507	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	171.62411	171.62411	ml/min	NA
+Gadano1997	Cirrhosis 267	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.410906	1.410906	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	194.72685	194.72685	ml/min	NA
+Gadano1997	Cirrhosis 268	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3585473	1.3585473	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	181.99695	181.99695	ml/min	NA
+Gadano1997	Cirrhosis 269	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.331356	1.331356	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	164.82986	164.82986	ml/min	NA
+Gadano1997	Cirrhosis 270	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.255836	1.255836	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	179.63113	179.63113	ml/min	NA
+Gadano1997	Cirrhosis 271	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2831434	1.2831434	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	187.11485	187.11485	ml/min	NA
+Gadano1997	Cirrhosis 272	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3103706	1.3103706	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	201.30243	201.30243	ml/min	NA
+Gadano1997	Cirrhosis 273	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3352966	1.3352966	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	216.97685	216.97685	ml/min	NA
+Gadano1997	Cirrhosis 274	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.362622	1.362622	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	222.97083	222.97083	ml/min	NA
+Gadano1997	Cirrhosis 275	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4174603	1.4174603	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	219.31642	219.31642	ml/min	NA
+Gadano1997	Cirrhosis 276	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4792016	1.4792016	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	211.20152	211.20152	ml/min	NA
+Gadano1997	Cirrhosis 277	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4429047	1.4429047	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	191.78818	191.78818	ml/min	NA
+Gadano1997	Cirrhosis 278	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.394844	1.394844	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	201.41031	201.41031	ml/min	NA
+Gadano1997	Cirrhosis 279	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5458663	1.5458663	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	173.29752	173.29752	ml/min	NA
+Gadano1997	Cirrhosis 280	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5113611	1.5113611	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	194.85512	194.85512	ml/min	NA
+Gadano1997	Cirrhosis 281	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5029168	1.5029168	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	137.4882	137.4882	ml/min	NA
+Gadano1997	Cirrhosis 282	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5324895	1.5324895	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	146.46458	146.46458	ml/min	NA
+Gadano1997	Cirrhosis 283	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5620712	1.5620712	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	154.69609	154.69609	ml/min	NA
+Gadano1997	Cirrhosis 284	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.95455116	0.95455116	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	172.54245	172.54245	ml/min	NA
+Gadano1997	Cirrhosis 285	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.95468515	0.95468515	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	161.36934	161.36934	ml/min	NA
+Gadano1997	Cirrhosis 286	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9457763	0.9457763	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	142.73584	142.73584	ml/min	NA
+Gadano1997	Cirrhosis 287	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9642285	0.9642285	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	127.11682	127.11682	ml/min	NA
+Gadano1997	Cirrhosis 288	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9781324	0.9781324	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	110.00222	110.00222	ml/min	NA
+Gadano1997	Cirrhosis 289	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9737182	0.9737182	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	97.33354	97.33354	ml/min	NA
+Gadano1997	Cirrhosis 290	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9555073	0.9555073	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	92.84098	92.84098	ml/min	NA
+Gadano1997	Cirrhosis 291	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9394096	0.9394096	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	102.50393	102.50393	ml/min	NA
+Gadano1997	Cirrhosis 292	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9278245	0.9278245	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	116.641945	116.641945	ml/min	NA
+Gadano1997	Cirrhosis 293	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.90252304	0.90252304	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	132.25223	132.25223	ml/min	NA
+Gadano1997	Cirrhosis 294	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8817878	0.8817878	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	147.86833	147.86833	ml/min	NA
+Gadano1997	Cirrhosis 295	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8816091	0.8816091	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	162.7658	162.7658	ml/min	NA
+Gadano1997	Cirrhosis 296	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.88844043	0.88844043	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	164.2643	164.2643	ml/min	NA
+Gadano1997	Cirrhosis 297	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.91604275	0.91604275	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	147.16719	147.16719	ml/min	NA
+Gadano1997	Cirrhosis 298	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8452676	0.8452676	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	147.07681	147.07681	ml/min	NA
+Gadano1997	Cirrhosis 299	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8588141	0.8588141	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	159.75716	159.75716	ml/min	NA
+Gadano1997	Cirrhosis 300	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.81761163	0.81761163	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	168.64316	168.64316	ml/min	NA
+Gadano1997	Cirrhosis 301	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7904024	0.7904024	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.96584	152.96584	ml/min	NA
+Gadano1997	Cirrhosis 302	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8385971	0.8385971	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	132.1706	132.1706	ml/min	NA
+Gadano1997	Cirrhosis 303	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8821184	0.8821184	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	120.30801	120.30801	ml/min	NA
+Gadano1997	Cirrhosis 304	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.86400574	0.86400574	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	107.62183	107.62183	ml/min	NA
+Gadano1997	Cirrhosis 305	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8846338	0.8846338	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	100.944214	100.944214	ml/min	NA
+Gadano1997	Cirrhosis 306	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8229641	0.8229641	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	103.10012	103.10012	ml/min	NA
+Gadano1997	Cirrhosis 307	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8296346	0.8296346	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	118.00633	118.00633	ml/min	NA
+Gadano1997	Cirrhosis 308	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7908313	0.7908313	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	117.2119	117.2119	ml/min	NA
+Gadano1997	Cirrhosis 309	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.78409827	0.78409827	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	107.5198	107.5198	ml/min	NA
+Gadano1997	Cirrhosis 310	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7267624	0.7267624	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	129.04825	129.04825	ml/min	NA
+Gadano1997	Cirrhosis 311	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.760937	0.760937	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	135.05096	135.05096	ml/min	NA
+Gadano1997	Cirrhosis 312	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8021216	0.8021216	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	127.65471	127.65471	ml/min	NA
+Gadano1997	Cirrhosis 313	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.81135213	0.81135213	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	119.472755	119.472755	ml/min	NA
+Gadano1997	Cirrhosis 314	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.79517406	0.79517406	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	135.83957	135.83957	ml/min	NA
+Gadano1997	Cirrhosis 315	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7402374	0.7402374	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	147.68758	147.68758	ml/min	NA
+Gadano1997	Cirrhosis 316	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7741618	0.7741618	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	174.54675	174.54675	ml/min	NA
+Gadano1997	Cirrhosis 317	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6854348	0.6854348	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	148.36249	148.36249	ml/min	NA
+Gadano1997	Cirrhosis 318	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.69470114	0.69470114	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	137.20103	137.20103	ml/min	NA
+Gadano1997	Cirrhosis 319	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6535255	0.6535255	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	143.85243	143.85243	ml/min	NA
+Gadano1997	Cirrhosis 320	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6557549	0.6557549	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	148.32458	148.32458	ml/min	NA
+Gadano1997	Cirrhosis 321	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.59404945	0.59404945	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	153.45998	153.45998	ml/min	NA
+Gadano1997	Cirrhosis 322	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6281883	0.6281883	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	162.4422	162.4422	ml/min	NA
+Gadano1997	Cirrhosis 323	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.69207853	0.69207853	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	165.50331	165.50331	ml/min	NA
+Gadano1997	Cirrhosis 324	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.67627573	0.67627573	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	150.58543	150.58543	ml/min	NA
+Gadano1997	Cirrhosis 325	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6623986	0.6623986	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	165.46542	165.46542	ml/min	NA
+Gadano1997	Cirrhosis 326	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.66455656	0.66455656	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	175.89656	175.89656	ml/min	NA
+Gadano1997	Cirrhosis 327	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.60296726	0.60296726	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	171.3486	171.3486	ml/min	NA
+Gadano1997	Cirrhosis 328	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.58931357	0.58931357	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	167.60675	167.60675	ml/min	NA
+Gadano1997	Cirrhosis 329	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6397645	0.6397645	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	149.04904	149.04904	ml/min	NA
+Gadano1997	Cirrhosis 330	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.64456296	0.64456296	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	129.68817	129.68817	ml/min	NA
+Gadano1997	Cirrhosis 331	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6309092	0.6309092	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	125.946304	125.946304	ml/min	NA
+Gadano1997	Cirrhosis 332	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7155615	0.7155615	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	111.15671	111.15671	ml/min	NA
+Gadano1997	Cirrhosis 333	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7089	0.7089	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	95.505615	95.505615	ml/min	NA
+Gadano1997	Cirrhosis 334	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.71813947	0.71813947	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	86.5788	86.5788	ml/min	NA
+Gadano1997	Cirrhosis 335	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7980737	0.7980737	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	84.44621	84.44621	ml/min	NA
+Gadano1997	Cirrhosis 336	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7685189	0.7685189	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	73.98008	73.98008	ml/min	NA
+Gadano1997	Cirrhosis 337	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.69076943	0.69076943	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	84.30919	84.30919	ml/min	NA
+Gadano1997	Cirrhosis 338	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6655395	0.6655395	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	93.96047	93.96047	ml/min	NA
+Gadano1997	Cirrhosis 339	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.66075	0.66075	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	112.576485	112.576485	ml/min	NA
+Gadano1997	Cirrhosis 340	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7750286	0.7750286	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	102.29402	102.29402	ml/min	NA
+Gadano1997	Cirrhosis 341	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7225984	0.7225984	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	95.52311	95.52311	ml/min	NA
+Gadano1997	Cirrhosis 342	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7682508	0.7682508	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	96.32629	96.32629	ml/min	NA
+Gadano1997	Cirrhosis 343	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.73602873	0.73602873	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	117.8868	117.8868	ml/min	NA
+Gadano1997	Cirrhosis 344	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.70634884	0.70634884	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	117.84891	117.84891	ml/min	NA
+Gadano1997	Cirrhosis 345	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.53916645	0.53916645	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	160.83875	160.83875	ml/min	NA
+Gadano1997	Cirrhosis 346	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5757313	0.5757313	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	157.9059	157.9059	ml/min	NA
+Gadano1997	Cirrhosis 347	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9024005	1.9024005	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	142.46764	142.46764	ml/min	NA
+Gadano1997	Cirrhosis 348	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9160185	1.9160185	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	149.18898	149.18898	ml/min	NA
+Gadano1997	Cirrhosis 349	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.92054	1.92054	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.91919	152.91919	ml/min	NA
+Gadano1997	Cirrhosis 350	NA	1	Cir Inf1,Cir Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.9571227	1.9571227	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	148.49658	148.49658	ml/min	NA
+Gadano1997	Controls 1	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.5016624	0.5016624	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	209.68195	209.68195	ml/min	NA
+Gadano1997	Controls 2	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.58458334	0.58458334	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	170.0648	170.0648	ml/min	NA
+Gadano1997	Controls 3	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7431558	0.7431558	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	152.53383	152.53383	ml/min	NA
+Gadano1997	Controls 4	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.85322887	0.85322887	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	179.04938	179.04938	ml/min	NA
+Gadano1997	Controls 5	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.83931375	0.83931375	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	201.07915	201.07915	ml/min	NA
+Gadano1997	Controls 6	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.57713753	0.57713753	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	260.4181	260.4181	ml/min	NA
+Gadano1997	Controls 7	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.67322767	0.67322767	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	319.98264	319.98264	ml/min	NA
+Gadano1997	Controls 8	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7835584	0.7835584	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	304.62515	304.62515	ml/min	NA
+Gadano1997	Controls 9	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8732335	0.8732335	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	287.05078	287.05078	ml/min	NA
+Gadano1997	Controls 10	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8663031	0.8663031	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	293.658	293.658	ml/min	NA
+Gadano1997	Controls 11	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.87313855	0.87313855	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	302.4777	302.4777	ml/min	NA
+Gadano1997	Controls 12	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.96997464	0.96997464	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	240.83078	240.83078	ml/min	NA
+Gadano1997	Controls 13	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1559161	1.1559161	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	254.17097	254.17097	ml/min	NA
+Gadano1997	Controls 14	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2176661	1.2176661	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	296.08307	296.08307	ml/min	NA
+Gadano1997	Controls 15	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0797493	1.0797493	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	315.8309	315.8309	ml/min	NA
+Gadano1997	Controls 16	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.92803943	0.92803943	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	337.77393	337.77393	ml/min	NA
+Gadano1997	Controls 17	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8039835	0.8039835	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	344.30737	344.30737	ml/min	NA
+Gadano1997	Controls 18	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0153185	1.0153185	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	336.35965	336.35965	ml/min	NA
+Gadano1997	Controls 19	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0244505	1.0244505	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	345.18082	345.18082	ml/min	NA
+Gadano1997	Controls 20	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0381668	1.0381668	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	355.4741	355.4741	ml/min	NA
+Gadano1997	Controls 21	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0931942	1.0931942	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	370.2011	370.2011	ml/min	NA
+Gadano1997	Controls 22	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1252288	1.1252288	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	389.32132	389.32132	ml/min	NA
+Gadano1997	Controls 23	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1159159	1.1159159	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	409.88477	409.88477	ml/min	NA
+Gadano1997	Controls 24	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2169111	1.2169111	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	418.76376	418.76376	ml/min	NA
+Gadano1997	Controls 25	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1846596	1.1846596	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	434.90506	434.90506	ml/min	NA
+Gadano1997	Controls 26	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1844968	1.1844968	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	461.3512	461.3512	ml/min	NA
+Gadano1997	Controls 27	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.211902	1.211902	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	486.34546	486.34546	ml/min	NA
+Gadano1997	Controls 28	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.179352	1.179352	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	550.9713	550.9713	ml/min	NA
+Gadano1997	Controls 29	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2015132	1.2015132	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	681.74725	681.74725	ml/min	NA
+Gadano1997	Controls 30	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2895608	1.2895608	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	555.4484	555.4484	ml/min	NA
+Gadano1997	Controls 31	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2948321	1.2948321	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	445.25906	445.25906	ml/min	NA
+Gadano1997	Controls 32	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.276803	1.276803	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	389.41678	389.41678	ml/min	NA
+Gadano1997	Controls 33	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3456552	1.3456552	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	396.8063	396.8063	ml/min	NA
+Gadano1997	Controls 34	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3778524	1.3778524	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	389.4804	389.4804	ml/min	NA
+Gadano1997	Controls 35	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.400746	1.400746	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	401.2487	401.2487	ml/min	NA
+Gadano1997	Controls 36	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3961166	1.3961166	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	407.12274	407.12274	ml/min	NA
+Gadano1997	Controls 37	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3914421	1.3914421	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	420.3429	420.3429	ml/min	NA
+Gadano1997	Controls 38	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3682503	1.3682503	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	457.0592	457.0592	ml/min	NA
+Gadano1997	Controls 39	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3449228	1.3449228	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	515.8139	515.8139	ml/min	NA
+Gadano1997	Controls 40	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3861437	1.3861437	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	534.93994	534.93994	ml/min	NA
+Gadano1997	Controls 41	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.413576	1.413576	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	555.5265	555.5265	ml/min	NA
+Gadano1997	Controls 42	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4273646	1.4273646	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	554.066	554.066	ml/min	NA
+Gadano1997	Controls 43	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.501271	1.501271	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	486.52765	486.52765	ml/min	NA
+Gadano1997	Controls 44	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5613708	1.5613708	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	423.38837	423.38837	ml/min	NA
+Gadano1997	Controls 45	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.4972384	1.4972384	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	395.43253	395.43253	ml/min	NA
+Gadano1997	Controls 46	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.759184	1.759184	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	373.55893	373.55893	ml/min	NA
+Gadano1997	Controls 47	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.8554686	1.8554686	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	401.53503	401.53503	ml/min	NA
+Gadano1997	Controls 48	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.974954	1.974954	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	391.32562	391.32562	ml/min	NA
+Gadano1997	Controls 49	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7772131	1.7772131	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	429.4012	429.4012	ml/min	NA
+Gadano1997	Controls 50	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7312182	1.7312182	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	439.65692	439.65692	ml/min	NA
+Gadano1997	Controls 51	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6990932	1.6990932	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	435.22897	435.22897	ml/min	NA
+Gadano1997	Controls 52	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5512171	1.5512171	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	580.5902	580.5902	ml/min	NA
+Gadano1997	Controls 53	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.632836	1.632836	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	752.5421	752.5421	ml/min	NA
+Gadano1997	Controls 54	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.1895123	2.1895123	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	605.9691	605.9691	ml/min	NA
+Gadano1997	Controls 55	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.3468099	2.3468099	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	422.4137	422.4137	ml/min	NA
+Gadano1997	Controls 56	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	2.7083313	2.7083313	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	640.0882	640.0882	ml/min	NA
+Gadano1997	Controls 57	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	3.1681714	3.1681714	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	555.1621	555.1621	ml/min	NA
+Gadano1997	Controls 58	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	3.443797	3.443797	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	549.4587	549.4587	ml/min	NA
+Gadano1997	Hepatic Fibrosis 1	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.3868421	0.3868421	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	118.7384	118.7384	ml/min	NA
+Gadano1997	Hepatic Fibrosis 2	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.49276316	0.49276316	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	92.02226	92.02226	ml/min	NA
+Gadano1997	Hepatic Fibrosis 3	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.6078947	0.6078947	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	127.64378	127.64378	ml/min	NA
+Gadano1997	Hepatic Fibrosis 4	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.61710525	0.61710525	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	161.78108	161.78108	ml/min	NA
+Gadano1997	Hepatic Fibrosis 5	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.52039474	0.52039474	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	201.85529	201.85529	ml/min	NA
+Gadano1997	Hepatic Fibrosis 6	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.65394735	0.65394735	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	175.13914	175.13914	ml/min	NA
+Gadano1997	Hepatic Fibrosis 7	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.73223686	0.73223686	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	158.81262	158.81262	ml/min	NA
+Gadano1997	Hepatic Fibrosis 8	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.86118424	0.86118424	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	105.38033	105.38033	ml/min	NA
+Gadano1997	Hepatic Fibrosis 9	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9026316	0.9026316	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	158.81262	158.81262	ml/min	NA
+Gadano1997	Hepatic Fibrosis 10	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.73223686	0.73223686	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	194.43414	194.43414	ml/min	NA
+Gadano1997	Hepatic Fibrosis 11	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7736842	0.7736842	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	215.21336	215.21336	ml/min	NA
+Gadano1997	Hepatic Fibrosis 12	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7782895	0.7782895	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	267.1614	267.1614	ml/min	NA
+Gadano1997	Hepatic Fibrosis 13	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.69539475	0.69539475	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	286.4564	286.4564	ml/min	NA
+Gadano1997	Hepatic Fibrosis 14	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.7782895	0.7782895	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	339.88867	339.88867	ml/min	NA
+Gadano1997	Hepatic Fibrosis 15	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.9072368	0.9072368	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	345.8256	345.8256	ml/min	NA
+Gadano1997	Hepatic Fibrosis 16	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.8842105	0.8842105	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	400.74213	400.74213	ml/min	NA
+Gadano1997	Hepatic Fibrosis 17	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	0.99473685	0.99473685	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	283.48795	283.48795	ml/min	NA
+Gadano1997	Hepatic Fibrosis 18	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0131578	1.0131578	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	216.69759	216.69759	ml/min	NA
+Gadano1997	Hepatic Fibrosis 19	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0131578	1.0131578	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	185.52876	185.52876	ml/min	NA
+Gadano1997	Hepatic Fibrosis 20	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.0131578	1.0131578	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	164.74954	164.74954	ml/min	NA
+Gadano1997	Hepatic Fibrosis 21	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1651316	1.1651316	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	233.02412	233.02412	ml/min	NA
+Gadano1997	Hepatic Fibrosis 22	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1236842	1.1236842	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	284.97217	284.97217	ml/min	NA
+Gadano1997	Hepatic Fibrosis 23	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1236842	1.1236842	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	390.3525	390.3525	ml/min	NA
+Gadano1997	Hepatic Fibrosis 24	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1282895	1.1282895	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	442.30057	442.30057	ml/min	NA
+Gadano1997	Hepatic Fibrosis 25	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.1927632	1.1927632	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	362.15213	362.15213	ml/min	NA
+Gadano1997	Hepatic Fibrosis 26	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2664474	1.2664474	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	247.86642	247.86642	ml/min	NA
+Gadano1997	Hepatic Fibrosis 27	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.2894737	1.2894737	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	264.19296	264.19296	ml/min	NA
+Gadano1997	Hepatic Fibrosis 28	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3815789	1.3815789	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	302.78293	302.78293	ml/min	NA
+Gadano1997	Hepatic Fibrosis 29	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3585526	1.3585526	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	335.436	335.436	ml/min	NA
+Gadano1997	Hepatic Fibrosis 30	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.3907895	1.3907895	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	513.5436	513.5436	ml/min	NA
+Gadano1997	Hepatic Fibrosis 31	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5335526	1.5335526	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	240.44527	240.44527	ml/min	NA
+Gadano1997	Hepatic Fibrosis 32	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7914474	1.7914474	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	121.70686	121.70686	ml/min	NA
+Gadano1997	Hepatic Fibrosis 33	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.5842105	1.5842105	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	515.02783	515.02783	ml/min	NA
+Gadano1997	Hepatic Fibrosis 34	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.6256579	1.6256579	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	550.64935	550.64935	ml/min	NA
+Gadano1997	Hepatic Fibrosis 35	NA	1	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance_vs_hbf	NA	NA	hbf	NA	liver	NA	clearance_vs_hbf_x	1.7269737	1.7269737	l/min	clearance	indocyanine green	plasma	NA	clearance_vs_hbf_y	561.03894	561.03894	ml/min	NA

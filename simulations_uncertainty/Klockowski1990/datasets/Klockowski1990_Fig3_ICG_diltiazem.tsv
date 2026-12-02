@@ -1,6 +1,6 @@
-study	individual	count	label	measurement_type	substance	tissue	intervention	value	time	time_unit	value_unit	count_unit
-Klockowski1990	ICG_typical	1	diltiazem	concentration	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	0.01292591266033161	2.0	min	mole/meter^3	dimensionless
-Klockowski1990	ICG_typical	1	diltiazem	concentration	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	0.007744689169353766	4.0	min	mole/meter^3	dimensionless
-Klockowski1990	ICG_typical	1	diltiazem	concentration	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	0.004879498224519656	6.0	min	mole/meter^3	dimensionless
-Klockowski1990	ICG_typical	1	diltiazem	concentration	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	0.0028509466873552587	8.0	min	mole/meter^3	dimensionless
-Klockowski1990	ICG_typical	1	diltiazem	concentration	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	0.0019371421104178222	10.0	min	mole/meter^3	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Klockowski1990	all	ICG_typical	1	dimensionless	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	concentration			indocyanine green	plasma		diltiazem	2.0	min	0.01292591266033161	mole/meter^3				microg/ml		microg/ml					microg/ml		dimensionless		
+Klockowski1990	all	ICG_typical	1	dimensionless	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	concentration			indocyanine green	plasma		diltiazem	4.0	min	0.007744689169353766	mole/meter^3				microg/ml		microg/ml					microg/ml		dimensionless		
+Klockowski1990	all	ICG_typical	1	dimensionless	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	concentration			indocyanine green	plasma		diltiazem	6.0	min	0.004879498224519656	mole/meter^3				microg/ml		microg/ml					microg/ml		dimensionless		
+Klockowski1990	all	ICG_typical	1	dimensionless	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	concentration			indocyanine green	plasma		diltiazem	8.0	min	0.0028509466873552587	mole/meter^3				microg/ml		microg/ml					microg/ml		dimensionless		
+Klockowski1990	all	ICG_typical	1	dimensionless	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	concentration			indocyanine green	plasma		diltiazem	10.0	min	0.0019371421104178222	mole/meter^3				microg/ml		microg/ml					microg/ml		dimensionless		

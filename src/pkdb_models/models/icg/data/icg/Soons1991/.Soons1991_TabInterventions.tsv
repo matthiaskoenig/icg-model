@@ -1,4 +1,4 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Soons1991	ICG_0.5	indocyanine green	dosing	0	min	iv	solution	0.5	mg/min	constant infusion
-Soons1991	ICG_1.0	indocyanine green	dosing	0	min	iv	solution	1.0	mg/min	constant infusion
-Soons1991	ICG_2.0	indocyanine green	dosing	0	min	iv	solution	2.0	mg/min	constant infusion
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Soons1991	ICG_0.5	40.0	80.0	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	0.5	mg/min	part B: three consecutive infusions of 40 min each (0.5, 1.0, 2.0 mg/min) in an order randomized by Latin squares; times follow subject 4 (Fig 4: 2.0, 0.5, 1.0 mg/min)
+Soons1991	ICG_1.0	80.0	120.0	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	1.0	mg/min	part B: three consecutive infusions of 40 min each (0.5, 1.0, 2.0 mg/min) in an order randomized by Latin squares; times follow subject 4 (Fig 4: 2.0, 0.5, 1.0 mg/min)
+Soons1991	ICG_2.0	0.0	40.0	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	2.0	mg/min	part B: three consecutive infusions of 40 min each (0.5, 1.0, 2.0 mg/min) in an order randomized by Latin squares; times follow subject 4 (Fig 4: 2.0, 0.5, 1.0 mg/min)

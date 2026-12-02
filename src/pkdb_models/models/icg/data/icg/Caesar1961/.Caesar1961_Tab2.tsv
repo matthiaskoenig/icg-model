@@ -1,37 +1,37 @@
-study	subject	intervention	tissue	substance	measurement	value	unit	group	label
-Caesar1961	Control8	ICG	plasma	indocyanine green	hbf	1290.0	ml/min	Controls	Tab2
-Caesar1961	Cirrhosis12	ICG	plasma	indocyanine green	hbf	1390.0	ml/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis15	ICG	plasma	indocyanine green	hbf	770.0	ml/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis17	ICG	plasma	indocyanine green	hbf	750.0	ml/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis19	ICG	plasma	indocyanine green	hbf	500.0	ml/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis27	ICG	plasma	indocyanine green	hbf	490.0	ml/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis23	ICG	plasma	indocyanine green	hbf	400.0	ml/min	Cirrhosis	Tab2
-Caesar1961	PVB28	ICG	plasma	indocyanine green	hbf	1080.0	ml/min	Portalveinblock	Tab2
-Caesar1961	Misc35	ICG	plasma	indocyanine green	hbf	2320.0	ml/min	Misc	Tab2
-Caesar1961	Misc33	ICG	plasma	indocyanine green	hbf	1570.0	ml/min	Misc	Tab2
-Caesar1961	Misc36	ICG	plasma	indocyanine green	hbf	1280.0	ml/min	Misc	Tab2
-Caesar1961	Misc34	ICG	plasma	indocyanine green	hbf	1250.0	ml/min	Misc	Tab2
-Caesar1961	Control8	ICG	plasma	indocyanine green	extraction_ratio	68.0	percent	Controls	Tab2
-Caesar1961	Cirrhosis12	ICG	plasma	indocyanine green	extraction_ratio	51.0	percent	Cirrhosis	Tab2
-Caesar1961	Cirrhosis15	ICG	plasma	indocyanine green	extraction_ratio	69.0	percent	Cirrhosis	Tab2
-Caesar1961	Cirrhosis17	ICG	plasma	indocyanine green	extraction_ratio	59.0	percent	Cirrhosis	Tab2
-Caesar1961	Cirrhosis19	ICG	plasma	indocyanine green	extraction_ratio	69.0	percent	Cirrhosis	Tab2
-Caesar1961	Cirrhosis27	ICG	plasma	indocyanine green	extraction_ratio	17.0	percent	Cirrhosis	Tab2
-Caesar1961	Cirrhosis23	ICG	plasma	indocyanine green	extraction_ratio	44.0	percent	Cirrhosis	Tab2
-Caesar1961	PVB28	ICG	plasma	indocyanine green	extraction_ratio	44.0	percent	Portalveinblock	Tab2
-Caesar1961	Misc35	ICG	plasma	indocyanine green	extraction_ratio	47.0	percent	Misc	Tab2
-Caesar1961	Misc33	ICG	plasma	indocyanine green	extraction_ratio	56.0	percent	Misc	Tab2
-Caesar1961	Misc36	ICG	plasma	indocyanine green	extraction_ratio	39.0	percent	Misc	Tab2
-Caesar1961	Misc34	ICG	plasma	indocyanine green	extraction_ratio	38.0	percent	Misc	Tab2
-Caesar1961	Control8	ICG	plasma	indocyanine green	kel	0.165	1/min	Controls	Tab2
-Caesar1961	Cirrhosis12	ICG	plasma	indocyanine green	kel	0.131	1/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis15	ICG	plasma	indocyanine green	kel	0.0797	1/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis17	ICG	plasma	indocyanine green	kel	0.073	1/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis19	ICG	plasma	indocyanine green	kel	0.0613	1/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis27	ICG	plasma	indocyanine green	kel	0.0185	1/min	Cirrhosis	Tab2
-Caesar1961	Cirrhosis23	ICG	plasma	indocyanine green	kel	0.0478	1/min	Cirrhosis	Tab2
-Caesar1961	PVB28	ICG	plasma	indocyanine green	kel	0.115	1/min	Portalveinblock	Tab2
-Caesar1961	Misc35	ICG	plasma	indocyanine green	kel	0.111	1/min	Misc	Tab2
-Caesar1961	Misc33	ICG	plasma	indocyanine green	kel	0.152	1/min	Misc	Tab2
-Caesar1961	Misc36	ICG	plasma	indocyanine green	kel	0.0778	1/min	Misc	Tab2
-Caesar1961	Misc34	ICG	plasma	indocyanine green	kel	0.133	1/min	Misc	Tab2
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Caesar1961	Cirrhosis	Cirrhosis12	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Cirrhosis12	NA	NA	51.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Cirrhosis	Cirrhosis12	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Cirrhosis12	NA	NA	1390.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Cirrhosis	Cirrhosis12	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Cirrhosis12_Tab2	NA	NA	0.131	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Cirrhosis	Cirrhosis15	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Cirrhosis15	NA	NA	69.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Cirrhosis	Cirrhosis15	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Cirrhosis15	NA	NA	770.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Cirrhosis	Cirrhosis15	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Cirrhosis15_Tab2	NA	NA	0.0797	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Cirrhosis	Cirrhosis17	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Cirrhosis17	NA	NA	59.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Cirrhosis	Cirrhosis17	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Cirrhosis17	NA	NA	750.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Cirrhosis	Cirrhosis17	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Cirrhosis17_Tab2	NA	NA	0.073	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Cirrhosis	Cirrhosis19	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Cirrhosis19	NA	NA	69.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Cirrhosis	Cirrhosis19	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Cirrhosis19	NA	NA	500.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Cirrhosis	Cirrhosis19	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Cirrhosis19_Tab2	NA	NA	0.0613	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Cirrhosis	Cirrhosis23	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Cirrhosis23	NA	NA	44.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Cirrhosis	Cirrhosis23	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Cirrhosis23	NA	NA	400.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Cirrhosis	Cirrhosis23	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Cirrhosis23_Tab2	NA	NA	0.0478	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Cirrhosis	Cirrhosis27	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Cirrhosis27	NA	NA	17.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Cirrhosis	Cirrhosis27	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Cirrhosis27	NA	NA	490.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Cirrhosis	Cirrhosis27	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Cirrhosis27_Tab2	NA	NA	0.0185	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Controls	Control8	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Control8	NA	NA	68.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Controls	Control8	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Control8	NA	NA	1290.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Controls	Control8	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Control8_Tab2	NA	NA	0.165	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Misc	Misc33	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Misc33	NA	NA	56.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Misc	Misc33	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Misc33	NA	NA	1570.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Misc	Misc33	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Misc33	NA	NA	0.152	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Misc	Misc34	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Misc34	NA	NA	38.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Misc	Misc34	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Misc34	NA	NA	1250.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Misc	Misc34	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Misc34	NA	NA	0.133	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Misc	Misc35	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Misc35	NA	NA	47.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Misc	Misc35	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Misc35	NA	NA	2320.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Misc	Misc35	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Misc35	NA	NA	0.111	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Misc	Misc36	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Misc36	NA	NA	39.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Misc	Misc36	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Misc36	NA	NA	1280.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Misc	Misc36	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Misc36	NA	NA	0.0778	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Caesar1961	Portalveinblock	PVB28	1	ICG	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_PVB28	NA	NA	44.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Caesar1961	Portalveinblock	PVB28	1	ICG	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_PVB28	NA	NA	1080.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Caesar1961	Portalveinblock	PVB28	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_PVB28	NA	NA	0.115	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA

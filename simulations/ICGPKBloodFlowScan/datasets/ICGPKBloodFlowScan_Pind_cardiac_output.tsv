@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	2sd	mean_sd	label	mean_unit
-Pind2016	ctpa		cardiac output	blood		6.4	1.9	0.95	tab2	l/min
-Pind2016	ctpb		cardiac output	blood		6.9	1.9	0.95	tab2	l/min
-Pind2016	ctpc		cardiac output	blood		7.8	2.1	1.05	tab2	l/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Pind2016	ctpa		83	dimensionless		cardiac output	sample mean			blood		cardiac_output_blood_ctpa				l/min	6.4	0.95	0.10427604699020582	l/min		l/min	0.14843749999999997				l/min		dimensionless		2 SD 1.9
+Pind2016	ctpb		140	dimensionless		cardiac output	sample mean			blood		cardiac_output_blood_ctpb				l/min	6.9	0.95	0.08028965419920907	l/min		l/min	0.13768115942028983				l/min		dimensionless		2 SD 1.9
+Pind2016	ctpc		102	dimensionless		cardiac output	sample mean			blood		cardiac_output_blood_ctpc				l/min	7.8	1.05	0.10396549201255081	l/min		l/min	0.13461538461538464				l/min		dimensionless		2 SD 2.1

@@ -1,8 +1,9 @@
 {
   "experiment_id": "ReferenceTimecourse",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -1348,7 +1349,8 @@
                 "value": 0.000649489174364763,
                 "unit": "millimole / liter / minute"
               }
-            }
+            },
+            "generator": "sbmlsim-core"
           },
           "coordinates": {}
         }
@@ -2648,7 +2650,8 @@
                 "value": 1.0,
                 "unit": "milligram / minute"
               }
-            }
+            },
+            "generator": "sbmlsim-core"
           },
           "coordinates": {}
         }
@@ -3849,7 +3852,8 @@
                 "value": 0.000649489174364763,
                 "unit": "millimole / liter / minute"
               }
-            }
+            },
+            "generator": "sbmlsim-core"
           },
           "coordinates": {}
         }

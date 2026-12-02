@@ -1,8 +1,8 @@
-study	individual	intervention	measurement_type	tissue	substance	value	group	bilirubin	value_unit
-Kawasaki1988	I6	ICG	clearance	blood	indocyanine green	3.71	cirrhosis	0.9	ml/min/kg
-Kawasaki1988	I8	ICG	clearance	blood	indocyanine green	3.92	cirrhosis	1.1	ml/min/kg
-Kawasaki1988	I10	ICG	clearance	blood	indocyanine green	6.39	cirrhosis	0.6	ml/min/kg
-Kawasaki1988	I11	ICG	clearance	blood	indocyanine green	5.8	cirrhosis	1.4	ml/min/kg
-Kawasaki1988	I18	ICG	clearance	blood	indocyanine green	2.94	cirrhosis	1.2	ml/min/kg
-Kawasaki1988	I21	ICG	clearance	blood	indocyanine green	2.58	cirrhosis	2.2	ml/min/kg
-Kawasaki1988	I22	ICG	clearance	blood	indocyanine green	2.54	cirrhosis	1.6	ml/min/kg
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	bilirubin
+Kawasaki1988	cirrhosis	I6	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I6			3.71	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.9
+Kawasaki1988	cirrhosis	I8	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I8			3.92	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	1.1
+Kawasaki1988	cirrhosis	I10	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I10			6.39	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.6
+Kawasaki1988	cirrhosis	I11	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I11			5.8	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	1.4
+Kawasaki1988	cirrhosis	I18	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I18			2.94	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	1.2
+Kawasaki1988	cirrhosis	I21	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I21			2.58	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	2.2
+Kawasaki1988	cirrhosis	I22	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I22			2.54	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	1.6

@@ -1,8 +1,9 @@
 {
   "experiment_id": "Grundmann1992",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -1223,7 +1224,7 @@
             },
             "yaxis": {
               "sid": "Fig2__plot0_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -1268,13 +1269,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot0_curve1",
                 "name": "Grundmann 1992 bolus 1",
-                "x": "Fig2A_indocyanine_green_ICG1__time",
-                "y": "Fig2A_indocyanine_green_ICG1__mean",
+                "x": "Fig2_icg_ICG1__time",
+                "y": "Fig2_icg_ICG1__mean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1300,13 +1303,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2__plot0_curve2",
                 "name": "Grundmann 1992 bolus 2",
-                "x": "Fig2A_indocyanine_green_ICG2__time",
-                "y": "Fig2A_indocyanine_green_ICG2__mean",
+                "x": "Fig2_icg_ICG2__time",
+                "y": "Fig2_icg_ICG2__mean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1332,18 +1337,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

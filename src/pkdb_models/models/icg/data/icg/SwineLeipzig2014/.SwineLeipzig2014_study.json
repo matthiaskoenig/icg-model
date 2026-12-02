@@ -1,0 +1,33 @@
+{
+  "study": "SwineLeipzig2014",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": null,
+  "pkdb_id": null,
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".SwineLeipzig2014_TabGroups.tsv": "4199506f193ac24a5370baa432d456ce466b4cf6a74bd43a0609b896c52e5fec",
+    ".SwineLeipzig2014_TabIndividuals.tsv": "0151e996587a740063c9ef4a26a269d443468bf08f2446e83996c7c5fa85d698",
+    ".SwineLeipzig2014_TabInterventions.tsv": "7820ae9dfb3146e48379a3f452701939043baa8d614f3ec6204722aa046e7e6f",
+    ".SwineLeipzig2014_TabSUS05.tsv": "c2403f40d644b3697fed019c50b7d2d17ebb14db81e03874a2682df59a4f5d0b",
+    ".SwineLeipzig2014_TabSUS07.tsv": "8cf5c8ff2a6f4be7ec94041ac2ecce6fb2b4ff8350b73df6b1be8b49d5439855",
+    ".SwineLeipzig2014_TabSUS08.tsv": "28459b34709ed7674bb136589f71d93f8d935dfb910205af93ddf276591bed15",
+    ".SwineLeipzig2014_TabSUS09.tsv": "b6ac68c90c2589b766553ee08e52b841e1c9c252c2ae99aeb2d68f591eaa1f7e",
+    ".SwineLeipzig2014_TabSUS10.tsv": "6e6c736c0b642d237e616c0bf0ed30428c61af2f6efa88cad646cb051ac0eeb9",
+    ".SwineLeipzig2014_TabSUS11.tsv": "f0f4578989ec42c197f54d606941a0dcdd4c10387bb85f6a9a6c59a8c5127df0",
+    ".SwineLeipzig2014_TabSUS12.tsv": "2842301d8d77c853ae8c3358120aad83d91a00b7113c4ab0e19f88e7fa418775",
+    ".SwineLeipzig2014_TabSUS14.tsv": "c7f6ef3a02994c4f45b9527a9f27b45ac213f78a08f7a87404e7b57a00460fe2",
+    ".SwineLeipzig2014_TabSUS15.tsv": "b1b9aa9c7d8674f38a2778dec65c58d4b883929814393f38f7eb4dc94a5d32bf",
+    ".SwineLeipzig2014_TabSUS16.tsv": "9254bf259e2b489ee063f849917dcf706c1dd0828bf74e3c1398ee11433c19c2",
+    ".SwineLeipzig2014_TabSUS18.tsv": "3fa94fb490efe8606cee8d7542973b20a0f7c5cb580d98437de49d6e7fa05ecb",
+    ".SwineLeipzig2014_TabSUS20.tsv": "b3ec5f67702c819e7a27bb47d0a9140f600c1bb687fb57a85e611592b4a0a124",
+    ".SwineLeipzig2014_TabSUS21.tsv": "bfd74b0fd2bcc085b01840eed5cc0992afa9e7ed1ef851b44c7a901a4b37bb03",
+    ".SwineLeipzig2014_TabSUS23.tsv": "c20e5f5c56a77f3996e88a0d42adaecc6edae5b58fbe16f4fa64da6e86dc8d3a",
+    ".SwineLeipzig2014_TabSUS24.tsv": "c273589074ddb083c1deb00b5a074e3114a79d8e153cafc9137dc5b69ef40f27"
+  },
+  "versions": {}
+}

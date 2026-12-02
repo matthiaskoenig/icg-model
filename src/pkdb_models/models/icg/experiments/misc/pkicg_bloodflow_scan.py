@@ -3,14 +3,13 @@
 from typing import override
 
 import numpy as np
-from matplotlib.axes import Axes
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class ICGPKBloodFlowScan(ICGSimulationExperiment):
@@ -32,30 +31,30 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                 dsets[self.to_sid(f"Grundmann_{measurement_type}")] = dset
 
         df = self.load_dataframe("Tab2", study="Pind2016")
-        for measurement in df.measurement.unique():
+        for measurement in df.measurement_type.unique():
             if measurement in ["retention ratio", "clearance", "hbf", "cardiac output"]:
-                df_subset = df.copy()[df.measurement == measurement]
+                df_subset = df.copy()[df.measurement_type == measurement]
                 dset = DataSet.from_df(df_subset, self.ureg)
                 dsets[self.to_sid(f"Pind_{measurement}")] = dset
 
         df = self.load_dataframe("Tab2", study="Moeller1998")
-        for measurement in df.measurement.unique():
-            df_subset = df.copy()[df.measurement == measurement]
+        for measurement in df.measurement_type.unique():
+            df_subset = df.copy()[df.measurement_type == measurement]
             dset = DataSet.from_df(df_subset, self.ureg)
             dsets[self.to_sid(f"Moeller1998_{measurement}")] = dset
 
         df = self.load_dataframe("Tab2", study="Moeller2018")
-        for measurement in df.measurement.unique():
+        for measurement in df.measurement_type.unique():
             df_subset = df.copy()[
-                (df.measurement == measurement) & (df.group != "Controls")
+                (df.measurement_type == measurement) & (df.group != "Controls")
             ]
             dset = DataSet.from_df(df_subset, self.ureg)
             dsets[self.to_sid(f"Moeller2018_{measurement}")] = dset
 
         df = self.load_dataframe("Tab3", study="Skak1987")
-        for measurement in df.measurement.unique():
+        for measurement in df.measurement_type.unique():
             df_subset = df.copy()[
-                (df.measurement == measurement) & (df.group == "healthy")
+                (df.measurement_type == measurement) & (df.group == "healthy")
             ]
             dset = DataSet.from_df(df_subset, self.ureg)
             dsets[self.to_sid(f"Skak_{measurement}")] = dset
@@ -94,7 +93,7 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
         return tcscans
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
 
         return {
@@ -104,7 +103,7 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
 
     def plot_ctp_data(
         self,
-        ax: Axes,
+        plot: ChartPlot,
         xdset: DataSet,
         ydset: DataSet,
         label: str,
@@ -114,7 +113,7 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
         """Plot the mean and SD of the groups CTP A-C of a study.
 
         Args:
-            ax: the axes to plot in.
+            plot: the panel to plot in.
             xdset: the data of the x-axis, the groups CTP A-C.
             ydset: the data of the y-axis, the groups CTP A-C.
             label: the label of the data.
@@ -129,7 +128,8 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
             y = y * factor
             y_sd = y_sd * factor
         for k, color in enumerate(list(self.cirrhosis_colors.values())[1:]):
-            ax.errorbar(
+            errorbar(
+                plot,
                 x[k],
                 y[k],
                 xerr=x_sd[k],
@@ -137,14 +137,13 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                 marker=marker,
                 color=color,
                 label=label if k == 0 else None,
-                linestyle="",
             )
 
-    def plot_grundmann1992(self, ax: Axes, pk_key: str, xdset: DataSet) -> None:
+    def plot_grundmann1992(self, plot: ChartPlot, pk_key: str, xdset: DataSet) -> None:
         """Plot the data of the controls of Grundmann1992.
 
         Args:
-            ax: the axes to plot in.
+            plot: the panel to plot in.
             pk_key: the pharmacokinetic parameter, `thalf_kel` or `cl_kel`.
             xdset: the data of the x-axis.
         """
@@ -155,44 +154,44 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                 ]
             )
         ]
-        ax.errorbar(
+        errorbar(
+            plot,
             xdset["mean"].to_numpy(),
             ydset["mean"].to_numpy(),
             xerr=xdset["mean_sd"].to_numpy(),
             yerr=ydset["mean_sd"].to_numpy(),
-            marker="s",
+            marker="square",
             color="black",
             label="Grundmann 1992 controls",
-            linestyle="",
         )
 
-    def plot_pind2016(self, ax: Axes, pk_key: str, xdset: DataSet) -> None:
+    def plot_pind2016(self, plot: ChartPlot, pk_key: str, xdset: DataSet) -> None:
         """Plot the data of the groups CTP A-C of Pind2016.
 
         Args:
-            ax: the axes to plot in.
+            plot: the panel to plot in.
             pk_key: the pharmacokinetic parameter, `icgr15` or `cl_kel`.
             xdset: the data of the x-axis.
         """
         if pk_key == "icgr15":
             self.plot_ctp_data(
-                ax,
+                plot,
                 xdset=xdset,
                 ydset=self._datasets["Pind_retention_ratio"],
                 label="Pind 2016 CTP A-C",
-                marker="s",
+                marker="square",
                 factor=100,  # [-] -> [%]
             )
         else:
             self.plot_ctp_data(
-                ax,
+                plot,
                 xdset=xdset,
                 ydset=self._datasets["Pind_clearance"],
                 label="Pind 2016 CTP A-C",
-                marker="s",
+                marker="square",
             )
 
-    def fig_icgpk_vs_bloodflow_cirrhosis(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_bloodflow_cirrhosis(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the hepatic blood flow.
 
         Returns:
@@ -201,10 +200,20 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
+            chart, plot = base_chart(
+                x=ChartAxis(label=f"Hepatic blood flow [{self.unit_bloodflow}]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    max=1550 if pk_key == "cl_kel" else self.pk_limits[pk_key],
+                ),
+            )
             # the hepatic blood flow of the model at 75 kg
-            ax.axvline(
-                x=self.hepatic_bloodflow().magnitude, color="grey", linestyle="--"
+            plot.rule(
+                self.hepatic_bloodflow().magnitude,
+                orientation="vertical",
+                color="grey",
+                line="dashed",
+                width=1.5,
             )
 
             for key in self.cirrhosis_map:
@@ -214,7 +223,7 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "Qh", self.unit_bloodflow)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -223,18 +232,10 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                     label=key,
                 )
 
-            ax.set_xlabel(
-                f"Hepatic blood flow [{self.unit_bloodflow}]", fontdict=self.font
-            )
-            ax.set_ylabel(
-                f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                fontdict=self.font,
-            )
-
             # add data from Grundmann1992
             if pk_key in ["thalf_kel", "cl_kel"]:
                 self.plot_grundmann1992(
-                    ax, pk_key=pk_key, xdset=self._datasets["Grundmann_hbf"]
+                    plot, pk_key=pk_key, xdset=self._datasets["Grundmann_hbf"]
                 )
 
             # add data from Skak1987
@@ -248,36 +249,38 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                 y_mean = np.mean(y_skak) * 1000
                 x_sd = np.std(x_skak) / (1 - hct)
                 y_sd = np.std(y_skak) * 1000
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x_mean.magnitude,
                     y_mean.magnitude,
                     xerr=x_sd.magnitude,
                     yerr=y_sd.magnitude,
-                    marker="^",
+                    marker="triangle",
                     color="black",
                     label="Skak 1987 controls",
-                    linestyle="",
                 )
 
             # add data from Pind2016
             if pk_key in ["icgr15", "cl_kel"]:
-                self.plot_pind2016(ax, pk_key=pk_key, xdset=self._datasets["Pind_hbf"])
+                self.plot_pind2016(
+                    plot, pk_key=pk_key, xdset=self._datasets["Pind_hbf"]
+                )
 
             # add data from Moeller1998
             if pk_key == "cl_kel":
                 self.plot_ctp_data(
-                    ax,
+                    plot,
                     xdset=self._datasets["Moeller1998_hbf"],
                     ydset=self._datasets["Moeller1998_clearance"],
                     label="Moeller 1998 CTP A-C",
-                    marker="D",
+                    marker="diamond",
                     factor=1000,  # l -> ml
                 )
 
             # add data from Moeller 2018
             if pk_key in ["icgr15", "thalf_kel", "icgpdr"]:
                 self.plot_ctp_data(
-                    ax,
+                    plot,
                     xdset=self._datasets["Moeller2018_hbf"],
                     ydset=self._datasets[
                         {
@@ -287,20 +290,15 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                         }[pk_key]
                     ],
                     label="Moeller 2018 CTP A-C",
-                    marker="^",
+                    marker="triangle",
                     # 1/min -> %/min
                     factor=100 if pk_key == "icgpdr" else None,
                 )
 
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            if pk_key == "cl_kel":
-                ax.set_ylim(top=1550)
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f"fig_bf_cir{pk_key}"] = f
+            figures[f"fig_bf_cir{pk_key}"] = chart
         return figures
 
-    def fig_icgpk_vs_cardiac_output_cirrhosis(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_cardiac_output_cirrhosis(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the cardiac output.
 
         Returns:
@@ -309,12 +307,20 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
+            chart, plot = base_chart(
+                x=ChartAxis(label=f"Cardiac output [{self.unit_bloodflow}]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    max=self.pk_limits[pk_key],
+                ),
+            )
             # the cardiac output of the model at 75 kg (75 ml/min/kg)
-            ax.axvline(
-                x=self.hepatic_bloodflow().magnitude / 0.255,
+            plot.rule(
+                self.hepatic_bloodflow().magnitude / 0.255,
+                orientation="vertical",
                 color="grey",
-                linestyle="--",
+                line="dashed",
+                width=1.5,
             )
 
             for key in self.cirrhosis_map:
@@ -325,7 +331,7 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "QC", self.unit_bloodflow)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -334,28 +340,19 @@ class ICGPKBloodFlowScan(ICGSimulationExperiment):
                     label=key,
                 )
 
-                ax.set_xlabel(
-                    f"Cardiac output [{self.unit_bloodflow}]", fontdict=self.font
-                )
-                ax.set_ylabel(
-                    f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                    fontdict=self.font,
-                )
-
             # add data from Grundmann1992
             if pk_key in ["thalf_kel", "cl_kel"]:
                 self.plot_grundmann1992(
-                    ax, pk_key=pk_key, xdset=self._datasets["Grundmann_cardiac_output"]
+                    plot,
+                    pk_key=pk_key,
+                    xdset=self._datasets["Grundmann_cardiac_output"],
                 )
 
             # add data from Pind2016
             if pk_key in ["icgr15", "cl_kel"]:
                 self.plot_pind2016(
-                    ax, pk_key=pk_key, xdset=self._datasets["Pind_cardiac_output"]
+                    plot, pk_key=pk_key, xdset=self._datasets["Pind_cardiac_output"]
                 )
 
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f"fig_co_cir{pk_key}"] = f
+            figures[f"fig_co_cir{pk_key}"] = chart
         return figures

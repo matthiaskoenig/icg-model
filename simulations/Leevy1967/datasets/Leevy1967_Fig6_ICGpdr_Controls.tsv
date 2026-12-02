@@ -1,11 +1,11 @@
-study	individual	measurement	substance	tissue	x_intervention	y_intervention	x	y	x_unit	y_unit	group
-Leevy1967	Fig6_Control1	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	19.965408	28.660439	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control2	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	20.700293	25.09918	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control3	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	21.127758	30.09739	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control4	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	21.849491	30.799953	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control5	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	22.502604	30.061092	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control6	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	23.514826	25.578463	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control7	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	24.323797	24.746939	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control8	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	25.48172	32.502876	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control9	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	26.117386	27.65369	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control10	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	26.497196	28.787096	percent/min	percent/min	Controls
+individual	pdr_0p5	pdr_0p5_unit	pdr_5	pdr_5_unit
+Fig6_Control1	28.660439	percent/min	19.965408	percent/min
+Fig6_Control2	25.09918	percent/min	20.700293	percent/min
+Fig6_Control3	30.09739	percent/min	21.127758	percent/min
+Fig6_Control4	30.799953	percent/min	21.849491	percent/min
+Fig6_Control5	30.061092	percent/min	22.502604	percent/min
+Fig6_Control6	25.578463	percent/min	23.514826	percent/min
+Fig6_Control7	24.746939	percent/min	24.323797	percent/min
+Fig6_Control8	32.502876	percent/min	25.48172	percent/min
+Fig6_Control9	27.65369	percent/min	26.117386	percent/min
+Fig6_Control10	28.787096	percent/min	26.497196	percent/min

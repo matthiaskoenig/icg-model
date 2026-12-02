@@ -1,9 +1,8 @@
-study	name	group_count	parent	measurement	choice	count
-Seyama2009	all	38	NA	species	homo sapiens	38
-Seyama2009	all	38	NA	healthy	N	38
-Seyama2009	all	38	NA	disease	liver cirrhosis	28
-Seyama2009	all	38	NA	sex	NR	38
-Seyama2009	Survivors	28	all	sex	NR	28
-Seyama2009	Nonsurvivors	10	all	sex	NR	10
-Seyama2009	noncirrhotic_surv	9	all	sex	NR	9
-Seyama2009	noncirrhotic_nonsurv	1	all	sex	NR	1
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Seyama2009	all	38	NA	disease	28	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Seyama2009	all	38	NA	healthy	38	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Seyama2009	all	38	NA	sex	38	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Seyama2009	all	38	NA	species	38	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Seyama2009	noncirrhotic_surv	9	all	sex	9	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Seyama2009	Nonsurvivors	10	all	sex	10	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Seyama2009	Survivors	28	all	sex	28	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA

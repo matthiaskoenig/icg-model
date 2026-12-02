@@ -1,13 +1,13 @@
-study	group	intervention	tissue	substance	measurement	mean	se	unit
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.193	0.011	1/min
-Okochi2002	all	ICG	plasma	bilirubin	concentration_ss	0.73	0.05	mg/dl
-Okochi2002	all	ICG	plasma	ast	concentration_ss	48.8	8.5	IU/l
-Okochi2002	all	ICG	plasma	alt	concentration_ss	62.6	12.9	IU/l
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.224	0.014	1/min
-Okochi2002	cirrhotic	ICG	plasma	bilirubin	concentration_ss	0.78	0.07	mg/dl
-Okochi2002	cirrhotic	ICG	plasma	ast	concentration_ss	28.7	6.7	IU/l
-Okochi2002	cirrhotic	ICG	plasma	alt	concentration_ss	40.1	13.9	IU/l
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.161	0.012	1/min
-Okochi2002	noncirrhotic	ICG	plasma	bilirubin	concentration_ss	0.68	0.07	mg/dl
-Okochi2002	noncirrhotic	ICG	plasma	ast	concentration_ss	68.9	13.3	IU/l
-Okochi2002	noncirrhotic	ICG	plasma	alt	concentration_ss	85.0	20.2	IU/l
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Okochi2002	all	NA	22	ICG	concentration_ss	sample mean	NA	alt	plasma	NA	concentration_ss_alt_plasma_ICG_all	NA	NA	NA	62.6	NA	60.506363301722246	12.9	0.9665553243086621	NA	NA	NA	NA	NA	IU/l	NA
+Okochi2002	all	NA	22	ICG	concentration_ss	sample mean	NA	ast	plasma	NA	concentration_ss_ast_plasma_ICG_all	NA	NA	NA	48.8	NA	39.86853395849915	8.5	0.8169781548872777	NA	NA	NA	NA	NA	IU/l	NA
+Okochi2002	all	NA	22	ICG	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_all	NA	NA	NA	0.73	NA	0.2345207879911715	0.05	0.3212613534125637	NA	NA	NA	NA	NA	mg/dl	NA
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_all	NA	NA	NA	0.193	NA	0.05159457335805773	0.011	0.26732939563760477	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	concentration_ss	sample mean	NA	alt	plasma	NA	concentration_ss_alt_plasma_ICG_cirrhotic	NA	NA	NA	40.1	NA	46.10108458594006	13.9	1.1496529821930188	NA	NA	NA	NA	NA	IU/l	NA
+Okochi2002	cirrhotic	NA	11	ICG	concentration_ss	sample mean	NA	ast	plasma	NA	concentration_ss_ast_plasma_ICG_cirrhotic	NA	NA	NA	28.7	NA	22.22138609538118	6.7	0.7742643238808774	NA	NA	NA	NA	NA	IU/l	NA
+Okochi2002	cirrhotic	NA	11	ICG	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_cirrhotic	NA	NA	NA	0.78	NA	0.232163735324878	0.07	0.29764581451907435	NA	NA	NA	NA	NA	mg/dl	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_cirrhotic	NA	NA	NA	0.224	NA	0.0464327470649756	0.014	0.2072890493972125	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	concentration_ss	sample mean	NA	alt	plasma	NA	concentration_ss_alt_plasma_ICG_noncirrhotic	NA	NA	NA	85.0	NA	66.99582076517908	20.2	0.7881861266491657	NA	NA	NA	NA	NA	IU/l	NA
+Okochi2002	noncirrhotic	NA	11	ICG	concentration_ss	sample mean	NA	ast	plasma	NA	concentration_ss_ast_plasma_ICG_noncirrhotic	NA	NA	NA	68.9	NA	44.11110971172682	13.3	0.6402192991542354	NA	NA	NA	NA	NA	IU/l	NA
+Okochi2002	noncirrhotic	NA	11	ICG	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_noncirrhotic	NA	NA	NA	0.68	NA	0.232163735324878	0.07	0.3414172578307029	NA	NA	NA	NA	NA	mg/dl	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_noncirrhotic	NA	NA	NA	0.161	NA	0.0397994974842648	0.012	0.24720184772835277	NA	NA	NA	NA	NA	1/min	NA

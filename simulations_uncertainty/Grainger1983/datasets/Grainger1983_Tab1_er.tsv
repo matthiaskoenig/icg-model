@@ -1,6 +1,6 @@
-study	subject	intervention	measurement	substance	tissue	time	time_unit	value	count	value_unit	count_unit
-Grainger1983	2	ICG	extraction_ratio	indocyanine green	plasma	6	min	0.73	1	dimensionless	dimensionless
-Grainger1983	1	ICG	extraction_ratio	indocyanine green	plasma	7	min	0.73	1	dimensionless	dimensionless
-Grainger1983	5	ICG	extraction_ratio	indocyanine green	plasma	7	min	0.82	1	dimensionless	dimensionless
-Grainger1983	3	ICG	extraction_ratio	indocyanine green	plasma	9	min	0.69	1	dimensionless	dimensionless
-Grainger1983	4	ICG	extraction_ratio	indocyanine green	plasma	10	min	0.79	1	dimensionless	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grainger1983	all	2.0	1	dimensionless	ICG	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_2	6.0	min	0.73	dimensionless				dimensionless		dimensionless					dimensionless		dimensionless		
+Grainger1983	all	1.0	1	dimensionless	ICG	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_1	7.0	min	0.73	dimensionless				dimensionless		dimensionless					dimensionless		dimensionless		
+Grainger1983	all	5.0	1	dimensionless	ICG	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_5	7.0	min	0.82	dimensionless				dimensionless		dimensionless					dimensionless		dimensionless		
+Grainger1983	all	3.0	1	dimensionless	ICG	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_3	9.0	min	0.69	dimensionless				dimensionless		dimensionless					dimensionless		dimensionless		
+Grainger1983	all	4.0	1	dimensionless	ICG	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_4	10.0	min	0.79	dimensionless				dimensionless		dimensionless					dimensionless		dimensionless		

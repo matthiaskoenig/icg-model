@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -201,15 +202,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <span class="sub">simulation experiment</span>
     <div class="badges">
 <span class="badge">models <b>1</b></span>
-<span class="badge">datasets <b>28</b></span>
+<span class="badge">datasets <b>22</b></span>
 <span class="badge">figures <b>7</b></span>
     </div>
   </div>
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -237,8 +237,8 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
       <tr><td class="mono">Tab1Mean_concentration_ss</td><td><a href="datasets/Leevy1962_Tab1Mean_concentration_ss.tsv">datasets/Leevy1962_Tab1Mean_concentration_ss.tsv</a></td></tr>
-      <tr><td class="mono">Tab1Mean_extraction_ratio</td><td><a href="datasets/Leevy1962_Tab1Mean_extraction_ratio.tsv">datasets/Leevy1962_Tab1Mean_extraction_ratio.tsv</a></td></tr>
       <tr><td class="mono">Tab1Mean_excretion_rate</td><td><a href="datasets/Leevy1962_Tab1Mean_excretion_rate.tsv">datasets/Leevy1962_Tab1Mean_excretion_rate.tsv</a></td></tr>
+      <tr><td class="mono">Tab1Mean_extraction_ratio</td><td><a href="datasets/Leevy1962_Tab1Mean_extraction_ratio.tsv">datasets/Leevy1962_Tab1Mean_extraction_ratio.tsv</a></td></tr>
       <tr><td class="mono">Tab1Mean_hbf</td><td><a href="datasets/Leevy1962_Tab1Mean_hbf.tsv">datasets/Leevy1962_Tab1Mean_hbf.tsv</a></td></tr>
       <tr><td class="mono">Tab1_icg</td><td><a href="datasets/Leevy1962_Tab1_icg.tsv">datasets/Leevy1962_Tab1_icg.tsv</a></td></tr>
       <tr><td class="mono">Tab1_ER</td><td><a href="datasets/Leevy1962_Tab1_ER.tsv">datasets/Leevy1962_Tab1_ER.tsv</a></td></tr>
@@ -249,21 +249,15 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <tr><td class="mono">Tab2_HBF</td><td><a href="datasets/Leevy1962_Tab2_HBF.tsv">datasets/Leevy1962_Tab2_HBF.tsv</a></td></tr>
       <tr><td class="mono">Fig1_icg_ar</td><td><a href="datasets/Leevy1962_Fig1_icg_ar.tsv">datasets/Leevy1962_Fig1_icg_ar.tsv</a></td></tr>
       <tr><td class="mono">Fig1_icg_hv</td><td><a href="datasets/Leevy1962_Fig1_icg_hv.tsv">datasets/Leevy1962_Fig1_icg_hv.tsv</a></td></tr>
+      <tr><td class="mono">Tab9_ER_ICG0p5</td><td><a href="datasets/Leevy1962_Tab9_ER_ICG0p5.tsv">datasets/Leevy1962_Tab9_ER_ICG0p5.tsv</a></td></tr>
       <tr><td class="mono">Tab9_ER_ICG0p15</td><td><a href="datasets/Leevy1962_Tab9_ER_ICG0p15.tsv">datasets/Leevy1962_Tab9_ER_ICG0p15.tsv</a></td></tr>
       <tr><td class="mono">Tab9_ER_ICG0p25</td><td><a href="datasets/Leevy1962_Tab9_ER_ICG0p25.tsv">datasets/Leevy1962_Tab9_ER_ICG0p25.tsv</a></td></tr>
-      <tr><td class="mono">Tab9_ER_ICG0p5</td><td><a href="datasets/Leevy1962_Tab9_ER_ICG0p5.tsv">datasets/Leevy1962_Tab9_ER_ICG0p5.tsv</a></td></tr>
       <tr><td class="mono">Tab4_concentration_ss_Controls</td><td><a href="datasets/Leevy1962_Tab4_concentration_ss_Controls.tsv">datasets/Leevy1962_Tab4_concentration_ss_Controls.tsv</a></td></tr>
       <tr><td class="mono">Tab4_concentration_ss_Cirrhosis</td><td><a href="datasets/Leevy1962_Tab4_concentration_ss_Cirrhosis.tsv">datasets/Leevy1962_Tab4_concentration_ss_Cirrhosis.tsv</a></td></tr>
       <tr><td class="mono">Tab4_extraction_ratio_Controls</td><td><a href="datasets/Leevy1962_Tab4_extraction_ratio_Controls.tsv">datasets/Leevy1962_Tab4_extraction_ratio_Controls.tsv</a></td></tr>
       <tr><td class="mono">Tab4_extraction_ratio_Cirrhosis</td><td><a href="datasets/Leevy1962_Tab4_extraction_ratio_Cirrhosis.tsv">datasets/Leevy1962_Tab4_extraction_ratio_Cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_ICG_extraction_ratio_Cirrhosis</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_ICG_extraction_ratio_Cirrhosis.tsv">datasets/Leevy1962_Caesar1961_Tab3_ICG_extraction_ratio_Cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_ICG_extraction_ratio_Controls</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_ICG_extraction_ratio_Controls.tsv">datasets/Leevy1962_Caesar1961_Tab3_ICG_extraction_ratio_Controls.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_ICG_concentration_ss_Cirrhosis</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_ICG_concentration_ss_Cirrhosis.tsv">datasets/Leevy1962_Caesar1961_Tab3_ICG_concentration_ss_Cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_ICG_concentration_ss_Controls</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_ICG_concentration_ss_Controls.tsv">datasets/Leevy1962_Caesar1961_Tab3_ICG_concentration_ss_Controls.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_ICG_hbf_Cirrhosis</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_ICG_hbf_Cirrhosis.tsv">datasets/Leevy1962_Caesar1961_Tab3_ICG_hbf_Cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_ICG_hbf_Controls</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_ICG_hbf_Controls.tsv">datasets/Leevy1962_Caesar1961_Tab3_ICG_hbf_Controls.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_bilirubin_Cirrhosis</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_bilirubin_Cirrhosis.tsv">datasets/Leevy1962_Caesar1961_Tab3_bilirubin_Cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Caesar1961_Tab3_bilirubin_Controls</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_bilirubin_Controls.tsv">datasets/Leevy1962_Caesar1961_Tab3_bilirubin_Controls.tsv</a></td></tr>
+      <tr><td class="mono">Caesar1961_Tab3_Cirrhosis</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_Cirrhosis.tsv">datasets/Leevy1962_Caesar1961_Tab3_Cirrhosis.tsv</a></td></tr>
+      <tr><td class="mono">Caesar1961_Tab3_Controls</td><td><a href="datasets/Leevy1962_Caesar1961_Tab3_Controls.tsv">datasets/Leevy1962_Caesar1961_Tab3_Controls.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -275,71 +269,64 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_dose</span>
       <span class="exp">
-<a href="Leevy1962_fig_dose.svg">svg</a>      </span>
+<a href="Leevy1962_fig_dose.svg">svg</a><a href="Leevy1962_fig_dose.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_dose.svg" alt="fig_dose">
-    </figure>
+    <figure data-figure="fig_dose">
+  <img loading="lazy" src="Leevy1962_fig_dose.svg" alt="fig_dose" width="432" height="432">  <script type="application/json" data-figure-spec="fig_dose">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: 0.15 mg/kg","legend":"Sim: 0.15 mg/kg","axis":"y","style":{"color":"#ffa500","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ffa500","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0012744963340007034,0.0114629,0.0294131,0.0901806,0.23732,0.30092,0.361755,0.422728,0.464305,0.505883,0.551618,0.597353,0.647245,0.701296,0.757709,0.82039,0.895608,0.989629,1.44117,1.60624,1.80467,2.23757,2.80591,3.41192,4.00431,4.60058,5.19684,5.71856,6.24029,6.80177,7.25096,7.81244,8.26163,8.82311,9.27229,9.72148,10.1707,10.6198,11.1813,11.6305,12.0797,12.5289,13.0904,13.9887,14.9994,16.0108,18.3738,19.2177,19.8929,20.7368,21.4119,21.9183,22.2559,22.931,23.4374,23.7749,24.2813,24.6189,24.9565,25.4628,25.8004,26.3067,26.6443,27.1507,27.4882,27.9946,28.5022,29.0097,29.5172,30.0],"y":[0.0,0.9999569490254074,0.998508,0.993773,0.974648,0.918183,0.895889,0.87786,0.863192,0.855026,0.848203,0.842074,0.837198,0.833083,0.829788,0.827366,0.825593,0.824357,0.823654,0.823003,0.822434,0.821481,0.818902,0.815077,0.810601,0.805808,0.800539,0.794795,0.78936,0.783523,0.776775,0.771016,0.763354,0.756845,0.748225,0.740937,0.7333,0.725312,0.716978,0.70608,0.696987,0.687573,0.6778502296397481,0.66529,0.644345,0.619751,0.594371,0.534274,0.513303,0.496969,0.477282,0.462231,0.451402,0.444419,0.431048,0.421564,0.415508,0.406834,0.401326,0.39604,0.388526,0.383793,0.377103,0.372914,0.367027,0.363363,0.358247,0.353564,0.349308,0.345464,0.34217]},{"id":"e1","kind":"curve","label":"Leevy 1962 0.15 mg/kg","legend":"Leevy 1962 0.15 mg/kg","axis":"y","style":{"color":"#ffa500","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffa500","edge":"#000000","edge_width":1.0}},"x":[8.0,8.0],"y":[0.6900000000000001,0.748]},{"id":"e2","kind":"curve","label":"Sim: 0.25 mg/kg","legend":"Sim: 0.25 mg/kg","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#008000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00120121,0.0114866,0.0300185,0.0911854,0.240504,0.301872,0.360074,0.42151,0.460312,0.502346,0.544381,0.589722,0.638344,0.691829,0.745314,0.808523,0.84742,0.886339,0.981283,1.06162,1.30272,1.45668,1.63264,1.84792,2.36217,2.9684,3.57253,4.19924,4.79757,5.39659,5.99561,6.50905,7.022498715672724,7.53594,7.96464,8.47974,8.99484,9.50993,10.025031211636346,10.4114,10.7977,11.3128,11.6991,12.2142,12.7293,13.2444,13.6307,14.1458,14.6609,15.176,16.0774,17.8803,18.6529,19.4256,20.0694,20.8421,21.2284,21.6147,22.0011,22.3878,22.9679,23.548,23.9347,24.3214,24.7082,25.0949,25.4816,25.8684,26.4485,26.8352,27.2219,27.6086,28.1887,28.5755,29.1556,29.5423,30.0],"y":[0.0,0.9999652692968793,0.998502,0.9936,0.974287,0.916669,0.894976,0.877409,0.862248,0.854376,0.847203,0.841297,0.836169,0.831893,0.828394,0.825903,0.823945,0.823142,0.822569,0.821834,0.821637,0.821558,0.821298,0.820697,0.819656,0.816543,0.812350393294018,0.807696,0.80233,0.796656,0.790402,0.783536,0.777138,0.770243,0.762832,0.756234,0.7478,0.738798,0.729219,0.719055,0.711046,0.702708,0.691082,0.681988,0.669377,0.656233,0.642585,0.632041,0.617605,0.602784,0.587633,0.560512,0.50528,0.481825,0.458856,0.440252,0.41874989418595754,0.408389,0.398316,0.388547,0.379087,0.365526,0.352746,0.344673,0.336962,0.329616,0.322635,0.316018,0.309761,0.301044,0.29567,0.290637,0.285937,0.279493,0.275588,0.270291,0.267119,0.263719]},{"id":"e3","kind":"curve","label":"Leevy 1962 0.25 mg/kg","legend":"Leevy 1962 0.25 mg/kg","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#008000","edge":"#000000","edge_width":1.0}},"x":[8.0,8.0],"y":[0.68,0.7709999999999999]},{"id":"e4","kind":"curve","label":"Sim: 0.5 mg/kg","legend":"Sim: 0.5 mg/kg","axis":"y","style":{"color":"#a52a2a","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#a52a2a","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00105658,0.0117907,0.0312577,0.0937148,0.24792,0.311367,0.368142,0.424917,0.461654,0.501731,0.541807,0.585224,0.62864,0.677125,0.727419,0.787772,0.828007,0.868242,0.913506,0.968829,1.05966,1.32476,1.46567,1.66029,1.8951,2.46235,3.08873,3.71935,4.313502583962024,4.90766,5.53816,6.07859,6.61903,7.15946,7.69989,8.24033,8.78076,9.3212,9.77156,10.2219,10.6723,11.1678,11.5732,11.9786,12.5191,12.9245,13.4651,13.8705,14.2759,14.6813,15.2219,16.1678,17.9246,18.6003,19.276,19.9516,20.357,20.7625,21.4381,21.8435,22.249,22.6544,22.9246,23.33,23.7355,24.1409,24.5463,24.9517,25.3571,25.7625,26.2359,26.6421,27.0483,27.4545,28.0639,28.4701,29.0794,29.4856,30.0],"y":[0.0,0.999973825480854,0.998435,0.993245,0.97337,0.912998,0.890239,0.872811,0.858379,0.850586,0.84337,0.837376,0.832107,0.827941,0.824389,0.821704,0.81953,0.818565,0.817896,0.817411,0.817095,0.816967,0.817178,0.817035,0.816464,0.815396,0.812064,0.807739,0.802751,0.797427,0.791453,0.784355,0.777609,0.770213,0.762134,0.753339,0.743797,0.733478,0.722359,0.712468,0.702,0.690952,0.678127,0.667116,0.655647,0.639662,0.627174,0.609894,0.596494,0.582749,0.568692,0.549526,0.515093,0.449892,0.425049,0.400673,0.376963,0.363134,0.349645,0.328002,0.315561,0.303555,0.292,0.284554,0.273779,0.263481,0.253664,0.244329,0.235472,0.227089,0.219172,0.210505,0.2035504659413157,0.197029,0.190926,0.182525,0.177404,0.1704,0.166161,0.161255]},{"id":"e5","kind":"curve","label":"Leevy 1962 0.5 mg/kg","legend":"Leevy 1962 0.5 mg/kg","axis":"y","style":{"color":"#a52a2a","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#a52a2a","edge":"#000000","edge_width":1.0}},"x":[8.0,8.0],"y":[0.67,0.812]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icg03car</span>
       <span class="exp">
-<a href="Leevy1962_fig_icg03car.svg">svg</a>      </span>
+<a href="Leevy1962_fig_icg03car.svg">svg</a><a href="Leevy1962_fig_icg03car.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_icg03car.svg" alt="fig_icg03car">
-    </figure>
+    <figure data-figure="fig_icg03car">
+  <img loading="lazy" src="Leevy1962_fig_icg03car.svg" alt="fig_icg03car" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icg03car">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (arterial plasma)","legend":"Sim: ICG (arterial plasma)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0557701,0.212681,0.311053,0.426687,0.492115,0.528633,0.569715,0.619928,0.67927,1.03613,1.31482,1.70794,2.30603,2.70225,3.09031,3.51681,3.94409,4.37155,4.85278,5.33401,5.81524,6.29647,6.73844,7.22306,7.70767,8.19229,8.79806,9.40383,10.0096,10.6154,11.2211,11.9481,12.674997221064274,13.4632,14.193,14.5578,15.1051,16.0173,16.5646,17.112,17.6593,18.389,18.9363,19.6661,20.3958,21.1256,22.7675,24.5919,26.8781,29.3484,32.0932,35.387,62.8419,74.3564,87.5455,101.478,116.944,150.0],"y":[0.0,0.3385501313690847,2.4464,3.38685,3.94676,4.07529,4.107,4.117443538558232,4.10348,4.06176,3.6874,3.47242,3.26019,3.00186,2.84996,2.71331,2.57582,2.45027,2.33581,2.21907,2.11393,2.01924,1.93398,1.86318,1.793,1.72987,1.67308,1.61006,1.55487,1.50655,1.46425,1.42724,1.3889,1.35625,1.32634,1.30297,1.29265,1.27867,1.2589,1.24887,1.24003,1.23224,1.22329,1.21752,1.21091,1.20538,1.20077,1.19307,1.18774,1.18422,1.18285,1.18301,1.18444,1.20243,1.20858,1.21458,1.21993,1.2249,1.233]},{"id":"e1","kind":"curve","label":"Sim: ICG (hepatic venous plasma)","legend":"Sim: ICG (hepatic venous plasma)","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#0000ff","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0260246,0.0450492,0.078552,0.14383,0.362784,0.469291,0.58341,0.647316,0.683834,0.724917,0.775207,0.837004,1.1804,1.4389,1.78561,2.32933,2.72556,3.12566,3.51681,3.94409,4.37155,4.85278,5.33401,5.81524,6.29647,6.73844,7.22306,7.70767,8.67691,9.7673,10.9788,12.3115,13.8281,15.47,16.9295,18.7539,20.7607,23.3148,27.976,43.4875,54.6767,66.6801,80.2182,96.3382,112.525,130.199,150.0],"y":[0.0,0.000414629,0.00247263,0.0131009,0.0693474,0.4510499020484212,0.586215,0.659858,0.677036,0.681452,0.6829161778389332,0.680961,0.674801,0.623973,0.595592,0.569119,0.536671,0.515795,0.496491,0.479198,0.461948,0.446259,0.430303,0.415982,0.403134,0.391615,0.382092,0.372701,0.364302,0.350094,0.337548,0.326979,0.318503,0.311845,0.307224,0.304722,0.303071,0.302533,0.303045,0.305691,0.317258,0.324627,0.331374,0.337803,0.344155,0.349405,0.354118,0.358401]},{"id":"e2","kind":"curve","label":"Leevy 1962 ar (Table I) \u00b1 SD (n=14)","legend":"Leevy 1962 ar (Table I) \u00b1 SD (n=14)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[50.0],"y":[3.858239107671621],"yerr":[0.9419781098997603],"error_cap":3.0},{"id":"e3","kind":"curve","label":"Leevy 1962 ar (Fig 1) (n=1)","legend":"Leevy 1962 ar (Fig 1) (n=1)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[20.736366,26.5669,29.9252,35.3131,41.4966,45.4666,50.414974,54.4823,60.4872,65.3474,70.9118,81.5089,85.66,90.6977,100.676,111.275,120.46667],"y":[0.0798448,0.0796448,0.07762260932246316,0.0787788,0.0790333,0.0867479,0.084733,0.0793184,0.0825148,0.0802731,0.0816565,0.0869112,0.0880618,0.084689,0.0901672,0.09270535635722252,0.0866348]},{"id":"e4","kind":"curve","label":"Leevy 1962 hv (Fig 1) (n=1)","legend":"Leevy 1962 hv (Fig 1) (n=1)","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":6.0,"fill":"#0000ff","edge":"#000000","edge_width":1.0}},"x":[20.331038,37.4688,45.5889,54.4264,60.4302,70.509,76.0706,80.5748,85.6052,89.9381,99.7438,105.044,109.284,120.06103],"y":[0.0321507,0.0321883,0.0371268,0.0346311,0.0369405,0.031276383048714225,0.0339129,0.0346883,0.038089078430942676,0.0351461,0.0350582,0.0350698,0.0357352,0.0356494]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icg03er</span>
       <span class="exp">
-<a href="Leevy1962_fig_icg03er.svg">svg</a>      </span>
+<a href="Leevy1962_fig_icg03er.svg">svg</a><a href="Leevy1962_fig_icg03er.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_icg03er.svg" alt="fig_icg03er">
-    </figure>
+    <figure data-figure="fig_icg03er">
+  <img loading="lazy" src="Leevy1962_fig_icg03er.svg" alt="fig_icg03er" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icg03er">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG extraction ratio","legend":"Sim: ICG extraction ratio","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00130561,0.0892729,0.301924,0.435816,0.524068,0.619928,0.734047,0.795806,0.871336,0.939999,1.01553,1.36652,1.58366,2.09629,3.51681,6.45688,7.82883,9.28268,10.7365,11.4635,12.3115,13.1596,14.0105,14.7403,15.6525,16.5646,17.4768,18.5715,19.8485,21.308,22.7675,24.4094,26.3292,30.4463,36.2104,43.4875,51.5536,60.2982,69.5587,78.7528,89.0109,99.2691,110.316,123.571,136.827,150.0],"y":[0.0,0.9999548148356386,0.974978,0.895921,0.861208,0.846586,0.8364,0.829676,0.827672,0.826221,0.825531,0.825181,0.824869,0.824302,0.821917,0.813963,0.796567,0.788732,0.781053,0.774212,0.771136,0.767841,0.764854,0.762152,0.760053,0.757692,0.755593,0.753727,0.751754,0.749762,0.747819,0.746155,0.744541,0.742911,0.740032,0.736788,0.733357,0.730067,0.726945,0.724046,0.721516,0.719037,0.716865,0.714816,0.712694,0.710877,0.709325]},{"id":"e1","kind":"curve","label":"Leevy 1962 \u00b1 SD (n=14)","legend":"Leevy 1962 \u00b1 SD (n=14)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[50.0],"y":[0.69786],"yerr":[0.08962999999999999],"error_cap":3.0},{"id":"e2","kind":"curve","label":"Leevy 1962","legend":"Leevy 1962","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0,50.0],"y":[0.71,0.58,0.66,0.73,0.79,0.74,0.8300000000000001,0.7,0.82,0.6,0.68,0.64,0.76,0.53]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icg15ar</span>
       <span class="exp">
-<a href="Leevy1962_fig_icg15ar.svg">svg</a>      </span>
+<a href="Leevy1962_fig_icg15ar.svg">svg</a><a href="Leevy1962_fig_icg15ar.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_icg15ar.svg" alt="fig_icg15ar">
-    </figure>
+    <figure data-figure="fig_icg15ar">
+  <img loading="lazy" src="Leevy1962_fig_icg15ar.svg" alt="fig_icg15ar" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icg15ar">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG (arterial plasma)","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0574636,0.219199,0.323109,0.446568,0.518587,0.604542,0.650963,0.7077,1.04391,1.1682,1.30807,1.54133,2.5126,3.327,4.18092,5.09828,6.10916,7.21194,8.45651,9.83937,12.1923,14.8957,18.2229,22.3942,30.2308,68.293,93.7315,123.018,150.0],"y":[0.0,0.358832,2.57915,3.59933,4.23374,4.40423,4.49471,4.51202,4.51562,4.45098,4.44565,4.45514,4.49314,4.70198,4.85626,4.99577,5.124498861003586,5.24547,5.35725,5.46338,5.56213,5.69719,5.81939,5.94255,6.07571,6.30211,7.36437,8.09481,8.96419,9.794983650638803]},{"id":"e1","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#0000ff","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0561647,0.224665,0.334412,0.398338,0.468993,0.551557,0.647807,0.73899,1.0594,1.30782,2.50852,3.18052,4.02632,4.85828,5.63199,6.4057,7.17941,8.00431,9.02642,10.0485,11.0706,12.1676,13.2718,14.376,15.7011,17.0262,18.3513,19.7875,21.4472,23.107,27.0905,31.7378,35.7213,40.5523,62.6127,75.4708,87.2087,98.3683,112.523,124.908,137.293,150.0],"y":[0.0,0.344252,2.64157,3.67835,4.04958,4.30984,4.47619,4.55943,4.5844,4.6097,4.67887,5.20118,5.47657,5.794504952459465,6.07907,6.32114,6.54357,6.74824,6.94879,7.17468,7.37846,7.56287,7.74197,7.90513,8.0534,8.21445,8.35983,8.49204,8.62286,8.76071,8.88693,9.15514,9.4282,9.64296,9.89079,10.9833,11.6316,12.2385,12.8303,13.6026,14.2993,15.0165,15.77455726330209]},{"id":"e2","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0586887,0.215157,0.314779,0.428969,0.496139,0.571842,0.698097,1.05191,1.32505,2.70103,3.62671,4.67909,5.73649,6.79389,7.8037,8.81416,9.96896,11.1238,12.2799,13.3658,14.669,15.9721,17.2752,18.8006,20.114,21.4273,23.069,24.3824,26.0241,27.8323,29.3168,31.2962,33.2756,35.25498178649151,37.7292,40.2035,42.6777,45.1519,48.121,54.5667,60.5302,77.8775,88.0528,93.5719,97.9872,102.403,106.818,112.875,118.149,123.944,128.936,135.246,139.977,144.709,150.0],"y":[0.0,0.372442,2.52736,3.53949,4.20006,4.41121,4.55132,4.65968,4.79124,4.94307,5.91273,6.53682,7.20679,7.84044,8.43724,8.97516,9.48423,10.0328,10.5485,11.0345,11.4654,11.9523,12.409,12.8382,13.3088,13.689,14.0483,14.4708,14.7895,15.1663,15.5564,15.8595,16.2423,16.6037,16.9467,17.3533,17.7393,18.1084,18.4636,18.8751,19.7296,20.4919,22.6797,23.9956,24.7287,25.3267,25.9358,26.5566,27.4286,28.2077,29.0862,29.8627,30.871,31.6476,32.4423,33.352970326795564]},{"id":"e3","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0587072,0.217242,0.316849,0.434556,0.501817,0.584408,0.70078,1.05592,1.33049,3.09387,4.44468,5.84438,7.33867,8.60417,9.86967,11.1352,12.4035,13.6733,14.9431,16.2129,17.6943,18.9681,20.5603,22.1525,23.7447,25.3368,26.9334,28.3729,30.2922,32.2116,34.6107,37.0099,39.4091,42.131,44.3731,47.3626,50.3521,52.5942,55.5836,60.8152,66.5162,83.429,88.771,93.2226,98.7598,104.029,109.298,113.909,118.519,123.307,128.081,132.38,137.166,141.952,146.739,150.0],"y":[0.0,0.372653,2.55374,3.55858,4.23016,4.43806,4.588,4.69327,4.86493,5.04897,6.49372,7.55544,8.60276,9.66525,10.5229,11.3442,12.1313,12.8877,13.6143,14.3121,14.9826,15.7326,16.3514,17.0933,17.8024,18.4813,19.132,19.7586,20.3028,21.0002,21.6683,22.4662,23.2274,23.9562,24.7489,25.3781,26.1886,26.9715,27.5436,28.2897,29.5602,30.9115,34.8758,36.1508,37.2312,38.603,39.9419,41.3175,42.5542,43.8238,45.1791,46.5701,47.8579,49.3322,50.851,52.4156,53.50871999856733]},{"id":"e4","kind":"curve","label":"Leevy 1962 ar controls","legend":"Leevy 1962 ar controls","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[50.0,50.0,50.0,50.0],"y":[18.5815,21.420324142926056,14.96841928059893,18.5815]},{"id":"e5","kind":"curve","label":"Leevy 1962 ar cirrhosis","legend":"Leevy 1962 ar cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[50.0,50.0,50.0],"y":[24.5172,28.646457588732442,20.258981267707174]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icg15er</span>
       <span class="exp">
-<a href="Leevy1962_fig_icg15er.svg">svg</a>      </span>
+<a href="Leevy1962_fig_icg15er.svg">svg</a><a href="Leevy1962_fig_icg15er.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_icg15er.svg" alt="fig_icg15er">
-    </figure>
+    <figure data-figure="fig_icg15er">
+  <img loading="lazy" src="Leevy1962_fig_icg15er.svg" alt="fig_icg15er" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icg15er">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00130411,0.0871967,0.299103,0.425992,0.511728,0.6097,0.718016,0.779911,0.849699,0.911845,0.989528,1.38971,1.66962,4.05893,7.02814,10.6691,14.8957,18.4308,21.7672,25.2154,28.6635,31.9588,35.7513,39.0697,42.8622,46.6904,50.2905,54.6107,58.571,61.8117,66.1325,70.4534,74.7743,79.0952,83.974,92.1053,100.237,105.115,109.994,115.689,120.575,125.461,130.346,140.118,150.0],"y":[0.0,0.9999548040734096,0.975748,0.89788,0.865281,0.851051,0.840696,0.8343502397213785,0.832316,0.830918,0.830207,0.829749,0.829104,0.828214,0.817918,0.806243,0.792647,0.777361,0.764922,0.753477,0.741958,0.730751,0.720326,0.70866,0.698732,0.68769,0.676857,0.666943,0.655379,0.645081,0.63686,0.626175,0.615792,0.605696,0.595875,0.585102,0.5678496118203814,0.551417,0.541926,0.532697,0.52224,0.51353,0.505049,0.496788,0.480894,0.465615]},{"id":"e1","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#0000ff","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00064394,0.294037,0.442077,0.53636,0.647807,0.708596,0.779516,0.860866,0.906681,0.952496,0.998311,1.04413,1.27331,1.41137,1.56095,1.74534,3.70705,5.63199,8.29635,11.9467,19.0138,26.4266,32.7337,39.0526,46.551,54.5492,62.6127,70.9327,75.4708,80.166,84.8611,89.5563,98.3683,103.676,108.984,117.831,128.446,139.062,150.0],"y":[0.0,0.9994233211089057,0.692246,0.584908,0.545228,0.518493,0.510262,0.504434,0.501094,0.500231,0.499842,0.499772,0.499907,0.501368,0.501921,0.502076,0.501832,0.495621,0.490294,0.483668,0.47517,0.459321,0.443103,0.429696,0.416718,0.401968,0.387027,0.372765,0.35884,0.351562,0.344255,0.337166,0.330284,0.317898,0.310751,0.303828,0.292756,0.280187,0.268337,0.256817]},{"id":"e2","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[0.0,0.000582736,0.29127,0.439044,0.53649,0.642545,0.703148,0.768801,0.847141,0.892646,0.945735,0.991239,1.03674,1.2681,1.39339,1.54146,1.7074,1.96605,3.20474,4.13604,5.44811,6.98614,8.81416,10.9794,13.583,17.058,23.7257,32.7807,49.1107,56.0576,62.7665,69.4754,75.7628,84.6341,93.5719,102.403,111.335,120.749,130.514,139.977,150.0],"y":[0.0,0.9991308672260103,0.541657,0.381508,0.321246,0.284204,0.272187,0.264213,0.259321,0.257996,0.25734998362555395,0.257306,0.257554,0.259949,0.260846,0.261322,0.261321,0.260766,0.257145,0.254858,0.252105,0.249324,0.246404,0.243268,0.239765,0.235336,0.227186,0.216393,0.197464,0.189701,0.182412,0.175345,0.168934,0.160242,0.1519,0.144055,0.136504,0.128943,0.121507,0.114671,0.107805]},{"id":"e3","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.000582736,0.289945,0.437919,0.533811,0.640064,0.70078,0.766555,0.84262,0.888327,0.941652,0.987359,1.03307,1.26168,1.38783,1.52545,1.68629,1.9454,3.13316,4.01002,5.19119,6.59088,8.18234,10.1509,12.4035,15.1548,23.4262,38.9292,60.0678,76.3064,86.1,95.8936,104.688,113.909,123.192,132.38,141.952,150.0],"y":[0.0,0.9990236706899791,0.484892,0.303941,0.237005,0.195068,0.181518,0.17256,0.167198,0.165673,0.164924,0.164865,0.165139,0.167791,0.168825,0.169374,0.169461,0.168963,0.165556,0.163493,0.161188,0.158921,0.156736,0.154399,0.152031,0.149406,0.142317,0.129925,0.113404,0.101131,0.09401501098056188,0.0871639,0.0812601,0.0753369,0.0696597,0.0643287,0.0590817,0.0549126]},{"id":"e4","kind":"curve","label":"Leevy 1962 controls","legend":"Leevy 1962 controls","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[50.0,50.0,50.0,50.0],"y":[0.84,0.89,0.76,0.7000000000000001]},{"id":"e5","kind":"curve","label":"Leevy 1962 cirrhosis","legend":"Leevy 1962 cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge":"#000000","edge_width":1.0}},"x":[50.0,50.0,50.0],"y":[0.75,0.56,0.77]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_hbf</span>
       <span class="exp">
-<a href="Leevy1962_fig_hbf.svg">svg</a>      </span>
+<a href="Leevy1962_fig_hbf.svg">svg</a><a href="Leevy1962_fig_hbf.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_hbf.svg" alt="fig_hbf">
-    </figure>
+    <figure data-figure="fig_hbf">
+  <img loading="lazy" src="Leevy1962_fig_hbf.svg" alt="fig_hbf" width="432" height="432">  <script type="application/json" data-figure-spec="fig_hbf">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":11.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Hepatic blood flow/BSA\n[l/min/m\u00b2]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio [-]","scale":"linear","min":0.0,"max":1.4,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_loc":"upper_right","legend_columns":2,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.804021860986547},{"id":"e1","kind":"curve","label":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.08040218609865471,0.160804,0.241207,0.321609,0.402011,0.482413,0.562815,0.643217,0.72362,0.804022,0.884424,0.964826,1.04523,1.12563,1.20603,1.28643,1.36684,1.44724,1.52764,1.608043721973094],"y":[0.9637853999903766,0.926264,0.891975,0.860266,0.830775,0.803256,0.77751,0.753368,0.730682,0.709325,0.689182,0.670152,0.652145,0.635082,0.618889,0.603501,0.58886,0.574913,0.561612,0.5489118287969036]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.08040218609865471,0.160804,0.241207,0.321609,0.402011,0.482413,0.562815,0.643217,0.72362,0.804022,0.884424,0.964826,1.04523,1.12563,1.20603,1.28643,1.36684,1.44724,1.52764,1.608043721973094],"y":[0.5754499119243066,0.542548,0.512427,0.485465,0.461243,0.439351,0.419458,0.401297,0.384649,0.369331,0.355189,0.342091,0.329926,0.318598,0.308023,0.298128,0.288849,0.280131,0.271924,0.26418414049315264]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.08040218609865471,0.160804,0.241207,0.321609,0.402011,0.482413,0.562815,0.643217,0.72362,0.804022,0.884424,0.964826,1.04523,1.12563,1.20603,1.28643,1.36684,1.44724,1.52764,1.608043721973094],"y":[0.2898542624296862,0.267517,0.246926,0.228558,0.212467,0.198405,0.186063,0.175159,0.165462,0.156782,0.148968,0.141897,0.135467,0.129595,0.124211,0.119257,0.114683,0.110448,0.106514,0.10285061600697522]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.08040218609865471,0.160804,0.241207,0.321609,0.402011,0.482413,0.562815,0.643217,0.72362,0.804022,0.884424,0.964826,1.04523,1.12563,1.20603,1.28643,1.36684,1.44724,1.52764,1.608043721973094],"y":[0.18150147818569792,0.165739,0.151731,0.139178,0.128125,0.118478,0.110072,0.102726,0.0962715,0.0905672,0.0854946,0.0809567,0.0768746,0.0731835,0.0698301,0.0667703,0.0639672,0.06139,0.0590123,0.056811842159419465]},{"id":"e5","kind":"curve","label":"Leevy 1962 cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[0.4,0.32,0.43,0.34,0.4],"y":[0.29,0.4,0.43,0.26,0.15]},{"id":"e6","kind":"curve","label":"Leevy 1962 healthy","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[0.47,0.45,0.41,0.36,0.59,0.81,0.3,0.59,0.53,0.49,0.34,0.45,0.43,0.52],"y":[0.71,0.58,0.66,0.73,0.79,0.74,0.8300000000000001,0.7,0.82,0.6,0.68,0.64,0.76,0.53]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_bil</span>
       <span class="exp">
-<a href="Leevy1962_fig_bil.svg">svg</a>      </span>
+<a href="Leevy1962_fig_bil.svg">svg</a><a href="Leevy1962_fig_bil.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1962_fig_bil.svg" alt="fig_bil">
-    </figure>
+    <figure data-figure="fig_bil">
+  <img loading="lazy" src="Leevy1962_fig_bil.svg" alt="fig_bil" width="432" height="432">  <script type="application/json" data-figure-spec="fig_bil">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":11.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Plasma bilirubin [mmole/l]","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio [-]","scale":"linear","min":0.0,"max":1.4,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_loc":"upper_right","legend_columns":2,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.01},{"id":"e1","kind":"curve","label":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[0.7768634691557877,0.773962,0.770069,0.764861,0.757923,0.748731,0.73664,0.720887,0.700619,0.674952,0.643099,0.604545,0.559267,0.507939,0.452034,0.393737,0.335639,0.280299,0.229809,0.18551689229616802]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[0.41662459771282107,0.414523,0.411713,0.407972,0.403021,0.396516,0.388056,0.377193,0.363473,0.346502,0.326043,0.302127,0.275155,0.245937,0.215629,0.185561,0.157009,0.130976,0.108073,0.08850876558396246]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[0.18218643484865507,0.181017,0.179461,0.177398,0.174687,0.171158,0.166619,0.160878,0.153761,0.145159,0.135072,0.123655,0.111236,0.0982973,0.0854012,0.0730958,0.0618212,0.0518534,0.0432953,0.036105819776843094]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[0.10632999195069409,0.105595,0.104617,0.103325,0.101631,0.0994323,0.0966185,0.0930789,0.0887221,0.0835009,0.0774394,0.0706561,0.0633681,0.0558699,0.0484874,0.0415207,0.0351968,0.029646,0.0249046,0.020934646214163105]},{"id":"e5","kind":"curve","label":"Leevy 1962 cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[0.00855195,0.005131167171202933,0.0239454,0.10775451059526159,0.0649948],"y":[0.29,0.4,0.43,0.26,0.15]},{"id":"e6","kind":"curve","label":"Caesar 1961 healthy","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"diamond","size":6.0,"edge_width":1.0}},"x":[0.0102623,0.011972723399473507,0.00855194528533822,0.00855194528533822],"y":[0.67,0.68,0.59,0.53]},{"id":"e7","kind":"curve","label":"Caesar 1961 cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"diamond","size":6.0,"edge_width":1.0}},"x":[0.0171039,0.00855195,0.0171039,0.046180504540826395,0.0102623,0.006841556228270577,0.0342078],"y":[0.38,0.51,0.4,0.79,0.71,0.45,0.17]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -347,13 +334,13 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py">Leevy1962.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py">Leevy1962.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Leevy1962.&#34;&#34;&#34;
 
 from typing import ClassVar, override
 
 import numpy as np
-from matplotlib.axes import Axes
+import pandas as pd
 from pkpdsim.metadata import (
     ApplicationForm,
     DataType,
@@ -365,17 +352,17 @@ from pkpdsim.metadata import (
     Route,
     Tissue,
 )
-from pkpdsim.scan import end_values
 from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
+from sbmlsim.result.scan import end_values
 from sbmlsim.simulation import Dimension, Scan, Simulation
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 
 
 class Leevy1962(ICGSimulationExperiment):
@@ -402,8 +389,8 @@ class Leevy1962(ICGSimulationExperiment):
       samples every 2 min for 14 min; the time of the extraction ratio is
       not reported (8 min, the middle of the samples). The body weight is
       not reported, the model&#39;s 75 kg are used.
-    - Fig 1: one healthy subject, 0.3 mg/m^2/min; the concentrations of the
-      figure are 10 times below the axis of the curation and 45 times below
+    - Fig 1: one healthy subject, 0.3 mg/m^2/min; the concentrations as
+      printed on the axis of the figure (mg%) are about 45 times below
       Table I: the scale is unknown.
     &#34;&#34;&#34;
 
@@ -416,15 +403,31 @@ class Leevy1962(ICGSimulationExperiment):
     doses: ClassVar[list[float]] = [0.15, 0.25, 0.5]
     #: the body weight of the boluses [kg]
     bodyweight: ClassVar[float] = 75.0
+    #: the time of the steady state of the infusions of Tables I, II and IV,
+    #: not reported, assumed within the steady state of 45 - 60 min [min]
+    steady_state: ClassVar[float] = 50.0
+    #: the time of the extraction ratio of Table IX, not reported: the middle
+    #: of the samples every 2 min for 14 min [min]
+    time_tab9: ClassVar[float] = 8.0
+    #: the groups of Table IV and their groups in the study
+    groups_tab4: ClassVar[dict[str, str]] = {
+        &#34;Controls&#34;: &#34;controls&#34;,
+        &#34;Cirrhosis&#34;: &#34;patients&#34;,
+    }
 
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
         # a dataset has a single unit: the tables are split by measurement
         dsets = {}
 
-        df = self.load_dataframe(&#34;Tab1Mean&#34;)
-        for measurement in df.measurement.unique():
-            dset = DataSet.from_df(df[(df.measurement == measurement)], self.ureg)
+        # Table I: the means of the 14 subjects (at the time of 50 min which
+        # the curation assumes within the steady state of 45 - 60 min)
+        df = self.load_dataframe(&#34;Tab1&#34;)
+        df_mean = df[df.individual.isna()]
+        for measurement in df_mean.measurement_type.unique():
+            dset = DataSet.from_df(
+                df_mean[df_mean.measurement_type == measurement], self.ureg
+            )
             if measurement == &#34;concentration_ss&#34;:
                 # [mg/dl] = [mg%]
                 dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.icg)
@@ -432,7 +435,8 @@ class Leevy1962(ICGSimulationExperiment):
                 dset.unit_conversion(&#34;mean&#34;, 1 / Q(100, &#34;percent&#34;))
             dsets[self.to_sid(f&#34;Tab1Mean_{measurement}&#34;)] = dset
 
-        # Table I and II by measurement and substance
+        # Table I and II by measurement and substance, the subjects at the
+        # time of the steady state
         data_map = {
             (&#34;concentration_ss&#34;, &#34;albumin&#34;): &#34;alb&#34;,
             (&#34;concentration_ss&#34;, &#34;bilirubin&#34;): &#34;bil&#34;,
@@ -442,9 +446,12 @@ class Leevy1962(ICGSimulationExperiment):
         }
         for fig_id in [&#34;Tab1&#34;, &#34;Tab2&#34;]:
             df = self.load_dataframe(fig_id)
+            df = df[df.individual.notna()].assign(
+                time=self.steady_state, time_unit=&#34;min&#34;
+            )
             for (measurement, substance), key in data_map.items():
                 df_subset = df[
-                    (df.measurement == measurement) &amp; (df.substance == substance)
+                    (df.measurement_type == measurement) &amp; (df.substance == substance)
                 ]
                 if df_subset.empty:
                     continue
@@ -460,16 +467,22 @@ class Leevy1962(ICGSimulationExperiment):
             dset.unit_conversion(&#34;value&#34;, 1 / self.Mr.icg)
             dsets[self.to_sid(f&#34;Fig1_icg_{label}&#34;)] = dset
 
+        # Table IX: the extraction ratio of the boluses, at the middle of the
+        # samples (the time is not reported)
         df = self.load_dataframe(&#34;Tab9&#34;)
+        df = df[df.measurement_type == &#34;extraction_ratio&#34;].assign(
+            time=self.time_tab9, time_unit=&#34;min&#34;
+        )
         for intervention in df.intervention.unique():
             dset = DataSet.from_df(df[df.intervention == intervention], self.ureg)
             dsets[self.to_sid(f&#34;Tab9_ER_{intervention}&#34;)] = dset
 
-        df = self.load_dataframe(&#34;Tab4&#34;)
-        for measurement in df.measurement.unique():
-            for group in df.group.unique():
+        # Table IV: the subjects at the time of the steady state
+        df = self.load_dataframe(&#34;Tab4&#34;).assign(time=self.steady_state, time_unit=&#34;min&#34;)
+        for measurement in df.measurement_type.unique():
+            for group, pkdb_group in self.groups_tab4.items():
                 dset = DataSet.from_df(
-                    df[(df.measurement == measurement) &amp; (df.group == group)],
+                    df[(df.measurement_type == measurement) &amp; (df.group == pkdb_group)],
                     self.ureg,
                 )
                 if measurement == &#34;concentration_ss&#34;:
@@ -479,25 +492,24 @@ class Leevy1962(ICGSimulationExperiment):
                     dset.unit_conversion(&#34;value&#34;, 1 / Q(100, &#34;percent&#34;))
                 dsets[self.to_sid(f&#34;Tab4_{measurement}_{group}&#34;)] = dset
 
-        # extraction ratio and bilirubin of Caesar1961
+        # the extraction ratio and the bilirubin of the patients of Caesar1961
+        # (Table 3)
         df_caesar = self.load_dataframe(&#34;Tab3&#34;, study=&#34;Caesar1961&#34;)
-        caesar_groups = [&#34;Cirrhosis&#34;, &#34;Controls&#34;]
-        for measurement in df_caesar.measurement.unique():
-            for group in caesar_groups:
-                df_subset = df_caesar[
-                    (df_caesar.measurement == measurement)
-                    &amp; (df_caesar.group == group)
-                    &amp; (df_caesar.substance == &#34;indocyanine green&#34;)
-                ]
-                dset = DataSet.from_df(df_subset, self.ureg)
-                dsets[self.to_sid(f&#34;Caesar1961_Tab3_ICG_{measurement}_{group}&#34;)] = dset
-        for group in caesar_groups:
-            df_subset = df_caesar[
-                (df_caesar.group == group) &amp; (df_caesar.substance == &#34;bilirubin&#34;)
+        for group in [&#34;Cirrhosis&#34;, &#34;Controls&#34;]:
+            df_group = df_caesar[df_caesar.group == group]
+            frames = [
+                df_group[mask][[&#34;individual&#34;, &#34;value&#34;, &#34;unit&#34;]]
+                .rename(columns={&#34;value&#34;: key, &#34;unit&#34;: f&#34;{key}_unit&#34;})
+                .set_index(&#34;individual&#34;)
+                for key, mask in {
+                    &#34;bilirubin&#34;: df_group.substance == &#34;bilirubin&#34;,
+                    &#34;er&#34;: (df_group.substance == &#34;indocyanine green&#34;)
+                    &amp; (df_group.measurement_type == &#34;extraction_ratio&#34;),
+                }.items()
             ]
-            dset = DataSet.from_df(df_subset, self.ureg)
-            dsets[self.to_sid(f&#34;Caesar1961_Tab3_bilirubin_{group}&#34;)] = dset
-
+            dsets[f&#34;Caesar1961_Tab3_{group}&#34;] = DataSet.from_df(
+                pd.concat(frames, axis=1, join=&#34;inner&#34;).reset_index(), self.ureg
+            )
         return dsets
 
     def _infusion(self, rate: float, bsa: float, **changes: Quantity) -&gt; Simulation:
@@ -672,7 +684,7 @@ class Leevy1962(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, FigureMPL]:
+    def charts(self) -&gt; dict[str, Chart]:
         return {
             **self._figure_er_vs_hbf(),
             **self._figure_er_vs_bil(),
@@ -869,25 +881,46 @@ class Leevy1962(ICGSimulationExperiment):
             np.asarray(er.quantile(high, dim=across).values, dtype=float),
         )
 
-    def _plot_er(self, ax: Axes, x: np.ndarray, sim_key: str, key: str) -&gt; None:
+    def _plot_er(self, plot: ChartPlot, x: np.ndarray, sim_key: str, key: str) -&gt; None:
         &#34;&#34;&#34;Plot the extraction ratio of a scan of a stage of cirrhosis.&#34;&#34;&#34;
         y, lower, upper = self._er_end(sim_key)
         color = self.cirrhosis_colors[key]
         if self.uncertainty is not None:
-            ax.fill_between(x, lower, upper, color=color, alpha=0.2, linewidth=0)
-        ax.plot(x, y, marker=&#34;o&#34;, linestyle=&#34;-&#34;, color=color, label=key)
+            plot.band(x, lower, upper, color=color, fill_opacity=0.2, line=&#34;none&#34;)
+        plot.curve(x, y, marker=&#34;circle&#34;, width=1.5, color=color, label=key)
 
-    def _figure_er_vs_hbf(self) -&gt; dict[str, FigureMPL]:
+    def _er_chart(self, x: ChartAxis) -&gt; tuple[Chart, ChartPlot]:
+        &#34;&#34;&#34;Get the chart of the extraction ratio against `x`.
+
+        The legend in two columns in the upper right, above the data, in a
+        smaller font.
+        &#34;&#34;&#34;
+        chart = Chart(
+            6 * INCH,
+            6 * INCH,
+            fonts={**FONTS, &#34;legend&#34;: self.legend_font_size - 2},
+        )
+        plot = chart.plot(
+            x=x,
+            y=ChartAxis(label=&#34;ICG extraction ratio [-]&#34;, min=0, max=1.4),
+            legend_loc=&#34;upper right&#34;,
+            legend_columns=2,
+        )
+        return chart, plot
+
+    def _figure_er_vs_hbf(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Extraction ratio of indocyanine green vs hepatic blood flow.&#34;&#34;&#34;
-        f, ax = base_figure()
-        ax.set_xlabel(&#34;Hepatic blood flow/BSA\n[l/min/m$^2$]&#34;, fontdict=self.font)
-        ax.set_ylabel(&#34;ICG extraction ratio [-]&#34;, fontdict=self.font)
+        chart, plot = self._er_chart(
+            ChartAxis(label=&#34;Hepatic blood flow/BSA\n[l/min/m²]&#34;)
+        )
         # the hepatic blood flow of the model
         bsa = Q(self.bsa, &#34;m^2&#34;)
-        ax.axvline(
-            x=(self.hepatic_bloodflow() / bsa).to(&#34;l/min/m^2&#34;).magnitude,
+        plot.rule(
+            (self.hepatic_bloodflow() / bsa).to(&#34;l/min/m^2&#34;).magnitude,
+            orientation=&#34;vertical&#34;,
             color=&#34;grey&#34;,
-            linestyle=&#34;--&#34;,
+            line=&#34;dashed&#34;,
+            width=1.5,
         )
         # the hepatic blood flow of the points of the scan
         f_bloodflow = self.bloodflow_scan_changes()[&#34;f_bloodflow&#34;].magnitude
@@ -900,7 +933,7 @@ class Leevy1962(ICGSimulationExperiment):
             ]
         )
         for key in self.cirrhosis_map:
-            self._plot_er(ax, x, f&#34;scan_bloodflow_{key}&#34;, key)
+            self._plot_er(plot, x, f&#34;scan_bloodflow_{key}&#34;, key)
 
         # data: percent -&gt; dimensionless, ml -&gt; l
         for fig_id, color, label in [
@@ -909,27 +942,24 @@ class Leevy1962(ICGSimulationExperiment):
         ]:
             ydset = self._datasets[self.to_sid(f&#34;{fig_id}_ER&#34;)]
             xdset = self._datasets[self.to_sid(f&#34;{fig_id}_HBF&#34;)]
-            ax.plot(
+            plot.curve(
                 xdset.get_quantity(&#34;value&#34;).to(&#34;l/min/m^2&#34;).magnitude,
                 ydset.get_quantity(&#34;value&#34;).to(&#34;dimensionless&#34;).magnitude,
-                marker=&#34;s&#34;,
-                linestyle=&#34;&#34;,
+                marker=&#34;square&#34;,
+                line=&#34;none&#34;,
                 color=color,
                 label=label,
             )
-        # the legend above the data
-        ax.set_ylim(bottom=0, top=1.4)
-        ax.legend(fontsize=self.legend_font_size - 2, loc=&#34;upper right&#34;, ncols=2)
 
-        return {&#34;fig_hbf&#34;: f}
+        return {&#34;fig_hbf&#34;: chart}
 
-    def _figure_er_vs_bil(self) -&gt; dict[str, FigureMPL]:
+    def _figure_er_vs_bil(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Extraction ratio of indocyanine green vs plasma bilirubin.&#34;&#34;&#34;
-        f, ax = base_figure()
-        ax.set_xlabel(&#34;Plasma bilirubin [mmole/l]&#34;, fontdict=self.font)
-        ax.set_ylabel(&#34;ICG extraction ratio [-]&#34;, fontdict=self.font)
+        chart, plot = self._er_chart(
+            ChartAxis(label=&#34;Plasma bilirubin [mmole/l]&#34;, scale=&#34;log&#34;)
+        )
         # the bilirubin of the model
-        ax.axvline(x=0.01, color=&#34;grey&#34;, linestyle=&#34;--&#34;)
+        plot.rule(0.01, orientation=&#34;vertical&#34;, color=&#34;grey&#34;, line=&#34;dashed&#34;, width=1.5)
 
         x = (
             self.bilirubin_scan_changes()[&#34;[LI__bil_ext]&#34;]
@@ -937,46 +967,52 @@ class Leevy1962(ICGSimulationExperiment):
             .magnitude
         )
         for key in self.cirrhosis_map:
-            self._plot_er(ax, x, f&#34;scan_bilirubin_{key}&#34;, key)
+            self._plot_er(plot, x, f&#34;scan_bilirubin_{key}&#34;, key)
 
-        # data: datasets of bilirubin (x) and extraction ratio (y), marker, color
+        # data: the data set and column of the bilirubin (x) and of the
+        # extraction ratio (y), marker, color
         plot_map = {
-            &#34;Leevy 1962 cirrhosis&#34;: (&#34;Tab2_bil&#34;, &#34;Tab2_ER&#34;, &#34;s&#34;, &#34;purple&#34;),
+            &#34;Leevy 1962 cirrhosis&#34;: (
+                (&#34;Tab2_bil&#34;, &#34;value&#34;),
+                (&#34;Tab2_ER&#34;, &#34;value&#34;),
+                &#34;square&#34;,
+                &#34;purple&#34;,
+            ),
             &#34;Caesar 1961 healthy&#34;: (
-                &#34;Caesar1961_Tab3_bilirubin_Controls&#34;,
-                &#34;Caesar1961_Tab3_ICG_extraction_ratio_Controls&#34;,
-                &#34;D&#34;,
+                (&#34;Caesar1961_Tab3_Controls&#34;, &#34;bilirubin&#34;),
+                (&#34;Caesar1961_Tab3_Controls&#34;, &#34;er&#34;),
+                &#34;diamond&#34;,
                 &#34;black&#34;,
             ),
             &#34;Caesar 1961 cirrhosis&#34;: (
-                &#34;Caesar1961_Tab3_bilirubin_Cirrhosis&#34;,
-                &#34;Caesar1961_Tab3_ICG_extraction_ratio_Cirrhosis&#34;,
-                &#34;D&#34;,
+                (&#34;Caesar1961_Tab3_Cirrhosis&#34;, &#34;bilirubin&#34;),
+                (&#34;Caesar1961_Tab3_Cirrhosis&#34;, &#34;er&#34;),
+                &#34;diamond&#34;,
                 &#34;purple&#34;,
             ),
         }
-        for label, (xdset_key, ydset_key, marker, color) in plot_map.items():
+        for label, (
+            (xdset_key, xcolumn),
+            (ydset_key, ycolumn),
+            marker,
+            color,
+        ) in plot_map.items():
             xdset = self._datasets[self.to_sid(xdset_key)]
             ydset = self._datasets[self.to_sid(ydset_key)]
-            bilirubin = xdset.get_quantity(&#34;value&#34;)
+            bilirubin = xdset.get_quantity(xcolumn)
             x_data = self.bilirubin_mM(bilirubin.magnitude, str(bilirubin.units)).to(
                 self.unit_bilirubin
             )
-            ax.plot(
+            plot.curve(
                 x_data.magnitude,
-                ydset.get_quantity(&#34;value&#34;).to(&#34;dimensionless&#34;).magnitude,
+                ydset.get_quantity(ycolumn).to(&#34;dimensionless&#34;).magnitude,
                 marker=marker,
-                linestyle=&#34;&#34;,
+                line=&#34;none&#34;,
                 color=color,
                 label=label,
             )
 
-        ax.set_xscale(&#34;log&#34;)
-        # the legend above the data
-        ax.set_ylim(bottom=0, top=1.4)
-        ax.legend(fontsize=self.legend_font_size - 2, loc=&#34;upper right&#34;, ncols=2)
-
-        return {&#34;fig_bil&#34;: f}
+        return {&#34;fig_bil&#34;: chart}
 </code></pre>
   </div>
 </section>
@@ -984,11 +1020,10 @@ class Leevy1962(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py">Leevy1962.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1962.py">Leevy1962.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -1102,14 +1137,31 @@ class Leevy1962(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

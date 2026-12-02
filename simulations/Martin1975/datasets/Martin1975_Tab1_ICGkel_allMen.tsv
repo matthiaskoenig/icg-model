@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	substance	tissue	mean	mean_se	dose	dose_unit	mean_unit
-Martin1975	allMen	ICG0.5	kel	indocyanine green	plasma	0.205	0.005	0.5	mg/kg	1/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	dose	dose_unit
+Martin1975	allMen		18	dimensionless	ICG0.5	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG0_5_allMen				1/min	0.205	0.021213203435596423	0.005	1/min		1/min	0.10347904114925086				1/min		dimensionless			0.5	mg/kg

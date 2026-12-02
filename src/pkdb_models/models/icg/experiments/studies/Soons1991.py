@@ -14,16 +14,16 @@ from pkpdsim.metadata import (
     Route,
     Tissue,
 )
-from pkpdsim.scan import point_timecourse
 from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
+from sbmlsim.result.scan import point_timecourse
 from sbmlsim.simulation import Change, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class Soons1991(ICGSimulationExperiment):
@@ -48,14 +48,18 @@ class Soons1991(ICGSimulationExperiment):
 
     @override
     def datasets(self) -> dict[str, DataSet]:
-        df = self.load_dataframe("Fig5mean")
+        # Fig 5: the means of the six subjects (computed by the curator from
+        # the points of the figure, the rows with a count of 6), in the order
+        # of the periods
+        df = self.load_dataframe("Fig5")
+        df = df[df["count"] > 1].sort_values("time")
         dset = DataSet.from_df(df, self.ureg)
         dset.unit_conversion("mean", 1 / self.Mr.icg)
+        # Table 3: the means of the blood clearance
+        df = self.load_dataframe("Tab3")
         return {
             "Fig5mean_icg_ss": dset,
-            "Tab3mean_icg_clb": DataSet.from_df(
-                self.load_dataframe("Tab3mean"), self.ureg
-            ),
+            "Tab3mean_icg_clb": DataSet.from_df(df[df.individual.isna()], self.ureg),
         }
 
     @override
@@ -137,7 +141,7 @@ class Soons1991(ICGSimulationExperiment):
         return {"fig1": fig}
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         return {**self._figure_blood_clearance()}
 
     def _blood_clearances(self, **point: int) -> np.ndarray:
@@ -162,11 +166,13 @@ class Soons1991(ICGSimulationExperiment):
             clearances.append(clb.to("ml/min/kg").magnitude)
         return np.asarray(clearances)
 
-    def _figure_blood_clearance(self) -> dict[str, FigureMPL]:
+    def _figure_blood_clearance(self) -> dict[str, Chart]:
         """Blood clearance per body weight vs infusion rate, Table 3."""
-        f, ax = base_figure()
-        ax.set_xlabel("Infusion rate [mg/min]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['cl_blood']} [ml/min/kg]", fontdict=self.font)
+        chart, plot = base_chart(
+            x=ChartAxis(label="Infusion rate [mg/min]"),
+            y=ChartAxis(label=f"{self.pk_labels['cl_blood']} [ml/min/kg]", min=0),
+            legend_loc="lower right",
+        )
         order = np.argsort(self.rates)
         rates = np.asarray(self.rates)[order]
 
@@ -183,27 +189,25 @@ class Soons1991(ICGSimulationExperiment):
             )
             clb = np.median(draws, axis=0)
             lower, upper = np.quantile(draws, run.quantiles, axis=0)
-            ax.fill_between(rates, lower, upper, color="black", alpha=0.2)
-        ax.plot(
+            plot.band(rates, lower, upper, color="black", fill_opacity=0.2, line="none")
+        plot.curve(
             rates,
             clb,
-            marker="o",
-            linestyle="-",
+            marker="circle",
+            width=1.5,
             color="black",
             label="Sim: ICG blood clearance",
         )
 
         dset = self._datasets["Tab3mean_icg_clb"]
         data_rates = dset["intervention"].str.removeprefix("ICG_").astype(float)
-        ax.errorbar(
+        errorbar(
+            plot,
             data_rates.to_numpy(),
             dset.get_quantity("mean").to("ml/min/kg").magnitude,
             yerr=dset["mean_sd"].to_numpy(),
-            marker="s",
-            linestyle="",
+            marker="square",
             color="black",
             label="Soons 1991 (n=6)",
         )
-        ax.set_ylim(bottom=0)
-        ax.legend(fontsize=self.legend_font_size, loc="lower right")
-        return {"fig_tab3_blood_clearance": f}
+        return {"fig_tab3_blood_clearance": chart}

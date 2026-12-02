@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	time	time_unit	ctp	count	mean_unit	count_unit
-Moeller2018	Child_A	ICG	retention ratio	plasma	indocyanine green	14.9	11.6	15.0	min	A	17	percent	dimensionless
-Moeller2018	Child_B	ICG	retention ratio	plasma	indocyanine green	40.6	20.6	15.0	min	B	37	percent	dimensionless
-Moeller2018	Child_C	ICG	retention ratio	plasma	indocyanine green	58.2	17.5	15.0	min	C	14	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Moeller2018	Child_A		17	dimensionless	ICG	retention ratio	sample mean		indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Child_A	15.0	min		percent	14.9	11.6	2.8134132504214624	percent		percent	0.7785234899328859				percent		dimensionless		
+Moeller2018	Child_B		37	dimensionless	ICG	retention ratio	sample mean		indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Child_B	15.0	min		percent	40.6	20.6	3.3866191384903606	percent		percent	0.5073891625615764				percent		dimensionless		
+Moeller2018	Child_C		14	dimensionless	ICG	retention ratio	sample mean		indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Child_C	15.0	min		percent	58.2	17.5	4.677071733467427	percent		percent	0.3006872852233677				percent		dimensionless		

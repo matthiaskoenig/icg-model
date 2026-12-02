@@ -1,0 +1,19 @@
+{
+  "study": "Keiding1993",
+  "collected": "2020-07-21",
+  "dating": "git",
+  "dating_commit": "1741c1dfbbd19bef4ebfa5863cccb04763ca5353",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00402",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Keiding1993_Fig1.tsv": "562938a36552b843738dc6713e5d0c0236d5ded81a888ad2b184da03a17ca9d9",
+    ".Keiding1993_TabGroups.tsv": "95791ed243ca3ecffc46371aa62d092a5f87d9d82d2a8af08882b78aea627b6a",
+    ".Keiding1993_TabIndividuals.tsv": "551ddbd5e885683de63cc1d7b9258156d230a025e0e635104ded1723ac5e5497",
+    ".Keiding1993_TabInterventions.tsv": "8dc0c012291002bf8fabfec9958912571e6c819b5c55cc257b75018fa5da1769"
+  },
+  "versions": {}
+}

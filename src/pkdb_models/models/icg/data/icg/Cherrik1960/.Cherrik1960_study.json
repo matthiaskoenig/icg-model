@@ -1,0 +1,22 @@
+{
+  "study": "Cherrik1960",
+  "collected": "2020-11-09",
+  "dating": "git",
+  "dating_commit": "21afc589c42fa73500ab3db6243b88f6b3a30cbf",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00390",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Cherrik1960_Tab1.tsv": "10eedef2e792ae89a3c84796a8d166e2fc1c6592bb9f8c5117b4ca992f1c5cac",
+    ".Cherrik1960_Tab2.tsv": "e2b161a976afe49b5b1f82f8d192ef7fb23bbe65f7ccfca0d502f8a0609759ba",
+    ".Cherrik1960_Tab7.tsv": "5e565bd0ec9bfe810de4faced4ba7707d4cc7cf53407941adb6914f93c810eaa",
+    ".Cherrik1960_TabGroups.tsv": "539a5a9ba543133d54fbb432c0a2efe96a1892d68dd9399a6ec2bff55ac977d8",
+    ".Cherrik1960_TabIndividuals.tsv": "a4254e03d4d7e84c2c3f5d85d5de5ff7d27d31b1c9650f3fa33cc81d0b58f6f9",
+    ".Cherrik1960_TabInterventions.tsv": "3b2c75c99c5042a02748a321765b445851fe6ab63a748d718504bc905bb14014",
+    ".Cherrik1960_TabText1.tsv": "9cadb075325e30c7903c0b289350fabeeaf959a48f8ee3fe5fc3fd13f4a75b1f"
+  },
+  "versions": {}
+}

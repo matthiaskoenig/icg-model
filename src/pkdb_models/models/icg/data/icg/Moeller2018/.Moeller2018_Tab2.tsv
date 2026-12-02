@@ -1,16 +1,16 @@
-study	group	intervention	measurement	tissue	substance	mean	sd	unit	time	time_unit	ctp	count
-Moeller2018	Controls	ICG	retention ratio	plasma	indocyanine green	6.6	3.3	percent	15.0	min	Controls	16
-Moeller2018	Child_A	ICG	retention ratio	plasma	indocyanine green	14.9	11.6	percent	15.0	min	A	17
-Moeller2018	Child_B	ICG	retention ratio	plasma	indocyanine green	40.6	20.6	percent	15.0	min	B	37
-Moeller2018	Child_C	ICG	retention ratio	plasma	indocyanine green	58.2	17.5	percent	15.0	min	C	14
-Moeller2018	Controls	ICG	thalf	plasma	indocyanine green	3.7	0.8	min	NA	NA	Controls	16
-Moeller2018	Child_A	ICG	thalf	plasma	indocyanine green	5.6	2.7	min	NA	NA	A	17
-Moeller2018	Child_B	ICG	thalf	plasma	indocyanine green	14.7	10.9	min	NA	NA	B	37
-Moeller2018	Child_C	ICG	thalf	plasma	indocyanine green	24.6	15.3	min	NA	NA	C	14
-Moeller2018	Controls	ICG	kel	plasma	indocyanine green	0.21	0.08	1/min	NA	NA	Controls	16
-Moeller2018	Child_A	ICG	kel	plasma	indocyanine green	0.14	0.06	1/min	NA	NA	A	17
-Moeller2018	Child_B	ICG	kel	plasma	indocyanine green	0.08	0.09	1/min	NA	NA	B	37
-Moeller2018	Child_C	ICG	kel	plasma	indocyanine green	0.04	0.02	1/min	NA	NA	C	14
-Moeller2018	Child_A	ICG	hbf	liver	NA	1.38	0.25	l/min	NA	NA	A	17
-Moeller2018	Child_B	ICG	hbf	liver	NA	1.44	0.56	l/min	NA	NA	B	37
-Moeller2018	Child_C	ICG	hbf	liver	NA	1.59	0.83	l/min	NA	NA	C	14
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Moeller2018	Child_A	NA	17	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_Child_A	NA	NA	NA	1.38	NA	0.25	0.06063390625908324	0.1811594202898551	NA	NA	NA	NA	NA	l/min	NA
+Moeller2018	Child_A	NA	17	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Child_A	NA	NA	NA	0.14	NA	0.06	0.014552137502179978	0.4285714285714285	NA	NA	NA	NA	NA	1/min	NA
+Moeller2018	Child_A	NA	17	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Child_A	15.0	min	NA	14.9	NA	11.6	2.8134132504214624	0.7785234899328859	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	NA	17	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_Child_A	NA	NA	NA	5.6	NA	2.7	0.6548461875980991	0.4821428571428572	NA	NA	NA	NA	NA	min	NA
+Moeller2018	Child_B	NA	37	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_Child_B	NA	NA	NA	1.44	NA	0.56	0.0920634328910001	0.38888888888888895	NA	NA	NA	NA	NA	l/min	NA
+Moeller2018	Child_B	NA	37	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Child_B	NA	NA	NA	0.08	NA	0.09	0.014795908857482156	1.125	NA	NA	NA	NA	NA	1/min	NA
+Moeller2018	Child_B	NA	37	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Child_B	15.0	min	NA	40.6	NA	20.6	3.3866191384903606	0.5073891625615764	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	NA	37	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_Child_B	NA	NA	NA	14.7	NA	10.9	1.7919489616283946	0.7414965986394558	NA	NA	NA	NA	NA	min	NA
+Moeller2018	Child_C	NA	14	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_Child_C	NA	NA	NA	1.59	NA	0.83	0.22182683078731225	0.5220125786163522	NA	NA	NA	NA	NA	l/min	NA
+Moeller2018	Child_C	NA	14	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Child_C	NA	NA	NA	0.04	NA	0.02	0.005345224838248488	0.5	NA	NA	NA	NA	NA	1/min	NA
+Moeller2018	Child_C	NA	14	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Child_C	15.0	min	NA	58.2	NA	17.5	4.677071733467427	0.3006872852233677	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	NA	14	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_Child_C	NA	NA	NA	24.6	NA	15.3	4.089097001260093	0.6219512195121951	NA	NA	NA	NA	NA	min	NA
+Moeller2018	Controls	NA	16	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Controls	NA	NA	NA	0.21	NA	0.08	0.02	0.380952380952381	NA	NA	NA	NA	NA	1/min	NA
+Moeller2018	Controls	NA	16	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Controls	15.0	min	NA	6.6	NA	3.3	0.825	0.5	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Controls	NA	16	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_Controls	NA	NA	NA	3.7	NA	0.8	0.2	0.21621621621621623	NA	NA	NA	NA	NA	min	NA

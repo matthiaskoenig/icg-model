@@ -1,0 +1,4 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Andersen1999	ANT	0.0	NA	min	NA	NA	oral	single dose	qualitative dosing	NA	antipyrine	1000.0	mg	NA
+Andersen1999	ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.5	mg/kg	ICG at a dose of 0.5 mg/kg body weight was given as an intravenous bolus injection
+Andersen1999	OXA	0.0	NA	min	NA	NA	oral	single dose	qualitative dosing	NA	oxazepam	15.0	mg	NA

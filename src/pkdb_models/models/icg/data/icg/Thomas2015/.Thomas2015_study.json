@@ -1,0 +1,19 @@
+{
+  "study": "Thomas2015",
+  "collected": "2021-01-19",
+  "dating": "git",
+  "dating_commit": "9f4caba0fba115ec940e9df1f3d320cf0f202a03",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00419",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Thomas2015_Fig3.tsv": "d3b71b91e0590a7c6a959fbd7050f174218fa533a18563713bbc5c344eb36a75",
+    ".Thomas2015_TabGroups.tsv": "b525232e0ba20e6b523070044d24cb5073951287d0a37fc1a71e54b3bd5ebc26",
+    ".Thomas2015_TabIndividuals.tsv": "d1cd8dcd2c61947b6331ed759cea5d88bf769b4ee297669ff48391c0f23478a1",
+    ".Thomas2015_TabInterventions.tsv": "b710c44440ae07134321e72c573dba5e0484a1a3e53beb5555ec932335a4b6e5"
+  },
+  "versions": {}
+}

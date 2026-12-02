@@ -1,0 +1,19 @@
+{
+  "study": "Kagawa2017",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "9fa171ddd181c59c2ec2357f60bb7c7b79bcac06",
+  "updated": "2026-10-25",
+  "released": "2021-08-11",
+  "pkdb_id": "PKDB00504",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kagawa2017_Tab1.tsv": "1162f85d7695472a6e836baf04d8ba476208ae84d5f87d146c1208b93fb80c19",
+    ".Kagawa2017_TabGroups.tsv": "8d9616c7219df6c95d31ee35b44c29a977ab72b1c42c10d498e15d02fe0aa2db",
+    ".Kagawa2017_TabIndividuals.tsv": "0a264805c0b77aed6b58d4eeb2a53aff394e74185017c28cd5603cf91bea8672",
+    ".Kagawa2017_TabInterventions.tsv": "333de840b55d752779edfbf8cc0dfd08fd59eb96d7d2eeb625169e928f9ea4be"
+  },
+  "versions": {}
+}

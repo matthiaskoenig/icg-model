@@ -1,17 +1,17 @@
-study	group	intervention	measurement	substance	tissue	mean	sd	unit	dose	dose_unit
-Martin1976	ICGControls	ICG0.5	kel	indocyanine green	plasma	0.216	0.032	1/min	0.5	mg/kg
-Martin1976	ICGControls	ICG2.0	kel	indocyanine green	plasma	0.192	0.027	1/min	2.0	mg/kg
-Martin1976	ICGControls	ICG3.5	kel	indocyanine green	plasma	0.176	0.028	1/min	3.5	mg/kg
-Martin1976	ICGControls	ICG5.0	kel	indocyanine green	plasma	0.178	0.02	1/min	5.0	mg/kg
-Martin1976	GS1	ICG0.5	kel	indocyanine green	plasma	0.214	0.037	1/min	0.5	mg/kg
-Martin1976	GS1	ICG2.0	kel	indocyanine green	plasma	0.202	0.034	1/min	2.0	mg/kg
-Martin1976	GS1	ICG3.5	kel	indocyanine green	plasma	0.184	0.049	1/min	3.5	mg/kg
-Martin1976	GS1	ICG5.0	kel	indocyanine green	plasma	0.186	0.041	1/min	5.0	mg/kg
-Martin1976	GS2	ICG0.5	kel	indocyanine green	plasma	0.203	0.04	1/min	0.5	mg/kg
-Martin1976	GS2	ICG2.0	kel	indocyanine green	plasma	0.185	0.043	1/min	2.0	mg/kg
-Martin1976	GS2	ICG3.5	kel	indocyanine green	plasma	0.153	0.02	1/min	3.5	mg/kg
-Martin1976	GS2	ICG5.0	kel	indocyanine green	plasma	0.159	0.031	1/min	5.0	mg/kg
-Martin1976	GS3	ICG0.5	kel	indocyanine green	plasma	0.173	0.041	1/min	0.5	mg/kg
-Martin1976	GS3	ICG2.0	kel	indocyanine green	plasma	0.157	0.017	1/min	2.0	mg/kg
-Martin1976	GS3	ICG3.5	kel	indocyanine green	plasma	0.119	0.033	1/min	3.5	mg/kg
-Martin1976	GS3	ICG5.0	kel	indocyanine green	plasma	0.092	0.031	1/min	5.0	mg/kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Martin1976	ICGControls	NA	19	ICG0.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_ICGControls	NA	NA	NA	0.216	NA	0.032	0.007341303483857976	0.14814814814814814	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	ICGControls	NA	19	ICG2.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG2_0_ICGControls	NA	NA	NA	0.192	NA	0.027	0.006194224814505167	0.140625	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	ICGControls	NA	19	ICG3.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG3_5_ICGControls	NA	NA	NA	0.176	NA	0.028	0.006423640548375729	0.15909090909090912	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	ICGControls	NA	19	ICG5.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG5_0_ICGControls	NA	NA	NA	0.178	NA	0.02	0.004588314677411235	0.11235955056179776	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS1	NA	15	ICG0.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_GS1	NA	NA	NA	0.214	NA	0.037	0.009553358920644961	0.17289719626168223	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS1	NA	15	ICG2.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG2_0_GS1	NA	NA	NA	0.202	NA	0.034	0.008778762251403479	0.16831683168316833	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS1	NA	15	ICG3.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG3_5_GS1	NA	NA	NA	0.184	NA	0.049	0.012651745597610895	0.266304347826087	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS1	NA	15	ICG5.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG5_0_GS1	NA	NA	NA	0.186	NA	0.041	0.010586154479633606	0.22043010752688172	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS2	NA	5	ICG0.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_GS2	NA	NA	NA	0.203	NA	0.04	0.017888543819998316	0.19704433497536944	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS2	NA	5	ICG2.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG2_0_GS2	NA	NA	NA	0.185	NA	0.043	0.01923018460649819	0.23243243243243242	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS2	NA	5	ICG3.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG3_5_GS2	NA	NA	NA	0.153	NA	0.02	0.008944271909999158	0.13071895424836602	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS2	NA	5	ICG5.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG5_0_GS2	NA	NA	NA	0.159	NA	0.031	0.013863621460498696	0.19496855345911948	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS3	NA	6	ICG0.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_GS3	NA	NA	NA	0.173	NA	0.041	0.016738179909018387	0.2369942196531792	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS3	NA	6	ICG2.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG2_0_GS3	NA	NA	NA	0.157	NA	0.017	0.006940220937885672	0.10828025477707007	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS3	NA	6	ICG3.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG3_5_GS3	NA	NA	NA	0.119	NA	0.033	0.013472193585307482	0.2773109243697479	NA	NA	NA	NA	NA	1/min	NA
+Martin1976	GS3	NA	6	ICG5.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG5_0_GS3	NA	NA	NA	0.092	NA	0.031	0.012655697004379754	0.33695652173913043	NA	NA	NA	NA	NA	1/min	NA

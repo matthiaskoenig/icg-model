@@ -5,11 +5,11 @@ from typing import ClassVar, override
 import numpy as np
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -30,7 +30,7 @@ class Kawasaki1988(ICGSimulationExperiment):
     """
 
     #: the groups of the data with their color and label; the patient with
-    #: liver fibrosis (the group EPO of the curation) is not shown
+    #: liver fibrosis (I26, the group Fibrosis) is not shown
     groups: ClassVar[dict[str, tuple[str, str]]] = {
         "normal": ("black", "healthy (n=5)"),
         "cirrhosis": ("purple", "cirrhosis (n=7)"),
@@ -72,19 +72,25 @@ class Kawasaki1988(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {**self._figure_icgpk_vs_bilirubin()}
 
-    def _figure_icgpk_vs_bilirubin(self) -> dict[str, FigureMPL]:
+    def _figure_icgpk_vs_bilirubin(self) -> dict[str, Chart]:
         """Blood clearance of indocyanine green per body weight vs plasma bilirubin."""
-        f, ax = base_figure()
-        ax.set_xlabel("Plasma bilirubin [mmole/l]", fontdict=self.font)
-        ax.set_ylabel(
-            f"{self.pk_labels['cl_blood']}/BW\n[ml/min/kg]", fontdict=self.font
+        chart = Chart(
+            6 * INCH, 6 * INCH, fonts={**FONTS, "legend": self.legend_font_size - 1}
+        )
+        plot = chart.plot(
+            x=ChartAxis(label="Plasma bilirubin [mmole/l]", scale="log"),
+            # the legend above the data
+            y=ChartAxis(
+                label=f"{self.pk_labels['cl_blood']}/BW\n[ml/min/kg]", min=0, max=26
+            ),
+            legend_loc="upper right",
         )
         # the bilirubin of the model
-        ax.axvline(x=0.01, color="grey", linestyle="--")
+        plot.rule(0.01, orientation="vertical", color="grey", line="dashed", width=1.5)
 
         x = (
             self.bilirubin_scan_changes()["[LI__bil_ext]"]
@@ -108,19 +114,19 @@ class Kawasaki1988(ICGSimulationExperiment):
                     convert(summary[column].to_numpy())
                     for column in ["median", "lower", "upper"]
                 )
-                ax.fill_between(
+                plot.band(
                     x,
                     lower,
                     upper,
                     color=self.cirrhosis_colors[key],
-                    alpha=0.2,
-                    linewidth=0,
+                    fill_opacity=0.2,
+                    line="none",
                 )
-            ax.plot(
+            plot.curve(
                 x,
                 y,
-                marker="o",
-                linestyle="-",
+                marker="circle",
+                width=1.5,
                 color=self.cirrhosis_colors[key],
                 label=key,
             )
@@ -130,18 +136,13 @@ class Kawasaki1988(ICGSimulationExperiment):
             dset = self._datasets[self.to_sid(f"Tab3_ICGclb_{group}")]
             x_data = self.bilirubin_mM(dset["bilirubin"].to_numpy(), "mg/dl")
             y_data = dset.get_quantity("value").to("ml/min/kg")
-            ax.plot(
+            plot.curve(
                 x_data.to(self.unit_bilirubin).magnitude,
                 y_data.magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
+                line="none",
                 color=color,
                 label=f"Kawasaki 1988 {label}",
             )
 
-        ax.set_xscale("log")
-        # the legend above the data
-        ax.set_ylim(bottom=0, top=26)
-        ax.legend(fontsize=self.legend_font_size - 1, loc="upper right")
-
-        return {"fig_cl_blood_perkg": f}
+        return {"fig_cl_blood_perkg": chart}

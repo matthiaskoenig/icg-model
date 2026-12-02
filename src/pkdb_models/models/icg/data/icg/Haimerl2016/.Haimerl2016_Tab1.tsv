@@ -1,11 +1,11 @@
-study	group	interventions	measurement	tissue	substance	mean	sd	unit	label
-Haimerl2016	all	ICG	pdr	plasma	indocyanine green	17.1	10.0	percent/min	Tab1pk
-Haimerl2016	controls	ICG	pdr	plasma	indocyanine green	25.8	6.8	percent/min	Tab1pk
-Haimerl2016	ctpa	ICG	pdr	plasma	indocyanine green	15.2	3.9	percent/min	Tab1pk
-Haimerl2016	ctpb	ICG	pdr	plasma	indocyanine green	7.7	3.0	percent/min	Tab1pk
-Haimerl2016	ctpc	ICG	pdr	plasma	indocyanine green	5.0	1.8	percent/min	Tab1pk
-Haimerl2016	all	NA	liver volume	liver	NA	1876.2	509.2	ml	Tab1pk
-Haimerl2016	controls	NA	liver volume	liver	NA	1993.1	382.0	ml	Tab1pk
-Haimerl2016	ctpa	NA	liver volume	liver	NA	1911.0	442.1	ml	Tab1pk
-Haimerl2016	ctpb	NA	liver volume	liver	NA	1564.3	468.1	ml	Tab1pk
-Haimerl2016	ctpc	NA	liver volume	liver	NA	1860.0	798.6	ml	Tab1pk
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Haimerl2016	all	NA	107	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_all	NA	NA	NA	1876.2	NA	509.2	49.226222022205185	0.2713996375652915	NA	NA	NA	NA	NA	ml	NA
+Haimerl2016	all	NA	107	ICG	pdr	sample mean	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG_all	NA	NA	NA	17.1	NA	10.0	0.9667364890456636	0.5847953216374269	NA	NA	NA	NA	NA	percent/min	NA
+Haimerl2016	controls	NA	49	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_controls	NA	NA	NA	1993.1	NA	382.0	54.57142857142857	0.19166123124780493	NA	NA	NA	NA	NA	ml	NA
+Haimerl2016	controls	NA	49	ICG	pdr	sample mean	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG_controls	NA	NA	NA	25.8	NA	6.8	0.9714285714285714	0.2635658914728682	NA	NA	NA	NA	NA	percent/min	NA
+Haimerl2016	ctpa	NA	22	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_ctpa	NA	NA	NA	1911.0	NA	442.1	94.25603670081537	0.23134484563055993	NA	NA	NA	NA	NA	ml	NA
+Haimerl2016	ctpa	NA	22	ICG	pdr	sample mean	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG_ctpa	NA	NA	NA	15.2	NA	3.9	0.8314827937868806	0.2565789473684211	NA	NA	NA	NA	NA	percent/min	NA
+Haimerl2016	ctpb	NA	20	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_ctpb	NA	NA	NA	1564.3	NA	468.1	104.67034202676516	0.2992392763536406	NA	NA	NA	NA	NA	ml	NA
+Haimerl2016	ctpb	NA	20	ICG	pdr	sample mean	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG_ctpb	NA	NA	NA	7.7	NA	3.0	0.6708203932499369	0.38961038961038963	NA	NA	NA	NA	NA	percent/min	NA
+Haimerl2016	ctpc	NA	16	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_ctpc	NA	NA	NA	1860.0	NA	798.6	199.65	0.42935483870967744	NA	NA	NA	NA	NA	ml	NA
+Haimerl2016	ctpc	NA	16	ICG	pdr	sample mean	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG_ctpc	NA	NA	NA	5.0	NA	1.8	0.45	0.36	NA	NA	NA	NA	NA	percent/min	NA

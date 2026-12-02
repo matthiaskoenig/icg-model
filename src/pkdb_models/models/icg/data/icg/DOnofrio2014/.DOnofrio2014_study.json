@@ -1,0 +1,19 @@
+{
+  "study": "DOnofrio2014",
+  "collected": "2020-11-24",
+  "dating": "git",
+  "dating_commit": "6aec4d1278d3da138aa698a27d390922012dc99d",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00392",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".DOnofrio2014_Tab1.tsv": "34c6b466ed9301ee544b8efd53fe318b86ee7b85e5697e1fb0bdf5c56e0ea283",
+    ".DOnofrio2014_TabGroups.tsv": "7790c55e6ed67d1c35af84609eb8291e924ca2cb9fc420c72d9456d5000a2f1f",
+    ".DOnofrio2014_TabIndividuals.tsv": "2068165ed28630cb7fe6132696892f9ac0e4c5470fff5a8cc33824a3a7f98dc0",
+    ".DOnofrio2014_TabInterventions.tsv": "0d66a4654b7608b142f42380e394cca7eb4d8105bb02d98bfebc9b01ef361837"
+  },
+  "versions": {}
+}

@@ -1,37 +1,37 @@
-study	individual	measurement	substance	tissue	intervention	label	value	unit	time	time_unit
-Geneve1990	I1vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I1vd_vd	2825.0303	ml	0	hr
-Geneve1990	I1vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I1vd_vd	2200.0388	ml	4	hr
-Geneve1990	I2vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I2vd_vd	3212.4553	ml	0	hr
-Geneve1990	I2vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I2vd_vd	2374.967	ml	4	hr
-Geneve1990	I3vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I3vd_vd	3375.0225	ml	0	hr
-Geneve1990	I3vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I3vd_vd	2787.5308	ml	4	hr
-Geneve1990	I4vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I4vd_vd	3574.9504	ml	0	hr
-Geneve1990	I4vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I4vd_vd	2487.4653	ml	4	hr
-Geneve1990	I5vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I5vd_vd	4025.0134	ml	0	hr
-Geneve1990	I5vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I5vd_vd	2612.5332	ml	4	hr
-Geneve1990	I6vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I6vd_vd	4337.5093	ml	0	hr
-Geneve1990	I6vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I6vd_vd	3312.5234	ml	4	hr
-Geneve1990	I7vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I7vd_vd	4737.5034	ml	0	hr
-Geneve1990	I7vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I7vd_vd	3012.5972	ml	4	hr
-Geneve1990	I8vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I8vd_vd	5524.9927	ml	0	hr
-Geneve1990	I8vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I8vd_vd	4837.572	ml	4	hr
-Geneve1990	I9vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I9vd_vd	6212.344	ml	0	hr
-Geneve1990	I9vd	vd	indocyanine green	plasma	ICG1, ENA, ICG2	I9vd_vd	6399.564	ml	4	hr
-Geneve1990	I1cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I1cl_clearance	716.6169	ml/min	0	hr
-Geneve1990	I1cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I1cl_clearance	489.55438	ml/min	4	hr
-Geneve1990	I2cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I2cl_clearance	762.92	ml/min	0	hr
-Geneve1990	I2cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I2cl_clearance	699.4503	ml/min	4	hr
-Geneve1990	I3cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I3cl_clearance	818.46716	ml/min	0	hr
-Geneve1990	I3cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I3cl_clearance	535.8575	ml/min	4	hr
-Geneve1990	I4cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I4cl_clearance	874.0219	ml/min	0	hr
-Geneve1990	I4cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I4cl_clearance	582.1531	ml/min	4	hr
-Geneve1990	I5cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I5cl_clearance	917.23114	ml/min	0	hr
-Geneve1990	I5cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I5cl_clearance	619.1971	ml/min	4	hr
-Geneve1990	I6cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I6cl_clearance	966.6206	ml/min	0	hr
-Geneve1990	I6cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I6cl_clearance	788.94763	ml/min	4	hr
-Geneve1990	I7cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I7cl_clearance	1111.6802	ml/min	0	hr
-Geneve1990	I7cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I7cl_clearance	900.05707	ml/min	4	hr
-Geneve1990	I8cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I8cl_clearance	1330.8052	ml/min	0	hr
-Geneve1990	I8cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I8cl_clearance	656.2336	ml/min	4	hr
-Geneve1990	I9cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I9cl_clearance	1583.9028	ml/min	0	hr
-Geneve1990	I9cl	clearance	indocyanine green	plasma	ICG1, ENA, ICG2	I9cl_clearance	751.91864	ml/min	4	hr
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Geneve1990	all	I1cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I1cl_clearance	0.0	hr	716.6169	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I1cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I1cl_clearance	4.0	hr	489.55438	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I1vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I1vd_vd	0.0	hr	2825.0303	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I1vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I1vd_vd	4.0	hr	2200.0388	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I2cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I2cl_clearance	0.0	hr	762.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I2cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I2cl_clearance	4.0	hr	699.4503	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I2vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I2vd_vd	0.0	hr	3212.4553	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I2vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I2vd_vd	4.0	hr	2374.967	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I3cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I3cl_clearance	0.0	hr	818.46716	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I3cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I3cl_clearance	4.0	hr	535.8575	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I3vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I3vd_vd	0.0	hr	3375.0225	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I3vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I3vd_vd	4.0	hr	2787.5308	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I4cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I4cl_clearance	0.0	hr	874.0219	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I4cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I4cl_clearance	4.0	hr	582.1531	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I4vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I4vd_vd	0.0	hr	3574.9504	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I4vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I4vd_vd	4.0	hr	2487.4653	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I5cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I5cl_clearance	0.0	hr	917.23114	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I5cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I5cl_clearance	4.0	hr	619.1971	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I5vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I5vd_vd	0.0	hr	4025.0134	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I5vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I5vd_vd	4.0	hr	2612.5332	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I6cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I6cl_clearance	0.0	hr	966.6206	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I6cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I6cl_clearance	4.0	hr	788.94763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I6vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I6vd_vd	0.0	hr	4337.5093	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I6vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I6vd_vd	4.0	hr	3312.5234	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I7cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I7cl_clearance	0.0	hr	1111.6802	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I7cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I7cl_clearance	4.0	hr	900.05707	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I7vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I7vd_vd	0.0	hr	4737.5034	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I7vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I7vd_vd	4.0	hr	3012.5972	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I8cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I8cl_clearance	0.0	hr	1330.8052	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I8cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I8cl_clearance	4.0	hr	656.2336	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I8vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I8vd_vd	0.0	hr	5524.9927	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I8vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I8vd_vd	4.0	hr	4837.572	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I9cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I9cl_clearance	0.0	hr	1583.9028	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I9cl	1	ENA,ICG1,ICG2	clearance	NA	NA	indocyanine green	plasma	NA	I9cl_clearance	4.0	hr	751.91864	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Geneve1990	all	I9vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I9vd_vd	0.0	hr	6212.344	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Geneve1990	all	I9vd	1	ENA,ICG1,ICG2	vd	NA	NA	indocyanine green	plasma	NA	I9vd_vd	4.0	hr	6399.564	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA

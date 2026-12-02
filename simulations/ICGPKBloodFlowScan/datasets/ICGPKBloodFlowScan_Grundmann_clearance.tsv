@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	substance	tissue	mean	mean_sd	min	max	mean_unit
-Grundmann1992	all	ICG1	clearance	indocyanine green	plasma	762.0	178.0	474.0	1210.0	ml/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grundmann1992	patients		40	dimensionless	ICG1	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG1_patients				ml/min	762.0	178.0	28.144271175498574	ml/min		ml/min	0.2335958005249344	474.0	1210.0		ml/min		dimensionless		

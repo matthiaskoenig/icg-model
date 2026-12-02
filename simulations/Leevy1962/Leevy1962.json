@@ -1,8 +1,9 @@
 {
   "experiment_id": "Leevy1962",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -9291,6 +9292,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -9323,6 +9326,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -9355,6 +9360,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -9387,6 +9394,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -9419,6 +9428,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -9451,18 +9462,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "fig_icg03car": {
       "sid": "Tab1",
@@ -9493,7 +9509,7 @@
             },
             "yaxis": {
               "sid": "Tab1__plot0_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -9538,6 +9554,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -9570,11 +9588,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Tab1__plot0_curve2",
-                "name": "Leevy 1962 ar (Table I)\u00b1SD (n=14)",
+                "name": "Leevy 1962 ar (Table I) \u00b1 SD (n=14)",
                 "x": "Tab1Mean_concentration_ss__time",
                 "y": "Tab1Mean_concentration_ss__mean",
                 "xerr": null,
@@ -9602,6 +9622,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -9634,6 +9656,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -9666,18 +9690,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "fig_icg03er": {
       "sid": "Tab1",
@@ -9753,11 +9782,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Tab1__plot0_curve1",
-                "name": "Leevy 1962\u00b1SD (n=14)",
+                "name": "Leevy 1962 \u00b1 SD (n=14)",
                 "x": "Tab1Mean_extraction_ratio__time",
                 "y": "Tab1Mean_extraction_ratio__mean",
                 "xerr": null,
@@ -9785,6 +9816,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -9817,18 +9850,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "fig_icg15ar": {
       "sid": "Tab4",
@@ -9859,7 +9897,7 @@
             },
             "yaxis": {
               "sid": "Tab4__plot0_yaxis",
-              "name": "ICG (arterial plasma) [\u00b5mol/l]",
+              "name": "ICG (arterial plasma) [\u03bcmol/l]",
               "label": "ICG (arterial plasma)",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -9904,6 +9942,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -9936,6 +9976,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -9968,6 +10010,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -10000,6 +10044,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -10032,6 +10078,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -10064,18 +10112,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "fig_icg15er": {
       "sid": "Tab4",
@@ -10151,6 +10204,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -10183,6 +10238,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -10215,6 +10272,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -10247,6 +10306,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -10279,6 +10340,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -10311,18 +10374,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

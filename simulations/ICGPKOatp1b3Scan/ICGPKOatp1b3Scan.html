@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,12 +236,12 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
-      <tr><td class="mono">Anzai_retention_ratio_wildtype</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_wildtype.tsv">datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_wildtype.tsv</a></td></tr>
-      <tr><td class="mono">Anzai_retention_ratio_heterozygote</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_heterozygote.tsv">datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_heterozygote.tsv</a></td></tr>
-      <tr><td class="mono">Anzai_retention_ratio_homozygote</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_homozygote.tsv">datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_homozygote.tsv</a></td></tr>
       <tr><td class="mono">Anzai_kel_wildtype</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_kel_wildtype.tsv">datasets/ICGPKOatp1b3Scan_Anzai_kel_wildtype.tsv</a></td></tr>
       <tr><td class="mono">Anzai_kel_heterozygote</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_kel_heterozygote.tsv">datasets/ICGPKOatp1b3Scan_Anzai_kel_heterozygote.tsv</a></td></tr>
       <tr><td class="mono">Anzai_kel_homozygote</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_kel_homozygote.tsv">datasets/ICGPKOatp1b3Scan_Anzai_kel_homozygote.tsv</a></td></tr>
+      <tr><td class="mono">Anzai_retention_ratio_wildtype</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_wildtype.tsv">datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_wildtype.tsv</a></td></tr>
+      <tr><td class="mono">Anzai_retention_ratio_heterozygote</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_heterozygote.tsv">datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_heterozygote.tsv</a></td></tr>
+      <tr><td class="mono">Anzai_retention_ratio_homozygote</td><td><a href="datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_homozygote.tsv">datasets/ICGPKOatp1b3Scan_Anzai_retention_ratio_homozygote.tsv</a></td></tr>
       <tr><td class="mono">Kagawa_r15</td><td><a href="datasets/ICGPKOatp1b3Scan_Kagawa_r15.tsv">datasets/ICGPKOatp1b3Scan_Kagawa_r15.tsv</a></td></tr>
       </tbody>
     </table>
@@ -254,41 +254,37 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_thalf_kel</span>
       <span class="exp">
-<a href="ICGPKOatp1b3Scan_fig_thalf_kel.svg">svg</a>      </span>
+<a href="ICGPKOatp1b3Scan_fig_thalf_kel.svg">svg</a><a href="ICGPKOatp1b3Scan_fig_thalf_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKOatp1b3Scan_fig_thalf_kel.svg" alt="fig_thalf_kel">
-    </figure>
+    <figure data-figure="fig_thalf_kel">
+  <img loading="lazy" src="ICGPKOatp1b3Scan_fig_thalf_kel.svg" alt="fig_thalf_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_thalf_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"OATP1B3 [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","max":125.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":1.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[11.504601973269951,7.21455,5.79437,5.11338,4.67739,4.37698,4.16371,4.00167,3.87255,3.76408,3.67789,3.60369,3.55045,3.49866,3.44913,3.40972,3.37514,3.3509,3.31524,3.291355768624212]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[19.32373857353045,11.9575,9.5134,8.289,7.55909,7.06596,6.72202,6.4654,6.26717,6.10685,5.97193,5.86327,5.76753,5.68877,5.62546,5.5712,5.51788,5.46478,5.423,5.388158553449036]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[38.78025611780481,23.9116,18.8807,16.4105,14.9461,13.9624,13.2774,12.7724,12.3806,12.0657,11.812,11.6021,11.4246,11.2729,11.1345,11.0206,10.9197,10.8308,10.7514,10.67940788757311]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[62.848231776599036,38.6703,30.5149,26.4898,24.0979,22.5344,21.4177,20.5988,19.9687,19.468,19.0472,18.7102,18.4262,18.1838,17.9743,17.7879,17.6297,17.4873,17.3601,17.238369274464755]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl_kel</span>
       <span class="exp">
-<a href="ICGPKOatp1b3Scan_fig_cl_kel.svg">svg</a>      </span>
+<a href="ICGPKOatp1b3Scan_fig_cl_kel.svg">svg</a><a href="ICGPKOatp1b3Scan_fig_cl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKOatp1b3Scan_fig_cl_kel.svg" alt="fig_cl_kel">
-    </figure>
+    <figure data-figure="fig_cl_kel">
+  <img loading="lazy" src="ICGPKOatp1b3Scan_fig_cl_kel.svg" alt="fig_cl_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"OATP1B3 [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","max":1000.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":1.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[199.8833415912162,322.736,405.606,463.736,508.273,543.024,570.555,592.967,612.179,628.103,641.294,652.735,662.375,670.999,679.004,685.661,691.574,697.0,702.127,706.4878818713619]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[118.04923867251328,191.448,241.052,276.629,303.086,323.693,339.826,352.894,363.631,372.732,380.593,387.258,393.171,398.223,402.5496450027975,406.372,409.981,413.439,416.332,418.9183333635594]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[58.49767507973602,94.9427,120.161,138.135,151.528,162.008,170.209,176.806,182.27,186.892,190.794,194.145,197.067,199.63,201.994,204.01,205.823,207.4501177481124,208.925,210.2749628552728]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[36.02113836669904,58.5336,74.1261,85.3208,93.7126,100.145,105.293,109.418,112.818,115.671,118.17,120.258,122.075,123.669,125.079,126.356,127.467,128.481,129.4,130.2829629149769]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr</span>
       <span class="exp">
-<a href="ICGPKOatp1b3Scan_fig_icgpdr.svg">svg</a>      </span>
+<a href="ICGPKOatp1b3Scan_fig_icgpdr.svg">svg</a><a href="ICGPKOatp1b3Scan_fig_icgpdr.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKOatp1b3Scan_fig_icgpdr.svg" alt="fig_icgpdr">
-    </figure>
+    <figure data-figure="fig_icgpdr">
+  <img loading="lazy" src="ICGPKOatp1b3Scan_fig_icgpdr.svg" alt="fig_icgpdr" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgpdr">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"OATP1B3 [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","max":45.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":1.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[6.024955771354967,9.60763,11.9624,13.5556,14.8191,15.8362,16.6474,17.3215,17.899,18.4148,18.8463,19.2344,19.5228,19.8118,20.0963,20.3286,20.5369,20.6854,20.9079,21.059624947493326]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[3.587024208190306,5.79674,7.28601,8.36225,9.16972,9.80966,10.3116,10.7209,11.06,11.3503,11.6068,11.8219,12.0181,12.1845,12.3216,12.4416,12.5618,12.6839,12.7816,12.864268445037721]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[1.7873713326037246,2.8988,3.6712,4.22379,4.63763,4.96439,5.220498170732919,5.42693,5.59866,5.74478,5.86815,5.97431,6.06715,6.14877,6.2252,6.28958,6.34765,6.39978,6.44706,6.490501981542561]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[1.102890504579052,1.79245,2.27151,2.61666,2.87638,3.07595,3.23632,3.36499,3.47117,3.56044,3.63911,3.70465,3.76174,3.8119,3.85632,3.89673,3.9317,3.96373,3.99276,4.020955634050061]},{"id":"e5","kind":"curve","label":"Namihisa 1981 excretory defect","legend":"Namihisa 1981 excretory defect","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"none","size":6.0,"edge_width":1.0}},"x":[0.0],"y":[2.1],"yerr":[0.4],"error_cap":4.0,"error_width":1.5}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgr15</span>
       <span class="exp">
-<a href="ICGPKOatp1b3Scan_fig_icgr15.svg">svg</a>      </span>
+<a href="ICGPKOatp1b3Scan_fig_icgr15.svg">svg</a><a href="ICGPKOatp1b3Scan_fig_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKOatp1b3Scan_fig_icgr15.svg" alt="fig_icgr15">
-    </figure>
+    <figure data-figure="fig_icgr15">
+  <img loading="lazy" src="ICGPKOatp1b3Scan_fig_icgr15.svg" alt="fig_icgr15" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgr15">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"OATP1B3 [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-R15 [%]","scale":"linear","max":110.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":1.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[41.72280549537714,24.9186,17.841,14.2185,11.8769,10.1893,9.16905,8.19025,7.57385,6.97693,6.63782,6.18349,5.92087,5.59322,5.42433,5.262,5.06839,4.86682,4.72571,4.659480648230412]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[59.34604241259925,42.8306,34.6211,29.6134,26.2474,23.8167,22.0623,20.6321,19.8485,18.9418,18.3171,17.688,16.9475,16.4191,16.4015,16.036,15.5629,15.3217,15.1721,14.83074796411534]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[76.98396501655081,65.5689,58.3078,53.9077,50.5871,48.0524,46.2867,44.7346,43.4801,42.577,41.7006,41.3873,40.7364,40.1633,39.6463,39.1892,38.6945,38.3173,37.9729,37.900018165073156]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1,0.194737,0.289474,0.384211,0.478947,0.573684,0.668421,0.763158,0.857895,0.952632,1.04737,1.14211,1.23684,1.33158,1.42632,1.52105,1.61579,1.71053,1.80526,1.9],"y":[85.07403880377193,76.8681,71.6413,68.1984,65.3266,63.6218,61.8838,60.9234,59.8201,58.9845,58.2,57.5348,56.9596,56.8887,56.4502,56.1397,55.7683,55.4555,55.1722,54.91011074314176]},{"id":"e5","kind":"curve","label":"Anzai 2020 homozygote","legend":"Anzai 2020 homozygote","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"star","size":10.0,"edge_width":1.0}},"x":[0.0],"y":[79.86045],"error_width":1.5},{"id":"e6","kind":"curve","label":"Anzai 2020 wildtype","legend":"Anzai 2020 wildtype","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":5.0,"edge_width":1.0}},"x":[1.0],"y":[8.612010907692307],"yerr":[3.2872653564829184],"error_width":1.5},{"id":"e7","kind":"curve","label":"Anzai 2020 heterozygote","legend":"Anzai 2020 heterozygote","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"diamond","size":5.0,"edge_width":1.0}},"x":[0.5],"y":[8.94476546],"yerr":[5.329465650141696],"error_width":1.5},{"id":"e8","kind":"curve","label":"Kagawa 2017 homozygote","legend":"Kagawa 2017 homozygote","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"triangle","size":7.0,"edge_width":1.0}},"x":[0.0],"y":[81.7],"yerr":[7.48431693610045],"error_width":1.5}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -296,19 +292,19 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py">pkicg_oatp1b3_scan.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py">pkicg_oatp1b3_scan.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Dependency of the pharmacokinetic parameters of indocyanine green on OATP1B3.&#34;&#34;&#34;
 
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class ICGPKOatp1b3Scan(ICGSimulationExperiment):
@@ -323,11 +319,15 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
     def datasets(self) -&gt; dict[str, DataSet]:
         dsets = {}
         df = self.load_dataframe(&#34;Fig1&#34;, study=&#34;Anzai2020&#34;)
-        for measurement in df.measurement.unique():
-            for group in df.group.unique():
-                df_subset = df.copy()[
-                    (df.measurement == measurement) &amp; (df.group == group)
-                ]
+        # the homozygous subject has no group of its own (the group of all)
+        genotypes = {
+            &#34;wildtype&#34;: df.group == &#34;wildtype&#34;,
+            &#34;heterozygote&#34;: df.group == &#34;heterozygote&#34;,
+            &#34;homozygote&#34;: df.individual == &#34;Homo1&#34;,
+        }
+        for measurement in df.measurement_type.unique():
+            for group, mask in genotypes.items():
+                df_subset = df.copy()[(df.measurement_type == measurement) &amp; mask]
                 dset = DataSet.from_df(df_subset, ureg=self.ureg)
                 dsets[self.to_sid(f&#34;Anzai_{measurement}_{group}&#34;)] = dset
 
@@ -357,11 +357,11 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, Figure]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_oatp1b3()
 
-    def fig_icgpk_vs_oatp1b3(self) -&gt; dict[str, Figure]:
+    def fig_icgpk_vs_oatp1b3(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plot the pharmacokinetic parameters against the OATP1B3 activity.
 
         Returns:
@@ -370,8 +370,16 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-            ax.axvline(x=1.0, color=&#34;grey&#34;, linestyle=&#34;--&#34;)
+            chart, plot = base_chart(
+                x=ChartAxis(label=&#34;OATP1B3 [-]&#34;),
+                y=ChartAxis(
+                    label=f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                1.0, orientation=&#34;vertical&#34;, color=&#34;grey&#34;, line=&#34;dashed&#34;, width=1.5
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f&#34;scan_f_oatp1b3_{key}&#34;
@@ -380,7 +388,7 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, &#34;LI__f_oatp1b3&#34;)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -388,12 +396,6 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
                     color=self.cirrhosis_colors[key],
                     label=key,
                 )
-                ax.set_xlabel(&#34;OATP1B3 [-]&#34;, fontdict=self.font)
-                ax.set_ylabel(
-                    f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
-                    fontdict=self.font,
-                )
-            ax.set_ylim(top=self.pk_limits[pk_key])
             if pk_key == &#34;icgr15&#34;:
                 # Anzai 2020
                 wy = self._datasets[&#34;Anzai_retention_ratio_wildtype&#34;].get_quantity(
@@ -405,63 +407,63 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
                 homoy = self._datasets[&#34;Anzai_retention_ratio_homozygote&#34;].get_quantity(
                     &#34;value&#34;
                 )
-                ax.errorbar(
+                # the points without errors first: matplotlib&#39;s legend lists
+                # them before the data with errors
+                errorbar(
+                    plot,
+                    np.zeros(np.size(homoy.magnitude)),
+                    homoy.magnitude,
+                    marker=&#34;star&#34;,
+                    color=&#34;black&#34;,
+                    size=10,
+                    label=&#34;Anzai 2020 homozygote&#34;,
+                )
+                errorbar(
+                    plot,
                     1,
                     np.mean(wy).magnitude,
                     yerr=np.std(wy).magnitude,
-                    linestyle=&#34;&#34;,
-                    marker=&#34;s&#34;,
+                    marker=&#34;square&#34;,
                     color=&#34;black&#34;,
-                    ms=5,
+                    size=5,
                     label=&#34;Anzai 2020 wildtype&#34;,
-                    zorder=100,
                 )
-                ax.errorbar(
+                errorbar(
+                    plot,
                     0.5,
                     np.mean(hety).magnitude,
                     yerr=np.std(hety).magnitude,
-                    linestyle=&#34;&#34;,
-                    marker=&#34;D&#34;,
+                    marker=&#34;diamond&#34;,
                     color=&#34;black&#34;,
-                    ms=5,
+                    size=5,
                     label=&#34;Anzai 2020 heterozygote&#34;,
-                )
-                ax.plot(
-                    0.0,
-                    homoy.magnitude,
-                    linestyle=&#34;&#34;,
-                    marker=&#34;*&#34;,
-                    color=&#34;black&#34;,
-                    ms=10,
-                    label=&#34;Anzai 2020 homozygote&#34;,
                 )
                 # Kagawa 2017
                 kagawa_y = self._datasets[&#34;Kagawa_r15&#34;].get_quantity(&#34;value&#34;)
-                ax.errorbar(
+                errorbar(
+                    plot,
                     0.0,
                     np.mean(kagawa_y).magnitude,
                     yerr=np.std(kagawa_y).magnitude,
-                    linestyle=&#34;&#34;,
-                    marker=&#34;^&#34;,
+                    marker=&#34;triangle&#34;,
                     color=&#34;black&#34;,
-                    ms=7,
+                    size=7,
                     label=&#34;Kagawa 2017 homozygote&#34;,
                 )
 
             if pk_key == &#34;icgpdr&#34;:
-                ax.errorbar(
-                    x=0.0,
-                    y=2.1,
+                errorbar(
+                    plot,
+                    0.0,
+                    2.1,
                     yerr=0.4,
-                    linestyle=&#34;&#34;,
-                    marker=&#34;&#34;,
+                    marker=&#34;none&#34;,
                     color=&#34;black&#34;,
-                    capsize=4,
+                    error_cap=4,
                     label=&#34;Namihisa 1981 excretory defect&#34;,
                 )
-            ax.legend(fontsize=self.legend_font_size)
 
-            figures[f&#34;fig_{pk_key}&#34;] = f
+            figures[f&#34;fig_{pk_key}&#34;] = chart
         return figures
 </code></pre>
   </div>
@@ -470,11 +472,10 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py">pkicg_oatp1b3_scan.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_oatp1b3_scan.py">pkicg_oatp1b3_scan.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -588,14 +589,31 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

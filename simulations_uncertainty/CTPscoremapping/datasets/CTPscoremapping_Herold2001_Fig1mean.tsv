@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	median	iqr	ctp	count	mean_unit	median_unit	count_unit
-Herold2001	Child_A	ICG	kel	plasma	indocyanine green	0.154014666586956	0.0558523039802586	0.15	0.05	A	47	1/min	1/min	dimensionless
-Herold2001	Child_B	ICG	kel	plasma	indocyanine green	0.0662350171666667	0.0246383696760378	0.07	0.04	B	24	1/min	1/min	dimensionless
-Herold2001	Child_C	ICG	kel	plasma	indocyanine green	0.0382522018571429	0.0143448636682288	0.03	0.02	C	15	1/min	1/min	dimensionless
+group	study	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	ctp
+Child_A	Herold2001		47	dimensionless	ICG	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Child_A				1/min	0.154014666586956	0.0558523039802586	0.008146895845218244	1/min	0.15	1/min	0.362642761354969				1/min		dimensionless		IQR 0.05 (Table 1)	A
+Child_B	Herold2001		24	dimensionless	ICG	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Child_B				1/min	0.0662350171666667	0.0246383696760378	0.005029286150029557	1/min	0.07	1/min	0.3719840460528672				1/min		dimensionless		IQR 0.04 (Table 1)	B
+Child_C	Herold2001		15	dimensionless	ICG	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Child_C				1/min	0.0382522018571429	0.0143448636682288	0.003703827872711065	1/min	0.03	1/min	0.37500752824115297				1/min		dimensionless		IQR 0.02 (Table 1)	C

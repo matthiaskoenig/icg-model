@@ -4,15 +4,14 @@ from typing import ClassVar, override
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -45,7 +44,7 @@ class Branch1976(ICGSimulationExperiment):
 
     @override
     def datasets(self) -> dict[str, DataSet]:
-        tab_id = "Tab1"
+        tab_id = "Tab1A"
         df = self.load_dataframe(tab_id)
         df = df[~df.individual.isin(self.excluded)]
         # the clearance and the bilirubin of every subject in one row
@@ -83,12 +82,12 @@ class Branch1976(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {"fig_cl_vs_bil": self._figure_clearance_vs_bilirubin()}
 
     def _plot_scan(
-        self, ax: Axes, sim_key: str, key: str, color: str, label: str
+        self, plot: ChartPlot, sim_key: str, key: str, color: str, label: str
     ) -> None:
         """Plot a parameter of a scan of the bilirubin, with the band of the draws."""
         x = self.bilirubin_scan_changes()["[LI__bil_ext]"].to(self.unit_bilirubin)
@@ -107,27 +106,38 @@ class Branch1976(ICGSimulationExperiment):
                 convert(summary[column].to_numpy())
                 for column in ["median", "lower", "upper"]
             )
-            ax.fill_between(
-                x.magnitude, lower, upper, color=color, alpha=0.2, linewidth=0
+            plot.band(
+                x.magnitude, lower, upper, color=color, fill_opacity=0.2, line="none"
             )
-        ax.plot(x.magnitude, y, marker="o", linestyle="-", color=color, label=label)
+        plot.curve(x.magnitude, y, marker="circle", width=1.5, color=color, label=label)
 
-    def _figure_clearance_vs_bilirubin(self) -> FigureMPL:
+    def _figure_clearance_vs_bilirubin(self) -> Chart:
         """Figure of the blood clearance of indocyanine green against the bilirubin."""
-        f, ax = base_figure()
-        ax.set_xlabel("Plasma bilirubin [mmole/l]", fontdict=self.font)
-        ax.set_ylabel(
-            f"{self.pk_labels['cl_blood']} [{self.pk_units['cl_blood']}]",
-            fontdict=self.font,
+        chart = Chart(
+            6 * INCH, 6 * INCH, fonts={**FONTS, "legend": self.legend_font_size - 2}
+        )
+        plot = chart.plot(
+            x=ChartAxis(label="Plasma bilirubin [mmole/l]", scale="log"),
+            # room for the legend above the data
+            y=ChartAxis(
+                label=f"{self.pk_labels['cl_blood']} [{self.pk_units['cl_blood']}]",
+                min=0,
+                max=3600,
+            ),
+            legend_loc="upper left",
         )
         # the upper limit of normal bilirubin, 1.2 mg/dl
-        ax.axvline(
-            x=self.bilirubin_mM(1.2, "mg/dl").magnitude, color="grey", linestyle="--"
+        plot.rule(
+            self.bilirubin_mM(1.2, "mg/dl").magnitude,
+            orientation="vertical",
+            color="grey",
+            line="dashed",
+            width=1.5,
         )
 
         for key in self.cirrhosis_map:
             self._plot_scan(
-                ax,
+                plot,
                 sim_key=self.to_sid(f"scan_bilirubin_{key}"),
                 key="cl_blood",
                 color=self.cirrhosis_colors[key],
@@ -139,23 +149,18 @@ class Branch1976(ICGSimulationExperiment):
             ("control", "black", "normal"),
             ("patients", "purple", "chronic liver disease"),
         ]:
-            dset = self._datasets[f"Tab1_{group}"]
+            dset = self._datasets[f"Tab1A_{group}"]
             x = dset.get_quantity("bilirubin")
             y = dset.get_quantity("cl")
-            ax.plot(
+            plot.curve(
                 self.bilirubin_mM(x.magnitude, str(x.units)).magnitude,
                 y.to(self.pk_units["cl_blood"]).magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
+                line="none",
                 color=color,
                 label=f"Branch 1976 {label}",
             )
-
-        ax.set_xscale("log")
-        # room for the legend above the data
-        ax.set_ylim(bottom=0, top=3600)
-        ax.legend(fontsize=self.legend_font_size - 2, loc="upper left")
-        return f
+        return chart
 
 
 if __name__ == "__main__":

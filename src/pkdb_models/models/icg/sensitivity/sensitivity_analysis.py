@@ -12,13 +12,13 @@ over the back extrapolated concentration). The parameters are the parameters
 of the model with bounds of +-15 % around their value, the fitted parameters
 and the scaling factors of the hepatic blood flow, the cardiac output and the
 uptake included. The analyses are run for the control, the stages of
-cirrhosis and resections of the liver. They are run as a script, the local
+cirrhosis and resections of the liver. They are run with run_sensitivity, the local
 analysis by default:
 
-    python -m pkdb_models.models.icg.sensitivity.sensitivity_analysis
-    python -m pkdb_models.models.icg.sensitivity.sensitivity_analysis local sampling
+    run_sensitivity pkdb_models.models.icg
+    run_sensitivity pkdb_models.models.icg local sampling
 
-The analyses run on `pkpdsim.sensitivity.SensitivityRunner`, which writes the
+The analyses run on `sbmlsim.sensitivity.runner.SensitivityRunner`, which writes the
 table of the parameters into `results/sensitivity` of the model and the tables
 and figures of an analysis into `results/sensitivity/<analysis>`.
 An analysis does not vary a parameter which its simulation or one of its groups
@@ -32,22 +32,24 @@ from collections.abc import Mapping
 from typing import Any
 
 import numpy as np
-from pkpdsim.sensitivity import (
-    FastAnalysis,
-    LocalAnalysis,
+from pkpdutils import NCAOptions
+from sbmlsim import Q
+from sbmlsim.sensitivity.parameters import (
     ParameterType,
-    SamplingAnalysis,
-    SensitivityGroup,
-    SensitivityOutput,
     SensitivityParameter,
-    SensitivityRunner,
-    SobolAnalysis,
     parameters_from_sbml,
     set_bounds,
     set_relative_bounds,
 )
-from pkpdutils import NCAOptions
-from sbmlsim import Q
+from sbmlsim.sensitivity.runner import (
+    FastAnalysis,
+    LocalAnalysis,
+    SamplingAnalysis,
+    SensitivityGroup,
+    SensitivityOutput,
+    SensitivityRunner,
+    SobolAnalysis,
+)
 from sbmlsim.simulation import PK, Custom, Formula, Observable, Simulation
 
 from pkdb_models.models.icg import MODEL, MODEL_PATH
@@ -259,9 +261,10 @@ def sensitivity_parameters() -> list[SensitivityParameter]:
     return parameters
 
 
-#: the analyses of the script, with their groups and numbers of samples
+#: the analyses of the model, with their groups and numbers of samples
 SENSITIVITY = SensitivityRunner(
-    model=MODEL,
+    project=MODEL,
+    out=MODEL.results_dir / "sensitivity",
     parameters=sensitivity_parameters,
     outputs=OUTPUTS,
     observables=OBSERVABLES,
@@ -273,7 +276,3 @@ SENSITIVITY = SensitivityRunner(
     },
     default=("local",),
 )
-
-
-if __name__ == "__main__":
-    SENSITIVITY.main()

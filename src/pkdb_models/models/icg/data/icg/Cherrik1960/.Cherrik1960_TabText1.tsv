@@ -1,0 +1,3 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Cherrik1960	controls	NA	7	ICG1.0	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG1_0_controls	20.0	min	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	NA	3	ICG2.0	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG2_0_controls	20.0	min	NA	4.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

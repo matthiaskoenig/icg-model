@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	time	time_unit	ctp	count	mean_unit	count_unit
-Moeller2018	Child_A	ICG	kel	plasma	indocyanine green	0.14	0.06			A	17	1/min	dimensionless
-Moeller2018	Child_B	ICG	kel	plasma	indocyanine green	0.08	0.09			B	37	1/min	dimensionless
-Moeller2018	Child_C	ICG	kel	plasma	indocyanine green	0.04	0.02			C	14	1/min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Moeller2018	Child_A		17	dimensionless	ICG	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Child_A				1/min	0.14	0.06	0.014552137502179978	1/min		1/min	0.4285714285714285				1/min		dimensionless		
+Moeller2018	Child_B		37	dimensionless	ICG	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Child_B				1/min	0.08	0.09	0.014795908857482156	1/min		1/min	1.125				1/min		dimensionless		
+Moeller2018	Child_C		14	dimensionless	ICG	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Child_C				1/min	0.04	0.02	0.005345224838248488	1/min		1/min	0.5				1/min		dimensionless		

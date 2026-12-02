@@ -1,14 +1,14 @@
-study	individual	intervention	measurement	tissue	substance	value	label	group	value_unit
-Anzai2020	W1	ICG	retention ratio	plasma	indocyanine green	3.7543294	Fig1_r15	wildtype	percent
-Anzai2020	W2	ICG	retention ratio	plasma	indocyanine green	4.419185	Fig1_r15	wildtype	percent
-Anzai2020	W3	ICG	retention ratio	plasma	indocyanine green	4.8713055	Fig1_r15	wildtype	percent
-Anzai2020	W4	ICG	retention ratio	plasma	indocyanine green	6.370986	Fig1_r15	wildtype	percent
-Anzai2020	W5	ICG	retention ratio	plasma	indocyanine green	6.8754888	Fig1_r15	wildtype	percent
-Anzai2020	W6	ICG	retention ratio	plasma	indocyanine green	7.4817348	Fig1_r15	wildtype	percent
-Anzai2020	W7	ICG	retention ratio	plasma	indocyanine green	7.5467553	Fig1_r15	wildtype	percent
-Anzai2020	W8	ICG	retention ratio	plasma	indocyanine green	9.099734	Fig1_r15	wildtype	percent
-Anzai2020	W9	ICG	retention ratio	plasma	indocyanine green	10.7730465	Fig1_r15	wildtype	percent
-Anzai2020	W10	ICG	retention ratio	plasma	indocyanine green	12.047444	Fig1_r15	wildtype	percent
-Anzai2020	W11	ICG	retention ratio	plasma	indocyanine green	12.106146	Fig1_r15	wildtype	percent
-Anzai2020	W12	ICG	retention ratio	plasma	indocyanine green	12.3322525	Fig1_r15	wildtype	percent
-Anzai2020	W13	ICG	retention ratio	plasma	indocyanine green	14.277734	Fig1_r15	wildtype	percent
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Anzai2020	wildtype	W1	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W1			3.7543294	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W2	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W2			4.419185	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W3	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W3			4.8713055	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W4	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W4			6.370986	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W5	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W5			6.8754888	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W6	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W6			7.4817348	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W7	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W7			7.5467553	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W8	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W8			9.099734	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W9	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W9			10.7730465	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W10	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W10			12.047444	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W11	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W11			12.106146	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W12	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W12			12.3322525	percent				percent		percent					percent		dimensionless		
+Anzai2020	wildtype	W13	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_W13			14.277734	percent				percent		percent					percent		dimensionless		

@@ -1,2 +1,2 @@
-study	count	group	intervention	measurement	tissue	substance	mean	min	max	mean_se	mean_sd	time	time_unit	mean_unit	count_unit
-Gadano1997	356	Cirrhosis	MEP, Cir Inf1, Cir Inf2	extraction_ratio	plasma	indocyanine green	0.26	10.0	83.0	0.01	0.188679622641132	25	min	dimensionless	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Gadano1997	Cirrhosis		356	dimensionless	Cir Inf1,Cir Inf2,MEP	extraction_ratio	sample mean		indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_Cir_Inf1_Cir_Inf2_MEP_Cirrhosis	21.5	min		percent	0.26	0.18867962264113206	0.01	dimensionless		percent	0.7256908563120464	10.0	83.0		percent		dimensionless		

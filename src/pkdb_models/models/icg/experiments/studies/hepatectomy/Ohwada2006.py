@@ -4,15 +4,14 @@ from typing import ClassVar, override
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
-from pkpdsim.scan import start_values
 from sbmlsim import Q
 from sbmlsim.data import Data, DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
+from sbmlsim.result.scan import start_values
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 from pkdb_models.models.icg.icg_pk import PK_SELECTIONS, summarize
 from pkdb_models.models.icg.nhanes.sampling import sampled_changes
 
@@ -39,6 +38,10 @@ class Ohwada2006(ICGSimulationExperiment):
         "Sunagawa2021": ("Fig2", "Sunagawa 2021 (POD1)"),
     }
     dose: ClassVar[float] = 20.0  # [mg]
+    #: the studies whose scatter has the measured elimination rate on x and
+    #: the estimated on y, against the axes of the figure of the publication
+    #: (Okochi2002 Fig 2 in pkdb_data)
+    swapped_axes: ClassVar[set[str]] = {"Okochi2002"}
 
     @override
     def datasets(self) -> dict[str, DataSet]:
@@ -98,7 +101,7 @@ class Ohwada2006(ICGSimulationExperiment):
         return tcscans
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {
             **self._figure_icg_resection(),
@@ -125,75 +128,74 @@ class Ohwada2006(ICGSimulationExperiment):
         )
         return median, lower, upper
 
-    def _figure_template(self) -> tuple[FigureMPL, Axes]:
-        """Get the figure with the data of the studies."""
-        f, ax = base_figure()
-        ax.set_xlabel("Estimated remnant ICG-kel [1/min]", fontdict=self.font)
-        ax.set_ylabel("Postoperative ICG-kel [1/min]", fontdict=self.font)
+    def _figure_template(self) -> tuple[Chart, ChartPlot]:
+        """Get the chart of the elimination rates, the legend right of the panel."""
+        chart = Chart(6 * INCH, 6 * INCH, fonts=FONTS, legend_position="outside")
+        plot = chart.plot(
+            x=ChartAxis(label="Estimated remnant ICG-kel [1/min]"),
+            y=ChartAxis(label="Postoperative ICG-kel [1/min]"),
+        )
+        return chart, plot
 
-        # data
-        markers = ["s", "*", "D"]
+    def _plot_data(self, plot: ChartPlot) -> None:
+        """Plot the data of the studies on top of the simulations.
+
+        The simulations are added first, so the legend lists them first.
+        """
+        markers = ["square", "star", "diamond"]
         for (study_id, (_, label)), marker in zip(
             self.studies.items(), markers, strict=True
         ):
-            x = self._datasets[self.to_sid(study_id)].get_quantity("x")
-            y = self._datasets[self.to_sid(study_id)].get_quantity("y")
-            ax.plot(
+            x_axis, y_axis = ("y", "x") if study_id in self.swapped_axes else ("x", "y")
+            x = self._datasets[self.to_sid(study_id)].get_quantity(x_axis)
+            y = self._datasets[self.to_sid(study_id)].get_quantity(y_axis)
+            plot.curve(
                 x.magnitude,
                 y.magnitude,
                 marker=marker,
-                ms=3.5,
-                linestyle="",
-                color="white",
-                markeredgecolor="black",
+                size=3.5,
+                line="none",
+                color="black",
+                marker_fill="white",
                 label=label,
-                alpha=1,
-                zorder=2,
             )
-        return f, ax
 
-    def _legend(self, ax: Axes) -> None:
-        """Draw the legend right of the axes, the simulations first."""
-        n_data = len(self.studies)
-        handles, labels = ax.get_legend_handles_labels()
-        ax.legend(
-            handles[n_data:] + handles[:n_data],
-            labels[n_data:] + labels[:n_data],
-            fontsize=self.legend_font_size,
-            loc="upper left",
-            bbox_to_anchor=(1.02, 1.0),
-        )
-
-    def _figure_icg_resection(self) -> dict[str, FigureMPL]:
+    def _figure_icg_resection(self) -> dict[str, Chart]:
         """Estimated remnant kel vs measured postoperative kel."""
-        f, ax = self._figure_template()
+        chart, plot = self._figure_template()
 
         for key in self.cirrhosis_map:
             kel, lower, upper = self._kel(f"scan_rr_{key}")
             # the estimated remnant kel with the preoperative kel (index 0)
             erkel = (1 - self.resection_rates) * kel[0]
             if self.uncertainty is not None:
-                ax.fill_between(
-                    erkel, lower, upper, color=self.cirrhosis_colors[key], alpha=0.2
+                plot.band(
+                    erkel,
+                    lower,
+                    upper,
+                    color=self.cirrhosis_colors[key],
+                    fill_opacity=0.2,
+                    line="none",
                 )
-            ax.plot(
+            plot.curve(
                 erkel,
                 kel,
-                marker="o",
-                ms=3.5,
+                marker="circle",
+                size=3.5,
+                width=1.5,
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
             )
 
-        self._legend(ax)
-        return {"fig1": f}
+        self._plot_data(plot)
+        return {"fig1": chart}
 
-    def _figure_icg_resection_bfvariation(self) -> dict[str, FigureMPL]:
+    def _figure_icg_resection_bfvariation(self) -> dict[str, Chart]:
         """Estimated remnant kel vs measured postoperative kel.
 
         With the sampling of the blood flow after the resection.
         """
-        f, ax = self._figure_template()
+        chart, plot = self._figure_template()
         alpha = {
             "Control": 0.7,
             "Mild cirrhosis": 0.7,
@@ -218,17 +220,16 @@ class Ohwada2006(ICGSimulationExperiment):
             # estimated remnant kel
             erkel = (1 - resection_rates) * kel_ref[0]
 
-            ax.plot(
+            plot.curve(
                 erkel,
                 kel,
-                marker="o",
-                ms=3.5,
+                marker="circle",
+                size=3.5,
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
-                linestyle="",
-                alpha=alpha[key],
-                zorder=1,
+                line="none",
+                opacity=alpha[key],
             )
 
-        self._legend(ax)
-        return {"fig1_bfvariation": f}
+        self._plot_data(plot)
+        return {"fig1_bfvariation": chart}

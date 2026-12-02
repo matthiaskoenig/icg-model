@@ -1,3 +1,3 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Pind2016	icg_priming	indocyanine green	dosing	0	min	iv	solution	2.0	mg	single dose
-Pind2016	icg_iv	indocyanine green	dosing	0	min	iv	solution	0.2	mg/min	constant infusion
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Pind2016	icg_iv	0.0	NA	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	0.2	mg/min	NA
+Pind2016	icg_priming	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	2.0	mg	NA

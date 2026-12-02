@@ -1,0 +1,19 @@
+{
+  "study": "Kanstrup1987",
+  "collected": "2021-02-04",
+  "dating": "git",
+  "dating_commit": "3762460a78ccb16dc9dd4ddf2f467bb0010a5b2d",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00400",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kanstrup1987_Fig1.tsv": "5eb6baf5b0e8eae9f0d63a47bb0a4ae4762359dafa071ecbe71482a1575e3f87",
+    ".Kanstrup1987_TabGroups.tsv": "e8bd6b807d636d269c79069928e420412d8befed6298f6d17c85b61e751bbdeb",
+    ".Kanstrup1987_TabIndividuals.tsv": "5affa1e178783469367b49e44c3396c89307d8bd49a656f4b9bb3632f7a5bbf7",
+    ".Kanstrup1987_TabInterventions.tsv": "70d8b4239dab00012785c13ec86a71ce13015864fbfb5058958f8fe231fa7bfe"
+  },
+  "versions": {}
+}

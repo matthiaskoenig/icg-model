@@ -1,0 +1,24 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Andersen1999	all	15	NA	healthy	8	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	all	15	NA	healthy	7	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	all	15	NA	overnight fast	15	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	all	15	NA	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	all	15	NA	sex	12	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	all	15	NA	species	15	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	controls	7	all	bmi	7	NA	NA	25.9	NA	NA	NA	NA	NA	kg/m^2	mean (95% CI 23.4-28.4)
+Andersen1999	controls	7	all	weight	7	NA	NA	83.4	NA	NA	NA	NA	NA	kg	mean (95% CI 72.7-94.1)
+Andersen1999	controls	7	all	age	7	NA	NA	32.0	NA	NA	NA	21.0	61.0	yr	NA
+Andersen1999	controls	7	all	healthy	7	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	controls	7	all	medication	7	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	controls	7	all	sex	2	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	controls	7	all	sex	5	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	controls	7	all	smoking	7	NA	Y	NA	NA	NA	NA	NA	NA	NA	Six were smokers (10–40 cigarettes daily; median, 18 cigarettes daily)
+Andersen1999	pancreatitis	8	all	bmi	8	NA	NA	19.6	NA	NA	NA	NA	NA	kg/m^2	mean (95% CI 17.9-21.3)
+Andersen1999	pancreatitis	8	all	weight	8	NA	NA	58.2	NA	NA	NA	NA	NA	kg	mean (95% CI 53.1-63.3)
+Andersen1999	pancreatitis	8	all	age	8	NA	NA	47.0	NA	NA	NA	37.0	60.0	yr	NA
+Andersen1999	pancreatitis	8	all	disease	8	NA	chronic pancreatitis	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	pancreatitis	8	all	healthy	8	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	pancreatitis	8	all	medication	8	NA	Y	NA	NA	NA	NA	NA	NA	NA	four received opioids orally or transdermally in doses equivalent to 4 4 80 and 448 mg morphine daily, and one received tramadol
+Andersen1999	pancreatitis	8	all	sex	1	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	pancreatitis	8	all	sex	7	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Andersen1999	pancreatitis	8	all	smoking	8	NA	Y	NA	NA	NA	NA	NA	NA	NA	Six were smokers (15–30 cigarettes daily; median, 20 cigarettes daily)

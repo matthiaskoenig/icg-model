@@ -1,39 +1,39 @@
-study	individual	intervention	substance	x_tissue	x_measurement	time	time_unit	y_tissue	y_measurement	x	y	x_unit	y_unit	group	nonsurvival
-Seyama2009	Surv1	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	28.449198	5.12	percent	percent	Survivors	0
-Seyama2009	Surv2	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	23.101604	14.933333	percent	percent	Survivors	0
-Seyama2009	Surv3	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	38.609627	17.706667	percent	percent	Survivors	0
-Seyama2009	Surv4	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	20.320856	18.666666	percent	percent	Survivors	0
-Seyama2009	Surv5	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	32.51337	24.426666	percent	percent	Survivors	0
-Seyama2009	Surv6	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	15.187166	24.426666	percent	percent	Survivors	0
-Seyama2009	Surv7	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	14.224599	27.626667	percent	percent	Survivors	0
-Seyama2009	Surv8	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	17.112299	34.666668	percent	percent	Survivors	0
-Seyama2009	Surv9	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	17.540108	42.24	percent	percent	Survivors	0
-Seyama2009	Surv10	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	19.893047	42.453335	percent	percent	Survivors	0
-Seyama2009	Surv11	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	12.085562	43.093334	percent	percent	Survivors	0
-Seyama2009	Surv12	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	15.187166	46.72	percent	percent	Survivors	0
-Seyama2009	Surv13	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	4.7058825	51.733334	percent	percent	Survivors	0
-Seyama2009	Surv14	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	6.6310163	57.706665	percent	percent	Survivors	0
-Seyama2009	Surv15	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	15.080214	57.066666	percent	percent	Survivors	0
-Seyama2009	Surv16	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	20.320856	56.746666	percent	percent	Survivors	0
-Seyama2009	Surv17	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	10.374331	64.0	percent	percent	Survivors	0
-Seyama2009	Surv18	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	5.2406416	63.573334	percent	percent	Survivors	0
-Seyama2009	Surv19	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	9.304812	72.64	percent	percent	Survivors	0
-Seyama2009	nonSurv1	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	7.486631	69.54667	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv2	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	9.839572	67.73333	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv3	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	14.438502	73.066666	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv4	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	16.684492	71.57333	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv5	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	18.609625	76.8	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv6	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	18.609625	62.72	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv7	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	42.032085	50.133335	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv8	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	47.37968	51.413334	percent	percent	Non-Survivors	1
-Seyama2009	nonSurv9	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	45.026737	41.066666	percent	percent	Non-Survivors	1
-Seyama2009	noncirrhotic_nonsurv1	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	5.4762397	71.88604	percent	percent	noncirrhotic_nonsurv	1
-Seyama2009	noncirrhotic_surv1	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	3.45046	69.527695	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv2	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	4.5254045	67.49849	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv3	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	10.186092	70.40131	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv4	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	8.721949	57.991028	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv5	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	8.300149	55.74392	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv6	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	9.801754	54.14366	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv7	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	4.132488	54.449356	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv8	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	7.8197274	35.421852	percent	percent	noncirrhotic_surv	0
-Seyama2009	noncirrhotic_surv9	ICG	indocyanine green	plasma	retention ratio	15	min	liver	liver resection rate	19.265783	34.596844	percent	percent	noncirrhotic_surv	0
+study	nonsurvival	preop_r15	resection_rate
+Seyama2009	1	0.054762397	0.7188604
+Seyama2009	0	0.0345046	0.6952769499999999
+Seyama2009	0	0.04525404499999999	0.6749849
+Seyama2009	0	0.10186092000000001	0.7040131
+Seyama2009	0	0.08721949000000001	0.57991028
+Seyama2009	0	0.08300149	0.5574392
+Seyama2009	0	0.09801754000000001	0.5414365999999999
+Seyama2009	0	0.04132488	0.54449356
+Seyama2009	0	0.078197274	0.35421852000000004
+Seyama2009	0	0.19265783	0.34596844
+Seyama2009	1	0.07486631	0.6954667000000001
+Seyama2009	1	0.09839572	0.6773332999999999
+Seyama2009	1	0.14438502	0.73066666
+Seyama2009	1	0.16684491999999998	0.7157333
+Seyama2009	1	0.18609625000000002	0.768
+Seyama2009	1	0.18609625000000002	0.6272
+Seyama2009	1	0.42032085	0.50133335
+Seyama2009	1	0.4737968	0.51413334
+Seyama2009	1	0.45026736999999994	0.41066665999999996
+Seyama2009	0	0.28449198	0.0512
+Seyama2009	0	0.23101603999999998	0.14933333
+Seyama2009	0	0.38609627	0.17706666999999998
+Seyama2009	0	0.20320855999999998	0.18666665999999998
+Seyama2009	0	0.3251337	0.24426666
+Seyama2009	0	0.15187166	0.24426666
+Seyama2009	0	0.14224599	0.27626667
+Seyama2009	0	0.17112299	0.34666668
+Seyama2009	0	0.17540108	0.4224
+Seyama2009	0	0.19893047	0.42453335000000003
+Seyama2009	0	0.12085562	0.43093334
+Seyama2009	0	0.15187166	0.4672
+Seyama2009	0	0.047058825000000006	0.51733334
+Seyama2009	0	0.06631016299999999	0.57706665
+Seyama2009	0	0.15080214	0.57066666
+Seyama2009	0	0.20320855999999998	0.56746666
+Seyama2009	0	0.10374330999999999	0.64
+Seyama2009	0	0.052406416	0.63573334
+Seyama2009	0	0.09304812	0.7264

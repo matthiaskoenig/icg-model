@@ -1,9 +1,9 @@
-study	group	count	intervention	tissue	substance	measurement	mean	sd	se	unit
-Huet1983	hepatitis	12	ICG	blood	indocyanine green	clearance	16.3	4.849742	1.4	ml/min/kg
-Huet1983	hepatitis	12	ICG	plasma	indocyanine green	extraction_ratio	0.53	0.069282	0.02	dimensionless
-Huet1983	hepatitis	12	ICG	plasma	indocyanine green	clearance_intrinsic	36.9	14.895637	4.3	ml/min/kg
-Huet1983	hepatitis	12	ICG	liver	NA	hbf	30.9	9.006664	2.6	ml/min/kg
-Huet1983	cirrhosis	53	ICG	blood	indocyanine green	clearance	5.9	2.912044	0.4	ml/min/kg
-Huet1983	cirrhosis	53	ICG	plasma	indocyanine green	extraction_ratio	0.25	0.145602	0.02	dimensionless
-Huet1983	cirrhosis	53	ICG	plasma	indocyanine green	clearance_intrinsic	9.2	7.28011	1.0	ml/min/kg
-Huet1983	cirrhosis	53	ICG	liver	NA	hbf	28.0	13.104198	1.8	ml/min/kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Huet1983	cirrhosis	NA	53	ICG	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_cirrhosis	NA	NA	NA	5.9	NA	2.9120439557122073	0.4	0.49356677215461137	NA	NA	NA	NA	NA	ml/min/kg	ICG systemic blood clearance
+Huet1983	cirrhosis	NA	53	ICG	clearance_intrinsic	sample mean	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_cirrhosis	NA	NA	NA	9.2	NA	7.280109889280518	1.0	0.7913162923130999	NA	NA	NA	NA	NA	ml/min/kg	Cli = Q*E/(1-E) with the hepatic blood flow Q (venous equilibration model)
+Huet1983	cirrhosis	NA	53	ICG	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_cirrhosis	NA	NA	NA	0.25	NA	0.14560219778561037	0.02	0.5824087911424415	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1983	cirrhosis	NA	53	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_cirrhosis	NA	NA	NA	28.0	NA	13.104197800704933	1.8	0.46800706431089045	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1983	hepatitis	NA	12	ICG	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_hepatitis	NA	NA	NA	16.3	NA	4.849742261192856	1.4	0.2975302000731813	NA	NA	NA	NA	NA	ml/min/kg	ICG systemic blood clearance
+Huet1983	hepatitis	NA	12	ICG	clearance_intrinsic	sample mean	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_hepatitis	NA	NA	NA	36.9	NA	14.895636945092344	4.3	0.4036757979699822	NA	NA	NA	NA	NA	ml/min/kg	Cli = Q*E/(1-E) with the hepatic blood flow Q (venous equilibration model)
+Huet1983	hepatitis	NA	12	ICG	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_hepatitis	NA	NA	NA	0.53	NA	0.06928203230275509	0.02	0.13072081566557564	NA	NA	NA	NA	NA	dimensionless	NA
+Huet1983	hepatitis	NA	12	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_hepatitis	NA	NA	NA	30.9	NA	9.00666419935816	2.6	0.29147780580447125	NA	NA	NA	NA	NA	ml/min/kg	NA

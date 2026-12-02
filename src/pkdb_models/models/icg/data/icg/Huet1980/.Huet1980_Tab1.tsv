@@ -1,76 +1,86 @@
-study	individual	intervention	measurement_type	tissue	substance	value	unit
-Huet1980	I1	Lidiv, Lidor	kel	plasma	lidocaine	0.0054	1/min
-Huet1980	I2	Lidiv, Lidor	kel	plasma	lidocaine	0.0098	1/min
-Huet1980	I3	Lidiv, Lidor	kel	plasma	lidocaine	0.0066	1/min
-Huet1980	I4	Lidiv, Lidor	kel	plasma	lidocaine	0.0055	1/min
-Huet1980	I5	Lidiv, Lidor	kel	plasma	lidocaine	0.0128	1/min
-Huet1980	I6	Lidiv, Lidor	kel	plasma	lidocaine	0.0076	1/min
-Huet1980	I7	Lidiv, Lidor	kel	plasma	lidocaine	0.0075	1/min
-Huet1980	I8	Lidiv, Lidor	kel	plasma	lidocaine	0.0108	1/min
-Huet1980	I9	Lidiv, Lidor	kel	plasma	lidocaine	0.0066	1/min
-Huet1980	I10	Lidiv, Lidor	kel	plasma	lidocaine	0.0061	1/min
-Huet1980	I11	Lidiv, Lidor	kel	plasma	lidocaine	0.0059	1/min
-Huet1980	I12	Lidiv, Lidor	kel	plasma	lidocaine	0.0075	1/min
-Huet1980	I13	Lidiv, Lidor	kel	plasma	lidocaine	0.0117	1/min
-Huet1980	I14	Lidiv, Lidor	kel	plasma	lidocaine	0.0065	1/min
-Huet1980	I15	Lidiv, Lidor	kel	plasma	lidocaine	0.0074	1/min
-Huet1980	I1	Lidiv, Lidor	thalf	plasma	lidocaine	127.0	min
-Huet1980	I2	Lidiv, Lidor	thalf	plasma	lidocaine	70.0	min
-Huet1980	I3	Lidiv, Lidor	thalf	plasma	lidocaine	105.0	min
-Huet1980	I4	Lidiv, Lidor	thalf	plasma	lidocaine	125.0	min
-Huet1980	I5	Lidiv, Lidor	thalf	plasma	lidocaine	54.0	min
-Huet1980	I6	Lidiv, Lidor	thalf	plasma	lidocaine	91.0	min
-Huet1980	I7	Lidiv, Lidor	thalf	plasma	lidocaine	92.0	min
-Huet1980	I8	Lidiv, Lidor	thalf	plasma	lidocaine	64.0	min
-Huet1980	I9	Lidiv, Lidor	thalf	plasma	lidocaine	105.0	min
-Huet1980	I10	Lidiv, Lidor	thalf	plasma	lidocaine	113.0	min
-Huet1980	I11	Lidiv, Lidor	thalf	plasma	lidocaine	116.0	min
-Huet1980	I12	Lidiv, Lidor	thalf	plasma	lidocaine	93.0	min
-Huet1980	I13	Lidiv, Lidor	thalf	plasma	lidocaine	62.0	min
-Huet1980	I14	Lidiv, Lidor	thalf	plasma	lidocaine	106.0	min
-Huet1980	I15	Lidiv, Lidor	thalf	plasma	lidocaine	93.0	min
-Huet1980	I1	Lidiv, Lidor	vd	plasma	lidocaine	1.92	l/kg
-Huet1980	I2	Lidiv, Lidor	vd	plasma	lidocaine	1.53	l/kg
-Huet1980	I3	Lidiv, Lidor	vd	plasma	lidocaine	2.26	l/kg
-Huet1980	I4	Lidiv, Lidor	vd	plasma	lidocaine	1.82	l/kg
-Huet1980	I5	Lidiv, Lidor	vd	plasma	lidocaine	1.31	l/kg
-Huet1980	I6	Lidiv, Lidor	vd	plasma	lidocaine	2.04	l/kg
-Huet1980	I7	Lidiv, Lidor	vd	plasma	lidocaine	1.64	l/kg
-Huet1980	I8	Lidiv, Lidor	vd	plasma	lidocaine	1.65	l/kg
-Huet1980	I9	Lidiv, Lidor	vd	plasma	lidocaine	2.44	l/kg
-Huet1980	I10	Lidiv, Lidor	vd	plasma	lidocaine	3.16	l/kg
-Huet1980	I11	Lidiv, Lidor	vd	plasma	lidocaine	3.13	l/kg
-Huet1980	I12	Lidiv, Lidor	vd	plasma	lidocaine	2.55	l/kg
-Huet1980	I13	Lidiv, Lidor	vd	plasma	lidocaine	1.31	l/kg
-Huet1980	I14	Lidiv, Lidor	vd	plasma	lidocaine	3.2	l/kg
-Huet1980	I15	Lidiv, Lidor	vd	plasma	lidocaine	4.3	l/kg
-Huet1980	I1	Lidiv	auc_inf	plasma	lidocaine	106.8	microg/ml*min
-Huet1980	I2	Lidiv	auc_inf	plasma	lidocaine	84.4	microg/ml*min
-Huet1980	I3	Lidiv	auc_inf	plasma	lidocaine	86.5	microg/ml*min
-Huet1980	I4	Lidiv	auc_inf	plasma	lidocaine	158.7	microg/ml*min
-Huet1980	I5	Lidiv	auc_inf	plasma	lidocaine	82.9	microg/ml*min
-Huet1980	I6	Lidiv	auc_inf	plasma	lidocaine	92.3	microg/ml*min
-Huet1980	I7	Lidiv	auc_inf	plasma	lidocaine	114.4	microg/ml*min
-Huet1980	I8	Lidiv	auc_inf	plasma	lidocaine	84.3	microg/ml*min
-Huet1980	I9	Lidiv	auc_inf	plasma	lidocaine	88.4	microg/ml*min
-Huet1980	I10	Lidiv	auc_inf	plasma	lidocaine	97.5	microg/ml*min
-Huet1980	I11	Lidiv	auc_inf	plasma	lidocaine	87.2	microg/ml*min
-Huet1980	I12	Lidiv	auc_inf	plasma	lidocaine	81.5	microg/ml*min
-Huet1980	I13	Lidiv	auc_inf	plasma	lidocaine	48.1	microg/ml*min
-Huet1980	I14	Lidiv	auc_inf	plasma	lidocaine	83.6	microg/ml*min
-Huet1980	I15	Lidiv	auc_inf	plasma	lidocaine	60.6	microg/ml*min
-Huet1980	I1	Lidor	auc_inf	plasma	lidocaine	64.1	microg/ml*min
-Huet1980	I2	Lidor	auc_inf	plasma	lidocaine	40.3	microg/ml*min
-Huet1980	I3	Lidor	auc_inf	plasma	lidocaine	34.9	microg/ml*min
-Huet1980	I4	Lidor	auc_inf	plasma	lidocaine	68.1	microg/ml*min
-Huet1980	I5	Lidor	auc_inf	plasma	lidocaine	32.1	microg/ml*min
-Huet1980	I6	Lidor	auc_inf	plasma	lidocaine	30.7	microg/ml*min
-Huet1980	I7	Lidor	auc_inf	plasma	lidocaine	12.4	microg/ml*min
-Huet1980	I8	Lidor	auc_inf	plasma	lidocaine	17.8	microg/ml*min
-Huet1980	I9	Lidor	auc_inf	plasma	lidocaine	0.0	microg/ml*min
-Huet1980	I10	Lidor	auc_inf	plasma	lidocaine	43.1	microg/ml*min
-Huet1980	I11	Lidor	auc_inf	plasma	lidocaine	41.7	microg/ml*min
-Huet1980	I12	Lidor	auc_inf	plasma	lidocaine	18.8	microg/ml*min
-Huet1980	I13	Lidor	auc_inf	plasma	lidocaine	28.5	microg/ml*min
-Huet1980	I14	Lidor	auc_inf	plasma	lidocaine	0.0	microg/ml*min
-Huet1980	I15	Lidor	auc_inf	plasma	lidocaine	5.5	microg/ml*min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Huet1980	controls	NA	9	Lidiv	auc_inf	sample mean	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_controls	NA	NA	NA	99.9	NA	24.599999999999998	8.2	0.24624624624624622	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	NA	9	Lidiv,Lidor	kel	sample mean	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_controls	NA	NA	NA	0.0081	NA	0.0027	0.0009	0.33333333333333337	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	NA	9	Lidiv,Lidor	thalf	sample mean	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_controls	NA	NA	NA	92.6	NA	25.799999999999997	8.6	0.2786177105831533	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	NA	9	Lidiv,Lidor	vd	sample mean	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_controls	NA	NA	NA	1.84	NA	0.36	0.12	0.19565217391304346	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	NA	9	Lidor	auc_inf	sample mean	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_controls	NA	NA	NA	33.4	NA	22.5	7.5	0.6736526946107785	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I1	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I1	NA	NA	106.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I1	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I1	NA	NA	0.0054	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I1	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I1	NA	NA	127.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I1	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I1	NA	NA	1.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I1	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I1	NA	NA	64.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I2	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I2	NA	NA	84.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I2	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I2	NA	NA	0.0098	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I2	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I2	NA	NA	70.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I2	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I2	NA	NA	1.53	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I2	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I2	NA	NA	40.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I3	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I3	NA	NA	86.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I3	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I3	NA	NA	0.0066	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I3	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I3	NA	NA	105.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I3	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I3	NA	NA	2.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I3	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I3	NA	NA	34.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I4	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I4	NA	NA	158.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I4	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I4	NA	NA	0.0055	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I4	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I4	NA	NA	125.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I4	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I4	NA	NA	1.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I4	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I4	NA	NA	68.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I5	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I5	NA	NA	82.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I5	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I5	NA	NA	0.0128	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I5	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I5	NA	NA	54.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I5	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I5	NA	NA	1.31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I5	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I5	NA	NA	32.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I6	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I6	NA	NA	92.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I6	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I6	NA	NA	0.0076	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I6	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I6	NA	NA	91.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I6	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I6	NA	NA	2.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I6	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I6	NA	NA	30.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I7	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I7	NA	NA	114.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I7	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I7	NA	NA	0.0075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I7	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I7	NA	NA	92.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I7	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I7	NA	NA	1.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I7	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I7	NA	NA	12.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I8	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I8	NA	NA	84.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I8	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I8	NA	NA	0.0108	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I8	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I8	NA	NA	64.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I8	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I8	NA	NA	1.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I8	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I8	NA	NA	17.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I9	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I9	NA	NA	88.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	controls	I9	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I9	NA	NA	0.0066	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	controls	I9	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I9	NA	NA	105.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	controls	I9	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I9	NA	NA	2.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	controls	I9	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I9	NA	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	NA	6	Lidiv	auc_inf	sample mean	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_patients	NA	NA	NA	76.4	NA	18.371173070873834	7.5	0.2404603805088198	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	NA	6	Lidiv,Lidor	kel	sample mean	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_patients	NA	NA	NA	0.0075	NA	0.00220454076850486	0.0009	0.29393876913398137	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	NA	6	Lidiv,Lidor	thalf	sample mean	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_patients	NA	NA	NA	97.2	NA	19.84086691654374	8.1	0.20412414523193145	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	NA	6	Lidiv,Lidor	vd	sample mean	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_patients	NA	NA	NA	2.94	NA	0.9797958971132712	0.4	0.3332639105827453	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	NA	6	Lidor	auc_inf	sample mean	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_patients	NA	NA	NA	23.6	NA	16.90147922520393	6.9	0.716164373949319	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I10	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I10	NA	NA	97.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I10	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I10	NA	NA	0.0061	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	I10	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I10	NA	NA	113.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	I10	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I10	NA	NA	3.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	I10	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I10	NA	NA	43.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I11	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I11	NA	NA	87.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I11	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I11	NA	NA	0.0059	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	I11	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I11	NA	NA	116.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	I11	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I11	NA	NA	3.13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	I11	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I11	NA	NA	41.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I12	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I12	NA	NA	81.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I12	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I12	NA	NA	0.0075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	I12	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I12	NA	NA	93.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	I12	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I12	NA	NA	2.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	I12	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I12	NA	NA	18.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I13	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I13	NA	NA	48.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I13	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I13	NA	NA	0.0117	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	I13	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I13	NA	NA	62.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	I13	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I13	NA	NA	1.31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	I13	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I13	NA	NA	28.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I14	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I14	NA	NA	83.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I14	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I14	NA	NA	0.0065	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	I14	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I14	NA	NA	106.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	I14	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I14	NA	NA	3.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	I14	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I14	NA	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I15	1	Lidiv	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidiv_I15	NA	NA	60.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA
+Huet1980	patients	I15	1	Lidiv,Lidor	kel	NA	NA	lidocaine	plasma	NA	kel_lidocaine_plasma_Lidiv_Lidor_I15	NA	NA	0.0074	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Huet1980	patients	I15	1	Lidiv,Lidor	thalf	NA	NA	lidocaine	plasma	NA	thalf_lidocaine_plasma_Lidiv_Lidor_I15	NA	NA	93.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Huet1980	patients	I15	1	Lidiv,Lidor	vd	NA	NA	lidocaine	plasma	NA	vd_lidocaine_plasma_Lidiv_Lidor_I15	NA	NA	4.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	l/kg	NA
+Huet1980	patients	I15	1	Lidor	auc_inf	NA	NA	lidocaine	plasma	NA	auc_inf_lidocaine_plasma_Lidor_I15	NA	NA	5.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml*min	NA

@@ -6,12 +6,12 @@ import numpy as np
 import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -35,7 +35,8 @@ class Martin1976(ICGSimulationExperiment):
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
         for df in self.load_dataframes_by_substance("Tab2").values():
-            dset = DataSet.from_df(df, self.ureg)
+            # the dose of every row from its intervention
+            dset = DataSet.from_df(self.with_doses(df), self.ureg)
             for group in df.group.unique():
                 dsets[f"Tab2_ICGkel_{group}"] = dset[dset.group == group]
         return dsets
@@ -56,7 +57,7 @@ class Martin1976(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(window=self.window)
         return {**self._figure_icgkel_vs_dose()}
 
@@ -80,13 +81,17 @@ class Martin1976(ICGSimulationExperiment):
         )
         return median, lower, upper
 
-    def _figure_icgkel_vs_dose(self) -> dict[str, FigureMPL]:
+    def _figure_icgkel_vs_dose(self) -> dict[str, Chart]:
         """Elimination rate of indocyanine green vs dose."""
         df = self.pk_dfs["scan_dose"]
 
-        f, ax = base_figure()
-        ax.set_xlabel("Dose [mg/kg]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['kel']} (5-12 min) [1/min]", fontdict=self.font)
+        chart, plot = base_chart(
+            x=ChartAxis(label="Dose [mg/kg]"),
+            y=ChartAxis(
+                label=f"{self.pk_labels['kel']} (5-12 min) [1/min]", min=0, max=0.3
+            ),
+            legend_loc="lower left",
+        )
 
         # simulation: [mmole] -> [mg/kg], the dose of every point of the scan
         doses = df.groupby("point")["dose"].first().to_numpy()
@@ -94,32 +99,34 @@ class Martin1976(ICGSimulationExperiment):
         x = x.to("mg/kg")
         y, lower, upper = self._pk_band(df, "kel", "1/min")
         if lower is not None and upper is not None:
-            ax.fill_between(
-                x.magnitude, lower.magnitude, upper.magnitude, color="black", alpha=0.2
+            plot.band(
+                x.magnitude,
+                lower.magnitude,
+                upper.magnitude,
+                color="black",
+                fill_opacity=0.2,
+                line="none",
             )
-        ax.plot(
+        plot.curve(
             x.magnitude,
             y.magnitude,
-            marker="o",
-            linestyle="-",
+            marker="circle",
+            width=1.5,
             color="black",
             label="Sim: dose scan (75 kg)",
-            ms=4,
+            size=4,
         )
-
-        ax.set_ylim(bottom=0, top=0.3)
 
         # data
         dset = self._datasets["Tab2_ICGkel_ICGControls"]
-        ax.errorbar(
+        errorbar(
+            plot,
             dset.get_quantity("dose").magnitude,
             dset.get_quantity("mean").magnitude,
             yerr=dset["mean_sd"].values,
-            marker="s",
-            linestyle="",
+            marker="square",
             color="black",
             label="Martin 1976 controls (n=19)",
         )
-        ax.legend(fontsize=self.legend_font_size, loc="lower left")
 
-        return {"fig_kel": f}
+        return {"fig_kel": chart}

@@ -1,0 +1,6 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Grainger1983	all	5	NA	age	5	NA	NA	NA	NA	NA	NA	30.0	70.0	yr	NA
+Grainger1983	all	5	NA	healthy	5	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Grainger1983	all	5	NA	sex	1	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Grainger1983	all	5	NA	sex	4	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Grainger1983	all	5	NA	species	5	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

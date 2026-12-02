@@ -1,0 +1,19 @@
+{
+  "study": "Marigold1981",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": "2021-03-31",
+  "pkdb_id": "PKDB00424",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Marigold1981_Fig3.tsv": "a7c258feaf3ab2b7cbc6c46c1146c651f1edf76809ce5c773a90363f3a266461",
+    ".Marigold1981_TabGroups.tsv": "8eb8ef2fde9180325e105882741bfba4f099e9768adc3aec119f739a4f17ceb0",
+    ".Marigold1981_TabIndividuals.tsv": "c24858bf0c1bf6981543e02172cf3142b74fa7e6fac82d9f0f9e4a2934bb3d8a",
+    ".Marigold1981_TabInterventions.tsv": "dd14d634df81852e1d1be4b9ce29a881795f09248cc990e15613a64f51efe0bb"
+  },
+  "versions": {}
+}

@@ -1,12 +1,12 @@
-study	group	intervention	measurement	tissue	substance	mean	sd	unit
-Moeller2018	Cirrhosis	NA	concentration_ss	blood	haemoglobin	7.7	1.4	mmole/l
-Moeller2018	Cirrhosis	NA	concentration_ss	plasma	creatinine	82.0	30.0	micromole/l
-Moeller2018	Cirrhosis	NA	concentration_ss	plasma	sodium	137.0	4.0	mmole/l
-Moeller2018	Cirrhosis	NA	concentration_ss	plasma	albumin	31.0	7.0	g/l
-Moeller2018	Cirrhosis	NA	concentration_ss	plasma	bilirubin	24.0	22.0	micromole/l
-Moeller2018	Cirrhosis	NA	inr	plasma	NA	1.3	0.29	NA
-Moeller2018	Cirrhosis	ICG	clearance	plasma	indocyanine green	258.0	181.0	ml/min
-Moeller2018	Cirrhosis	NA	MAP	blood	NA	92.0	14.0	mmHg
-Moeller2018	Cirrhosis	NA	heart rate	blood	NA	74.0	14.0	1/min
-Moeller2018	Cirrhosis	NA	hbf	liver	NA	1.5	0.6	l/min
-Moeller2018	Cirrhosis	NA	cardiac output	blood	NA	6.5	1.9	l/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Moeller2018	Cirrhosis	NA	68	NA	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_Cirrhosis	NA	NA	NA	6.5	NA	1.9	0.23040884378451632	0.29230769230769227	NA	NA	NA	NA	NA	l/min	NA
+Moeller2018	Cirrhosis	NA	68	NA	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_Cirrhosis	NA	NA	NA	31.0	NA	7.0	0.8488746876271654	0.22580645161290322	NA	NA	NA	NA	NA	g/l	NA
+Moeller2018	Cirrhosis	NA	68	NA	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_Cirrhosis	NA	NA	NA	24.0	NA	22.0	2.6678918753996625	0.9166666666666666	NA	NA	NA	NA	NA	micromole/l	NA
+Moeller2018	Cirrhosis	NA	68	NA	concentration_ss	sample mean	NA	creatinine	plasma	NA	concentration_ss_creatinine_plasma_Cirrhosis	NA	NA	NA	82.0	NA	30.0	3.6380343755449944	0.36585365853658536	NA	NA	NA	NA	NA	micromole/l	NA
+Moeller2018	Cirrhosis	NA	68	NA	concentration_ss	sample mean	NA	haemoglobin	blood	NA	concentration_ss_haemoglobin_blood_Cirrhosis	NA	NA	NA	7.7	NA	1.4	0.16977493752543307	0.1818181818181818	NA	NA	NA	NA	NA	mmole/l	NA
+Moeller2018	Cirrhosis	NA	68	NA	concentration_ss	sample mean	NA	sodium	plasma	NA	concentration_ss_sodium_plasma_Cirrhosis	NA	NA	NA	137.0	NA	4.0	0.48507125007266594	0.029197080291970802	NA	NA	NA	NA	NA	mmole/l	NA
+Moeller2018	Cirrhosis	NA	68	NA	hbf	sample mean	NA	NA	liver	NA	hbf_liver_Cirrhosis	NA	NA	NA	1.5	NA	0.6	0.07276068751089988	0.39999999999999997	NA	NA	NA	NA	NA	l/min	NA
+Moeller2018	Cirrhosis	NA	68	NA	heart rate	sample mean	NA	NA	blood	NA	heart_rate_blood_Cirrhosis	NA	NA	NA	74.0	NA	14.0	1.697749375254331	0.1891891891891892	NA	NA	NA	NA	NA	1/min	NA
+Moeller2018	Cirrhosis	NA	68	NA	inr	sample mean	NA	NA	plasma	NA	inr_plasma_Cirrhosis	NA	NA	NA	1.3	NA	0.29	0.035167665630268276	0.22307692307692306	NA	NA	NA	NA	NA	dimensionless	NA
+Moeller2018	Cirrhosis	NA	68	NA	MAP	sample mean	NA	NA	blood	NA	MAP_blood_Cirrhosis	NA	NA	NA	92.0	NA	14.0	1.697749375254331	0.15217391304347827	NA	NA	NA	NA	NA	mmHg	NA
+Moeller2018	Cirrhosis	NA	68	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Cirrhosis	NA	NA	NA	258.0	NA	181.0	21.949474065788134	0.7015503875968992	NA	NA	NA	NA	NA	ml/min	NA

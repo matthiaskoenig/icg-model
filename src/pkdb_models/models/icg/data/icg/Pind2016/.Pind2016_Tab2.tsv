@@ -1,13 +1,13 @@
-study	group	intervention	measurement	tissue	substance	mean	2sd	sd	unit	label
-Pind2016	ctpa	NA	hbf	liver	NA	1.1	0.5	0.25	l/min	tab2
-Pind2016	ctpa	icg_priming, icg_iv	clearance	plasma	indocyanine green	354.5	158.0	79.0	ml/min	tab2
-Pind2016	ctpa	icg_priming, icg_iv	retention ratio	plasma	indocyanine green	0.2	0.1	0.05	dimensionless	tab2
-Pind2016	ctpa	NA	cardiac output	blood	NA	6.4	1.9	0.95	l/min	tab2
-Pind2016	ctpb	NA	hbf	liver	NA	1.3	0.8	0.4	l/min	tab2
-Pind2016	ctpb	icg_priming, icg_iv	clearance	plasma	indocyanine green	221.4	111.4	55.7	ml/min	tab2
-Pind2016	ctpb	icg_priming, icg_iv	retention ratio	plasma	indocyanine green	0.4	0.1	0.05	dimensionless	tab2
-Pind2016	ctpb	NA	cardiac output	blood	NA	6.9	1.9	0.95	l/min	tab2
-Pind2016	ctpc	NA	hbf	liver	NA	1.1	0.5	0.25	l/min	tab2
-Pind2016	ctpc	icg_priming, icg_iv	clearance	plasma	indocyanine green	140.4	82.6	41.3	ml/min	tab2
-Pind2016	ctpc	icg_priming, icg_iv	retention ratio	plasma	indocyanine green	0.6	0.1	0.05	dimensionless	tab2
-Pind2016	ctpc	NA	cardiac output	blood	NA	7.8	2.1	1.05	l/min	tab2
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Pind2016	ctpa	NA	83	NA	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_ctpa	NA	NA	NA	6.4	NA	0.95	0.10427604699020582	0.14843749999999997	NA	NA	NA	NA	NA	l/min	2 SD 1.9
+Pind2016	ctpa	NA	83	NA	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ctpa	NA	NA	NA	1.1	NA	0.25	0.027441064997422587	0.22727272727272727	NA	NA	NA	NA	NA	l/min	2 SD 0.5
+Pind2016	ctpa	NA	83	icg_iv,icg_priming	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_iv_icg_priming_ctpa	NA	NA	NA	354.5	NA	79.0	8.671376539185538	0.22284908321579688	NA	NA	NA	NA	NA	ml/min	2 SD 158
+Pind2016	ctpa	NA	83	icg_iv,icg_priming	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_icg_iv_icg_priming_ctpa	NA	NA	NA	0.2	NA	0.05	0.005488212999484518	0.25	NA	NA	NA	NA	NA	dimensionless	2 SD 0.1
+Pind2016	ctpb	NA	140	NA	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_ctpb	NA	NA	NA	6.9	NA	0.95	0.08028965419920907	0.13768115942028983	NA	NA	NA	NA	NA	l/min	2 SD 1.9
+Pind2016	ctpb	NA	140	NA	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ctpb	NA	NA	NA	1.3	NA	0.4	0.033806170189140665	0.3076923076923077	NA	NA	NA	NA	NA	l/min	2 SD 0.8
+Pind2016	ctpb	NA	140	icg_iv,icg_priming	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_iv_icg_priming_ctpb	NA	NA	NA	221.4	NA	55.7	4.707509198837838	0.25158084914182477	NA	NA	NA	NA	NA	ml/min	2 SD 111.4
+Pind2016	ctpb	NA	140	icg_iv,icg_priming	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_icg_iv_icg_priming_ctpb	NA	NA	NA	0.4	NA	0.05	0.004225771273642583	0.125	NA	NA	NA	NA	NA	dimensionless	2 SD 0.1
+Pind2016	ctpc	NA	102	NA	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_ctpc	NA	NA	NA	7.8	NA	1.05	0.10396549201255081	0.13461538461538464	NA	NA	NA	NA	NA	l/min	2 SD 2.1
+Pind2016	ctpc	NA	102	NA	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ctpc	NA	NA	NA	1.1	NA	0.25	0.02475368857441686	0.22727272727272727	NA	NA	NA	NA	NA	l/min	2 SD 0.5
+Pind2016	ctpc	NA	102	icg_iv,icg_priming	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_icg_iv_icg_priming_ctpc	NA	NA	NA	140.4	NA	41.3	4.089309352493665	0.29415954415954415	NA	NA	NA	NA	NA	ml/min	2 SD 82.6
+Pind2016	ctpc	NA	102	icg_iv,icg_priming	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_icg_iv_icg_priming_ctpc	NA	NA	NA	0.6	NA	0.05	0.004950737714883372	0.08333333333333334	NA	NA	NA	NA	NA	dimensionless	2 SD 0.1

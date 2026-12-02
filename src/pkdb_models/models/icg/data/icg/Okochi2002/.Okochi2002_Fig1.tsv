@@ -1,19 +1,19 @@
-study	group	intervention	tissue	substance	measurement	mean	se	unit	time	time_unit	label
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.19188568	0.01149416	1/min	0	d	Fig1_a
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.1592979	0.01274617	1/min	1	d	Fig1_a
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.14423488	0.01365632	1/min	2	d	Fig1_a
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.15432112	0.01388392	1/min	3	d	Fig1_a
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.16133527	0.0142258	1/min	5	d	Fig1_a
-Okochi2002	all	ICG	plasma	indocyanine green	kel	0.15093824	0.01274641	1/min	7	d	Fig1_a
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.22318436	0.01427374	1/min	0	d	Fig1_b_noncirrhotic
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.18837988	0.01994414	1/min	1	d	Fig1_b_noncirrhotic
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.17312849	0.02053073	1/min	2	d	Fig1_b_noncirrhotic
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.18427375	0.02189943	1/min	3	d	Fig1_b_noncirrhotic
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.19424582	0.01974859	1/min	5	d	Fig1_b_noncirrhotic
-Okochi2002	noncirrhotic	ICG	plasma	indocyanine green	kel	0.18192737	0.01896648	1/min	7	d	Fig1_b_noncirrhotic
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.16041899	0.01310056	1/min	0	d	Fig1_b_cirrhotic
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.1293296	0.01290504	1/min	1	d	Fig1_b_cirrhotic
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.1152514	0.01173184	1/min	2	d	Fig1_b_cirrhotic
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.123659216	0.013100554	1/min	3	d	Fig1_b_cirrhotic
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.12835196	0.01583798	1/min	5	d	Fig1_b_cirrhotic
-Okochi2002	cirrhotic	ICG	plasma	indocyanine green	kel	0.119553074	0.013296086	1/min	7	d	Fig1_b_cirrhotic
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_a	0.0	d	NA	0.19188568	NA	0.05391238920993207	0.01149416	0.28096098265348446	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_a	1.0	d	NA	0.1592979	NA	0.059784836645388605	0.01274617	0.37530210156812244	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_a	2.0	d	NA	0.14423488	NA	0.0640538185491919	0.01365632	0.4440938180084588	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_a	3.0	d	NA	0.15432112	NA	0.06512135717612771	0.01388392	0.421986032606086	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_a	5.0	d	NA	0.16133527	NA	0.06672491651609615	0.0142258	0.41357922862183916	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	all	NA	22	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_a	7.0	d	NA	0.15093824	NA	0.05978596234517096	0.01274641	0.39609553116010204	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_cirrhotic	0.0	d	NA	0.16041899	NA	0.04344964206353834	0.01310056	0.2708509887983856	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_cirrhotic	1.0	d	NA	0.1293296	NA	0.04280117558452805	0.01290504	0.3309464777168417	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_cirrhotic	2.0	d	NA	0.1152514	NA	0.038910111380483094	0.01173184	0.3376107481599624	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_cirrhotic	3.0	d	NA	0.123659216	NA	0.04344962216378959	0.013100554	0.3513658226960584	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_cirrhotic	5.0	d	NA	0.12835196	NA	0.05252863709715302	0.01583798	0.40925465491257806	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	cirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_cirrhotic	7.0	d	NA	0.119553074	NA	0.044098128442297366	0.013296086	0.3688581729173887	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_noncirrhotic	0.0	d	NA	0.22318436	NA	0.047340639935087483	0.01427374	0.21211450450689057	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_noncirrhotic	1.0	d	NA	0.18837988	NA	0.06614722914631874	0.01994414	0.35113744178156786	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_noncirrhotic	2.0	d	NA	0.17312849	NA	0.06809272808209332	0.02053073	0.39330746823987967	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_noncirrhotic	3.0	d	NA	0.18427375	NA	0.07263219243265276	0.02189943	0.3941537654313366	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_noncirrhotic	5.0	d	NA	0.19424582	NA	0.06549866316856474	0.01974859	0.33719471115808175	NA	NA	NA	NA	NA	1/min	NA
+Okochi2002	noncirrhotic	NA	11	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	Fig1_b_noncirrhotic	7.0	d	NA	0.18192737	NA	0.06290469775377988	0.01896648	0.3457681917447599	NA	NA	NA	NA	NA	1/min	NA

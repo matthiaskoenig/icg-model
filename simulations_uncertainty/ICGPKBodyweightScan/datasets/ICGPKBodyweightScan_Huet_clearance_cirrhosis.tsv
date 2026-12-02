@@ -1,2 +1,2 @@
-study	group	count	intervention	tissue	substance	measurement	mean	mean_sd	mean_se	mean_unit	count_unit
-Huet1983	cirrhosis	53	ICG	blood	indocyanine green	clearance	5.9	2.912044	0.4	ml/min/kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Huet1983	cirrhosis		53	dimensionless	ICG	clearance	sample mean		indocyanine green	blood		clearance_indocyanine_green_blood_ICG_cirrhosis				ml/min/kg	5.9	2.9120439557122073	0.4	ml/min/kg		ml/min/kg	0.49356677215461137				ml/min/kg		dimensionless		ICG systemic blood clearance

@@ -1,0 +1,19 @@
+{
+  "study": "Sakka2006",
+  "collected": "2020-11-24",
+  "dating": "git",
+  "dating_commit": "eaa3e633c2f8ec909a89488e708c1ca952a05a27",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00413",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Sakka2006_Fig1.tsv": "1a5326ba2808ebb704b1e3edd8821e5b09604fa28f602b7d36d2915101d306a0",
+    ".Sakka2006_TabGroups.tsv": "8d0bfbc344fa1763cbabff7565172e5139e4d20e60d6ce9eb600d9403d78d72f",
+    ".Sakka2006_TabIndividuals.tsv": "334996757a6e636ef108ac09489a8bf300b0213c5cf82631dee068ddd9f78dae",
+    ".Sakka2006_TabInterventions.tsv": "ec4c61321734c2fe20cceeedea6161fa002e8e88a5de29c082592d405ce0373a"
+  },
+  "versions": {}
+}

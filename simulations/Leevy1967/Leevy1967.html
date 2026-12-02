@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -201,15 +202,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <span class="sub">simulation experiment</span>
     <div class="badges">
 <span class="badge">models <b>1</b></span>
-<span class="badge">datasets <b>5</b></span>
+<span class="badge">datasets <b>2</b></span>
 <span class="badge">figures <b>1</b></span>
     </div>
   </div>
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -238,9 +238,6 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <tbody>
       <tr><td class="mono">Fig6_ICGpdr_Controls</td><td><a href="datasets/Leevy1967_Fig6_ICGpdr_Controls.tsv">datasets/Leevy1967_Fig6_ICGpdr_Controls.tsv</a></td></tr>
       <tr><td class="mono">Fig6_ICGpdr_Cirrhosis</td><td><a href="datasets/Leevy1967_Fig6_ICGpdr_Cirrhosis.tsv">datasets/Leevy1967_Fig6_ICGpdr_Cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Fig6_ICGpdr_Hepatitis_ac</td><td><a href="datasets/Leevy1967_Fig6_ICGpdr_Hepatitis_ac.tsv">datasets/Leevy1967_Fig6_ICGpdr_Hepatitis_ac.tsv</a></td></tr>
-      <tr><td class="mono">Fig6_ICGpdr_Hepatitis_rec</td><td><a href="datasets/Leevy1967_Fig6_ICGpdr_Hepatitis_rec.tsv">datasets/Leevy1967_Fig6_ICGpdr_Hepatitis_rec.tsv</a></td></tr>
-      <tr><td class="mono">Fig6_ICGpdr_Fatty_liver</td><td><a href="datasets/Leevy1967_Fig6_ICGpdr_Fatty_liver.tsv">datasets/Leevy1967_Fig6_ICGpdr_Fatty_liver.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -252,11 +249,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_icgpdr</span>
       <span class="exp">
-<a href="Leevy1967_fig_icgpdr.svg">svg</a>      </span>
+<a href="Leevy1967_fig_icgpdr.svg">svg</a><a href="Leevy1967_fig_icgpdr.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Leevy1967_fig_icgpdr.svg" alt="fig_icgpdr">
-    </figure>
+    <figure data-figure="fig_icgpdr">
+  <img loading="lazy" src="Leevy1967_fig_icgpdr.svg" alt="fig_icgpdr" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgpdr">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":11.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-PDR [%/min] (Dose: 5.0 mg/kg)","scale":"linear","min":0.0,"max":37.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min] (Dose: 0.5 mg/kg)","scale":"linear","min":0.0,"max":37.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_loc":"upper_left","elements":[{"id":"e0","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"none","size":6.0,"edge_width":1.0}},"x":[18.009881910256254,17.1428,16.214,15.2624,14.3965,13.4761,12.5609,11.6502,10.7396,9.84716,8.95536,8.07258,7.2032,6.32708,5.48212,4.64057,3.81514,3.00758,2.22172,1.4656384446315283],"y":[19.551003746193455,18.6716,17.744,16.8233,15.8934,14.9645,14.0319,13.1011,12.1694,11.2431,10.3096,9.37661,8.44494,7.51331,6.58047,5.65393,4.72487,3.79624,2.8701,1.9461038783570708]},{"id":"e1","kind":"curve","label":"Scan: cirrhosis","legend":"Scan: cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[18.009881910256254],"y":[19.551003746193455]},{"id":"e2","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[17.142839362409223],"y":[18.671564667505763]},{"id":"e3","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[16.213994209400077],"y":[17.74399994733994]},{"id":"e4","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[15.262392550503728],"y":[16.823311294799943]},{"id":"e5","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[14.396536938991181],"y":[15.893423208349047]},{"id":"e6","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[13.47613544513854],"y":[14.964490453277055]},{"id":"e7","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[12.56094196318909],"y":[14.031914034190725]},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[11.650193735963587],"y":[13.101110524804879]},{"id":"e9","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[10.739639639507159],"y":[12.169360735347931]},{"id":"e10","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[9.847162626339765],"y":[11.243101079051893]},{"id":"e11","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[8.955363796400773],"y":[10.309598054263333]},{"id":"e12","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[8.072575332037543],"y":[9.376613903483662]},{"id":"e13","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[7.203201708589716],"y":[8.444941684998964]},{"id":"e14","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[6.327075258173428],"y":[7.513306591513165]},{"id":"e15","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[5.482120743894341],"y":[6.580470448259847]},{"id":"e16","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[4.640569065835932],"y":[5.653933132066862]},{"id":"e17","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[3.8151435628842365],"y":[4.72487362399325]},{"id":"e18","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[3.007584827371183],"y":[3.7962433169970202]},{"id":"e19","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[2.2217156174561588],"y":[2.870098409795661]},{"id":"e20","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[1.4656384446315283],"y":[1.9461038783570708]},{"id":"e21","kind":"curve","label":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[18.009881910256254],"y":[19.551003746193455]},{"id":"e22","kind":"curve","label":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[10.353890036843438],"y":[11.765037526392796]},{"id":"e23","kind":"curve","label":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[4.859766449314423],"y":[5.901094780511836]},{"id":"e24","kind":"curve","label":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[2.8820552382654108],"y":[3.649566198380337]},{"id":"e25","kind":"curve","label":"Leevy 1967 controls","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[19.965408,20.7003,21.1278,21.8495,22.5026,23.5148,24.3238,25.4817,26.1174,26.497196],"y":[28.6604,25.0992,30.0974,30.8,30.0611,25.5785,24.746939,32.502876,27.6537,28.7871]},{"id":"e26","kind":"curve","label":"Leevy 1967 cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[2.809847,2.91323,3.63822,4.4481,4.66242,6.2689,6.86707,7.031,7.53542,7.89635,8.12707,9.48252,10.392788],"y":[14.0988,9.006416,10.4758,9.85903,16.1771,11.8148,12.8552,22.026278,15.7052,12.3909,15.212,10.6053,18.9144]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -264,7 +260,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py">Leevy1967.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py">Leevy1967.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Leevy1967.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -273,11 +269,16 @@ import numpy as np
 import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure, scan_color
+from pkdb_models.models.icg.experiments.fig_templates import (
+    FONTS,
+    INCH,
+    scan_colors,
+    scatter,
+)
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -311,11 +312,31 @@ class Leevy1967(ICGSimulationExperiment):
 
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
+        # Fig 6: the PDR after 0.5 mg/kg (x of the curation, y of the
+        # figure) and after 5 mg/kg (y of the curation, x of the figure) of
+        # the controls and of the patients with cirrhosis (by their disease)
+        df = self.load_dataframe(&#34;Fig6&#34;)
+        df_individuals = self.load_dataframe(&#34;TabIndividuals&#34;)
+        controls = set(df_individuals[df_individuals.group == &#34;controls&#34;].name)
+        cirrhosis = set(
+            df_individuals[
+                (df_individuals.measurement_type == &#34;disease&#34;)
+                &amp; (df_individuals.choice == &#34;liver cirrhosis&#34;)
+            ].name
+        )
+        df = df.rename(
+            columns={
+                &#34;x&#34;: &#34;pdr_0p5&#34;,
+                &#34;x_unit&#34;: &#34;pdr_0p5_unit&#34;,
+                &#34;y&#34;: &#34;pdr_5&#34;,
+                &#34;y_unit&#34;: &#34;pdr_5_unit&#34;,
+            }
+        )[[&#34;individual&#34;, &#34;pdr_0p5&#34;, &#34;pdr_0p5_unit&#34;, &#34;pdr_5&#34;, &#34;pdr_5_unit&#34;]]
         dsets = {}
-        for df in self.load_dataframes_by_substance(&#34;Fig6&#34;).values():
-            dset = DataSet.from_df(df, self.ureg)
-            for group in df.group.unique():
-                dsets[self.to_sid(f&#34;Fig6_ICGpdr_{group}&#34;)] = dset[dset.group == group]
+        for group, names in [(&#34;Controls&#34;, controls), (&#34;Cirrhosis&#34;, cirrhosis)]:
+            dsets[f&#34;Fig6_ICGpdr_{group}&#34;] = DataSet.from_df(
+                df[df.individual.isin(names)], self.ureg
+            )
         return dsets
 
     def _sequence(self) -&gt; Simulation:
@@ -356,7 +377,7 @@ class Leevy1967(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, FigureMPL]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_first = self.calculate_icg_pk(window=self.window)
         self.pk_second = self.calculate_icg_pk(
             window=(self.window[0] + self.t_second, self.window[1] + self.t_second)
@@ -373,11 +394,16 @@ class Leevy1967(ICGSimulationExperiment):
             ].to_numpy()
         return Q(values, df[&#34;icgpdr_unit&#34;].iloc[0]).to(&#34;percent/min&#34;).magnitude
 
-    def _figure_icgpdr(self) -&gt; dict[str, FigureMPL]:
+    def _figure_icgpdr(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plasma disappearance rate with 0.5 mg/kg vs with 5.0 mg/kg.&#34;&#34;&#34;
-        f, ax = base_figure()
-        ax.set_xlabel(&#34;ICG-PDR [%/min] (Dose: 5.0 mg/kg)&#34;, fontdict=self.font)
-        ax.set_ylabel(&#34;ICG-PDR [%/min] (Dose: 0.5 mg/kg)&#34;, fontdict=self.font)
+        chart = Chart(
+            6 * INCH, 6 * INCH, fonts={**FONTS, &#34;legend&#34;: self.legend_font_size - 2}
+        )
+        plot = chart.plot(
+            x=ChartAxis(label=&#34;ICG-PDR [%/min] (Dose: 5.0 mg/kg)&#34;, min=0, max=37),
+            y=ChartAxis(label=&#34;ICG-PDR [%/min] (Dose: 0.5 mg/kg)&#34;, min=0, max=37),
+            legend_loc=&#34;upper left&#34;,
+        )
 
         x = self._pdr(self.pk_second[&#34;scan_cirrhosis&#34;])
         y = self._pdr(self.pk_first[&#34;scan_cirrhosis&#34;])
@@ -385,41 +411,43 @@ class Leevy1967(ICGSimulationExperiment):
         y_stars = self._pdr(self.pk_first[&#34;scan_cirrhosis_stages&#34;])
 
         # simulation
-        cmap = scan_color(9, reverse=True)
-        ax.scatter(x, y, marker=&#34;o&#34;, c=y, label=&#34;Scan: cirrhosis&#34;, cmap=cmap, s=16)
-        ax.plot(x, y, marker=&#34;o&#34;, linestyle=&#34;-&#34;, ms=0, zorder=0)
+        plot.curve(x, y, color=&#34;tab:blue&#34;, width=1.5)
+        scatter(
+            plot,
+            x,
+            y,
+            scan_colors(y, reverse=True),
+            label=&#34;Scan: cirrhosis&#34;,
+            size=4,
+        )
         for k, (key, color) in enumerate(self.cirrhosis_colors.items()):
-            ax.plot(
-                x_stars[k],
-                y_stars[k],
-                marker=&#34;*&#34;,
-                linestyle=&#34;&#34;,
+            plot.curve(
+                [x_stars[k]],
+                [y_stars[k]],
+                marker=&#34;star&#34;,
+                line=&#34;none&#34;,
                 color=color,
                 label=key,
-                ms=20,
+                size=20,
             )
 
         # data: color, marker and label of the datasets
         data_map = {
-            &#34;Fig6_ICGpdr_Controls&#34;: (&#34;black&#34;, &#34;s&#34;, &#34;controls&#34;),
-            &#34;Fig6_ICGpdr_Cirrhosis&#34;: (&#34;purple&#34;, &#34;s&#34;, &#34;cirrhosis&#34;),
+            &#34;Fig6_ICGpdr_Controls&#34;: (&#34;black&#34;, &#34;square&#34;, &#34;controls&#34;),
+            &#34;Fig6_ICGpdr_Cirrhosis&#34;: (&#34;purple&#34;, &#34;square&#34;, &#34;cirrhosis&#34;),
         }
         for dset_key, (color, marker, label) in data_map.items():
             dset = self._datasets[self.to_sid(dset_key)]
-            ax.plot(
-                dset.get_quantity(&#34;x&#34;).magnitude,
-                dset.get_quantity(&#34;y&#34;).magnitude,
+            plot.curve(
+                dset.get_quantity(&#34;pdr_5&#34;).magnitude,
+                dset.get_quantity(&#34;pdr_0p5&#34;).magnitude,
                 marker=marker,
-                linestyle=&#34;&#34;,
+                line=&#34;none&#34;,
                 color=color,
                 label=f&#34;Leevy 1967 {label}&#34;,
             )
 
-        ax.set_xlim(left=0, right=37)
-        ax.set_ylim(bottom=0, top=37)
-        ax.legend(fontsize=self.legend_font_size - 2, loc=&#34;upper left&#34;)
-
-        return {&#34;fig_icgpdr&#34;: f}
+        return {&#34;fig_icgpdr&#34;: chart}
 </code></pre>
   </div>
 </section>
@@ -427,11 +455,10 @@ class Leevy1967(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py">Leevy1967.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Leevy1967.py">Leevy1967.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -545,14 +572,31 @@ class Leevy1967(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

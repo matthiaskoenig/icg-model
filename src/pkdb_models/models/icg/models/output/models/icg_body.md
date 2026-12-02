@@ -1,6 +1,6 @@
 # whole-body PBPK model of ICG
 
-Model `icg_body`, SBML Level 3 Version 2, read from icg\_body.xml, written by sbmlode 0.3.0.
+Model `icg_body`, SBML Level 3 Version 2, read from icg\_body.xml, written by sbmlsim-core 0.64.0.
 
 Whole-body PBPK model of ICG
 
@@ -87,7 +87,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{COBW}$ | `COBW` | cardiac output per bodyweight \[ml/s/kg\] | $1.25$ | ml/s/kg | ✓ |
 | $\mathrm{CO}$ | `CO` | cardiac output \[ml/s\] |  | ml/s |  |
 | $\mathrm{QC}$ | `QC` | cardiac output \[L/min\] |  | l/min |  |
-| $\mathrm{Fblood}$ | `Fblood` | blood fraction of organ volume | $0.02$ | \- |  |
+| $\mathrm{Fblood}$ | `Fblood` | blood fraction of organ volume | $0.02$ | \- | ✓ |
 | $\mathrm{HCT}$ | `HCT` | hematocrit | $0.45$ | \- | ✓ |
 | $\mathrm{FVgi}$ | `FVgi` | fractional tissue volume gastrointestinal tract | $0.0297$ | l/kg | ✓ |
 | $\mathrm{FVbi}$ | `FVbi` | fractional tissue volume bile | $0.00071$ | l/kg | ✓ |
@@ -112,18 +112,18 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{ti}_{\mathrm{icg}}$ | `ti_icg` | injection time icg \[s\] | $5$ | s | ✓ |
 | $\mathrm{Ki}_{\mathrm{icg}}$ | `Ki_icg` | Ki \[1/min\] injection icg |  | 1/min |  |
 | $\mathrm{Ri}_{\mathrm{icg}}$ | `Ri_icg` | Ri \[mg/min\] rate of infusion icg | $0$ | mg/min | ✓ |
-| $\mathrm{Qlu}_{\mathrm{plasma}}$ | `Qlu_plasma` | plasma flow lung |  | l/min |  |
-| $\mathrm{Qre}_{\mathrm{plasma}}$ | `Qre_plasma` | plasma flow rest of body |  | l/min |  |
-| $\mathrm{Qgi}_{\mathrm{plasma}}$ | `Qgi_plasma` | plasma flow gastrointestinal tract |  | l/min |  |
-| $\mathrm{Qh}_{\mathrm{plasma}}$ | `Qh_plasma` | plasma flow hepatic (venous side) |  | l/min |  |
-| $\mathrm{Qha}_{\mathrm{plasma}}$ | `Qha_plasma` | plasma flow hepatic artery |  | l/min |  |
-| $\mathrm{Qpo}_{\mathrm{plasma}}$ | `Qpo_plasma` | plasma flow portal vein |  | l/min |  |
 | $\mathrm{Qlu}$ | `Qlu` | blood flow lung |  | l/min |  |
 | $\mathrm{Qre}$ | `Qre` | blood flow rest of body |  | l/min |  |
 | $\mathrm{Qh}$ | `Qh` | blood flow hepatic (venous side) |  | l/min |  |
 | $\mathrm{Qgi}$ | `Qgi` | blood flow gastrointestinal tract |  | l/min |  |
 | $\mathrm{Qpo}$ | `Qpo` | blood flow portal vein |  | l/min |  |
 | $\mathrm{Qha}$ | `Qha` | blood flow hepatic artery |  | l/min |  |
+| $\mathrm{Qlu}_{\mathrm{plasma}}$ | `Qlu_plasma` | plasma flow lung |  | l/min |  |
+| $\mathrm{Qre}_{\mathrm{plasma}}$ | `Qre_plasma` | plasma flow rest of body |  | l/min |  |
+| $\mathrm{Qgi}_{\mathrm{plasma}}$ | `Qgi_plasma` | plasma flow gastrointestinal tract |  | l/min |  |
+| $\mathrm{Qh}_{\mathrm{plasma}}$ | `Qh_plasma` | plasma flow hepatic (venous side) |  | l/min |  |
+| $\mathrm{Qha}_{\mathrm{plasma}}$ | `Qha_plasma` | plasma flow hepatic artery |  | l/min |  |
+| $\mathrm{Qpo}_{\mathrm{plasma}}$ | `Qpo_plasma` | plasma flow portal vein |  | l/min |  |
 | $\mathrm{ER}_{\mathrm{icg}}$ | `ER_icg` | extraction ratio ICG |  | \- |  |
 | $\mathrm{CLinfusion}_{\mathrm{icg}}$ | `CLinfusion_icg` | infusion clearance (steady state) |  | l/min |  |
 | $\mathrm{LI}_{\mathrm{\_ICGIM\_Vmax}}$ | `LI__ICGIM_Vmax` | Vmax for icg import | $0.0981895740883823$ | mmol/min/l | ✓ |
@@ -135,13 +135,24 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{LI}_{\mathrm{\_ICGLI2CA\_Km}}$ | `LI__ICGLI2CA_Km` | Km bile export icg | $0.00638720325187036$ | mmol/l | ✓ |
 | $\mathrm{LI}_{\mathrm{\_ICGLI2BI\_k}}$ | `LI__ICGLI2BI_k` | rate of the icg bile transport | $0.00578221865569546$ | 1/min | ✓ |
 
-## Initial assignments and assignment rules
+## Initial values and assignment rules
 
-The initial assignments set the values at $t = 0$:
+The model starts with these values at $t = 0$.
 
 $$
 \begin{aligned}
-\mathrm{Afeces}_{\mathrm{icg}} &= 0 \cdot \mathrm{Vfeces}
+\mathrm{Cre}_{\mathrm{plasma\_icg}} &= 0 \\[1ex]
+\mathrm{Cgi}_{\mathrm{plasma\_icg}} &= 0 \\[1ex]
+\mathrm{Cli}_{\mathrm{plasma\_icg}} &= 0 \\[1ex]
+\mathrm{Clu}_{\mathrm{plasma\_icg}} &= 0 \\[1ex]
+\mathrm{Cve}_{\mathrm{icg}} &= 0 \\[1ex]
+\mathrm{Car}_{\mathrm{icg}} &= 0 \\[1ex]
+\mathrm{Cpo}_{\mathrm{icg}} &= 0 \\[1ex]
+\mathrm{Chv}_{\mathrm{icg}} &= 0 \\[1ex]
+\mathrm{Afeces}_{\mathrm{icg}} &= 0 \cdot \mathrm{Vfeces} \\[1ex]
+\mathrm{LI}_{\mathrm{\_icg}} &= 0 \\[1ex]
+\mathrm{LI}_{\mathrm{\_icg\_bi}} &= 0 \\[1ex]
+\mathrm{IVDOSE}_{\mathrm{icg}} &= 0
 \end{aligned}
 $$
 

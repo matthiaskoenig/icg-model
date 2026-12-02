@@ -1,0 +1,105 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Branch1976	control	C1	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_C1	NA	NA	45.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C1	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_C1	NA	NA	1324.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C1	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_C1	NA	NA	4.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	control	C1	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_C1	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	control	C2	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_C2	NA	NA	30.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C2	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_C2	NA	NA	980.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C2	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_C2	NA	NA	4.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	control	C2	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_C2	NA	NA	0.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	control	C3	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_C3	NA	NA	54.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C3	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_C3	NA	NA	2001.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C3	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_C3	NA	NA	4.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	control	C3	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_C3	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	control	C4	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_C4	NA	NA	43.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C4	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_C4	NA	NA	1378.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C4	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_C4	NA	NA	4.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	control	C4	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_C4	NA	NA	0.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	control	C5	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_C5	NA	NA	26.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C5	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_C5	NA	NA	678.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C5	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_C5	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	control	C5	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_C5	NA	NA	0.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	control	C6	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_C6	NA	NA	31.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C6	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_C6	NA	NA	929.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	control	C6	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_C6	NA	NA	3.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	control	C6	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_C6	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P1	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P1	NA	NA	26.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P1	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P1	NA	NA	692.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P1	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P1	NA	NA	4.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P1	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P1	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P2	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P2	NA	NA	33.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P2	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P2	NA	NA	778.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P2	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P2	NA	NA	4.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P2	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P2	NA	NA	0.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P3	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P3	NA	NA	27.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P3	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P3	NA	NA	507.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P3	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P3	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P3	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P3	NA	NA	1.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P4	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P4	NA	NA	20.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P4	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P4	NA	NA	814.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P4	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P4	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P4	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P4	NA	NA	2.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P5	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P5	NA	NA	13.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P5	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P5	NA	NA	106.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P5	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P5	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P5	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P5	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P6	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P6	NA	NA	32.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P6	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P6	NA	NA	1013.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P6	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P6	NA	NA	3.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P6	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P6	NA	NA	1.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P7	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P7	NA	NA	30.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P7	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P7	NA	NA	743.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P7	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P7	NA	NA	3.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P7	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P7	NA	NA	1.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P8	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P8	NA	NA	24.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P8	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P8	NA	NA	672.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P8	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P8	NA	NA	3.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P8	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P8	NA	NA	2.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P9	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P9	NA	NA	22.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P9	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P9	NA	NA	163.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P9	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P9	NA	NA	3.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P9	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P9	NA	NA	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P10	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P10	NA	NA	13.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P10	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P10	NA	NA	63.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P10	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P10	NA	NA	3.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P10	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P10	NA	NA	1.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P11	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P11	NA	NA	13.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P11	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P11	NA	NA	515.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P11	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P11	NA	NA	3.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P11	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P11	NA	NA	1.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P12	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P12	NA	NA	24.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P12	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P12	NA	NA	569.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P12	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P12	NA	NA	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P12	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P12	NA	NA	1.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P13	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P13	NA	NA	12.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P13	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P13	NA	NA	145.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P13	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P13	NA	NA	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P13	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P13	NA	NA	7.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P14	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P14	NA	NA	11.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P14	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P14	NA	NA	26.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P14	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P14	NA	NA	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P14	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P14	NA	NA	10.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P15	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P15	NA	NA	7.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P15	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P15	NA	NA	226.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P15	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P15	NA	NA	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P15	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P15	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P16	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P16	NA	NA	19.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P16	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P16	NA	NA	382.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P16	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P16	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P16	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P16	NA	NA	2.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P17	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P17	NA	NA	5.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P17	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P17	NA	NA	105.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P17	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P17	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P17	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P17	NA	NA	5.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P18	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P18	NA	NA	6.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P18	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P18	NA	NA	81.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P18	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P18	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P18	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P18	NA	NA	5.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P19	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P19	NA	NA	11.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P19	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P19	NA	NA	678.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P19	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P19	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P19	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P19	NA	NA	8.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA
+Branch1976	patients	P20	1	AP	clearance	NA	NA	antipyrine	blood	NA	clearance_antipyrine_blood_AP_P20	NA	NA	4.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P20	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_P20	NA	NA	22.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Branch1976	patients	P20	1	ICG	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_P20	NA	NA	2.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/(100*ml)	NA
+Branch1976	patients	P20	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_P20	NA	NA	11.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/(100*ml)	NA

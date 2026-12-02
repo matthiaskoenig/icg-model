@@ -1,0 +1,20 @@
+{
+  "study": "Wood1979",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": "2021-03-31",
+  "pkdb_id": "PKDB00426",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Wood1979_Fig1.tsv": "d0d654d87ffa9bb97882da45dfc8a4729d4b7fbcd18dd283e7b6c249a6274a09",
+    ".Wood1979_Fig2.tsv": "e8b16a5d03a1e6c1540721a5b0d5477a50789dcb13bdac440115fd2ea67e9ed7",
+    ".Wood1979_TabGroups.tsv": "e0726cdd4c827dd8b19525aee1f86361a4642d444a740f7d5406449cbf5e6532",
+    ".Wood1979_TabIndividuals.tsv": "366b03dd90982f57fe63cd9ac9e979bdbaae5e4f1744f9b21bf4f34bba13b40e",
+    ".Wood1979_TabInterventions.tsv": "2d03a1d0ffe1f53ec10bf19a55776b4c31878acf223d0cec7b8432bb1c0df9d8"
+  },
+  "versions": {}
+}

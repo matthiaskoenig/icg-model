@@ -1,43 +1,43 @@
-study	group	measurement_type	intervention	substance	tissue	mean	se	unit
-Gelman1984	Iso	cardiac index	ICG	NA	blood	3.57	0.36	l/min/m^2
-Gelman1984	Iso	MAP	ICG	NA	blood	111.0	8.0	mmHg
-Gelman1984	Iso	habf	ICG	NA	blood	0.218	0.048	ml/min/g
-Gelman1984	Iso	pbf	ICG	NA	blood	1.281	0.192	ml/min/g
-Gelman1984	Iso	hbf	ICG	NA	blood	1.461	0.401	ml/min/g
-Gelman1984	Iso	thalf	ICG	indocyanine green	plasma	12.2	1.4	min
-Gelman1984	Iso	clearance	ICG	indocyanine green	plasma	0.504	0.065	ml/min
-Gelman1984	Iso	cardiac index	ICG, ISO1	NA	blood	3.53	0.4	l/min/m^2
-Gelman1984	Iso	MAP	ICG, ISO1	NA	blood	100.0	5.0	mmHg
-Gelman1984	Iso	habf	ICG, ISO1	NA	blood	0.43	0.06	ml/min/g
-Gelman1984	Iso	pbf	ICG, ISO1	NA	blood	0.943	0.121	ml/min/g
-Gelman1984	Iso	hbf	ICG, ISO1	NA	blood	1.332	0.223	ml/min/g
-Gelman1984	Iso	thalf	ICG, ISO1	indocyanine green	plasma	13.0	1.6	min
-Gelman1984	Iso	clearance	ICG, ISO1	indocyanine green	plasma	0.476	0.045	ml/min
-Gelman1984	Iso	cardiac index	ICG, ISO2	NA	blood	2.33	0.5	l/min/m^2
-Gelman1984	Iso	MAP	ICG, ISO2	NA	blood	64.0	6.0	mmHg
-Gelman1984	Iso	habf	ICG, ISO2	NA	blood	0.395	0.057	ml/min/g
-Gelman1984	Iso	pbf	ICG, ISO2	NA	blood	0.742	0.211	ml/min/g
-Gelman1984	Iso	hbf	ICG, ISO2	NA	blood	1.125	0.252	ml/min/g
-Gelman1984	Iso	thalf	ICG, ISO2	indocyanine green	plasma	15.5	2.2	min
-Gelman1984	Iso	clearance	ICG, ISO2	indocyanine green	plasma	0.39	0.062	ml/min
-Gelman1984	Hal	cardiac index	ICG	NA	blood	4.17	0.45	l/min/m^2
-Gelman1984	Hal	MAP	ICG	NA	blood	107.0	6.0	mmHg
-Gelman1984	Hal	habf	ICG	NA	blood	0.322	0.09	ml/min/g
-Gelman1984	Hal	pbf	ICG	NA	blood	1.091	0.131	ml/min/g
-Gelman1984	Hal	hbf	ICG	NA	blood	1.363	0.281	ml/min/g
-Gelman1984	Hal	thalf	ICG	indocyanine green	plasma	11.2	1.2	min
-Gelman1984	Hal	clearance	ICG	indocyanine green	plasma	0.554	0.068	ml/min
-Gelman1984	Hal	cardiac index	ICG, HAL1	NA	blood	3.53	0.61	l/min/m^2
-Gelman1984	Hal	MAP	ICG, HAL1	NA	blood	97.0	8.0	mmHg
-Gelman1984	Hal	habf	ICG, HAL1	NA	blood	0.364	0.076	ml/min/g
-Gelman1984	Hal	pbf	ICG, HAL1	NA	blood	0.621	0.103	ml/min/g
-Gelman1984	Hal	hbf	ICG, HAL1	NA	blood	0.957	0.163	ml/min/g
-Gelman1984	Hal	thalf	ICG, HAL1	indocyanine green	plasma	17.2	2.2	min
-Gelman1984	Hal	clearance	ICG, HAL1	indocyanine green	plasma	0.387	0.066	ml/min
-Gelman1984	Hal	cardiac index	ICG, HAL2	NA	blood	2.33	0.49	l/min/m^2
-Gelman1984	Hal	MAP	ICG, HAL2	NA	blood	74.0	7.0	mmHg
-Gelman1984	Hal	habf	ICG, HAL2	NA	blood	0.173	0.053	ml/min/g
-Gelman1984	Hal	pbf	ICG, HAL2	NA	blood	0.502	0.104	ml/min/g
-Gelman1984	Hal	hbf	ICG, HAL2	NA	blood	0.625	0.188	ml/min/g
-Gelman1984	Hal	thalf	ICG, HAL2	indocyanine green	plasma	16.6	2.1	min
-Gelman1984	Hal	clearance	ICG, HAL2	indocyanine green	plasma	0.363	0.058	ml/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Gelman1984	Hal	NA	10	HAL1,ICG	cardiac index	sample mean	NA	NA	blood	NA	cardiac_index_blood_HAL1_ICG_Hal	NA	NA	NA	3.53	NA	1.9289893727027114	0.61	0.5464559129469437	NA	NA	NA	NA	NA	l/min/m^2	NA
+Gelman1984	Hal	NA	10	HAL1,ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_HAL1_ICG_Hal	NA	NA	NA	0.387	NA	0.20871032557111305	0.066	0.5393031668504213	NA	NA	NA	NA	NA	ml/min	NA
+Gelman1984	Hal	NA	10	HAL1,ICG	habf	sample mean	NA	NA	blood	NA	habf_blood_HAL1_ICG_Hal	NA	NA	NA	0.364	NA	0.24033310217279683	0.076	0.6602557751999913	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	HAL1,ICG	hbf	sample mean	NA	NA	blood	NA	hbf_blood_HAL1_ICG_Hal	NA	NA	NA	0.957	NA	0.5154512586074459	0.163	0.5386115554936739	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	HAL1,ICG	MAP	sample mean	NA	NA	blood	NA	MAP_blood_HAL1_ICG_Hal	NA	NA	NA	97.0	NA	25.298221281347036	8.0	0.2608064049623406	NA	NA	NA	NA	NA	mmHg	NA
+Gelman1984	Hal	NA	10	HAL1,ICG	pbf	sample mean	NA	NA	blood	NA	pbf_blood_HAL1_ICG_Hal	NA	NA	NA	0.621	NA	0.32571459899734306	0.103	0.5245001594160114	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	HAL1,ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_HAL1_ICG_Hal	NA	NA	NA	17.2	NA	6.957010852370436	2.2	0.40447737513781606	NA	NA	NA	NA	NA	min	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	cardiac index	sample mean	NA	NA	blood	NA	cardiac_index_blood_HAL2_ICG_Hal	NA	NA	NA	2.33	NA	1.5495160534825059	0.49	0.6650283491341227	NA	NA	NA	NA	NA	l/min/m^2	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_HAL2_ICG_Hal	NA	NA	NA	0.363	NA	0.183412104289766	0.058	0.5052675049304849	NA	NA	NA	NA	NA	ml/min	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	habf	sample mean	NA	NA	blood	NA	habf_blood_HAL2_ICG_Hal	NA	NA	NA	0.173	NA	0.16760071598892412	0.053	0.9687902658319314	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	hbf	sample mean	NA	NA	blood	NA	hbf_blood_HAL2_ICG_Hal	NA	NA	NA	0.625	NA	0.5945082001116554	0.188	0.9512131201786487	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	MAP	sample mean	NA	NA	blood	NA	MAP_blood_HAL2_ICG_Hal	NA	NA	NA	74.0	NA	22.135943621178658	7.0	0.299134373259171	NA	NA	NA	NA	NA	mmHg	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	pbf	sample mean	NA	NA	blood	NA	pbf_blood_HAL2_ICG_Hal	NA	NA	NA	0.502	NA	0.3288768766575115	0.104	0.6551332204332898	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	HAL2,ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_HAL2_ICG_Hal	NA	NA	NA	16.6	NA	6.640783086353597	2.1	0.4000471738767227	NA	NA	NA	NA	NA	min	NA
+Gelman1984	Hal	NA	10	ICG	cardiac index	sample mean	NA	NA	blood	NA	cardiac_index_blood_ICG_Hal	NA	NA	NA	4.17	NA	1.4230249470757708	0.45	0.3412529849102568	NA	NA	NA	NA	NA	l/min/m^2	NA
+Gelman1984	Hal	NA	10	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Hal	NA	NA	NA	0.554	NA	0.21503488089144981	0.068	0.3881496044972018	NA	NA	NA	NA	NA	ml/min	NA
+Gelman1984	Hal	NA	10	ICG	habf	sample mean	NA	NA	blood	NA	habf_blood_ICG_Hal	NA	NA	NA	0.322	NA	0.28460498941515416	0.09	0.8838664267551372	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	ICG	hbf	sample mean	NA	NA	blood	NA	hbf_blood_ICG_Hal	NA	NA	NA	1.363	NA	0.8886000225073147	0.281	0.6519442571587049	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	ICG	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ICG_Hal	NA	NA	NA	107.0	NA	18.973665961010276	6.0	0.17732398094402127	NA	NA	NA	NA	NA	mmHg	NA
+Gelman1984	Hal	NA	10	ICG	pbf	sample mean	NA	NA	blood	NA	pbf_blood_ICG_Hal	NA	NA	NA	1.091	NA	0.41425837348205774	0.131	0.3797052002585314	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Hal	NA	10	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_Hal	NA	NA	NA	11.2	NA	3.794733192202055	1.2	0.33881546358946923	NA	NA	NA	NA	NA	min	NA
+Gelman1984	Iso	NA	8	ICG	cardiac index	sample mean	NA	NA	blood	NA	cardiac_index_blood_ICG_Iso	NA	NA	NA	3.57	NA	1.0182337649086284	0.36	0.28521954199121247	NA	NA	NA	NA	NA	l/min/m^2	NA
+Gelman1984	Iso	NA	8	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Iso	NA	NA	NA	0.504	NA	0.18384776310850237	0.065	0.36477730775496503	NA	NA	NA	NA	NA	ml/min	NA
+Gelman1984	Iso	NA	8	ICG	habf	sample mean	NA	NA	blood	NA	habf_blood_ICG_Iso	NA	NA	NA	0.218	NA	0.13576450198781714	0.048	0.6227729448982438	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG	hbf	sample mean	NA	NA	blood	NA	hbf_blood_ICG_Iso	NA	NA	NA	1.461	NA	1.1341992770232223	0.401	0.7763170958406723	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ICG_Iso	NA	NA	NA	111.0	NA	22.627416997969522	8.0	0.203850603585311	NA	NA	NA	NA	NA	mmHg	NA
+Gelman1984	Iso	NA	8	ICG	pbf	sample mean	NA	NA	blood	NA	pbf_blood_ICG_Iso	NA	NA	NA	1.281	NA	0.5430580079512686	0.192	0.4239328711563377	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_Iso	NA	NA	NA	12.2	NA	3.9597979746446663	1.4	0.324573604479071	NA	NA	NA	NA	NA	min	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	cardiac index	sample mean	NA	NA	blood	NA	cardiac_index_blood_ICG_ISO1_Iso	NA	NA	NA	3.53	NA	1.1313708498984762	0.4	0.32050165719503576	NA	NA	NA	NA	NA	l/min/m^2	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_ISO1_Iso	NA	NA	NA	0.476	NA	0.12727922061357855	0.045	0.2673933206167617	NA	NA	NA	NA	NA	ml/min	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	habf	sample mean	NA	NA	blood	NA	habf_blood_ICG_ISO1_Iso	NA	NA	NA	0.43	NA	0.16970562748477142	0.06	0.3946642499645847	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	hbf	sample mean	NA	NA	blood	NA	hbf_blood_ICG_ISO1_Iso	NA	NA	NA	1.332	NA	0.6307392488184005	0.223	0.4735279645783787	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ICG_ISO1_Iso	NA	NA	NA	100.0	NA	14.142135623730951	5.0	0.1414213562373095	NA	NA	NA	NA	NA	mmHg	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	pbf	sample mean	NA	NA	blood	NA	pbf_blood_ICG_ISO1_Iso	NA	NA	NA	0.943	NA	0.342239682094289	0.121	0.36292649214664796	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG,ISO1	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_ISO1_Iso	NA	NA	NA	13.0	NA	4.525483399593905	1.6	0.3481141076610696	NA	NA	NA	NA	NA	min	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	cardiac index	sample mean	NA	NA	blood	NA	cardiac_index_blood_ICG_ISO2_Iso	NA	NA	NA	2.33	NA	1.4142135623730951	0.5	0.6069586104605559	NA	NA	NA	NA	NA	l/min/m^2	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_ISO2_Iso	NA	NA	NA	0.39	NA	0.1753624817342638	0.062	0.44964738906221485	NA	NA	NA	NA	NA	ml/min	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	habf	sample mean	NA	NA	blood	NA	habf_blood_ICG_ISO2_Iso	NA	NA	NA	0.395	NA	0.16122034611053285	0.057	0.40815277496337427	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	hbf	sample mean	NA	NA	blood	NA	hbf_blood_ICG_ISO2_Iso	NA	NA	NA	1.125	NA	0.7127636354360399	0.252	0.6335676759431466	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ICG_ISO2_Iso	NA	NA	NA	64.0	NA	16.970562748477143	6.0	0.26516504294495535	NA	NA	NA	NA	NA	mmHg	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	pbf	sample mean	NA	NA	blood	NA	pbf_blood_ICG_ISO2_Iso	NA	NA	NA	0.742	NA	0.5967981233214461	0.211	0.8043101392472319	NA	NA	NA	NA	NA	ml/min/g	NA
+Gelman1984	Iso	NA	8	ICG,ISO2	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG_ISO2_Iso	NA	NA	NA	15.5	NA	6.222539674441619	2.2	0.4014541725446206	NA	NA	NA	NA	NA	min	NA

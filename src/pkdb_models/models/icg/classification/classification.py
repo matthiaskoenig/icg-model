@@ -11,22 +11,19 @@ indocyanine green data. The following models are fitted
 
 The classification dataset is written by the experiment `ClassificationData`;
 the figures and the results of the cross validation are written to
-`RESULTS_PATH_CLASSIFICATION`.
+`RESULTS_PATH_CLASSIFICATION`. The figures are charts of sbmlsim: the ROC
+curves, the metrics over the cutoff, the histogram with its inset and the
+decision boundaries (filled contours).
 """
 
 import logging
 from collections import Counter
 from pprint import pprint
-from typing import TypedDict
+from typing import NamedTuple, TypedDict
 
 import numpy as np
 import pandas as pd
-from matplotlib import pyplot as plt
-from matplotlib.axes import Axes
-from matplotlib.colors import ListedColormap
-from matplotlib.figure import Figure
-from matplotlib.offsetbox import AnchoredText
-from mpl_toolkits.axes_grid1.inset_locator import inset_axes
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sklearn.metrics import (
     balanced_accuracy_score,
     confusion_matrix,
@@ -53,6 +50,27 @@ RANDOM_SEED = 42
 #: the classification models with a single feature, the post-operative or
 #: pre-operative ICG-R15
 MODELS_1D = ("Data1A", "Data1B", "PBPK1")
+
+
+class RocCurves(NamedTuple):
+    """The ROC curves of a classification model."""
+
+    #: the color of the model
+    color: str
+    #: the area under the ROC curve of the model fitted to all data
+    auc: float
+    #: the false positive rates of the mean ROC curve of the cross validation
+    fpr: np.ndarray
+    #: the mean true positive rates of the cross validation
+    mean_tpr: np.ndarray
+    #: the means minus the standard deviations
+    lower_tpr: np.ndarray
+    #: the means plus the standard deviations
+    upper_tpr: np.ndarray
+    #: the false positive rates of the model fitted to all data
+    optimal_fpr: np.ndarray
+    #: the true positive rates of the model fitted to all data
+    optimal_tpr: np.ndarray
 
 
 class ClassificationModel(TypedDict):
@@ -119,48 +137,46 @@ def histogram(df: pd.DataFrame, features: list[str], features_inset: list[str]) 
     survivor_ids, nonsurvivor_ids = outcome_ids(df)
     X = X_data(df=df, features=features)
     X_inset = X_data(df=df, features=features_inset)
-    bins = (np.linspace(0, 1, 21) * 100).tolist()
+    bins = np.linspace(0, 1, 21) * 100
 
-    f_hist, ax_hist = create_plot(
-        xlabel="Postoperative ICG-R15 (predicted) [%]", ylabel="Count", size=(7.2, 6)
+    chart, plot = create_chart(
+        xlabel="Postoperative ICG-R15 (predicted) [%]",
+        ylabel="Count",
+        size=(7.2, 6),
+        model_description="PBPK1",
     )
-
-    # create inset
-    inset_fontdict = {"weight": "bold", "size": 11}
-    inset_hist = inset_axes(
-        ax_hist,
-        width=2.5,
-        height=1.8,
-        bbox_to_anchor=(0.53, 0.45, 1, 1),
-        bbox_transform=ax_hist.transAxes,
-        loc="lower left",
+    # the inset of 2.5 x 1.8 inches with its lower left corner at (0.53,
+    # 0.45) of the panel of about 5.9 x 4.9 inches
+    inset = chart.plot(
+        inset=(plot, (0.53, 0.45, 2.5 / 5.9, 1.8 / 4.9)),
+        x=ChartAxis(label="Preoperative ICG-R15 [%]"),
+        y=ChartAxis(label="Count"),
+        legend=False,
+        # the frame of all four sides of matplotlib's inset axes
+        frame_color="black",
     )
-    inset_hist.set_xlabel("Preoperative ICG-R15 [%]", fontdict=inset_fontdict)
-    inset_hist.set_ylabel("Count", fontdict=inset_fontdict)
+    for target, x in [(plot, X), (inset, X_inset)]:
+        for ids, label, fill in [
+            (survivor_ids, "Survivors", "white"),
+            (nonsurvivor_ids, "Non-survivors", "#045a8d"),
+        ]:
+            counts, _ = np.histogram(x[ids].T.flatten() * 100, bins=bins)
+            # the bins as bars with their edges, the rectangles of
+            # matplotlib's `hist`, whose legend shows the edge of a bin
+            target.bar(
+                (bins[:-1] + bins[1:]) / 2,
+                counts,
+                bar_width=float(bins[1] - bins[0]),
+                line="solid",
+                width=1.0,
+                color="black",
+                fill=fill,
+                opacity=0.7,
+                label=label if target is plot else None,
+            )
+    label_plot(inset, "Data1A", fontsize=12, loc="upper right")
 
-    for ax, x in zip([ax_hist, inset_hist], [X, X_inset], strict=True):
-        ax.hist(
-            x[survivor_ids].T.flatten() * 100,
-            bins=bins,
-            label="Survivors",
-            color="white",
-            alpha=0.7,
-            edgecolor="black",
-        )
-        ax.hist(
-            x[nonsurvivor_ids].T.flatten() * 100,
-            bins=bins,
-            label="Non-survivors",
-            color="#045a8d",
-            alpha=0.7,
-            edgecolor="black",
-        )
-    ax_hist.legend(fontsize=ICGSimulationExperiment.legend_font_size)
-    label_plot(ax_hist, "PBPK1")
-    label_plot(inset_hist, "Data1A", fontsize=12, pos="upper right")
-
-    plt.show()
-    f_hist.savefig(RESULTS_PATH_CLASSIFICATION / "histogram_PBPK1_Data1A.svg")
+    chart.save(RESULTS_PATH_CLASSIFICATION / "histogram_PBPK1_Data1A.svg")
 
 
 def metrics_vs_cutoff(
@@ -199,25 +215,32 @@ def metrics_vs_cutoff(
     return cutoffs, metric_means, metric_means + metric_sds, metric_means - metric_sds
 
 
-def decision_boundary(classifier: SVC, ax: Axes, stepsize: float = 0.002) -> None:
+def decision_boundary(
+    classifier: SVC, plot: ChartPlot, stepsize: float = 0.002
+) -> None:
     """Plot the decision boundary of a 2D classification.
+
+    The non-survivors are blue and the survivors white, the bands of filled
+    contours of the predictions on a grid of the features.
 
     Args:
         classifier: fitted classifier with two features in [0, 1].
-        ax: axes to plot on.
+        plot: panel to plot on.
         stepsize: step size of the grid of the features.
     """
-    x_min, x_max, y_min, y_max = 0, 1, 0, 1
-    xx, yy = np.meshgrid(
-        np.arange(x_min, x_max, stepsize), np.arange(y_min, y_max, stepsize)
+    x_vec = np.arange(0, 1, stepsize)
+    y_vec = np.arange(0, 1, stepsize)
+    xx, yy = np.meshgrid(x_vec, y_vec)
+    Z = classifier.predict(np.c_[xx.ravel(), yy.ravel()]).reshape(xx.shape)
+    plot.contour(
+        x_vec,
+        y_vec,
+        Z.astype(float),
+        [-0.5, 0.5, 1.5],
+        filled=True,
+        # survival (0) white, non-survival (1) blue
+        scale=[(0.0, "white"), (0.5, "white"), (0.5, "#045a8d"), (1.0, "#045a8d")],
     )
-
-    cm_bright = ListedColormap(["white", "#045a8d"])
-    Z = classifier.predict(np.c_[xx.ravel(), yy.ravel()])
-    Z = Z.reshape(xx.shape)
-    ax.contourf(xx, yy, Z, cmap=cm_bright, alpha=1.0)
-    ax.set_xlim(xx.min(), 1.0)
-    ax.set_ylim(yy.min(), 1.0)
 
 
 def get_cutoff(classifier: SVC) -> float:
@@ -346,52 +369,68 @@ def mean_roc_curve(
     return ip_fpr, mean_tpr, upper_tpr, lower_tpr
 
 
-def create_plot(
+def label_plot(
+    plot: ChartPlot, model_description: str, fontsize: int = 14, loc: str = "upper left"
+) -> None:
+    """Label the plot with the name of the classification model.
+
+    The name in a framed box in a corner of the panel, matplotlib's
+    `AnchoredText`.
+
+    Args:
+        plot: panel to label.
+        model_description: name of the classification model.
+        fontsize: font size of the label.
+        loc: location of the label.
+    """
+    plot.text(None, None, model_description, loc=loc, size=fontsize, weight="bold")
+
+
+#: the fonts of the charts of the classification
+FONTS: dict[str, float | str] = {
+    "label": ICGSimulationExperiment.font["size"],
+    "label_weight": ICGSimulationExperiment.font["weight"],
+    "tick": ICGSimulationExperiment.tick_font_size,
+    "legend": ICGSimulationExperiment.legend_font_size,
+}
+
+
+def create_chart(
     xlabel: str = "xlabel",
     ylabel: str = "ylabel",
     size: tuple[float, float] = (6, 6),
     roc: bool = False,
-) -> tuple[Figure, Axes]:
-    """Create a figure with a single axes.
+    legend_loc: str | None = None,
+    model_description: str | None = None,
+) -> tuple[Chart, ChartPlot]:
+    """Create a chart of a single panel.
 
     Args:
         xlabel: label of the x-axis.
         ylabel: label of the y-axis.
-        size: size of the figure.
+        size: size of the chart in inches.
         roc: ROC plot, with the labels of a ROC curve and the diagonal.
+        legend_loc: the location of the legend, `best` for `None`.
+        model_description: the name of the classification model in a box in
+            the upper left corner, `None` for none.
 
     Returns:
-        The figure and its axes.
+        The chart and its panel.
     """
     if roc:
         xlabel = "1 - Specificity [-]"
         ylabel = "Sensitivity [-]"
-    fig, ax = plt.subplots(nrows=1, ncols=1, figsize=size)
-    ax.tick_params(axis="x", labelsize=ICGSimulationExperiment.tick_font_size)
-    ax.tick_params(axis="y", labelsize=ICGSimulationExperiment.tick_font_size)
-    ax.set_xlabel(xlabel, fontdict=ICGSimulationExperiment.font)
-    ax.set_ylabel(ylabel, fontdict=ICGSimulationExperiment.font)
-    if roc:
-        ax.plot([0, 1], [0, 1], linestyle="-", color="dimgrey", alpha=0.4)
-    fig.tight_layout()
-    return fig, ax
-
-
-def label_plot(
-    ax: Axes, model_description: str, fontsize: int = 14, pos: str = "upper left"
-) -> None:
-    """Label the plot with the name of the classification model.
-
-    Args:
-        ax: axes to label.
-        model_description: name of the classification model.
-        fontsize: font size of the label.
-        pos: location of the label.
-    """
-    anchored_text = AnchoredText(
-        s=model_description, loc=pos, prop={"size": fontsize, "weight": "bold"}
+    chart = Chart(size[0] * 72.0, size[1] * 72.0, fonts=FONTS)
+    plot = chart.plot(
+        x=ChartAxis(label=xlabel),
+        y=ChartAxis(label=ylabel),
+        legend_loc=legend_loc,
     )
-    ax.add_artist(anchored_text)
+    if roc:
+        plot.curve([0, 1], [0, 1], color="dimgrey", opacity=0.4, width=1.5)
+    if model_description is not None:
+        label_plot(plot, model_description)
+    return chart, plot
 
 
 def plot_decision_boundary(
@@ -413,32 +452,35 @@ def plot_decision_boundary(
     labels = {"preop_r15": "Preoperative ICG-R15 [%]", "f_cirrhosis": "f_cirrhosis [-]"}
     survivor_ids, nonsurvivor_ids = outcome_ids(df=df)
 
-    fig_db, ax_db = create_plot(xlabel=labels[features[0]], ylabel="Resection Rate [-]")
-    decision_boundary(classifier=classifier, ax=ax_db)
-    # Plot the survivors
-    ax_db.scatter(
-        X[survivor_ids][:, 0],
-        X[survivor_ids][:, 1],
-        color="white",
-        edgecolors="black",
-        label="Survivors",
-        marker="s",
+    # the pre-operative ICG-R15 of Data2 in percent
+    ticks = [0, 0.2, 0.4, 0.6, 0.8, 1.0] if model_description == "Data2" else None
+    chart = Chart(6 * 72.0, 6 * 72.0, fonts=FONTS)
+    plot = chart.plot(
+        x=ChartAxis(
+            label=labels[features[0]],
+            min=0.0,
+            max=1.0,
+            ticks=ticks,
+            tick_labels=None if ticks is None else ["0", "20", "40", "60", "80", "100"],
+        ),
+        y=ChartAxis(label="Resection Rate [-]", min=0.0, max=1.0),
     )
-    # Plot the nonsurvivors
-    ax_db.scatter(
-        X[nonsurvivor_ids][:, 0],
-        X[nonsurvivor_ids][:, 1],
-        color="black",
-        edgecolors="black",
-        label="Non-survivors",
-        marker="s",
-    )
-    label_plot(ax_db, model_description)
-    ax_db.legend(fontsize=ICGSimulationExperiment.legend_font_size)
-    if model_description == "Data2":
-        ax_db.set_xticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
-        ax_db.set_xticklabels(["0", "20", "40", "60", "80", "100"])
-    fig_db.savefig(RESULTS_PATH_CLASSIFICATION / f"{model_description}_db.svg")
+    decision_boundary(classifier=classifier, plot=plot)
+    for ids, label, fill in [
+        (survivor_ids, "Survivors", "white"),
+        (nonsurvivor_ids, "Non-survivors", "black"),
+    ]:
+        plot.curve(
+            X[ids][:, 0],
+            X[ids][:, 1],
+            line="none",
+            marker="square",
+            color="black",
+            marker_fill=fill,
+            label=label,
+        )
+    label_plot(plot, model_description)
+    chart.save(RESULTS_PATH_CLASSIFICATION / f"{model_description}_db.svg")
 
 
 def plot_metrics_vs_cutoff(
@@ -469,24 +511,30 @@ def plot_metrics_vs_cutoff(
         cv, X, y
     )
 
-    fig_metrics, ax_metrics = create_plot(
-        xlabel=cutoff_labels[model_description], ylabel="Evaluation metrics [-]"
+    chart, plot = create_chart(
+        xlabel=cutoff_labels[model_description],
+        ylabel="Evaluation metrics [-]",
+        model_description=model_description,
     )
-    for metric in metric_means.columns:
-        ax_metrics.plot(
-            cutoffs * 100, metric_means[metric], label=metric_labels[metric]
-        )
-        ax_metrics.fill_between(
+    # the bands below all lines, as matplotlib's layers
+    for k, metric in enumerate(metric_means.columns):
+        plot.band(
             cutoffs * 100,
-            metric_upperbounds[metric],
-            metric_lowerbounds[metric],
-            alpha=0.35,
+            metric_lowerbounds[metric].to_numpy(),
+            metric_upperbounds[metric].to_numpy(),
+            color=f"C{k}",
+            fill_opacity=0.35,
+            line="none",
         )
-    ax_metrics.legend(fontsize=ICGSimulationExperiment.legend_font_size)
-    label_plot(ax_metrics, model_description)
-    fig_metrics.savefig(
-        RESULTS_PATH_CLASSIFICATION / f"{model_description}_metrics.svg"
-    )
+    for k, metric in enumerate(metric_means.columns):
+        plot.curve(
+            cutoffs * 100,
+            metric_means[metric].to_numpy(),
+            color=f"C{k}",
+            width=1.5,
+            label=metric_labels[metric],
+        )
+    chart.save(RESULTS_PATH_CLASSIFICATION / f"{model_description}_metrics.svg")
 
 
 def classification(
@@ -518,8 +566,9 @@ def classification(
     )
     test_size = 0.25
     comparison_table = {}
-    fig_roc1, ax_roc1 = create_plot(roc=True)
-    fig_roc2, ax_roc2 = create_plot(roc=True)
+    chart_roc1, plot_roc1 = create_chart(roc=True)
+    chart_roc2, plot_roc2 = create_chart(roc=True)
+    roc_curves: dict[str, RocCurves] = {}
 
     for model_description, model in classification_models.items():
         color = model["color"]
@@ -598,25 +647,30 @@ def classification(
         # ------------------ figures ------------------
         # supplemental roc figures
         if model_description in ["Data1A", "Data1B", "Data2"]:
-            fig_roc_supp, ax_roc_supp = create_plot(roc=True)
-            ax_roc_supp.plot(
+            chart_roc_supp, plot_roc_supp = create_chart(
+                roc=True, legend_loc="lower right", model_description=model_description
+            )
+            # the band below the lines, as matplotlib's layers
+            plot_roc_supp.band(
+                ip_fpr,
+                lower_tpr,
+                upper_tpr,
+                color=color,
+                fill_opacity=0.3,
+                line="none",
+            )
+            plot_roc_supp.curve(
                 optimal_fpr,
                 optimal_tpr,
-                linestyle="--",
+                line="dashed",
+                width=1.5,
                 color=color,
                 label=f"{model_description} ROC (AUC={optimal_metrics['roc_auc']})",
             )
-            ax_roc_supp.plot(
-                ip_fpr, mean_tpr, color=color, label=r"CV ROC (Mean$\pm$SD)"
+            plot_roc_supp.curve(
+                ip_fpr, mean_tpr, width=1.5, color=color, label="CV ROC (Mean±SD)"
             )
-            ax_roc_supp.fill_between(
-                ip_fpr, upper_tpr, lower_tpr, color=color, alpha=0.3
-            )
-            label_plot(ax_roc_supp, model_description)
-            ax_roc_supp.legend(
-                fontsize=ICGSimulationExperiment.legend_font_size, loc="lower right"
-            )
-            fig_roc_supp.savefig(
+            chart_roc_supp.save(
                 RESULTS_PATH_CLASSIFICATION / f"{model_description}_roc.svg"
             )
 
@@ -635,26 +689,48 @@ def classification(
             plot_metrics_vs_cutoff(cv=cv, X=X, y=y, model_description=model_description)
 
         # roc plots
-        ax_roc = ax_roc1 if model_description in MODELS_1D else ax_roc2
-        ax_roc.plot(
+        roc_curves[model_description] = RocCurves(
+            color,
+            optimal_metrics["roc_auc"],
             ip_fpr,
             mean_tpr,
-            color=color,
-            label=rf"{model_description} CV ROC (Mean$\pm$SD)",
-        )
-        ax_roc.fill_between(ip_fpr, upper_tpr, lower_tpr, color=color, alpha=0.3)
-        ax_roc.plot(
+            lower_tpr,
+            upper_tpr,
             optimal_fpr,
             optimal_tpr,
-            label=f"{model_description} ROC (AUC={optimal_metrics['roc_auc']})",
-            linestyle="--",
-            color=color,
         )
-        ax_roc.legend(fontsize=ICGSimulationExperiment.legend_font_size)
 
-    plt.show()
-    for fig, name in zip([fig_roc1, fig_roc2], ["1D", "2D"], strict=True):
-        fig.savefig(RESULTS_PATH_CLASSIFICATION / f"{name}_roc.svg")
+    # the bands below all lines, as matplotlib's layers
+    for model_description, roc in roc_curves.items():
+        plot_roc = plot_roc1 if model_description in MODELS_1D else plot_roc2
+        plot_roc.band(
+            roc.fpr,
+            roc.lower_tpr,
+            roc.upper_tpr,
+            color=roc.color,
+            fill_opacity=0.3,
+            line="none",
+        )
+    for model_description, roc in roc_curves.items():
+        plot_roc = plot_roc1 if model_description in MODELS_1D else plot_roc2
+        plot_roc.curve(
+            roc.fpr,
+            roc.mean_tpr,
+            width=1.5,
+            color=roc.color,
+            label=f"{model_description} CV ROC (Mean±SD)",
+        )
+        plot_roc.curve(
+            roc.optimal_fpr,
+            roc.optimal_tpr,
+            label=f"{model_description} ROC (AUC={roc.auc})",
+            line="dashed",
+            width=1.5,
+            color=roc.color,
+        )
+
+    for chart, name in zip([chart_roc1, chart_roc2], ["1D", "2D"], strict=True):
+        chart.save(RESULTS_PATH_CLASSIFICATION / f"{name}_roc.svg")
 
     # show cross validation results
     print("-" * 80)

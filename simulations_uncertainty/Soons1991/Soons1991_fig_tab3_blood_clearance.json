@@ -1,0 +1,152 @@
+{
+  "contract": "figure/1",
+  "width": 432.0,
+  "height": 432.0,
+  "fonts": {
+    "label": 18.0,
+    "label_weight": "bold",
+    "title": 18.0,
+    "title_weight": "bold",
+    "plot_title": 18.0,
+    "tick": 15.0,
+    "legend": 13.0
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Infusion rate [mg/min]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "ICG-blood clearance [ml/min/kg]",
+        "scale": "linear",
+        "min": 0.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "legend_loc": "lower_right",
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "band",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 2.0
+            },
+            "fill": {
+              "opacity": 0.2
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            2.0
+          ],
+          "low": [
+            7.580169332304247,
+            9.159436967758925,
+            11.13587947649135
+          ],
+          "high": [
+            11.689814140023023,
+            13.724966897880373,
+            15.785480173700131
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Sim: ICG blood clearance",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            2.0
+          ],
+          "y": [
+            9.492265203144125,
+            11.479757283613072,
+            14.176130205605244
+          ]
+        },
+        {
+          "id": "e2",
+          "kind": "curve",
+          "label": "Soons 1991 (n=6)",
+          "legend": "Soons 1991 (n=6)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.5,
+            1.0,
+            2.0
+          ],
+          "y": [
+            17.0,
+            16.1,
+            16.5
+          ],
+          "yerr": [
+            2.3,
+            2.1,
+            1.8
+          ],
+          "error_width": 1.5
+        }
+      ]
+    }
+  ]
+}

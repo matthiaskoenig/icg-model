@@ -3,9 +3,7 @@
 from dataclasses import replace
 from typing import ClassVar, override
 
-import numpy as np
 import pandas as pd
-from matplotlib import pyplot as plt
 from pkpdsim.metadata import (
     ApplicationForm,
     DataType,
@@ -21,11 +19,12 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Simulation
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH, errorbar
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -37,10 +36,10 @@ class Meijer1988(ICGSimulationExperiment):
     after a cholecystectomy, with a drain in the common bile duct (normal liver
     and renal function and bilirubin; with the biliary excretion of
     Chijiiwa2000). The plasma (Fig 2) is sampled at 2, 4, 6, 8, 10, 15, 20, 30,
-    40, 50 and 60 min (the times of the copy are these nominal times), the bile
+    40, 50 and 60 min (the nominal times of the curation), the bile
     (Fig 3) in periods of 30 min, 2 h and 4 h; both figures show geometric
-    means. Table 2: the clearance (dose over the AUC to infinity) and the
-    half-life of the fast phase (mean and SEM).
+    means (`gmean`). Table 2: the clearance (dose over the AUC to infinity)
+    and the half-life of the fast phase (mean and SEM).
     """
 
     doses: ClassVar[list[float]] = [0.5, 1.0, 2.0]  # [mg/kg]
@@ -53,13 +52,14 @@ class Meijer1988(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
+        # the geometric means of the plasma (Fig 2) and of the bile (Fig 3)
         for fig_id in ["Fig2", "Fig3"]:
-            for substance, df in self.load_dataframes_by_substance(fig_id).items():
-                dset = DataSet.from_df(df, self.ureg)
-                for dose in self.doses:
-                    dsets[self.to_sid(f"{fig_id}_{substance}_{dose}")] = dset[
-                        dset.group == f"ICG{dose}"
-                    ]
+            df = self.load_dataframe(fig_id)
+            dset = DataSet.from_df(df[df.substance == "indocyanine green"], self.ureg)
+            for dose in self.doses:
+                dsets[self.to_sid(f"{fig_id}_indocyanine green_{dose}")] = dset[
+                    dset.group == f"ICG{dose}"
+                ]
         # the two phases of the plasma curves, which differ by one to two
         # orders of magnitude: a curve is fitted relative to its mean, the
         # secondary phase is fitted on its own scale
@@ -69,10 +69,9 @@ class Meijer1988(ICGSimulationExperiment):
             dsets[self.to_sid(f"Fig2_icg_{dose}_fast")] = dset[~secondary]
             dsets[self.to_sid(f"Fig2_icg_{dose}_secondary")] = dset[secondary]
 
-        # Tab2 has the clearance (dose/AUC, the CL of Table 2 in the copy; the
-        # value of pkdb_data is CL12), the half-life of the fast phase, the
-        # maximum excretion rate and the biliary recovery after 18 hr (in
-        # percent at 18 hr, the fix of pkdb_data#2490 in the copy), each in its
+        # Tab2 has the clearance (dose/AUC, CL of Table 2), the intercompartmental
+        # clearance (CL12), the half-life of the fast phase, the maximum
+        # excretion rate and the biliary recovery after 18 hr, each in its
         # unit; a data set holds the rows of one measurement type (sbmlsim reads
         # a column in one unit), without the columns they have no value in (the
         # time of the recovery)
@@ -92,7 +91,7 @@ class Meijer1988(ICGSimulationExperiment):
         for substance, df in dframes_chijiiwa.items():
             if substance == "indocyanine green":
                 dset = DataSet.from_df(
-                    df[df.measurement == "excretion rate"], self.ureg
+                    df[df.measurement_type == "excretion rate"], self.ureg
                 )
                 dset.unit_conversion("mean", bodyweight / self.Mr.icg)
                 dsets["Chijiiwa2000_excretion_rate"] = dset
@@ -145,7 +144,7 @@ class Meijer1988(ICGSimulationExperiment):
                         self,
                         dataset=self.to_sid(f"Fig2_icg_{dose}_{phase}"),
                         xid="time",
-                        yid="mean",
+                        yid="gmean",
                         count="count",
                     ),
                     observable=FitData(
@@ -164,7 +163,7 @@ class Meijer1988(ICGSimulationExperiment):
                     self,
                     dataset=self.to_sid(f"Fig3_indocyanine green_{dose}"),
                     xid="time",
-                    yid="mean",
+                    yid="gmean",
                     count="count",
                 ),
                 observable=FitData(
@@ -211,7 +210,7 @@ class Meijer1988(ICGSimulationExperiment):
                 plot.add_data(
                     dataset=self.to_sid(f"Fig2_indocyanine green_{dose}"),
                     xid="time",
-                    yid="mean",
+                    yid="gmean",
                     count="count",
                     color=color,
                     label=f"Meijer 1988 {dose} mg/kg",
@@ -234,7 +233,7 @@ class Meijer1988(ICGSimulationExperiment):
             plots[0].add_data(
                 dataset=self.to_sid(f"Fig3_indocyanine green_{dose}"),
                 xid="time",
-                yid="mean",
+                yid="gmean",
                 count="count",
                 color=color,
                 label=f"Meijer 1988 {dose} mg/kg",
@@ -251,7 +250,7 @@ class Meijer1988(ICGSimulationExperiment):
         return fig
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {**self._figure_pk()}
 
@@ -275,7 +274,7 @@ class Meijer1988(ICGSimulationExperiment):
         )
         return median, lower, upper
 
-    def _figure_pk(self) -> dict[str, FigureMPL]:
+    def _figure_pk(self) -> dict[str, Chart]:
         """Clearance and half-life of the fast phase vs dose, Table 2.
 
         The clearance of the paper is the dose over the AUC to infinity, the
@@ -284,57 +283,63 @@ class Meijer1988(ICGSimulationExperiment):
         compared with the half-life of the regression of 2 - 15 min
         (`thalf_kel`).
         """
-        f, axes = plt.subplots(nrows=1, ncols=2, figsize=(12, 6))
-        f.subplots_adjust(wspace=0.3)
+        chart = Chart(12 * INCH, 6 * INCH, columns=2, wspace=0.3, fonts=FONTS)
         panels = [
             ("cl", "ml/min", "Tab2_ICGcl", "ICG-clearance (dose/AUC)"),
             ("thalf_kel", "min", "Tab2_ICGthalf", "ICG-thalf (fast phase)"),
         ]
-        for ax, (key, unit, dset_key, label) in zip(axes, panels, strict=True):
-            ax.set_xlabel("Dose [mg/kg]", fontdict=self.font)
-            ax.set_ylabel(f"{label} [{unit}]", fontdict=self.font)
-            ax.tick_params(axis="both", labelsize=self.tick_font_size)
-            values = []
-            for dose, color in zip(self.doses, self.colors, strict=True):
-                df = self.pk_dfs[self.to_sid(f"icg_iv_{dose}")]
-                value, lower, upper = self._pk_band(df, key, unit)
-                yerr = (
-                    None
-                    if lower is None or upper is None
-                    else np.array(
-                        [
-                            value.magnitude - lower.magnitude,
-                            upper.magnitude - value.magnitude,
-                        ]
-                    )
-                )
-                ax.errorbar(
+        for column, (key, unit, dset_key, label) in enumerate(panels):
+            plot = chart.plot(
+                0,
+                column,
+                x=ChartAxis(label="Dose [mg/kg]"),
+                y=ChartAxis(label=f"{label} [{unit}]", min=0),
+                legend=column == 0,
+                legend_loc="lower right",
+            )
+            bands = [
+                self._pk_band(self.pk_dfs[self.to_sid(f"icg_iv_{dose}")], key, unit)
+                for dose in self.doses
+            ]
+            # the line through the simulations below them
+            plot.curve(
+                self.doses,
+                [float(value.magnitude[0]) for value, _, _ in bands],
+                color="black",
+                width=1.5,
+            )
+            for dose, color, (value, lower, upper) in zip(
+                self.doses, self.colors, bands, strict=True
+            ):
+                errorbar(
+                    plot,
                     [dose],
                     value.magnitude,
-                    yerr=yerr,
-                    marker="o",
-                    linestyle="",
+                    # the interval of the draws, an asymmetric error bar
+                    yerr=None
+                    if lower is None or upper is None
+                    else (
+                        value.magnitude - lower.magnitude,
+                        upper.magnitude - value.magnitude,
+                    ),
+                    marker="circle",
                     color=color,
-                    ms=8,
+                    size=8,
                     label=f"Sim: {dose} mg/kg",
                 )
-                values.append(float(value.magnitude[0]))
-            ax.plot(self.doses, values, linestyle="-", color="black", zorder=0)
 
             # data: the dose of a group is in its name (ICG0.5, ...)
             dset = self._datasets[dset_key]
             doses = dset["group"].str.removeprefix("ICG").astype(float)
-            ax.errorbar(
+            errorbar(
+                plot,
                 doses.to_numpy(),
                 dset.get_quantity("mean").to(unit).magnitude,
                 yerr=Q(dset["mean_se"].to_numpy(), dset["mean_unit"].iloc[0])
                 .to(unit)
                 .magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
                 color="black",
                 label="Meijer 1988 (mean ± SEM)",
             )
-            ax.set_ylim(bottom=0)
-        axes[0].legend(fontsize=self.legend_font_size, loc="lower right")
-        return {"fig_pk": f}
+        return {"fig_pk": chart}

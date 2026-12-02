@@ -1,0 +1,20 @@
+{
+  "study": "Soons1991",
+  "collected": "2020-12-03",
+  "dating": "git",
+  "dating_commit": "44876c03584d70a38034ff0daeb075ec6a4a1b83",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00411",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Soons1991_Fig5.tsv": "d02afd1ffa2949c1bb45a0cd16171d5ab870f87a61c7476e295b224912b70e88",
+    ".Soons1991_Tab3.tsv": "6338d4f23940c2118c945c1b53952b0c7b590636f4744657dc30833bb09c5bca",
+    ".Soons1991_TabGroups.tsv": "640f0827ee1730f43694732f6096caf49fae93cb056b2e0ecbbe054c7cf27c6e",
+    ".Soons1991_TabIndividuals.tsv": "e6b9f52df90ea58d7a0dae686f3fc414b5d9adfbcad92b1295ffc54349051d5d",
+    ".Soons1991_TabInterventions.tsv": "32e0cffeecf68097482402189dbf1272e647f0f93d00c12f15e4738f90b98808"
+  },
+  "versions": {}
+}

@@ -2,14 +2,15 @@
 
 from typing import ClassVar, override
 
+import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 
 
 class Huet1983(ICGSimulationExperiment):
@@ -40,23 +41,29 @@ class Huet1983(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        df = self.load_dataframe("Fig3B")
-        for label in df.label.unique():
-            # Fig3B_<group>_<measurement>
-            dsets[self.to_sid(label)] = DataSet.from_df(
-                df[df.label == label], self.ureg
-            )
+        # Fig 3B: the blood clearance (y) against the hepatic blood flow (x)
+        df = self.load_dataframe("Fig3")
+        for group in ["cirrhosis", "hepatitis"]:
+            label = f"Fig3B_{group}"
+            dsets[label] = DataSet.from_df(df[df.label == label], self.ureg)
 
-        # the normal volunteers of Huet1980, at the apparent hepatic blood flow
-        # of lidocaine
-        frames = self.load_dataframes_by_substance("Tab2", study="Huet1980")
-        for substance, measurement, key in [
-            ("lidocaine", "hbf", "Q"),
-            ("indocyanine green", "clearance", "ICGclearance"),
-        ]:
-            df = frames[substance]
-            dset = DataSet.from_df(df[df.measurement_type == measurement], self.ureg)
-            dsets[f"Huet1980_Tab2_{key}_controls"] = dset[dset.group == "controls"]
+        # the normal volunteers of Huet1980 with indocyanine green, the
+        # clearance at the apparent hepatic blood flow of lidocaine (Table 2)
+        df = self.load_dataframe("Tab2", study="Huet1980")
+        df = df[df.individual.notna() & (df.group == "controls")]
+        frames = [
+            df[mask][["individual", "value", "unit"]]
+            .rename(columns={"value": key, "unit": f"{key}_unit"})
+            .set_index("individual")
+            for key, mask in {
+                "Q": df.measurement_type == "hbf",
+                "cl": (df.substance == "indocyanine green")
+                & (df.measurement_type == "clearance"),
+            }.items()
+        ]
+        dsets["Huet1980_Tab2_controls"] = DataSet.from_df(
+            pd.concat(frames, axis=1, join="inner").reset_index(), self.ureg
+        )
         return dsets
 
     @override
@@ -85,23 +92,34 @@ class Huet1983(ICGSimulationExperiment):
         return scans
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {"fig_cl": self._figure_clearance_vs_bloodflow()}
 
-    def _figure_clearance_vs_bloodflow(self) -> FigureMPL:
+    def _figure_clearance_vs_bloodflow(self) -> Chart:
         """Figure of the blood clearance against the hepatic blood flow per body weight.
 
         The dashed line is the hepatic blood flow of the model per body weight.
+        The legend is right of the panel.
         """
-        f, ax = base_figure()
         unit = "ml/min/kg"
-        ax.set_xlabel(f"Hepatic blood flow [{unit}]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['cl_blood']} [{unit}]", fontdict=self.font)
-        ax.axvline(
-            x=(self.hepatic_bloodflow() / Q(75, "kg")).to(unit).magnitude,
+        chart = Chart(
+            6 * INCH,
+            6 * INCH,
+            fonts={**FONTS, "legend": self.legend_font_size - 2},
+            legend_position="outside",
+        )
+        plot = chart.plot(
+            x=ChartAxis(label=f"Hepatic blood flow [{unit}]", min=0),
+            y=ChartAxis(label=f"{self.pk_labels['cl_blood']} [{unit}]", min=0, max=35),
+            legend_loc="upper left",
+        )
+        plot.rule(
+            (self.hepatic_bloodflow() / Q(75, "kg")).to(unit).magnitude,
+            orientation="vertical",
             color="grey",
-            linestyle="--",
+            line="dashed",
+            width=1.5,
         )
 
         for key in self.cirrhosis_map:
@@ -115,7 +133,7 @@ class Huet1983(ICGSimulationExperiment):
             x = self.scan_values(xres, "Qh", "ml/min") / bodyweight.magnitude
             values, lower, upper = self.pk_band(df, "cl_kel", "ml/min")
             self.plot_band(
-                ax,
+                plot,
                 x,
                 values * factor,
                 None if lower is None else lower * factor,
@@ -129,34 +147,24 @@ class Huet1983(ICGSimulationExperiment):
             ("cirrhosis", "purple", "purple"),
             ("hepatitis", "black", "white"),
         ]:
-            ax.plot(
-                self._datasets[f"Fig3B_{group}_hbf"].get_quantity("value").magnitude,
-                self._datasets[f"Fig3B_{group}_cl"].get_quantity("value").magnitude,
-                marker="s",
-                linestyle="",
+            plot.curve(
+                self._datasets[f"Fig3B_{group}"].get_quantity("x").magnitude,
+                self._datasets[f"Fig3B_{group}"].get_quantity("y").magnitude,
+                marker="square",
+                line="none",
                 color=color,
-                markerfacecolor=fill,
+                marker_fill=fill,
                 label=f"Huet 1983 {group}",
             )
-        ax.plot(
-            self._datasets["Huet1980_Tab2_Q_controls"].get_quantity("value").magnitude,
-            self._datasets["Huet1980_Tab2_ICGclearance_controls"]
-            .get_quantity("value")
-            .magnitude,
-            marker="^",
-            linestyle="",
+        plot.curve(
+            self._datasets["Huet1980_Tab2_controls"].get_quantity("Q").magnitude,
+            self._datasets["Huet1980_Tab2_controls"].get_quantity("cl").magnitude,
+            marker="triangle",
+            line="none",
             color="grey",
             label="Huet 1980 normals\n(Q of lidocaine)",
         )
-
-        ax.set_xlim(left=0)
-        ax.set_ylim(bottom=0, top=35)
-        ax.legend(
-            fontsize=self.legend_font_size - 2,
-            loc="upper left",
-            bbox_to_anchor=(1.02, 1.0),
-        )
-        return f
+        return chart
 
 
 if __name__ == "__main__":

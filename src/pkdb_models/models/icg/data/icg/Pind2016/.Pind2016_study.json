@@ -1,0 +1,19 @@
+{
+  "study": "Pind2016",
+  "collected": "2021-08-09",
+  "dating": "git",
+  "dating_commit": "36b14fa0d7dbfa9cbbfa702f669617be4a42f47b",
+  "updated": "2026-10-25",
+  "released": "2021-08-11",
+  "pkdb_id": "PKDB00505",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Pind2016_Tab2.tsv": "76657e8d4e0733e523a02fb8143a4f83bfd7e0a84ad2b5f4673cbbe9f6d7d185",
+    ".Pind2016_TabGroups.tsv": "6bab0ca554be4f3d61bf8d268d8c07334984fe6faa24a62491b761919cfa5d55",
+    ".Pind2016_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Pind2016_TabInterventions.tsv": "f497762c6f6a51814e5c34ef4e1b437535afd75f0c4b4612a420811abe23b0fb"
+  },
+  "versions": {}
+}

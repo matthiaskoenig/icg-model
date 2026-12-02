@@ -1,0 +1,20 @@
+{
+  "study": "Leevy1967",
+  "collected": "2020-11-04",
+  "dating": "git",
+  "dating_commit": "6d0159847f1c2755df1df1144ee98f3b6fdcd410",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00405",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Leevy1967_Fig2.tsv": "959706aaeb047d7b38e8c7b99f7b6ff7669ce8fcf9885bf63fdb0d937774d78c",
+    ".Leevy1967_Fig6.tsv": "8a8a23f9774596ed92d29a79d2f0f47f62fa968badb839abab847531132a730f",
+    ".Leevy1967_TabGroups.tsv": "2ec55c99795d8f8ef7d2c967e9d866a6d659d4a6f215500f1322838f79920687",
+    ".Leevy1967_TabIndividuals.tsv": "4bc78079b77a42e05835be92ecd1603027b7e0538b13ed6aee34cad09798711f",
+    ".Leevy1967_TabInterventions.tsv": "79062d65cdfcfa4569257b79ac386c9d8474306efbaebeb00e895c24834b7a8a"
+  },
+  "versions": {}
+}

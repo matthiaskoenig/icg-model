@@ -1,6 +1,6 @@
 # model for icg elimination by the liver
 
-Model `icg_liver`, SBML Level 3 Version 2, read from icg\_liver.xml, written by sbmlode 0.3.0.
+Model `icg_liver`, SBML Level 3 Version 2, read from icg\_liver.xml, written by sbmlsim-core 0.64.0.
 
 Model for icg elimination by the liver
 
@@ -71,12 +71,15 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{ICGLI2CA}_{\mathrm{Km}}$ | `ICGLI2CA_Km` | Km bile export icg | $0.00638720325187036$ | mmol/l | ✓ |
 | $\mathrm{ICGLI2BI}_{\mathrm{k}}$ | `ICGLI2BI_k` | rate of the icg bile transport | $0.00578221865569546$ | 1/min | ✓ |
 
-## Initial assignments and assignment rules
+## Initial values and assignment rules
 
-The initial assignments set the values at $t = 0$:
+The model starts with these values at $t = 0$.
 
 $$
 \begin{aligned}
+\mathrm{icg}_{\mathrm{ext}} &= 0 \\[1ex]
+\mathrm{icg} &= 0 \\[1ex]
+\mathrm{icg}_{\mathrm{bi}} &= 0 \\[1ex]
 \mathrm{icg}_{\mathrm{feces}} &= 0 \cdot \mathrm{Vfeces}
 \end{aligned}
 $$

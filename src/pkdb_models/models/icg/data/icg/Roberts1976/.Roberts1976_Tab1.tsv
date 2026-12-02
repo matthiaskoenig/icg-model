@@ -1,21 +1,23 @@
-study	individual	intervention	measurement_type	tissue	substance	value	unit
-Roberts1976	ICG1	ICG	liver volume	liver	na	1365.0	ml
-Roberts1976	ICG1	ICG	weight	NR	na	73.0	kg
-Roberts1976	ICG2	ICG	liver volume	liver	na	1406.0	ml
-Roberts1976	ICG2	ICG	weight	NR	na	67.0	kg
-Roberts1976	ICG3	ICG	liver volume	liver	na	1195.0	ml
-Roberts1976	ICG3	ICG	weight	NR	na	60.0	kg
-Roberts1976	ICG4	ICG	liver volume	liver	na	950.0	ml
-Roberts1976	ICG4	ICG	weight	NR	na	47.5	kg
-Roberts1976	ICG5	ICG	liver volume	liver	na	1286.0	ml
-Roberts1976	ICG5	ICG	weight	NR	na	70.5	kg
-Roberts1976	ICG6	ICG	liver volume	liver	na	1549.0	ml
-Roberts1976	ICG6	ICG	weight	NR	na	67.0	kg
-Roberts1976	ICG7	ICG	liver volume	liver	na	1114.0	ml
-Roberts1976	ICG7	ICG	weight	NR	na	57.0	kg
-Roberts1976	ICG8	ICG	liver volume	liver	na	1409.0	ml
-Roberts1976	ICG8	ICG	weight	NR	na	66.0	kg
-Roberts1976	ICG9	ICG	liver volume	liver	na	1442.0	ml
-Roberts1976	ICG9	ICG	weight	NR	na	66.0	kg
-Roberts1976	ICG10	ICG	liver volume	liver	na	1660.0	ml
-Roberts1976	ICG10	ICG	weight	NR	na	70.0	kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Roberts1976	all	NA	10	ICG	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_ICG_all	NA	NA	NA	1339.0	NA	NA	NA	NA	950.0	1660.0	NA	NA	NA	ml	NA
+Roberts1976	all	NA	10	ICG	weight	sample mean	NA	NA	NR	NA	weight_NR_ICG_all	NA	NA	NA	64.0	NA	NA	NA	NA	47.5	73.0	NA	NA	NA	kg	NA
+Roberts1976	all	ICG1	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG1	NA	NA	1365.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG1	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG1	NA	NA	73.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG2	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG2	NA	NA	1406.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG2	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG2	NA	NA	67.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG3	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG3	NA	NA	1195.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG3	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG3	NA	NA	60.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG4	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG4	NA	NA	950.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG4	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG4	NA	NA	47.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG5	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG5	NA	NA	1286.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG5	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG5	NA	NA	70.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG6	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG6	NA	NA	1549.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG6	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG6	NA	NA	67.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG7	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG7	NA	NA	1114.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG7	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG7	NA	NA	57.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG8	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG8	NA	NA	1409.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG8	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG8	NA	NA	66.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG9	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG9	NA	NA	1442.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG9	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG9	NA	NA	66.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Roberts1976	all	ICG10	1	ICG	liver volume	NA	NA	NA	liver	NA	liver_volume_liver_ICG_ICG10	NA	NA	1660.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml	NA
+Roberts1976	all	ICG10	1	ICG	weight	NA	NA	NA	NR	NA	weight_NR_ICG_ICG10	NA	NA	70.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA

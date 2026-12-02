@@ -1,5 +1,5 @@
-study	name	substance	measurement_type	time	time_unit	route	value	unit	application
-Kawasaki1988	AP	antipyrine	qualitative dosing	0	min	oral	400.0	mg	single dose
-Kawasaki1988	ICG	indocyanine green	qualitative dosing	0	min	iv	0.5	mg/kg	single dose
-Kawasaki1988	GalBol	galactose	qualitative dosing	0	min	iv	1500.0	mg	single dose
-Kawasaki1988	GalInf	galactose	qualitative dosing	0	min	iv	150.0	mg/min	constant infusion
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Kawasaki1988	AP	0.0	NA	min	NA	NA	oral	single dose	qualitative dosing	NA	antipyrine	400.0	mg	NA
+Kawasaki1988	GalBol	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	galactose	1500.0	mg	NA
+Kawasaki1988	GalInf	0.0	NA	min	NA	NA	iv	constant infusion	qualitative dosing	NA	galactose	150.0	mg/min	NA
+Kawasaki1988	ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.5	mg/kg	NA

@@ -1,79 +1,68 @@
-study	individual	intervention	measurement_type	tissue	substance	value	unit
-Kamimori2000	F1	ICG	concentration_ss	blood	progesterone	1.94	nmol/l
-Kamimori2000	F2	ICG	concentration_ss	blood	progesterone	2.35	nmol/l
-Kamimori2000	F3	ICG	concentration_ss	blood	progesterone	0.89	nmol/l
-Kamimori2000	F4	ICG	concentration_ss	blood	progesterone	2.6	nmol/l
-Kamimori2000	F5	ICG	concentration_ss	blood	progesterone	0.95	nmol/l
-Kamimori2000	F6	ICG	concentration_ss	blood	progesterone	1.64	nmol/l
-Kamimori2000	F7	ICG	concentration_ss	blood	progesterone	0.88	nmol/l
-Kamimori2000	F8	ICG	concentration_ss	blood	progesterone	1.68	nmol/l
-Kamimori2000	F9	ICG	concentration_ss	blood	progesterone	2.52	nmol/l
-Kamimori2000	F10	ICG	concentration_ss	blood	progesterone	1.16	nmol/l
-Kamimori2000	F11	ICG	concentration_ss	blood	progesterone	3.54	nmol/l
-Kamimori2000	F12	ICG	concentration_ss	blood	progesterone	1.8	nmol/l
-Kamimori2000	F13	ICG	concentration_ss	blood	progesterone	0.9	nmol/l
-Kamimori2000	O1	ICG	concentration_ss	blood	progesterone	1.39	nmol/l
-Kamimori2000	O2	ICG	concentration_ss	blood	progesterone	2.09	nmol/l
-Kamimori2000	O3	ICG	concentration_ss	blood	progesterone	0.64	nmol/l
-Kamimori2000	O4	ICG	concentration_ss	blood	progesterone	1.02	nmol/l
-Kamimori2000	O5	ICG	concentration_ss	blood	progesterone	14.27	nmol/l
-Kamimori2000	O6	ICG	concentration_ss	blood	progesterone	6.41	nmol/l
-Kamimori2000	O7	ICG	concentration_ss	blood	progesterone	2.73	nmol/l
-Kamimori2000	O8	ICG	concentration_ss	blood	progesterone	1.67	nmol/l
-Kamimori2000	O9	ICG	concentration_ss	blood	progesterone	2.96	nmol/l
-Kamimori2000	O10	ICG	concentration_ss	blood	progesterone	1.19	nmol/l
-Kamimori2000	O11	ICG	concentration_ss	blood	progesterone	1.4	nmol/l
-Kamimori2000	O12	ICG	concentration_ss	blood	progesterone	3.3	nmol/l
-Kamimori2000	O13	ICG	concentration_ss	blood	progesterone	4.0	nmol/l
-Kamimori2000	L1	ICG	concentration_ss	blood	progesterone	8.21	nmol/l
-Kamimori2000	L2	ICG	concentration_ss	blood	progesterone	50.1	nmol/l
-Kamimori2000	L3	ICG	concentration_ss	blood	progesterone	28.67	nmol/l
-Kamimori2000	L4	ICG	concentration_ss	blood	progesterone	54.44	nmol/l
-Kamimori2000	L5	ICG	concentration_ss	blood	progesterone	44.28	nmol/l
-Kamimori2000	L6	ICG	concentration_ss	blood	progesterone	28.63	nmol/l
-Kamimori2000	L7	ICG	concentration_ss	blood	progesterone	15.66	nmol/l
-Kamimori2000	L8	ICG	concentration_ss	blood	progesterone	24.84	nmol/l
-Kamimori2000	L9	ICG	concentration_ss	blood	progesterone	2.3	nmol/l
-Kamimori2000	L10	ICG	concentration_ss	blood	progesterone	80.07	nmol/l
-Kamimori2000	L11	ICG	concentration_ss	blood	progesterone	68.18	nmol/l
-Kamimori2000	L12	ICG	concentration_ss	blood	progesterone	36.9	nmol/l
-Kamimori2000	L13	ICG	concentration_ss	blood	progesterone	24.8	nmol/l
-Kamimori2000	F1	ICG	concentration_ss	blood	estradiol	NA	pmol/l
-Kamimori2000	F2	ICG	concentration_ss	blood	estradiol	141.5	pmol/l
-Kamimori2000	F3	ICG	concentration_ss	blood	estradiol	NA	pmol/l
-Kamimori2000	F4	ICG	concentration_ss	blood	estradiol	89.9	pmol/l
-Kamimori2000	F5	ICG	concentration_ss	blood	estradiol	128.2	pmol/l
-Kamimori2000	F6	ICG	concentration_ss	blood	estradiol	NA	pmol/l
-Kamimori2000	F7	ICG	concentration_ss	blood	estradiol	NA	pmol/l
-Kamimori2000	F8	ICG	concentration_ss	blood	estradiol	NA	pmol/l
-Kamimori2000	F9	ICG	concentration_ss	blood	estradiol	121.1	pmol/l
-Kamimori2000	F10	ICG	concentration_ss	blood	estradiol	82.7	pmol/l
-Kamimori2000	F11	ICG	concentration_ss	blood	estradiol	176.0	pmol/l
-Kamimori2000	F12	ICG	concentration_ss	blood	estradiol	70.85	pmol/l
-Kamimori2000	F13	ICG	concentration_ss	blood	estradiol	64.9	pmol/l
-Kamimori2000	O1	ICG	concentration_ss	blood	estradiol	353.8	pmol/l
-Kamimori2000	O2	ICG	concentration_ss	blood	estradiol	137.8	pmol/l
-Kamimori2000	O3	ICG	concentration_ss	blood	estradiol	172.3	pmol/l
-Kamimori2000	O4	ICG	concentration_ss	blood	estradiol	134.1	pmol/l
-Kamimori2000	O5	ICG	concentration_ss	blood	estradiol	194.0	pmol/l
-Kamimori2000	O6	ICG	concentration_ss	blood	estradiol	222.3	pmol/l
-Kamimori2000	O7	ICG	concentration_ss	blood	estradiol	502.7	pmol/l
-Kamimori2000	O8	ICG	concentration_ss	blood	estradiol	320.3	pmol/l
-Kamimori2000	O9	ICG	concentration_ss	blood	estradiol	469.6	pmol/l
-Kamimori2000	O10	ICG	concentration_ss	blood	estradiol	384.4	pmol/l
-Kamimori2000	O11	ICG	concentration_ss	blood	estradiol	425.9	pmol/l
-Kamimori2000	O12	ICG	concentration_ss	blood	estradiol	301.6	pmol/l
-Kamimori2000	O13	ICG	concentration_ss	blood	estradiol	135.5	pmol/l
-Kamimori2000	L1	ICG	concentration_ss	blood	estradiol	96.4	pmol/l
-Kamimori2000	L2	ICG	concentration_ss	blood	estradiol	716.7	pmol/l
-Kamimori2000	L3	ICG	concentration_ss	blood	estradiol	204.4	pmol/l
-Kamimori2000	L4	ICG	concentration_ss	blood	estradiol	638.9	pmol/l
-Kamimori2000	L5	ICG	concentration_ss	blood	estradiol	344.8	pmol/l
-Kamimori2000	L6	ICG	concentration_ss	blood	estradiol	518.2	pmol/l
-Kamimori2000	L7	ICG	concentration_ss	blood	estradiol	225.1	pmol/l
-Kamimori2000	L8	ICG	concentration_ss	blood	estradiol	366.9	pmol/l
-Kamimori2000	L9	ICG	concentration_ss	blood	estradiol	106.8	pmol/l
-Kamimori2000	L10	ICG	concentration_ss	blood	estradiol	641.0	pmol/l
-Kamimori2000	L11	ICG	concentration_ss	blood	estradiol	414.2	pmol/l
-Kamimori2000	L12	ICG	concentration_ss	blood	estradiol	388.5	pmol/l
-Kamimori2000	L13	ICG	concentration_ss	blood	estradiol	218.9	pmol/l
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Kamimori2000	Follicular	NA	11	ICG	concentration_ss	sample mean	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_Follicular	NA	NA	NA	70.85	NA	64.9	19.568086263096863	0.9160197600564575	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	NA	11	ICG	concentration_ss	sample mean	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_Follicular	NA	NA	NA	1.8	NA	0.9	0.2713602101199873	0.5	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F1	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F1	NA	NA	1.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F2	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_F2	NA	NA	141.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	F2	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F2	NA	NA	2.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F3	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F3	NA	NA	0.89	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F4	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_F4	NA	NA	89.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	F4	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F4	NA	NA	2.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F5	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_F5	NA	NA	128.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	F5	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F5	NA	NA	0.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F6	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F6	NA	NA	1.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F7	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F7	NA	NA	0.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F8	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F8	NA	NA	1.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F9	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_F9	NA	NA	121.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	F9	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F9	NA	NA	2.52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_F12	NA	NA	82.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F12	NA	NA	1.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Follicular	F13	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_F13	NA	NA	176.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Follicular	F13	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_F13	NA	NA	3.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	NA	11	ICG	concentration_ss	sample mean	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_Luteal	NA	NA	NA	388.5	NA	218.9	66.00083332807246	0.5634491634491635	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	NA	11	ICG	concentration_ss	sample mean	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_Luteal	NA	NA	NA	36.9	NA	24.8	7.477481345528538	0.6720867208672087	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L1	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L1	NA	NA	96.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L1	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L1	NA	NA	8.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L2	NA	NA	716.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L2	NA	NA	50.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L3	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L3	NA	NA	204.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L3	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L3	NA	NA	28.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L4	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L4	NA	NA	638.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L4	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L4	NA	NA	54.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L5	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L5	NA	NA	344.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L5	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L5	NA	NA	44.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L6	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L6	NA	NA	518.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L6	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L6	NA	NA	28.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L7	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L7	NA	NA	225.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L7	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L7	NA	NA	15.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L8	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L8	NA	NA	366.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L8	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L8	NA	NA	24.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L9	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L9	NA	NA	106.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L9	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L9	NA	NA	2.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L12	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L12	NA	NA	641.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L12	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L12	NA	NA	80.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Luteal	L13	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_L13	NA	NA	414.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Luteal	L13	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_L13	NA	NA	68.18	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	NA	11	ICG	concentration_ss	sample mean	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_Ovulatory	NA	NA	NA	301.6	NA	135.5	40.85478719028697	0.4492705570291777	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	NA	11	ICG	concentration_ss	sample mean	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_Ovulatory	NA	NA	NA	3.3	NA	4.0	1.2060453783110545	1.2121212121212122	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O1	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O1	NA	NA	353.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O1	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O1	NA	NA	1.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O2	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O2	NA	NA	137.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O2	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O2	NA	NA	2.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O3	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O3	NA	NA	172.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O3	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O3	NA	NA	0.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O4	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O4	NA	NA	134.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O4	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O4	NA	NA	1.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O5	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O5	NA	NA	194.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O5	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O5	NA	NA	14.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O6	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O6	NA	NA	222.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O6	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O6	NA	NA	6.41	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O7	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O7	NA	NA	502.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O7	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O7	NA	NA	2.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O8	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O8	NA	NA	320.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O8	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O8	NA	NA	1.67	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O9	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O9	NA	NA	469.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O9	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O9	NA	NA	2.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O12	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O12	NA	NA	384.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O12	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O12	NA	NA	1.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration_ss	NA	NA	estradiol	blood	NA	concentration_ss_estradiol_blood_ICG_O13	NA	NA	425.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	pmol/l	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration_ss	NA	NA	progesterone	blood	NA	concentration_ss_progesterone_blood_ICG_O13	NA	NA	1.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	nmol/l	NA

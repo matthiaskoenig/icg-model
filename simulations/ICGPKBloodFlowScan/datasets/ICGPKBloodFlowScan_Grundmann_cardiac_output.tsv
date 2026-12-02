@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	substance	tissue	mean	mean_sd	min	max	mean_unit
-Grundmann1992	all	ICG1	cardiac output	na	blood	6.7	1.6	4.3	11.6	l/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grundmann1992	patients		40	dimensionless	ICG1	cardiac output	sample mean			blood		cardiac_output_blood_ICG1_patients				l/min	6.7	1.6	0.25298221281347033	l/min		l/min	0.23880597014925373	4.3	11.6		l/min		dimensionless		

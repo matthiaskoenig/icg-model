@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	time	time_unit	ctp	count	mean_unit	count_unit
-Moeller2018	Child_A	ICG	hbf	liver		1.38	0.25			A	17	l/min	dimensionless
-Moeller2018	Child_B	ICG	hbf	liver		1.44	0.56			B	37	l/min	dimensionless
-Moeller2018	Child_C	ICG	hbf	liver		1.59	0.83			C	14	l/min	dimensionless
+group	study	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	ctp
+Child_A	Moeller2018		17	dimensionless	ICG	hbf	sample mean			liver		hbf_liver_ICG_Child_A				l/min	1.38	0.25	0.06063390625908324	l/min		l/min	0.1811594202898551				l/min		dimensionless			A
+Child_B	Moeller2018		37	dimensionless	ICG	hbf	sample mean			liver		hbf_liver_ICG_Child_B				l/min	1.44	0.56	0.0920634328910001	l/min		l/min	0.38888888888888895				l/min		dimensionless			B
+Child_C	Moeller2018		14	dimensionless	ICG	hbf	sample mean			liver		hbf_liver_ICG_Child_C				l/min	1.59	0.83	0.22182683078731225	l/min		l/min	0.5220125786163522				l/min		dimensionless			C

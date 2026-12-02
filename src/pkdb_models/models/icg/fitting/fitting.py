@@ -26,8 +26,11 @@ indocyanine green from the liver into the plasma, the parameters of the biliary
 excretion act on the secondary phase of the plasma curve.
 """
 
+from dataclasses import replace
+
 from pkpdsim.fit import default_fit_settings
 from sbmlsim.fit.cli import FitDefinition
+from sbmlsim.fit.options import CountWeightingType
 
 from pkdb_models.models.icg import DATA_PATHS, ICG_PATH
 from pkdb_models.models.icg.fitting.mapping_collections import f_collections_pk
@@ -42,6 +45,9 @@ FIT_SETTINGS = default_fit_settings(
     absolute_tolerance=absolute_tolerance(1e-6, drug=1e-12),
     relative_tolerance=1e-7,
 )
+
+#: the adopted fits were made under the smallest count weighting
+FIT_SETTINGS = replace(FIT_SETTINGS, count_weighting=CountWeightingType.SMALLEST)
 
 #: the fit problems of the indocyanine green model, the keys are the `--subset`
 #: argument

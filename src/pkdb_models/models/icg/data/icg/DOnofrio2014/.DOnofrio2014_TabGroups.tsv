@@ -1,8 +1,8 @@
-study	name	group_count	parent	measurement_type	choice	count	mean	min	max	sd	unit
-DOnofrio2014	all	31	NA	sex	M	21	NA	NA	NA	NA	NA
-DOnofrio2014	all	31	NA	sex	F	10	NA	NA	NA	NA	NA
-DOnofrio2014	all	31	NA	species	homo sapiens	31	NA	NA	NA	NA	NA
-DOnofrio2014	all	31	NA	overnight fast	Y	31	NA	NA	NA	NA	NA
-DOnofrio2014	all	31	NA	healthy	N	31	NA	NA	NA	NA	NA
-DOnofrio2014	all	31	NA	disease	cancer	31	NA	NA	NA	NA	NA
-DOnofrio2014	all	31	NA	age	NA	31	66.0	39.0	82.0	11.0	yr
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+DOnofrio2014	all	31	NA	age	31	NA	NA	66.0	NA	11.0	NA	39.0	82.0	yr	NA
+DOnofrio2014	all	31	NA	disease	31	NA	cancer	NA	NA	NA	NA	NA	NA	NA	NA
+DOnofrio2014	all	31	NA	healthy	31	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+DOnofrio2014	all	31	NA	overnight fast	31	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+DOnofrio2014	all	31	NA	sex	10	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+DOnofrio2014	all	31	NA	sex	21	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+DOnofrio2014	all	31	NA	species	31	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

@@ -45,10 +45,10 @@ from typing import TYPE_CHECKING
 import numpy as np
 import pandas as pd
 from pkpdsim.pk import nca_frame
-from pkpdsim.scan import scan_dimensions, start_values
 from pkpdutils import NCAOptions, Route, Timecourses, nca, ureg
 from sbmlsim import Q
 from sbmlsim.result import ScanResult
+from sbmlsim.result.scan import scan_dimensions, start_values
 
 if TYPE_CHECKING:
     from pkdb_models.models.icg.experiments.base_experiment import (

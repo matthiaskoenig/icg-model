@@ -26,6 +26,7 @@ from pkpdsim.metadata import Coadministration, Health
 from sbmlsim.console import console
 from sbmlsim.experiment import SimulationExperiment
 from sbmlsim.fit import FitMapping, FitMappingCollection, MappingKind
+from sbmlsim.fit.filters import NamedMappings, named
 from sbmlsim.fit.helpers import FitMappings, MappingFilter
 
 from pkdb_models.models.icg import DATA_PATHS, ICG_PATH
@@ -44,11 +45,6 @@ from pkdb_models.models.icg.experiments.studies import (
     Niemann2000,
     Soons1991,
 )
-
-#: the keys of fit mappings by study: the keys of the mappings are SIds of their
-#: experiment, which two studies can share, so a named mapping is named with
-#: its study
-type NamedMappings = dict[str, set[str]]
 
 #: the studies with fit mappings
 EXPERIMENT_CLASSES: list[type[SimulationExperiment]] = [
@@ -165,18 +161,6 @@ VALIDATION_MAPPINGS: NamedMappings = {
     for mappings in VALIDATION_QUESTIONS.values()
     for study in mappings
 }
-
-
-def study(fit_mapping: FitMapping) -> str:
-    """Get the study of a fit mapping, the id of its experiment."""
-    return fit_mapping.reference.experiment.sid
-
-
-def named(
-    mappings: NamedMappings, fit_mapping_key: str, fit_mapping: FitMapping
-) -> bool:
-    """Check whether a fit mapping is one of the named mappings of its study."""
-    return fit_mapping_key in mappings.get(study(fit_mapping), set())
 
 
 def check_named(mappings: NamedMappings, fit_mappings: FitMappings) -> None:

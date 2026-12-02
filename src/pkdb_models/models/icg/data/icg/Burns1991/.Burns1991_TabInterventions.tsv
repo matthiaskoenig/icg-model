@@ -1,0 +1,5 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Burns1991	Exp1 Bolus1 ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	5.0	mg	intravenous bolus of 5 mg of ICG
+Burns1991	Exp1 Bolus2 ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.5	mg/kg	an intravenous bolus of ICG (0.5 mg/kg) was given
+Burns1991	Exp1 Infusion1 ICG	0.0	NA	min	NA	NA	iv	constant infusion	qualitative dosing	NA	indocyanine green	0.25	mg/min	An ICG infusion (0.25 mg/min) was administered via a peripheral vein
+Burns1991	Exp2 Bolus1 ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.5	mg/kg	an intravenous bolus dose of ICG (0.5 mg/kg)

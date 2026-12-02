@@ -1,0 +1,19 @@
+{
+  "study": "Herold2001",
+  "collected": "2021-02-23",
+  "dating": "git",
+  "dating_commit": "9804f1440e5e7e98bafbf4ba9cd55dbe3ff0120a",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00397",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Herold2001_Fig1.tsv": "d90a4d68a3cf5d5237741da99153e0742e463f803ffc82aed8ca97f6ea45c14c",
+    ".Herold2001_TabGroups.tsv": "827435e0fea0ca195261f26232e5acb8990e1377fd5fca6abfb409fe4a20d2ea",
+    ".Herold2001_TabIndividuals.tsv": "b787aa6cf4ab7d3a46c78076002d3f5be1379710c180e9135e17fa2fc55838be",
+    ".Herold2001_TabInterventions.tsv": "b7e0a4734b5117b708086a48d15b991c4bcc74fc4c665a3a7ba96d7435db6e7e"
+  },
+  "versions": {}
+}

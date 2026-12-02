@@ -1,47 +1,82 @@
-study	individual	intervention	measurement	substance	tissue	time	time_unit	value	unit	group
-Cherrik1960	AW	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.0	min	Controls
-Cherrik1960	JW	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.9	min	Controls
-Cherrik1960	BO	ICG0.5	thalf	indocyanine green	plasma	NA	NA	4.1	min	Controls
-Cherrik1960	FW	ICG0.5	thalf	indocyanine green	plasma	NA	NA	4.2	min	Controls
-Cherrik1960	EE	ICG0.5	thalf	indocyanine green	plasma	NA	NA	2.5	min	Controls
-Cherrik1960	JT	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.1	min	Controls
-Cherrik1960	JM	ICG0.5	thalf	indocyanine green	plasma	NA	NA	4.2	min	Controls
-Cherrik1960	CF	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.0	min	Controls
-Cherrik1960	CW	ICG0.5	thalf	indocyanine green	plasma	NA	NA	2.7	min	Controls
-Cherrik1960	JL	ICG0.5	thalf	indocyanine green	plasma	NA	NA	110.0	min	Cirrhosis
-Cherrik1960	JS	ICG0.5	thalf	indocyanine green	plasma	NA	NA	14.4	min	Cirrhosis
-Cherrik1960	BB	ICG0.5	thalf	indocyanine green	plasma	NA	NA	13.3	min	Cirrhosis
-Cherrik1960	AB	ICG0.5	thalf	indocyanine green	plasma	NA	NA	46.8	min	Cirrhosis
-Cherrik1960	ZM	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.3	min	Cirrhosis
-Cherrik1960	EC	ICG0.5	thalf	indocyanine green	plasma	NA	NA	4.1	min	Cirrhosis
-Cherrik1960	JM	ICG0.5	thalf	indocyanine green	plasma	NA	NA	10.0	min	Cirrhosis
-Cherrik1960	MS	ICG0.5	thalf	indocyanine green	plasma	NA	NA	44.8	min	Cirrhosis
-Cherrik1960	DG	ICG0.5	thalf	indocyanine green	plasma	NA	NA	20.4	min	Cirrhosis
-Cherrik1960	JC	ICG0.5	thalf	indocyanine green	plasma	NA	NA	23.6	min	Cirrhosis
-Cherrik1960	MM	ICG0.5	thalf	indocyanine green	plasma	NA	NA	4.4	min	Cirrhosis
-Cherrik1960	AV	ICG0.5	thalf	indocyanine green	plasma	NA	NA	4.3	min	Cirrhosis
-Cherrik1960	BM	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.7	min	Cirrhosis
-Cherrik1960	RR	ICG0.5	thalf	indocyanine green	plasma	NA	NA	3.9	min	Cirrhosis
-Cherrik1960	AW	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	2.5	percent	Controls
-Cherrik1960	JW	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.5	percent	Controls
-Cherrik1960	BO	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.9	percent	Controls
-Cherrik1960	FW	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.5	percent	Controls
-Cherrik1960	EE	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.2	percent	Controls
-Cherrik1960	JT	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	2.2	percent	Controls
-Cherrik1960	JM	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.7	percent	Controls
-Cherrik1960	CF	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	3.4	percent	Controls
-Cherrik1960	CW	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	3.7	percent	Controls
-Cherrik1960	JL	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	77.4	percent	Cirrhosis
-Cherrik1960	JS	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	38.2	percent	Cirrhosis
-Cherrik1960	BB	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	34.9	percent	Cirrhosis
-Cherrik1960	AB	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	70.9	percent	Cirrhosis
-Cherrik1960	ZM	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.2	percent	Cirrhosis
-Cherrik1960	EC	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	5.7	percent	Cirrhosis
-Cherrik1960	JM	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	24.6	percent	Cirrhosis
-Cherrik1960	MS	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	72.5	percent	Cirrhosis
-Cherrik1960	DG	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	50.6	percent	Cirrhosis
-Cherrik1960	JC	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	55.4	percent	Cirrhosis
-Cherrik1960	MM	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	7.7	percent	Cirrhosis
-Cherrik1960	AV	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	5.7	percent	Cirrhosis
-Cherrik1960	BM	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	5.0	percent	Cirrhosis
-Cherrik1960	RR	ICG0.5	retention ratio	indocyanine green	plasma	20.0	min	4.4	percent	Cirrhosis
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Cherrik1960	controls	AW	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_AW	NA	NA	20.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	AW	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_AW	20.0	min	2.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	AW	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_AW	NA	NA	3.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	BO	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_BO	NA	NA	15.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	BO	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_BO	20.0	min	4.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	BO	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_BO	NA	NA	4.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	CF	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_CF	NA	NA	20.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	CF	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_CF	20.0	min	3.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	CF	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_CF	NA	NA	3.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	CW	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_CW	NA	NA	24.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	CW	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_CW	20.0	min	3.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	CW	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_CW	NA	NA	2.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	EE	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_EE	NA	NA	18.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	EE	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_EE	20.0	min	4.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	EE	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_EE	NA	NA	2.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	FW	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_FW	NA	NA	15.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	FW	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_FW	20.0	min	4.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	FW	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_FW	NA	NA	4.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	JM	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JM	NA	NA	15.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	JM	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JM	20.0	min	4.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	JM	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JM	NA	NA	4.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	JT	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JT	NA	NA	20.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	JT	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JT	20.0	min	2.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	JT	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JT	NA	NA	3.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	controls	JW	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JW	NA	NA	16.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	controls	JW	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JW	20.0	min	4.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	controls	JW	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JW	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	AB	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_AB	NA	NA	1.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	AB	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_AB	20.0	min	70.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	AB	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_AB	NA	NA	46.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	AV	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_AV	NA	NA	15.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	AV	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_AV	20.0	min	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	AV	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_AV	NA	NA	4.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	BB	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_BB	NA	NA	5.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	BB	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_BB	20.0	min	34.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	BB	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_BB	NA	NA	13.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	BM	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_BM	NA	NA	17.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	BM	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_BM	20.0	min	5.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	BM	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_BM	NA	NA	3.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	DG	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_DG	NA	NA	3.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	DG	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_DG	20.0	min	50.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	DG	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_DG	NA	NA	20.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	EC	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_EC	NA	NA	15.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	EC	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_EC	20.0	min	5.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	EC	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_EC	NA	NA	4.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG1	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_EG1_EG	NA	NA	16.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	EG	1	ICG0.5_EG1	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_EG1_EG	20.0	min	5.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG1	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_EG1_EG	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG2	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_EG2_EG	NA	NA	20.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	EG	1	ICG0.5_EG2	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_EG2_EG	20.0	min	2.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG2	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_EG2_EG	NA	NA	3.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG3	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_EG3_EG	NA	NA	19.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	EG	1	ICG0.5_EG3	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_EG3_EG	20.0	min	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG3	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_EG3_EG	NA	NA	3.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	JC	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JC	NA	NA	2.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	JC	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JC	20.0	min	55.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	JC	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JC	NA	NA	23.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	JL	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JL	NA	NA	1.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	JL	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JL	20.0	min	77.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	JL	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JL	NA	NA	110.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	JM_disease	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JM_disease	NA	NA	6.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	JM_disease	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JM_disease	20.0	min	24.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	JM_disease	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JM_disease	NA	NA	10.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	JS	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_JS	NA	NA	4.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	JS	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_JS	20.0	min	38.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	JS	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_JS	NA	NA	14.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	MM	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_MM	NA	NA	14.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	MM	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_MM	20.0	min	7.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	MM	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_MM	NA	NA	4.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	MS	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_MS	NA	NA	4.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	MS	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_MS	20.0	min	72.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	MS	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_MS	NA	NA	44.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	RB	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_RB	NA	NA	16.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	RB	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_RB	20.0	min	5.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	RB	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_RB	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	RR	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_RR	NA	NA	16.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	RR	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_RR	20.0	min	4.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	RR	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_RR	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA
+Cherrik1960	disease	ZM	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_ZM	NA	NA	18.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Initial rate of decay R = 1 - d, d the fraction retained per minute of the exponential decay period (Methods).
+Cherrik1960	disease	ZM	1	ICG0.5	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG0_5_ZM	20.0	min	4.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Cherrik1960	disease	ZM	1	ICG0.5	thalf	NA	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG0_5_ZM	NA	NA	3.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	min	NA

@@ -1,0 +1,3 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Wood1979	Antipyrine	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	antipyrine	18.0	mg/kg	NA
+Wood1979	ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	indocyanine green	0.5	mg/kg	NA

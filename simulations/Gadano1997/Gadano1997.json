@@ -1,8 +1,9 @@
 {
   "experiment_id": "Gadano1997",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -4787,6 +4788,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4819,6 +4822,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -4851,6 +4856,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -4883,11 +4890,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Tab3__plot0_curve4",
-                "name": "Gadano 1997 controls\u00b1SD (n=59)",
+                "name": "Gadano 1997 controls \u00b1 SD (n=59)",
                 "x": "Tab3_er_Controls__time",
                 "y": "Tab3_er_Controls__mean",
                 "xerr": null,
@@ -4915,11 +4924,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Tab3__plot0_curve5",
-                "name": "Gadano 1997 hepatic fibrosis\u00b1SD (n=36)",
+                "name": "Gadano 1997 hepatic fibrosis \u00b1 SD (n=36)",
                 "x": "Tab3_er_Hepatic_Fibrosis__time",
                 "y": "Tab3_er_Hepatic_Fibrosis__mean",
                 "xerr": null,
@@ -4947,11 +4958,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Tab3__plot0_curve6",
-                "name": "Gadano 1997 cirrhosis\u00b1SD (n=356)",
+                "name": "Gadano 1997 cirrhosis \u00b1 SD (n=356)",
                 "x": "Tab3_er_Cirrhosis__time",
                 "y": "Tab3_er_Cirrhosis__mean",
                 "xerr": null,
@@ -4979,18 +4992,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

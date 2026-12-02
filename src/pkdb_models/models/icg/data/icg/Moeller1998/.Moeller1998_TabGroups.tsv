@@ -1,8 +1,8 @@
-study	name	group_count	parent	measurement	choice	count
-Moeller1998	all	142	NA	species	homo sapiens	142
-Moeller1998	all	142	NA	sex	MF	142
-Moeller1998	all	142	NA	healthy	N	142
-Moeller1998	all	142	NA	disease	liver cirrhosis	142
-Moeller1998	Child_A	41	all	child-pugh score	child-pugh class A	41
-Moeller1998	Child_B	57	all	child-pugh score	child-pugh class B	57
-Moeller1998	Child_C	44	all	child-pugh score	child-pugh class C	44
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Moeller1998	all	142	NA	disease	142	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller1998	all	142	NA	healthy	142	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller1998	all	142	NA	sex	142	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller1998	all	142	NA	species	142	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller1998	Child_A	41	all	child-pugh score	41	NA	child-pugh class A	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller1998	Child_B	57	all	child-pugh score	57	NA	child-pugh class B	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller1998	Child_C	44	all	child-pugh score	44	NA	child-pugh class C	NA	NA	NA	NA	NA	NA	NA	NA

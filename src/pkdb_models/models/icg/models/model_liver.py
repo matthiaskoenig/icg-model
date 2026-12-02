@@ -334,7 +334,7 @@ model_liver: Model = _m
 
 
 if __name__ == "__main__":
-    from sbmlode import OdeSystem
+    from sbmlsim_core import OdeSystem
 
     from pkdb_models.models.icg import MODEL_BASE_PATH
 

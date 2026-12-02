@@ -1,0 +1,22 @@
+{
+  "study": "Gadano1997",
+  "collected": "2020-07-21",
+  "dating": "git",
+  "dating_commit": "87b83f94a493c2c3143d43d23cbeaf4f67a00a11",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00394",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Gadano1997_Fig1.tsv": "39fb05aa0867d81764ae83ad97b1be89fe082ae6dc16762cc3c72510ffaf45aa",
+    ".Gadano1997_Tab1.tsv": "cea7ab94b110293c41b9dd4491a9d1c049ea226a9427218f57834639026d13f6",
+    ".Gadano1997_Tab3.tsv": "99421c22d95d71e52088311ba0e650a144a790a8f310fdd697e8b5424d6db693",
+    ".Gadano1997_Tab4.tsv": "819e1cce69e39cbc4a5b5db53175990a705ecd1187961dbde72865c06bf08dd5",
+    ".Gadano1997_TabGroups.tsv": "d03972ffcd520ad4b1b9fa40317218ac5dd832bf6a4c3db61f430a3d17bf3f7e",
+    ".Gadano1997_TabIndividuals.tsv": "8c1a7b4ae12082777dd68edde82c7909c54aa3a6f6f119ab195ac2d9cb322c78",
+    ".Gadano1997_TabInterventions.tsv": "07b7a13b13c0e2c86d95d6b0593e907ea21e73cc44a5fafe1c3f934231c9f12a"
+  },
+  "versions": {}
+}

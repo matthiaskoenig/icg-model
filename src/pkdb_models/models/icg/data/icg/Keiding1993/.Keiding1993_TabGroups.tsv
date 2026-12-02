@@ -1,6 +1,6 @@
-study	name	parent	group_count	measurement	choice	count
-Keiding1993	all	NA	9	species	homo sapiens	9
-Keiding1993	all	NA	9	healthy	N	9
-Keiding1993	all	NA	9	disease	liver disease	9
-Keiding1993	all	NA	9	sex	M	1
-Keiding1993	all	NA	9	sex	F	8
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Keiding1993	all	9	NA	disease	9	NA	liver disease	NA	NA	NA	NA	NA	NA	NA	NA
+Keiding1993	all	9	NA	healthy	9	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Keiding1993	all	9	NA	sex	8	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Keiding1993	all	9	NA	sex	1	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Keiding1993	all	9	NA	species	9	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

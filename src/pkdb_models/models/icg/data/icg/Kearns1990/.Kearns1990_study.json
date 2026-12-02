@@ -1,0 +1,19 @@
+{
+  "study": "Kearns1990",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": "2021-03-31",
+  "pkdb_id": "PKDB00422",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kearns1990_Tab2.tsv": "5849bcf92112908355990cbf4fa7883c764c16242e3dc3565479ba2e421f094d",
+    ".Kearns1990_TabGroups.tsv": "0fff80996d42bb159548ba35373a99c19d678e6d33fa462db3264dcc2121b62a",
+    ".Kearns1990_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Kearns1990_TabInterventions.tsv": "cc582cf8757febd173bfc75edb04928e44dcefe3424d545b0b96fcf20256ed44"
+  },
+  "versions": {}
+}

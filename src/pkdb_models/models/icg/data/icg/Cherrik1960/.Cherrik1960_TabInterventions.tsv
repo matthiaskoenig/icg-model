@@ -1,2 +1,7 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Cherrik1960	ICG0.5	indocyanine green	qualitative dosing	0	min	iv	solution	0.5	mg/kg	single dose
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Cherrik1960	ICG0.5	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	indocyanine green	0.5	mg/kg	NA
+Cherrik1960	ICG0.5_EG1	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	indocyanine green	0.5	mg/kg	Dose of the first determination of EG (5/1/59) during the acute illness; EG had 3 determinations of ICG and BSP decay during the acute illness and convalescent period (Methods).
+Cherrik1960	ICG0.5_EG2	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	indocyanine green	0.5	mg/kg	Dose of the second determination of EG (5/8/59) during convalescence; EG had 3 determinations of ICG and BSP decay during the acute illness and convalescent period (Methods).
+Cherrik1960	ICG0.5_EG3	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	indocyanine green	0.5	mg/kg	Dose of the third determination of EG (5/18/59) during convalescence; EG had 3 determinations of ICG and BSP decay during the acute illness and convalescent period (Methods).
+Cherrik1960	ICG1.0	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	1.0	mg/kg	Given to 7 of the 9 control subjects (Methods).
+Cherrik1960	ICG2.0	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	2.0	mg/kg	Given to 3 control subjects in addition (Methods: 'to 3 additionally').

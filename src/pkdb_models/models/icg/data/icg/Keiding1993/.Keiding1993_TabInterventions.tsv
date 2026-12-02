@@ -1,2 +1,4 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Keiding1993	ICG	indocyanine green	dosing	0	min	iv	solution	0.1	micromole/min	constant infusion
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Keiding1993	ethanol	0.0	NA	min	NA	NA	iv	constant infusion	dosing	solution	ethanol	20.0	µmol/min/kg	Ethanol infused simultaneously with indocyanine green at 15 - 33 µmol/min per kg (mean 20), adjusted to the galactose elimination capacity and body weight; equilibration as for indocyanine green.
+Keiding1993	ICG	0.0	NA	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	0.1	micromole/min	Infusion rate 0.07 - 0.16 µmol/min (mean 0.10 µmol/min), adjusted to bilirubin and the galactose elimination capacity; the rate of each subject is not reported. An equilibration period of 90 min preceded the first measurement period.
+Keiding1993	Macrodex	110.0	134.0	min	NA	NA	iv	constant infusion	qualitative dosing	solution	NA	NA	l	Macrodex (dextran-70, 60 mg/ml in isotonic saline; no substance term) 1.0 - 1.5 l over 18 - 42 min (mean 33 min) after the first measurement period; the second period started on average 3 min after its end. Times of subject 1 read from the Macrodex box of Fig 1 (20 - 44 min of the figure axis + 90 min).

@@ -1,5 +1,5 @@
-study	group	intervention	measurement	tissue	substance	mean	mean_sd	ctp	count	mean_unit	count_unit
-Figg1995	Controls	ICG	clearance	plasma	indocyanine green	9.1632185	3.7798215	5.0	12	ml/kg/min	dimensionless
-Figg1995	Mild_cirrhosis	ICG	clearance	plasma	indocyanine green	5.0171137	2.6462326	6.0	4	ml/kg/min	dimensionless
-Figg1995	Moderate_cirrhosis	ICG	clearance	plasma	indocyanine green	2.566539	1.663857	8.5	4	ml/kg/min	dimensionless
-Figg1995	Severe_cirrhosis	ICG	clearance	plasma	indocyanine green	2.4521072	1.8538954	11.0	4	ml/kg/min	dimensionless
+group	study	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	ctp
+Controls	Figg1995		12	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Controls				ml/kg/min	9.1632185	3.7798215	1.0911404802568676	ml/kg/min		ml/kg/min	0.41249933088466684				ml/kg/min		dimensionless			5.0
+Mild_cirrhosis	Figg1995		4	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Mild_cirrhosis				ml/kg/min	5.0171137	2.6462326	1.3231163	ml/kg/min		ml/kg/min	0.5274412258187411				ml/kg/min		dimensionless			6.0
+Moderate_cirrhosis	Figg1995		4	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Moderate_cirrhosis				ml/kg/min	2.566539	1.663857	0.8319285	ml/kg/min		ml/kg/min	0.6482882200504259				ml/kg/min		dimensionless			8.5
+Severe_cirrhosis	Figg1995		4	dimensionless	ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_Severe_cirrhosis				ml/kg/min	2.4521072	1.8538954	0.9269477	ml/kg/min		ml/kg/min	0.7560417423838567				ml/kg/min		dimensionless			11.0

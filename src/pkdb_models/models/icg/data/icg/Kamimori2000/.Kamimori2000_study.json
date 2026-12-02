@@ -1,0 +1,23 @@
+{
+  "study": "Kamimori2000",
+  "collected": "2020-05-20",
+  "dating": "git",
+  "dating_commit": "5a9256a7b7ce9ba530e9ffbfd5da7b36028141a2",
+  "updated": "2026-10-25",
+  "released": "2020-06-26",
+  "pkdb_id": "PKDB00299",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kamimori2000_Fig1.tsv": "ed9b76f2844615ad1ba9e3c9c5ef8c15531da4e2eb5dcec46242bb9f86cac754",
+    ".Kamimori2000_Fig2.tsv": "fda81adf92d7fa8b898c409af6e9f01fecc1cfc7e92fe00c34278fbd51918695",
+    ".Kamimori2000_Tab1.tsv": "7b20a1b5839b3648704b05f7977164ac56a70df5b07fc0978eb2472f900fc884",
+    ".Kamimori2000_Tab2.tsv": "a368cbe391594eb426ce2c236eecac41e8452592dc633272fa663ff5e16d169f",
+    ".Kamimori2000_Tab3.tsv": "961c081a6f53834263562dd9b85343af6b11eebfb3b5cc72b1e1c2335fefe771",
+    ".Kamimori2000_TabGroups.tsv": "b7aca4855e998ddb20614b30f81a0048202d2d17279a67f1697296099570970d",
+    ".Kamimori2000_TabIndividuals.tsv": "b49b1ce65ee186b098d244263d3d40c5d0d771a53b09441f38f838bf6aad1441",
+    ".Kamimori2000_TabInterventions.tsv": "452117bdac5ae735fa401f1af313cd9c903533b86c9fec5ce8304afeb2353c8d"
+  },
+  "versions": {}
+}

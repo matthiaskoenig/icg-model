@@ -1,13 +1,13 @@
-study	name	group_count	parent	measurement_type	choice	count	min	max	unit
-Martin1975	all	51	na	species	homo sapiens	51	na	na	na
-Martin1975	all	51	na	healthy	Y	51	na	na	na
-Martin1975	all	51	na	sex	M	18	na	na	na
-Martin1975	all	51	na	sex	F	33	na	na	na
-Martin1975	all	51	na	age	na	51	18	19	yr
-Martin1975	all	51	na	medication	N	51	na	na	na
-Martin1975	additional	19	all	sex	M	9	na	na	na
-Martin1975	additional	19	all	sex	F	10	na	na	na
-Martin1975	allWomen	33	all	sex	F	33	na	na	na
-Martin1975	allMen	18	all	sex	M	18	na	na	na
-Martin1975	additionalWomen	10	additional	sex	F	10	na	na	na
-Martin1975	additionalMen	9	additional	sex	M	9	na	na	na
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Martin1975	all	51	NA	age	51	NA	NA	NA	NA	NA	NA	18.0	19.0	yr	NA
+Martin1975	all	51	NA	healthy	51	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	all	51	NA	medication	51	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	all	51	NA	sex	33	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	all	51	NA	sex	18	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	all	51	NA	species	51	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	additional	19	all	sex	10	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	additional	19	all	sex	9	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	additionalMen	9	additional	sex	9	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	additionalWomen	10	additional	sex	10	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	allMen	18	all	sex	18	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1975	allWomen	33	all	sex	33	NA	F	NA	NA	NA	NA	NA	NA	NA	NA

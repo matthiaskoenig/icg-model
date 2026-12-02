@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	substance	tissue	mean	mean_se	mean_unit
-Martin1975	all	ICG0.5	clearance	indocyanine green	plasma	8.9147625	0.3719665	ml/min/kg
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Martin1975	all		51	dimensionless	ICG0.5	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG0_5_all				ml/min/kg	8.9147625	2.656372137565584	0.3719665	ml/min/kg		ml/min/kg	0.29797452681051056				ml/min/kg		dimensionless		

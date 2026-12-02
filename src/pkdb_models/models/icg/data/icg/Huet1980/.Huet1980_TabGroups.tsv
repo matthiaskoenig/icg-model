@@ -1,20 +1,20 @@
-study	name	group_count	parent	measurement_type	choice	count	mean	se	unit
-Huet1980	all	15	NA	species	homo sapiens	15	NA	NA	NA
-Huet1980	all	15	NA	overnight fast	Y	15	NA	NA	NA
-Huet1980	all	15	NA	sex	M	13	NA	NA	NA
-Huet1980	all	15	NA	sex	F	2	NA	NA	NA
-Huet1980	all	15	NA	medication	N	15	NA	NA	NA
-Huet1980	all	15	NA	smoking amount (cigarettes)	NA	6	20.0	NA	1/day
-Huet1980	all	15	NA	healthy	Y	9	NA	NA	NA
-Huet1980	controls	9	all	sex	M	8	NA	NA	NA
-Huet1980	controls	9	all	sex	F	1	NA	NA	NA
-Huet1980	controls	9	all	age	NA	9	29.9	1.5	yr
-Huet1980	controls	9	all	weight	NA	9	72.9	2.7	kg
-Huet1980	controls	9	all	medication	N	9	NA	NA	NA
-Huet1980	controls	9	all	smoking amount (cigarettes)	na	4	20.0	NA	1/day
-Huet1980	patients	6	all	sex	M	5	NA	NA	NA
-Huet1980	patients	6	all	sex	F	1	NA	NA	NA
-Huet1980	patients	6	all	age	NA	6	43.8	5.3	yr
-Huet1980	patients	6	all	weight	NA	6	59.5	3.0	kg
-Huet1980	patients	6	all	medication	N	6	NA	NA	NA
-Huet1980	patients	6	all	smoking amount (cigarettes)	NA	2	20.0	NA	1/day
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Huet1980	all	15	NA	healthy	9	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	all	15	NA	medication	15	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	all	15	NA	overnight fast	15	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	all	15	NA	sex	2	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	all	15	NA	sex	13	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	all	15	NA	smoking amount (cigarettes)	6	NA	NA	20.0	NA	NA	NA	NA	NA	1/day	NA
+Huet1980	all	15	NA	species	15	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	controls	9	all	age	9	NA	NA	29.9	NA	NA	1.5	NA	NA	yr	NA
+Huet1980	controls	9	all	medication	9	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	controls	9	all	sex	1	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	controls	9	all	sex	8	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	controls	9	all	smoking amount (cigarettes)	4	NA	NA	20.0	NA	NA	NA	NA	NA	1/day	NA
+Huet1980	controls	9	all	weight	9	NA	NA	72.9	NA	NA	2.7	NA	NA	kg	NA
+Huet1980	patients	6	all	age	6	NA	NA	43.8	NA	NA	5.3	NA	NA	yr	NA
+Huet1980	patients	6	all	medication	6	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	patients	6	all	sex	1	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	patients	6	all	sex	5	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1980	patients	6	all	smoking amount (cigarettes)	2	NA	NA	20.0	NA	NA	NA	NA	NA	1/day	NA
+Huet1980	patients	6	all	weight	6	NA	NA	59.5	NA	NA	3.0	NA	NA	kg	NA

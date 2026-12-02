@@ -1,19 +1,22 @@
-study	individual	intervention	measurement	tissue	substance	value	unit
-Soons1991	S1	ICG_0.5	clearance	blood	indocyanine green	19.7	ml/min/kg
-Soons1991	S2	ICG_0.5	clearance	blood	indocyanine green	19.3	ml/min/kg
-Soons1991	S3	ICG_0.5	clearance	blood	indocyanine green	13.2	ml/min/kg
-Soons1991	S4	ICG_0.5	clearance	blood	indocyanine green	16.8	ml/min/kg
-Soons1991	S5	ICG_0.5	clearance	blood	indocyanine green	16.6	ml/min/kg
-Soons1991	S6	ICG_0.5	clearance	blood	indocyanine green	16.6	ml/min/kg
-Soons1991	S1	ICG_1.0	clearance	blood	indocyanine green	16.8	ml/min/kg
-Soons1991	S2	ICG_1.0	clearance	blood	indocyanine green	15.4	ml/min/kg
-Soons1991	S3	ICG_1.0	clearance	blood	indocyanine green	13.4	ml/min/kg
-Soons1991	S4	ICG_1.0	clearance	blood	indocyanine green	19.5	ml/min/kg
-Soons1991	S5	ICG_1.0	clearance	blood	indocyanine green	16.4	ml/min/kg
-Soons1991	S6	ICG_1.0	clearance	blood	indocyanine green	15.0	ml/min/kg
-Soons1991	S1	ICG_2.0	clearance	blood	indocyanine green	13.8	ml/min/kg
-Soons1991	S2	ICG_2.0	clearance	blood	indocyanine green	16.0	ml/min/kg
-Soons1991	S3	ICG_2.0	clearance	blood	indocyanine green	15.3	ml/min/kg
-Soons1991	S4	ICG_2.0	clearance	blood	indocyanine green	17.2	ml/min/kg
-Soons1991	S5	ICG_2.0	clearance	blood	indocyanine green	19.0	ml/min/kg
-Soons1991	S6	ICG_2.0	clearance	blood	indocyanine green	17.5	ml/min/kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Soons1991	all	NA	6	ICG_0.5	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_all	NA	NA	NA	17.0	NA	2.3	0.9389710680668849	0.13529411764705881	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	NA	6	ICG_1.0	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_all	NA	NA	NA	16.1	NA	2.1	0.8573214099741124	0.13043478260869565	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	NA	6	ICG_2.0	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_all	NA	NA	NA	16.5	NA	1.8	0.7348469228349536	0.1090909090909091	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S1	1	ICG_0.5	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_S1	NA	NA	19.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S1	1	ICG_1.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_S1	NA	NA	16.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S1	1	ICG_2.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_S1	NA	NA	13.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S2	1	ICG_0.5	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_S2	NA	NA	19.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S2	1	ICG_1.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_S2	NA	NA	15.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S2	1	ICG_2.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_S2	NA	NA	16.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S3	1	ICG_0.5	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_S3	NA	NA	13.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S3	1	ICG_1.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_S3	NA	NA	13.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S3	1	ICG_2.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_S3	NA	NA	15.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S4	1	ICG_0.5	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_S4	NA	NA	16.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S4	1	ICG_1.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_S4	NA	NA	19.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S4	1	ICG_2.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_S4	NA	NA	17.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S5	1	ICG_0.5	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_S5	NA	NA	16.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S5	1	ICG_1.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_S5	NA	NA	16.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S5	1	ICG_2.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_S5	NA	NA	19.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S6	1	ICG_0.5	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_0_5_S6	NA	NA	16.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S6	1	ICG_1.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_1_0_S6	NA	NA	15.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Soons1991	all	S6	1	ICG_2.0	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_2_0_S6	NA	NA	17.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA

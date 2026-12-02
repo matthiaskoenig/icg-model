@@ -1,6 +1,6 @@
-study	name	group	measurement	choice
-Grainger1983	1	all	sex	MF
-Grainger1983	2	all	sex	MF
-Grainger1983	3	all	sex	MF
-Grainger1983	4	all	sex	MF
-Grainger1983	5	all	sex	MF
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+Grainger1983	1	all	sex	1	NA	NR	NA	NA	NA
+Grainger1983	2	all	sex	1	NA	NR	NA	NA	NA
+Grainger1983	3	all	sex	1	NA	NR	NA	NA	NA
+Grainger1983	4	all	sex	1	NA	NR	NA	NA	NA
+Grainger1983	5	all	sex	1	NA	NR	NA	NA	NA

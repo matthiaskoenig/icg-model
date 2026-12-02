@@ -1,0 +1,4 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Geneve1990	ENA	0.0	NA	min	NA	NA	oral	single dose	qualitative dosing	NA	enalapril	40.0	mg	oral administration of 40 mg enalaprilic maleate
+Geneve1990	ICG1	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.5	mg/kg	ICG (0.5 mg kg-') was given as a 10 s intravenous injection through a catheter placed in an antecubital vein.
+Geneve1990	ICG2	4.0	NA	hr	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.5	mg/kg	ICG (0.5 mg kg-') was given as a 10 s intravenous injection through a catheter placed in an antecubital vein.

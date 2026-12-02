@@ -1,7 +1,10 @@
-study	name	group_count	parent	measurement	choice	mean	min	max	sd	unit	count
-Chijiiwa2000	all	14.0	NA	species	homo sapiens	NA	NA	NA	NA	NA	14.0
-Chijiiwa2000	all	14.0	NA	age	NA	63.5	43.0	74.0	10.2	yr	14.0
-Chijiiwa2000	all	14.0	NA	sex	M	NA	NA	NA	NA	NA	10.0
-Chijiiwa2000	all	14.0	NA	sex	F	NA	NA	NA	NA	NA	4.0
-Chijiiwa2000	all	14.0	NA	healthy	N	NA	NA	NA	NA	NA	14.0
-Chijiiwa2000	all	14.0	NA	disease	biliary obstruction	NA	NA	NA	NA	NA	14.0
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Chijiiwa2000	all	14	NA	concentration	14	albumin	NA	3.8	NA	0.4	NA	3.2	4.5	g/dl	Serum albumin at the time of the ICG study.
+Chijiiwa2000	all	14	NA	concentration	14	bilirubin	NA	1.2	NA	0.5	NA	0.5	2.1	mg/dl	Serum total bilirubin at the time of the ICG study; at PTBD 13.6 ± 8.5 (2.7 - 26.7) mg/dl.
+Chijiiwa2000	all	14	NA	age	14	NA	NA	63.5	NA	10.2	NA	43.0	74.0	yr	NA
+Chijiiwa2000	all	14	NA	disease	14	NA	biliary obstruction	NA	NA	NA	NA	NA	NA	NA	NA
+Chijiiwa2000	all	14	NA	healthy	14	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Chijiiwa2000	all	14	NA	overnight fast	14	NA	Y	NA	NA	NA	NA	NA	NA	NA	ICG (0.5 mg/kg) was intravenously injected in the early morning after overnight fast.
+Chijiiwa2000	all	14	NA	sex	4	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Chijiiwa2000	all	14	NA	sex	10	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Chijiiwa2000	all	14	NA	species	14	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

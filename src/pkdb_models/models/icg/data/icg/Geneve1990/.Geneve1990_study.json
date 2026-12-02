@@ -1,0 +1,20 @@
+{
+  "study": "Geneve1990",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": "2021-03-31",
+  "pkdb_id": "PKDB00421",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Geneve1990_Fig1.tsv": "442b5f1712820fee247fb9e9a6ae36111535878518790926781405621be3c9c9",
+    ".Geneve1990_Tab1.tsv": "fb58f518c1a644a6e51ae609a0824c0ddb47ceb3f9d0a6b1dd99e325bcdd4b73",
+    ".Geneve1990_TabGroups.tsv": "1dd8e904ad91eaa20d7814ec6c5766b673908bbbc6e5b5bba36fefecd856cc67",
+    ".Geneve1990_TabIndividuals.tsv": "e069035a3a5b12149252d7e9b9a90f0e86dfd4fb7684fb2329b71c650b5d1765",
+    ".Geneve1990_TabInterventions.tsv": "322d0b4f870a4d60bb1ef165d4f2abc7c8bcef7489ea5b022ce7f49b451be352"
+  },
+  "versions": {}
+}

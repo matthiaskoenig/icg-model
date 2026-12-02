@@ -1,2 +1,2 @@
-study	name	group_count	parent	measurement	choice	mean	mean_sd	mean_se	count	mean_unit	count_unit
-Huet1983	hepatitis	12	all	weight		66.3	12.124356	3.5	12	kg	dimensionless
+study	name	group_count	parent	measurement_type	count	count_unit	substance	choice	mean	mean_sd	mean_se	mean_unit	median	median_unit	min	max	comments
+Huet1983	hepatitis	12	all	weight	12	dimensionless			66.3		3.5	kg		kg			

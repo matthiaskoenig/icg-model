@@ -4,15 +4,14 @@ from typing import override
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -67,12 +66,12 @@ class DOnofrio2014(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {"fig_icgr15": self._figure_r15_vs_bilirubin()}
 
     def _plot_scan(
-        self, ax: Axes, sim_key: str, key: str, color: str, label: str
+        self, plot: ChartPlot, sim_key: str, key: str, color: str, label: str
     ) -> None:
         """Plot a parameter of a scan of the bilirubin, with the band of the draws."""
         x = self.bilirubin_scan_changes()["[LI__bil_ext]"].to(self.unit_bilirubin)
@@ -91,27 +90,31 @@ class DOnofrio2014(ICGSimulationExperiment):
                 convert(summary[column].to_numpy())
                 for column in ["median", "lower", "upper"]
             )
-            ax.fill_between(
-                x.magnitude, lower, upper, color=color, alpha=0.2, linewidth=0
+            plot.band(
+                x.magnitude, lower, upper, color=color, fill_opacity=0.2, line="none"
             )
-        ax.plot(x.magnitude, y, marker="o", linestyle="-", color=color, label=label)
+        plot.curve(x.magnitude, y, marker="circle", width=1.5, color=color, label=label)
 
-    def _figure_r15_vs_bilirubin(self) -> FigureMPL:
+    def _figure_r15_vs_bilirubin(self) -> Chart:
         """Figure of the retention after 15 min against the plasma bilirubin."""
-        f, ax = base_figure()
-        ax.set_xlabel("Plasma bilirubin [mmole/l]", fontdict=self.font)
-        ax.set_ylabel(
-            f"{self.pk_labels['icgr15']} [{self.pk_units['icgr15']}]",
-            fontdict=self.font,
+        chart, plot = base_chart(
+            x=ChartAxis(label="Plasma bilirubin [mmole/l]", scale="log"),
+            y=ChartAxis(
+                label=f"{self.pk_labels['icgr15']} [{self.pk_units['icgr15']}]"
+            ),
         )
         # the upper limit of normal bilirubin, 1.2 mg/dl
-        ax.axvline(
-            x=self.bilirubin_mM(1.2, "mg/dl").magnitude, color="grey", linestyle="--"
+        plot.rule(
+            self.bilirubin_mM(1.2, "mg/dl").magnitude,
+            orientation="vertical",
+            color="grey",
+            line="dashed",
+            width=1.5,
         )
 
         for key in self.cirrhosis_map:
             self._plot_scan(
-                ax,
+                plot,
                 sim_key=self.to_sid(f"scan_bilirubin_{key}"),
                 key="icgr15",
                 color=self.cirrhosis_colors[key],
@@ -122,19 +125,16 @@ class DOnofrio2014(ICGSimulationExperiment):
         dset = self._datasets["Tab1_R15_bilirubin"]
         x = dset.get_quantity("bilirubin")
         y = dset.get_quantity("r15")
-        ax.plot(
+        plot.curve(
             self.bilirubin_mM(x.magnitude, str(x.units)).magnitude,
             y.to(self.pk_units["icgr15"]).magnitude,
-            marker="s",
-            linestyle="",
-            markeredgecolor="black",
+            marker="square",
+            line="none",
+            marker_edge="black",
             color="white",
             label="D'Onofrio 2014 liver tumours",
         )
-
-        ax.set_xscale("log")
-        ax.legend(fontsize=self.legend_font_size)
-        return f
+        return chart
 
 
 if __name__ == "__main__":

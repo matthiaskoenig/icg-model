@@ -1,8 +1,9 @@
 {
   "experiment_id": "Chijiiwa2000",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -627,7 +628,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig1__plot0_xaxis",
-              "name": "Time [hr]",
+              "name": "Time [h]",
               "label": "Time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -639,7 +640,7 @@
             },
             "yaxis": {
               "sid": "Fig1__plot0_yaxis",
-              "name": "ICG biliary excretion rate [\u00b5mole/min]",
+              "name": "ICG biliary excretion rate [\u03bcmol/min]",
               "label": "ICG biliary excretion rate",
               "unit": "\u00b5mole/min",
               "scale": "LINEAR",
@@ -684,11 +685,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig1__plot0_curve1",
-                "name": "Chijiiwa 2000 (hourly)\u00b1SD (n=14)",
+                "name": "Chijiiwa 2000 (hourly) \u00b1 SD (n=14)",
                 "x": "Fig1_excretion_rate__time",
                 "y": "Fig1_excretion_rate__mean",
                 "xerr": null,
@@ -716,11 +719,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -735,7 +742,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig1__plot1_xaxis",
-              "name": "Time [hr]",
+              "name": "Time [h]",
               "label": "Time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -747,7 +754,7 @@
             },
             "yaxis": {
               "sid": "Fig1__plot1_yaxis",
-              "name": "ICG biliary excretion [\u00b5mole]",
+              "name": "ICG biliary excretion [\u03bcmol]",
               "label": "ICG biliary excretion",
               "unit": "\u00b5mole",
               "scale": "LINEAR",
@@ -792,6 +799,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -824,11 +833,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig1__plot1_curve2",
-                "name": "Chijiiwa 2000 (5 h, text)\u00b1SD (n=14)",
+                "name": "Chijiiwa 2000 (5 h, text) \u00b1 SD (n=14)",
                 "x": "Text_excretion_5h__time",
                 "y": "Text_excretion_5h__mean",
                 "xerr": null,
@@ -856,18 +867,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

@@ -1,40 +1,40 @@
-study	individual	intervention	measurement_type	tissue	substance	value	unit	group
-Kawasaki1988	I1	ICG	clearance	blood	indocyanine green	11.95	ml/min/kg	normal
-Kawasaki1988	I2	ICG	clearance	blood	indocyanine green	14.54	ml/min/kg	normal
-Kawasaki1988	I3	ICG	clearance	blood	indocyanine green	9.69	ml/min/kg	normal
-Kawasaki1988	I4	ICG	clearance	blood	indocyanine green	13.74	ml/min/kg	normal
-Kawasaki1988	I5	ICG	clearance	blood	indocyanine green	10.74	ml/min/kg	normal
-Kawasaki1988	I6	ICG	clearance	blood	indocyanine green	3.71	ml/min/kg	cirrhosis
-Kawasaki1988	I8	ICG	clearance	blood	indocyanine green	3.92	ml/min/kg	cirrhosis
-Kawasaki1988	I10	ICG	clearance	blood	indocyanine green	6.39	ml/min/kg	cirrhosis
-Kawasaki1988	I11	ICG	clearance	blood	indocyanine green	5.8	ml/min/kg	cirrhosis
-Kawasaki1988	I18	ICG	clearance	blood	indocyanine green	2.94	ml/min/kg	cirrhosis
-Kawasaki1988	I21	ICG	clearance	blood	indocyanine green	2.58	ml/min/kg	cirrhosis
-Kawasaki1988	I22	ICG	clearance	blood	indocyanine green	2.54	ml/min/kg	cirrhosis
-Kawasaki1988	I25	ICG	clearance	blood	indocyanine green	6.63	ml/min/kg	EPO
-Kawasaki1988	I1	ICG	clearance_intrinsic	blood	indocyanine green	61.83	ml/min/kg	normal
-Kawasaki1988	I2	ICG	clearance_intrinsic	blood	indocyanine green	54.51	ml/min/kg	normal
-Kawasaki1988	I3	ICG	clearance_intrinsic	blood	indocyanine green	19.55	ml/min/kg	normal
-Kawasaki1988	I4	ICG	clearance_intrinsic	blood	indocyanine green	42.78	ml/min/kg	normal
-Kawasaki1988	I5	ICG	clearance_intrinsic	blood	indocyanine green	29.92	ml/min/kg	normal
-Kawasaki1988	I6	ICG	clearance_intrinsic	blood	indocyanine green	5.28	ml/min/kg	cirrhosis
-Kawasaki1988	I8	ICG	clearance_intrinsic	blood	indocyanine green	5.35	ml/min/kg	cirrhosis
-Kawasaki1988	I10	ICG	clearance_intrinsic	blood	indocyanine green	12.59	ml/min/kg	cirrhosis
-Kawasaki1988	I11	ICG	clearance_intrinsic	blood	indocyanine green	9.92	ml/min/kg	cirrhosis
-Kawasaki1988	I18	ICG	clearance_intrinsic	blood	indocyanine green	3.39	ml/min/kg	cirrhosis
-Kawasaki1988	I21	ICG	clearance_intrinsic	blood	indocyanine green	3.44	ml/min/kg	cirrhosis
-Kawasaki1988	I22	ICG	clearance_intrinsic	blood	indocyanine green	3.38	ml/min/kg	cirrhosis
-Kawasaki1988	I25	ICG	clearance_intrinsic	blood	indocyanine green	11.98	ml/min/kg	EPO
-Kawasaki1988	I1	ICG	concentration_ss	plasma	bilirubin	0.3	mg/dl	normal
-Kawasaki1988	I2	ICG	concentration_ss	plasma	bilirubin	0.9	mg/dl	normal
-Kawasaki1988	I3	ICG	concentration_ss	plasma	bilirubin	0.8	mg/dl	normal
-Kawasaki1988	I4	ICG	concentration_ss	plasma	bilirubin	0.5	mg/dl	normal
-Kawasaki1988	I5	ICG	concentration_ss	plasma	bilirubin	0.4	mg/dl	normal
-Kawasaki1988	I6	ICG	concentration_ss	plasma	bilirubin	0.9	mg/dl	cirrhosis
-Kawasaki1988	I8	ICG	concentration_ss	plasma	bilirubin	1.1	mg/dl	cirrhosis
-Kawasaki1988	I10	ICG	concentration_ss	plasma	bilirubin	0.6	mg/dl	cirrhosis
-Kawasaki1988	I11	ICG	concentration_ss	plasma	bilirubin	1.4	mg/dl	cirrhosis
-Kawasaki1988	I18	ICG	concentration_ss	plasma	bilirubin	1.2	mg/dl	cirrhosis
-Kawasaki1988	I21	ICG	concentration_ss	plasma	bilirubin	2.2	mg/dl	cirrhosis
-Kawasaki1988	I22	ICG	concentration_ss	plasma	bilirubin	1.6	mg/dl	cirrhosis
-Kawasaki1988	I25	ICG	concentration_ss	plasma	bilirubin	0.9	mg/dl	EPO
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Kawasaki1988	cirrhosis	I6	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I6	NA	NA	3.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I6	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I6	NA	NA	5.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I6	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I6	NA	NA	0.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	cirrhosis	I8	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I8	NA	NA	3.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I8	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I8	NA	NA	5.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I8	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I8	NA	NA	1.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	cirrhosis	I10	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I10	NA	NA	6.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I10	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I10	NA	NA	12.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I10	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I10	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	cirrhosis	I11	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I11	NA	NA	5.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I11	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I11	NA	NA	9.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I11	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I11	NA	NA	1.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	cirrhosis	I18	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I18	NA	NA	2.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I18	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I18	NA	NA	3.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I18	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I18	NA	NA	1.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	cirrhosis	I21	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I21	NA	NA	2.58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I21	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I21	NA	NA	3.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I21	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I21	NA	NA	2.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	cirrhosis	I22	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I22	NA	NA	2.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	cirrhosis	I22	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I22	NA	NA	3.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	cirrhosis	I22	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I22	NA	NA	1.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	Fibrosis	I26	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I26	NA	NA	6.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve; Table III ""patient with liver fibrosis 25"" is the first fibrosis patient (25 in Table I, 26 in Table II)"
+Kawasaki1988	Fibrosis	I26	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I26	NA	NA	11.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow; Table III ""patient with liver fibrosis 25"" is the first fibrosis patient (25 in Table I, 26 in Table II)"
+Kawasaki1988	Fibrosis	I26	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I26	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	"total bilirubin of Table I; Table III ""patient with liver fibrosis 25"" is the first fibrosis patient (25 in Table I, 26 in Table II)"
+Kawasaki1988	normal	I1	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I1	NA	NA	11.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	normal	I1	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I1	NA	NA	61.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	normal	I1	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I1	NA	NA	0.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	normal	I2	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I2	NA	NA	14.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	normal	I2	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I2	NA	NA	54.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	normal	I2	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I2	NA	NA	0.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	normal	I3	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I3	NA	NA	9.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	normal	I3	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I3	NA	NA	19.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	normal	I3	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I3	NA	NA	0.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	normal	I4	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I4	NA	NA	13.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	normal	I4	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I4	NA	NA	42.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	normal	I4	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I4	NA	NA	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I
+Kawasaki1988	normal	I5	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I5	NA	NA	10.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve
+Kawasaki1988	normal	I5	1	ICG	clearance_intrinsic	NA	NA	indocyanine green	blood	NA	clearance_intrinsic_indocyanine_green_blood_ICG_I5	NA	NA	29.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	CL_int,ICG of the well-stirred model from CL_B,ICG and the hepatic blood flow
+Kawasaki1988	normal	I5	1	ICG	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_I5	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	total bilirubin of Table I

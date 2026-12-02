@@ -1,0 +1,19 @@
+{
+  "study": "Gelman1984",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": "2020-07-02",
+  "pkdb_id": "PKDB00310",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Gelman1984_Tab1.tsv": "795f301de6e0f476ce3611b23c7d36461f67770c38c1e33604c37e1a1953db7b",
+    ".Gelman1984_TabGroups.tsv": "6f56b01282f3c7603a0975a32607c100d005bcc4d6aefd1250127e28f5203abc",
+    ".Gelman1984_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Gelman1984_TabInterventions.tsv": "12056902dcd068cb42198fa945cc1ed26aa58e8d563085dc6cd1bf60d2644d57"
+  },
+  "versions": {}
+}

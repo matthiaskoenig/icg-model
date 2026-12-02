@@ -1,52 +1,52 @@
-study	individual	intervention	measurement_type	substance	tissue	value	unit
-Martin1975	M1	ICG0.5	kel	indocyanine green	plasma	0.15993041	1/min
-Martin1975	M2	ICG0.5	kel	indocyanine green	plasma	0.17266162	1/min
-Martin1975	M3	ICG0.5	kel	indocyanine green	plasma	0.17938563	1/min
-Martin1975	M4	ICG0.5	kel	indocyanine green	plasma	0.18398468	1/min
-Martin1975	M5	ICG0.5	kel	indocyanine green	plasma	0.19177003	1/min
-Martin1975	M6	ICG0.5	kel	indocyanine green	plasma	0.194954	1/min
-Martin1975	M7	ICG0.5	kel	indocyanine green	plasma	0.19813332	1/min
-Martin1975	M8	ICG0.5	kel	indocyanine green	plasma	0.24270879	1/min
-Martin1975	M9	ICG0.5	kel	indocyanine green	plasma	0.2374045	1/min
-Martin1975	M10	ICG0.5	kel	indocyanine green	plasma	0.23136947	1/min
-Martin1975	M11	ICG0.5	kel	indocyanine green	plasma	0.23141123	1/min
-Martin1975	M12	ICG0.5	kel	indocyanine green	plasma	0.22466865	1/min
-Martin1975	M13	ICG0.5	kel	indocyanine green	plasma	0.22148006	1/min
-Martin1975	M14	ICG0.5	kel	indocyanine green	plasma	0.21688332	1/min
-Martin1975	M15	ICG0.5	kel	indocyanine green	plasma	0.21086916	1/min
-Martin1975	M16	ICG0.5	kel	indocyanine green	plasma	0.20662388	1/min
-Martin1975	M17	ICG0.5	kel	indocyanine green	plasma	0.20377977	1/min
-Martin1975	M18	ICG0.5	kel	indocyanine green	plasma	0.2034631	1/min
-Martin1975	F1	ICG0.5	kel	indocyanine green	plasma	0.1747077	1/min
-Martin1975	F2	ICG0.5	kel	indocyanine green	plasma	0.18284449	1/min
-Martin1975	F3	ICG0.5	kel	indocyanine green	plasma	0.1945167	1/min
-Martin1975	F4	ICG0.5	kel	indocyanine green	plasma	0.20476454	1/min
-Martin1975	F5	ICG0.5	kel	indocyanine green	plasma	0.20550224	1/min
-Martin1975	F6	ICG0.5	kel	indocyanine green	plasma	0.20971505	1/min
-Martin1975	F7	ICG0.5	kel	indocyanine green	plasma	0.20974752	1/min
-Martin1975	F8	ICG0.5	kel	indocyanine green	plasma	0.21360888	1/min
-Martin1975	F9	ICG0.5	kel	indocyanine green	plasma	0.21434426	1/min
-Martin1975	F10	ICG0.5	kel	indocyanine green	plasma	0.2199768	1/min
-Martin1975	F11	ICG0.5	kel	indocyanine green	plasma	0.21930173	1/min
-Martin1975	F12	ICG0.5	kel	indocyanine green	plasma	0.22246714	1/min
-Martin1975	F13	ICG0.5	kel	indocyanine green	plasma	0.23201902	1/min
-Martin1975	F14	ICG0.5	kel	indocyanine green	plasma	0.23554283	1/min
-Martin1975	F15	ICG0.5	kel	indocyanine green	plasma	0.23592445	1/min
-Martin1975	F16	ICG0.5	kel	indocyanine green	plasma	0.23838463	1/min
-Martin1975	F17	ICG0.5	kel	indocyanine green	plasma	0.24438255	1/min
-Martin1975	F18	ICG0.5	kel	indocyanine green	plasma	0.24477111	1/min
-Martin1975	F19	ICG0.5	kel	indocyanine green	plasma	0.2472336	1/min
-Martin1975	F20	ICG0.5	kel	indocyanine green	plasma	0.25535184	1/min
-Martin1975	F21	ICG0.5	kel	indocyanine green	plasma	0.25573808	1/min
-Martin1975	F22	ICG0.5	kel	indocyanine green	plasma	0.2589035	1/min
-Martin1975	F23	ICG0.5	kel	indocyanine green	plasma	0.26279733	1/min
-Martin1975	F24	ICG0.5	kel	indocyanine green	plasma	0.27056643	1/min
-Martin1975	F25	ICG0.5	kel	indocyanine green	plasma	0.270955	1/min
-Martin1975	F26	ICG0.5	kel	indocyanine green	plasma	0.27516317	1/min
-Martin1975	F27	ICG0.5	kel	indocyanine green	plasma	0.27590552	1/min
-Martin1975	F28	ICG0.5	kel	indocyanine green	plasma	0.27871713	1/min
-Martin1975	F29	ICG0.5	kel	indocyanine green	plasma	0.28402373	1/min
-Martin1975	F30	ICG0.5	kel	indocyanine green	plasma	0.29216054	1/min
-Martin1975	F31	ICG0.5	kel	indocyanine green	plasma	0.3056016	1/min
-Martin1975	F32	ICG0.5	kel	indocyanine green	plasma	0.3324907	1/min
-Martin1975	F33	ICG0.5	kel	indocyanine green	plasma	0.27023122	1/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Martin1975	all	F1	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F1	NA	NA	0.1747077	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F2	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F2	NA	NA	0.18284449	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F3	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F3	NA	NA	0.1945167	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F4	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F4	NA	NA	0.20476454	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F5	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F5	NA	NA	0.20550224	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F6	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F6	NA	NA	0.20971505	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F7	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F7	NA	NA	0.20974752	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F8	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F8	NA	NA	0.21360888	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F9	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F9	NA	NA	0.21434426	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F10	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F10	NA	NA	0.2199768	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F11	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F11	NA	NA	0.21930173	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F12	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F12	NA	NA	0.22246714	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F13	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F13	NA	NA	0.23201902	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F14	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F14	NA	NA	0.23554283	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F15	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F15	NA	NA	0.23592445	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F16	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F16	NA	NA	0.23838463	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F17	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F17	NA	NA	0.24438255	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F18	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F18	NA	NA	0.24477111	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F19	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F19	NA	NA	0.2472336	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F20	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F20	NA	NA	0.25535184	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F21	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F21	NA	NA	0.25573808	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F22	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F22	NA	NA	0.2589035	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F23	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F23	NA	NA	0.26279733	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F24	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F24	NA	NA	0.27056643	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F25	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F25	NA	NA	0.270955	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F26	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F26	NA	NA	0.27516317	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F27	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F27	NA	NA	0.27590552	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F28	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F28	NA	NA	0.27871713	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F29	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F29	NA	NA	0.28402373	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F30	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F30	NA	NA	0.29216054	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F31	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F31	NA	NA	0.3056016	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F32	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F32	NA	NA	0.3324907	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	F33	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_F33	NA	NA	0.27023122	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M1	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M1	NA	NA	0.15993041	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M2	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M2	NA	NA	0.17266162	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M3	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M3	NA	NA	0.17938563	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M4	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M4	NA	NA	0.18398468	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M5	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M5	NA	NA	0.19177003	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M6	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M6	NA	NA	0.194954	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M7	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M7	NA	NA	0.19813332	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M8	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M8	NA	NA	0.24270879	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M9	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M9	NA	NA	0.2374045	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M10	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M10	NA	NA	0.23136947	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M11	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M11	NA	NA	0.23141123	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M12	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M12	NA	NA	0.22466865	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M13	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M13	NA	NA	0.22148006	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M14	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M14	NA	NA	0.21688332	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M15	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M15	NA	NA	0.21086916	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M16	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M16	NA	NA	0.20662388	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M17	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M17	NA	NA	0.20377977	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	all	M18	1	ICG0.5	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_M18	NA	NA	0.2034631	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA

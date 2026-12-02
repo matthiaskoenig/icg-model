@@ -1,19 +1,19 @@
-study	name	group_count	parent	measurement_type	choice	mean	min	max	unit	count
-Martin1976	all	86	NA	species	homo sapiens	NA	NA	NA	NA	86
-Martin1976	all	86	NA	healthy	Y	NA	NA	NA	NA	60
-Martin1976	all	86	NA	healthy	N	NA	NA	NA	NA	26
-Martin1976	all	86	NA	sex	M	NA	NA	NA	NA	50
-Martin1976	all	86	NA	sex	F	NA	NA	NA	NA	36
-Martin1976	GS	26	all	disease	Gilbert syndrome	NA	NA	NA	NA	26
-Martin1976	GS	26	all	sex	M	NA	NA	NA	NA	21
-Martin1976	GS	26	all	sex	F	NA	NA	NA	NA	5
-Martin1976	GS	26	all	age	NA	29.0	9.0	66.0	yr	26
-Martin1976	Controls	60	all	healthy	Y	NA	NA	NA	NA	60
-Martin1976	Controls	60	all	sex	M	NA	NA	NA	NA	29
-Martin1976	Controls	60	all	sex	F	NA	NA	NA	NA	31
-Martin1976	ICGControls	19	Controls	healthy	Y	NA	NA	NA	NA	19
-Martin1976	ICGControls	19	Controls	sex	M	NA	NA	NA	NA	9
-Martin1976	ICGControls	19	Controls	sex	F	NA	NA	NA	NA	10
-Martin1976	GS1	15	GS	disease	Gilbert syndrome	NA	NA	NA	NA	15
-Martin1976	GS2	5	GS	disease	Gilbert syndrome	NA	NA	NA	NA	5
-Martin1976	GS3	6	GS	disease	Gilbert syndrome	NA	NA	NA	NA	6
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Martin1976	all	86	NA	healthy	26	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	all	86	NA	healthy	60	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	all	86	NA	sex	36	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	all	86	NA	sex	50	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	all	86	NA	species	86	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	Controls	60	all	healthy	60	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	Controls	60	all	sex	31	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	Controls	60	all	sex	29	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	ICGControls	19	Controls	healthy	19	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	ICGControls	19	Controls	sex	10	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	ICGControls	19	Controls	sex	9	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	GS	26	all	age	26	NA	NA	29.0	NA	NA	NA	9.0	66.0	yr	NA
+Martin1976	GS	26	all	disease	26	NA	Gilbert syndrome	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	GS	26	all	sex	5	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	GS	26	all	sex	21	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	GS1	15	GS	disease	15	NA	Gilbert syndrome	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	GS2	5	GS	disease	5	NA	Gilbert syndrome	NA	NA	NA	NA	NA	NA	NA	NA
+Martin1976	GS3	6	GS	disease	6	NA	Gilbert syndrome	NA	NA	NA	NA	NA	NA	NA	NA

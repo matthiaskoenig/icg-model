@@ -1,0 +1,19 @@
+{
+  "study": "Sunagawa2021",
+  "collected": "2021-01-28",
+  "dating": "git",
+  "dating_commit": "e12aad9269661f61d89b39d3747e6527ea708e7c",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00418",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Sunagawa2021_Fig2.tsv": "a51c4bd604f71884b930b50899e8a614f1406d0809669f2f08c89e631d291cde",
+    ".Sunagawa2021_TabGroups.tsv": "7427d2e0562ba5e4cedc7526ecc24419f90cce43b6c546d79f83f4bd109dca43",
+    ".Sunagawa2021_TabIndividuals.tsv": "e58c59c19440a3819e91df46c2f68b25a58972b388c594a1489f54bd62f6af14",
+    ".Sunagawa2021_TabInterventions.tsv": "856d7306d4c8610358d055acd63826cff206c7e5349b04d46bc8de4a249a8481"
+  },
+  "versions": {}
+}

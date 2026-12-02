@@ -1,6 +1,6 @@
-study	individual	intervention	measurement	tissue	substance	value	label	group	value_unit
-Anzai2020	Het1	ICG	kel	plasma	indocyanine green	0.1341018	Fig1_kel	heterozygote	1/min
-Anzai2020	Het2	ICG	kel	plasma	indocyanine green	0.14264901	Fig1_kel	heterozygote	1/min
-Anzai2020	Het3	ICG	kel	plasma	indocyanine green	0.2101909	Fig1_kel	heterozygote	1/min
-Anzai2020	Het4	ICG	kel	plasma	indocyanine green	0.23080543	Fig1_kel	heterozygote	1/min
-Anzai2020	Het5	ICG	kel	plasma	indocyanine green	0.24840292	Fig1_kel	heterozygote	1/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Anzai2020	heterozygote	Het1	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Het1			0.1341018	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	heterozygote	Het2	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Het2			0.14264901	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	heterozygote	Het3	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Het3			0.2101909	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	heterozygote	Het4	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Het4			0.23080543	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	heterozygote	Het5	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Het5			0.24840292	1/min				1/min		1/min					1/min		dimensionless		

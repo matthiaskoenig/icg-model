@@ -1,37 +1,37 @@
-study	individual	count	measurement	substance	tissue	intervention	time	time_unit	value	unit
-Andersen1999	ICGPatient	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	3.0	min	6.579413	mg/l
-Andersen1999	ICGPatient	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	6.0	min	3.777072	mg/l
-Andersen1999	ICGPatient	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	9.0	min	2.2385237	mg/l
-Andersen1999	ICGPatient	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	12.0	min	1.2591594	mg/l
-Andersen1999	ICGPatient	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	15.0	min	0.6928222	mg/l
-Andersen1999	ICGPatient	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	20.0	min	0.31604984	mg/l
-Andersen1999	ICGControl	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	3.0	min	5.717081	mg/l
-Andersen1999	ICGControl	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	6.0	min	2.691361	mg/l
-Andersen1999	ICGControl	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	9.0	min	1.2329559	mg/l
-Andersen1999	ICGControl	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	12.0	min	0.8031012	mg/l
-Andersen1999	ICGControl	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	15.0	min	0.42234802	mg/l
-Andersen1999	ICGControl	1.0	concentration	indocyanine green	plasma	OXA, ANT, ICG	20.0	min	0.26925915	mg/l
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	0.5	hr	51.839855	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	1.0	hr	184.71262	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	2.0	hr	384.94217	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	3.0	hr	280.00525	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	4.0	hr	204.36838	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	6.0	hr	97.92135	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	8.0	hr	55.29536	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	12.0	hr	23.45171	ng/ml
-Andersen1999	OxaPatient	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	24.0	hr	2.076707	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	0.5	hr	283.88968	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	1.0	hr	310.38763	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	2.0	hr	274.38693	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	3.0	hr	238.38625	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	4.0	hr	209.59863	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	6.0	hr	143.60756	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	8.0	hr	110.09073	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	12.0	hr	70.72028	ng/ml
-Andersen1999	OxaControl	1.0	concentration	oxazepam	plasma	OXA, ANT, ICG	24.0	hr	23.571157	ng/ml
-Andersen1999	AntPatient	1.0	concentration	antipyrine	plasma	OXA, ANT, ICG	8.0	hr	61.9568030189703	micromol/l
-Andersen1999	AntPatient	1.0	concentration	antipyrine	plasma	OXA, ANT, ICG	12.0	hr	39.5822064835723	micromol/l
-Andersen1999	AntPatient	1.0	concentration	antipyrine	plasma	OXA, ANT, ICG	24.0	hr	12.4453925618221	micromol/l
-Andersen1999	AntControl	1.0	concentration	antipyrine	plasma	OXA, ANT, ICG	8.0	hr	72.5479257759521	micromol/l
-Andersen1999	AntControl	1.0	concentration	antipyrine	plasma	OXA, ANT, ICG	12.0	hr	61.4380608866417	micromol/l
-Andersen1999	AntControl	1.0	concentration	antipyrine	plasma	OXA, ANT, ICG	24.0	hr	37.7871119259736	micromol/l
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Andersen1999	controls	AntControl	1	ANT,ICG,OXA	concentration	NA	NA	antipyrine	plasma	NA	AntControl	8.0	hr	72.5479257759521	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Andersen1999	controls	AntControl	1	ANT,ICG,OXA	concentration	NA	NA	antipyrine	plasma	NA	AntControl	12.0	hr	61.4380608866417	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Andersen1999	controls	AntControl	1	ANT,ICG,OXA	concentration	NA	NA	antipyrine	plasma	NA	AntControl	24.0	hr	37.7871119259736	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Andersen1999	pancreatitis	AntPatient	1	ANT,ICG,OXA	concentration	NA	NA	antipyrine	plasma	NA	AntPatient	8.0	hr	61.9568030189703	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Andersen1999	pancreatitis	AntPatient	1	ANT,ICG,OXA	concentration	NA	NA	antipyrine	plasma	NA	AntPatient	12.0	hr	39.5822064835723	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Andersen1999	pancreatitis	AntPatient	1	ANT,ICG,OXA	concentration	NA	NA	antipyrine	plasma	NA	AntPatient	24.0	hr	12.4453925618221	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Andersen1999	controls	ICGControl	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGControl	3.0	min	5.717081	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	controls	ICGControl	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGControl	6.0	min	2.691361	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	controls	ICGControl	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGControl	9.0	min	1.2329559	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	controls	ICGControl	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGControl	12.0	min	0.8031012	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	controls	ICGControl	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGControl	15.0	min	0.42234802	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	controls	ICGControl	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGControl	20.0	min	0.26925915	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	pancreatitis	ICGPatient	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGPatient	3.0	min	6.579413	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	pancreatitis	ICGPatient	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGPatient	6.0	min	3.777072	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	pancreatitis	ICGPatient	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGPatient	9.0	min	2.2385237	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	pancreatitis	ICGPatient	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGPatient	12.0	min	1.2591594	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	pancreatitis	ICGPatient	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGPatient	15.0	min	0.6928222	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	pancreatitis	ICGPatient	1	ANT,ICG,OXA	concentration	NA	NA	indocyanine green	plasma	NA	ICGPatient	20.0	min	0.31604984	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/l	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	0.5	hr	283.88968	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	1.0	hr	310.38763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	2.0	hr	274.38693	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	3.0	hr	238.38625	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	4.0	hr	209.59863	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	6.0	hr	143.60756	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	8.0	hr	110.09073	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	12.0	hr	70.72028	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	controls	OxaControl	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaControl	24.0	hr	23.571157	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	0.5	hr	51.839855	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	1.0	hr	184.71262	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	2.0	hr	384.94217	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	3.0	hr	280.00525	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	4.0	hr	204.36838	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	6.0	hr	97.92135	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	8.0	hr	55.29536	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	12.0	hr	23.45171	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Andersen1999	pancreatitis	OxaPatient	1	ANT,ICG,OXA	concentration	NA	NA	oxazepam	plasma	NA	OxaPatient	24.0	hr	2.076707	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA

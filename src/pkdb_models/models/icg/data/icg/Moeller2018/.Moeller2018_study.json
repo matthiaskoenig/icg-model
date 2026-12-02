@@ -1,0 +1,22 @@
+{
+  "study": "Moeller2018",
+  "collected": "2021-03-12",
+  "dating": "git",
+  "dating_commit": "f1037579790d00409199595bacbaffb5f9a8e106",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00410",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Moeller2018_Fig1.tsv": "82d28532d1aabdda40ed505c913891b77996c7f4533b7b567864acbbcfacf81e",
+    ".Moeller2018_Fig2.tsv": "c3cf074fc7e809a9637b15cf5d46453c0c2af511a6f1afba053fb48a742307c0",
+    ".Moeller2018_Tab1.tsv": "42f35bb0195615b0af3d98331e53c991fa7a6ffae0026c6b7eacb52ef1874e5b",
+    ".Moeller2018_Tab2.tsv": "326558dac29c6d712ba9125671ee37881a29e48b14d800c55e7fe79eaf1a297c",
+    ".Moeller2018_TabGroups.tsv": "bfd72ab08f4315fe827f858172694456e5df4a2a3f8ca12febc60ec3f5411ec4",
+    ".Moeller2018_TabIndividuals.tsv": "977b85d34b928291182f4ff0c0f04e51587c077839bf88f1f4b587a509c53b20",
+    ".Moeller2018_TabInterventions.tsv": "02284ae04296691c2e0fecd4fdc7f5b73de05d20882b4a658c73309c81ec3807"
+  },
+  "versions": {}
+}

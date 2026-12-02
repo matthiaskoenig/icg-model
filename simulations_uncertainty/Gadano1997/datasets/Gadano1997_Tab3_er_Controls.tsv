@@ -1,2 +1,2 @@
-study	count	group	intervention	measurement	tissue	substance	mean	min	max	mean_se	mean_sd	time	time_unit	mean_unit	count_unit
-Gadano1997	59	Controls	MEP, Fib/Con Inf1, Fib/Con Inf2	extraction_ratio	plasma	indocyanine green	0.56	27.0	81.0	0.02	0.153622914957372	25	min	dimensionless	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Gadano1997	Controls		59	dimensionless	Fib/Con Inf1,Fib/Con Inf2,MEP	extraction_ratio	sample mean		indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Controls	21.5	min		percent	0.56	0.15362291495737215	0.02	dimensionless		percent	0.27432663385245026	27.0	81.0		percent		dimensionless		

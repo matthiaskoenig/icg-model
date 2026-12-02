@@ -1,10 +1,10 @@
-study	individual	intervention	measurement	substance	tissue	value	unit
-Cherrik1960	AW	NA	concentration_ss	bilirubin	plasma	0.8	mg/dl
-Cherrik1960	JW	NA	concentration_ss	bilirubin	plasma	0.3	mg/dl
-Cherrik1960	BO	NA	concentration_ss	bilirubin	plasma	0.7	mg/dl
-Cherrik1960	FW	NA	concentration_ss	bilirubin	plasma	1.9	mg/dl
-Cherrik1960	EE	NA	concentration_ss	bilirubin	plasma	0.2	mg/dl
-Cherrik1960	JT	NA	concentration_ss	bilirubin	plasma	0.5	mg/dl
-Cherrik1960	JM	NA	concentration_ss	bilirubin	plasma	0.7	mg/dl
-Cherrik1960	CF	NA	concentration_ss	bilirubin	plasma	0.4	mg/dl
-Cherrik1960	CW	NA	concentration_ss	bilirubin	plasma	0.6	mg/dl
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Cherrik1960	controls	AW	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_AW	NA	NA	0.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	BO	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_BO	NA	NA	0.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	CF	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_CF	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	CW	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_CW	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	EE	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_EE	NA	NA	0.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	FW	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_FW	NA	NA	1.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	JM	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JM	NA	NA	0.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	JT	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JT	NA	NA	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	controls	JW	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JW	NA	NA	0.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA

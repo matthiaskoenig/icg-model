@@ -1,36 +1,31 @@
-study	subject	count	measurement	intervention	tissue	substance	time	time_unit	value	unit	label	comment
-Keiding1993	S1	1	concentration	ICG	blood	albumin	90	min	602.934	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	95.01742	min	579.3966	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	100.1742	min	595.32794	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	104.9129	min	566.5273	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	109.9303	min	582.46405	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	136.6899	min	404.29886	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	141.7073	min	409.70374	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	146.7247	min	370.3875	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	151.6028	min	412.635	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	blood	albumin	156.7596	min	383.82892	micromol/l	Fig1_alb	NA
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	90	min	0.33288893	micromol/l	Fig1_ar	NA
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	94.82932	min	0.33142644	micromol/l	Fig1_ar	NA
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	99.86476	min	0.32666487	micromol/l	Fig1_ar	NA
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	104.7572	min	0.34166384	micromol/l	Fig1_ar	NA
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	109.7919	min	0.34350044	micromol/l	Fig1_ar	NA
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	136.6633	min	0.25228897	micromol/l	Fig1_ar	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	141.8378	min	0.2557649	micromol/l	Fig1_ar	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	146.7312	min	0.26253995	micromol/l	Fig1_ar	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	151.6256	min	0.26765525	micromol/l	Fig1_ar	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	arterial plasma	indocyanine green	156.7999	min	0.26948506	micromol/l	Fig1_ar	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	90	min	0.23575947	micromol/l	Fig1_hv	NA
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	94.84814	min	0.23594314	micromol/l	Fig1_hv	NA
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	99.74323	min	0.2361268	micromol/l	Fig1_hv	NA
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	104.7767	min	0.24454118	micromol/l	Fig1_hv	NA
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	109.8117	min	0.24307871	micromol/l	Fig1_hv	NA
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	136.6826	min	0.15516631	micromol/l	Fig1_hv	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	141.5752	min	0.16851915	micromol/l	Fig1_hv	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	146.752	min	0.15882593	micromol/l	Fig1_hv	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	151.7857	min	0.16559418	micromol/l	Fig1_hv	after macrodex infusion
-Keiding1993	S1	1	concentration	ICG	hepatic vein	indocyanine green	156.6793	min	0.17071627	micromol/l	Fig1_hv	after macrodex infusion
-Keiding1993	S1	1	extraction_ratio	ICG	liver	indocyanine green	90	min	0.291777380521485	dimensionless	Fig1_er	NA
-Keiding1993	S1	1	extraction_ratio	ICG	liver	indocyanine green	94.82932	min	0.288098016561382	dimensionless	Fig1_er	NA
-Keiding1993	S1	1	extraction_ratio	ICG	liver	indocyanine green	99.86476	min	0.277158881516705	dimensionless	Fig1_er	NA
-Keiding1993	S1	1	extraction_ratio	ICG	liver	indocyanine green	104.7572	min	0.284263795665353	dimensionless	Fig1_er	NA
-Keiding1993	S1	1	extraction_ratio	ICG	liver	indocyanine green	109.7919	min	0.292348184473941	dimensionless	Fig1_er	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	90.01	min	597.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	95.05	min	582.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	100.07	min	588.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	104.97	min	565.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	109.97	min	579.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	136.77	min	402.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	141.77	min	402.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	146.77	min	366.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	151.7	min	410.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	albumin	arterial plasma	NA	Fig1_alb	156.73	min	378.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	90.01	min	0.3336	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	95.05	min	0.3316	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	100.07	min	0.3284	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	104.97	min	0.3422	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	109.97	min	0.3441	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	136.77	min	0.2499	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	141.77	min	0.254	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	146.77	min	0.2618	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	151.7	min	0.2645	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	concentration	NA	NA	indocyanine green	arterial plasma	NA	Fig1_ar	156.73	min	0.2672	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	micromol/l	NA
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	90.01	min	0.2905	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.3336 - 0.2367)/0.3336; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	95.05	min	0.2859	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.3316 - 0.2368)/0.3316; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	100.07	min	0.2847	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.3284 - 0.2349)/0.3284; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	104.97	min	0.2867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.3422 - 0.2441)/0.3422; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	109.97	min	0.2909	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.3441 - 0.244)/0.3441; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	136.77	min	0.3842	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.2499 - 0.1539)/0.2499; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	141.77	min	0.3472	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.254 - 0.1658)/0.254; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	146.77	min	0.4022	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.2618 - 0.1565)/0.2618; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	151.7	min	0.3856	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.2645 - 0.1625)/0.2645; the hepatic venous series is not mapped (no tissue term).
+Keiding1993	all	S1	1	ethanol,ICG,Macrodex	extraction_ratio	NA	NA	indocyanine green	liver	NA	Fig1_er	156.73	min	0.3675	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	dimensionless	Computed by the curator from the digitized pair of Fig 1: E = (arterial - hepatic venous)/arterial = (0.2672 - 0.169)/0.2672; the hepatic venous series is not mapped (no tissue term).

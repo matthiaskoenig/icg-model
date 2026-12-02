@@ -6,11 +6,16 @@ import numpy as np
 import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure, scan_color
+from pkdb_models.models.icg.experiments.fig_templates import (
+    FONTS,
+    INCH,
+    scan_colors,
+    scatter,
+)
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -44,11 +49,31 @@ class Leevy1967(ICGSimulationExperiment):
 
     @override
     def datasets(self) -> dict[str, DataSet]:
+        # Fig 6: the PDR after 0.5 mg/kg (x of the curation, y of the
+        # figure) and after 5 mg/kg (y of the curation, x of the figure) of
+        # the controls and of the patients with cirrhosis (by their disease)
+        df = self.load_dataframe("Fig6")
+        df_individuals = self.load_dataframe("TabIndividuals")
+        controls = set(df_individuals[df_individuals.group == "controls"].name)
+        cirrhosis = set(
+            df_individuals[
+                (df_individuals.measurement_type == "disease")
+                & (df_individuals.choice == "liver cirrhosis")
+            ].name
+        )
+        df = df.rename(
+            columns={
+                "x": "pdr_0p5",
+                "x_unit": "pdr_0p5_unit",
+                "y": "pdr_5",
+                "y_unit": "pdr_5_unit",
+            }
+        )[["individual", "pdr_0p5", "pdr_0p5_unit", "pdr_5", "pdr_5_unit"]]
         dsets = {}
-        for df in self.load_dataframes_by_substance("Fig6").values():
-            dset = DataSet.from_df(df, self.ureg)
-            for group in df.group.unique():
-                dsets[self.to_sid(f"Fig6_ICGpdr_{group}")] = dset[dset.group == group]
+        for group, names in [("Controls", controls), ("Cirrhosis", cirrhosis)]:
+            dsets[f"Fig6_ICGpdr_{group}"] = DataSet.from_df(
+                df[df.individual.isin(names)], self.ureg
+            )
         return dsets
 
     def _sequence(self) -> Simulation:
@@ -89,7 +114,7 @@ class Leevy1967(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_first = self.calculate_icg_pk(window=self.window)
         self.pk_second = self.calculate_icg_pk(
             window=(self.window[0] + self.t_second, self.window[1] + self.t_second)
@@ -106,11 +131,16 @@ class Leevy1967(ICGSimulationExperiment):
             ].to_numpy()
         return Q(values, df["icgpdr_unit"].iloc[0]).to("percent/min").magnitude
 
-    def _figure_icgpdr(self) -> dict[str, FigureMPL]:
+    def _figure_icgpdr(self) -> dict[str, Chart]:
         """Plasma disappearance rate with 0.5 mg/kg vs with 5.0 mg/kg."""
-        f, ax = base_figure()
-        ax.set_xlabel("ICG-PDR [%/min] (Dose: 5.0 mg/kg)", fontdict=self.font)
-        ax.set_ylabel("ICG-PDR [%/min] (Dose: 0.5 mg/kg)", fontdict=self.font)
+        chart = Chart(
+            6 * INCH, 6 * INCH, fonts={**FONTS, "legend": self.legend_font_size - 2}
+        )
+        plot = chart.plot(
+            x=ChartAxis(label="ICG-PDR [%/min] (Dose: 5.0 mg/kg)", min=0, max=37),
+            y=ChartAxis(label="ICG-PDR [%/min] (Dose: 0.5 mg/kg)", min=0, max=37),
+            legend_loc="upper left",
+        )
 
         x = self._pdr(self.pk_second["scan_cirrhosis"])
         y = self._pdr(self.pk_first["scan_cirrhosis"])
@@ -118,38 +148,40 @@ class Leevy1967(ICGSimulationExperiment):
         y_stars = self._pdr(self.pk_first["scan_cirrhosis_stages"])
 
         # simulation
-        cmap = scan_color(9, reverse=True)
-        ax.scatter(x, y, marker="o", c=y, label="Scan: cirrhosis", cmap=cmap, s=16)
-        ax.plot(x, y, marker="o", linestyle="-", ms=0, zorder=0)
+        plot.curve(x, y, color="tab:blue", width=1.5)
+        scatter(
+            plot,
+            x,
+            y,
+            scan_colors(y, reverse=True),
+            label="Scan: cirrhosis",
+            size=4,
+        )
         for k, (key, color) in enumerate(self.cirrhosis_colors.items()):
-            ax.plot(
-                x_stars[k],
-                y_stars[k],
-                marker="*",
-                linestyle="",
+            plot.curve(
+                [x_stars[k]],
+                [y_stars[k]],
+                marker="star",
+                line="none",
                 color=color,
                 label=key,
-                ms=20,
+                size=20,
             )
 
         # data: color, marker and label of the datasets
         data_map = {
-            "Fig6_ICGpdr_Controls": ("black", "s", "controls"),
-            "Fig6_ICGpdr_Cirrhosis": ("purple", "s", "cirrhosis"),
+            "Fig6_ICGpdr_Controls": ("black", "square", "controls"),
+            "Fig6_ICGpdr_Cirrhosis": ("purple", "square", "cirrhosis"),
         }
         for dset_key, (color, marker, label) in data_map.items():
             dset = self._datasets[self.to_sid(dset_key)]
-            ax.plot(
-                dset.get_quantity("x").magnitude,
-                dset.get_quantity("y").magnitude,
+            plot.curve(
+                dset.get_quantity("pdr_5").magnitude,
+                dset.get_quantity("pdr_0p5").magnitude,
                 marker=marker,
-                linestyle="",
+                line="none",
                 color=color,
                 label=f"Leevy 1967 {label}",
             )
 
-        ax.set_xlim(left=0, right=37)
-        ax.set_ylim(bottom=0, top=37)
-        ax.legend(fontsize=self.legend_font_size - 2, loc="upper left")
-
-        return {"fig_icgpdr": f}
+        return {"fig_icgpdr": chart}

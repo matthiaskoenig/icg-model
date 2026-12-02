@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -248,11 +248,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig1</span>
       <span class="exp">
-<a href="Andersen1999_fig1.svg">svg</a>      </span>
+<a href="Andersen1999_fig1.svg">svg</a><a href="Andersen1999_fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Andersen1999_fig1.svg" alt="fig1">
-    </figure>
+    <figure data-figure="fig1">
+  <img loading="lazy" src="Andersen1999_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (venous plasma)","legend":"Sim: ICG (venous plasma)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.023559,0.0484149955008077,0.0750091,0.104424,0.136198,0.154593,0.172989,0.192233,0.212405,0.222491,0.235099,0.247706,0.252749,0.260313,0.267878,0.277964,0.298136,0.318308,0.343522,0.386422,0.526522,0.575747,0.621185,0.662837,0.704488,0.749926,0.795415,0.858031,0.920646,0.988955,1.06865,1.15429,1.25726,1.37739,1.5192,1.75221,2.01112,2.27086,2.5242,2.78747,3.0509,3.33722,3.61055,3.88389,4.15934,4.43479,4.57252,4.77911,5.05456,5.19228,5.39887,5.70886,6.01905,6.22584,6.53603,6.84622,7.15641,7.4666,7.77678,8.08697,8.29376,8.50056,8.81075,9.12093,9.43112,9.84471,10.1549,10.5685,10.9821,11.3957,11.8092,12.2228,12.6364,13.05,13.4636,13.9806,14.4975,15.0145,15.5315,16.1519,16.6689,17.2892,17.9099,18.5309,19.3071,20.0],"y":[0.0,4.54214,8.27328,11.2958,13.7203,15.508,16.2357,16.7829,17.1946,17.481,17.5774,17.6601,17.7062,17.7154,17.720318308461373,17.7153,17.6948,17.6128,17.487,17.2842,16.8663,15.3754,14.9071,14.5168,14.1946,13.9048,13.6221,13.3701,13.066,12.8023,12.5498,12.2896,12.039,11.7639,11.4656,11.1326,10.6131,10.0657,9.54506,9.06369,8.59,8.1418,7.68229,7.26897,6.87899,6.50829,6.15868,5.99142,5.74954,5.44313,5.29653,5.08453,4.78341,4.50133,4.32335,4.07064,3.83405,3.61256,3.40518,3.21103,3.02924,2.91453,2.80473,2.6488,2.50277,2.36602,2.19709,2.07972,1.9347,1.80177,1.6799,1.56814,1.46565,1.37164,1.28537,1.2062,1.1163,1.03547,0.962769,0.897334,0.827337,0.775314,0.719562,0.670209,0.626461,0.578632,0.54148]},{"id":"e1","kind":"curve","label":"Andersen 1999 (n=1)","legend":"Andersen 1999 (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[3.0,6.0,9.0,12.0,15.0,20.0],"y":[7.3772125404436055,3.47288,1.59098,1.03631,0.54499,0.3474468838222138]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -260,7 +259,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py">Andersen1999.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py">Andersen1999.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Andersen1999.&#34;&#34;&#34;
 
 from typing import override
@@ -400,11 +399,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py">Andersen1999.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Andersen1999.py">Andersen1999.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -518,14 +516,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

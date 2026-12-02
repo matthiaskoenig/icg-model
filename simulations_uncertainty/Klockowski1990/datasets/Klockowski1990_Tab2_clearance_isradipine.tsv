@@ -1,2 +1,2 @@
-study	group	intervention	measurement_type	tissue	substance	count	mean	mean_sd	mean_unit	count_unit
-Klockowski1990	all	ICG, I -48, I -36, I -24, I -12, I +0	clearance	plasma	indocyanine green	18	667.0	140.0	ml/min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Klockowski1990	all		18	dimensionless	I +0,I -12,I -24,I -36,I -48,ICG	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_all				ml/min	667.0	140.0	32.99831645537222	ml/min		ml/min	0.2098950524737631				ml/min		dimensionless		Table II also prints 9.57 ± 1.82 ml/min/kg.

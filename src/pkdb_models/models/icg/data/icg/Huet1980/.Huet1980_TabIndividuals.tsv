@@ -1,31 +1,31 @@
-study	name	group	measurement_type	choice	value	substance	unit	tissue
-Huet1980	I1	controls	age	NA	35	NA	yr	NA
-Huet1980	I1	controls	weight	NA	90	NA	kg	NA
-Huet1980	I2	controls	age	NA	30	NA	yr	NA
-Huet1980	I2	controls	weight	NA	78	NA	kg	NA
-Huet1980	I3	controls	age	NA	22	NA	yr	NA
-Huet1980	I3	controls	weight	NA	77	NA	kg	NA
-Huet1980	I4	controls	age	NA	26	NA	yr	NA
-Huet1980	I4	controls	weight	NA	62	NA	kg	NA
-Huet1980	I5	controls	age	NA	35	NA	yr	NA
-Huet1980	I5	controls	weight	NA	72	NA	kg	NA
-Huet1980	I6	controls	age	NA	35	NA	yr	NA
-Huet1980	I6	controls	weight	NA	70	NA	kg	NA
-Huet1980	I7	controls	age	NA	30	NA	yr	NA
-Huet1980	I7	controls	weight	NA	71	NA	kg	NA
-Huet1980	I8	controls	age	NA	28	NA	yr	NA
-Huet1980	I8	controls	weight	NA	66	NA	kg	NA
-Huet1980	I9	controls	age	NA	28	NA	yr	NA
-Huet1980	I9	controls	weight	NA	70	NA	kg	NA
-Huet1980	I10	patients	age	NA	60	NA	yr	NA
-Huet1980	I10	patients	weight	NA	53	NA	kg	NA
-Huet1980	I11	patients	age	NA	38	NA	yr	NA
-Huet1980	I11	patients	weight	NA	61	NA	kg	NA
-Huet1980	I12	patients	age	NA	35	NA	yr	NA
-Huet1980	I12	patients	weight	NA	64	NA	kg	NA
-Huet1980	I13	patients	age	NA	45	NA	yr	NA
-Huet1980	I13	patients	weight	NA	71	NA	kg	NA
-Huet1980	I14	patients	age	NA	58	NA	yr	NA
-Huet1980	I14	patients	weight	NA	57	NA	kg	NA
-Huet1980	I15	patients	age	NA	27	NA	yr	NA
-Huet1980	I15	patients	weight	NA	51	NA	kg	NA
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+Huet1980	I1	controls	age	1	NA	NA	35.0	yr	NA
+Huet1980	I1	controls	weight	1	NA	NA	90.0	kg	NA
+Huet1980	I2	controls	age	1	NA	NA	30.0	yr	NA
+Huet1980	I2	controls	weight	1	NA	NA	78.0	kg	NA
+Huet1980	I3	controls	age	1	NA	NA	22.0	yr	NA
+Huet1980	I3	controls	weight	1	NA	NA	77.0	kg	NA
+Huet1980	I4	controls	age	1	NA	NA	26.0	yr	NA
+Huet1980	I4	controls	weight	1	NA	NA	62.0	kg	NA
+Huet1980	I5	controls	age	1	NA	NA	35.0	yr	NA
+Huet1980	I5	controls	weight	1	NA	NA	72.0	kg	NA
+Huet1980	I6	controls	age	1	NA	NA	35.0	yr	NA
+Huet1980	I6	controls	weight	1	NA	NA	70.0	kg	NA
+Huet1980	I7	controls	age	1	NA	NA	30.0	yr	NA
+Huet1980	I7	controls	weight	1	NA	NA	71.0	kg	NA
+Huet1980	I8	controls	age	1	NA	NA	28.0	yr	NA
+Huet1980	I8	controls	weight	1	NA	NA	66.0	kg	NA
+Huet1980	I9	controls	age	1	NA	NA	28.0	yr	NA
+Huet1980	I9	controls	weight	1	NA	NA	70.0	kg	NA
+Huet1980	I10	patients	age	1	NA	NA	60.0	yr	NA
+Huet1980	I10	patients	weight	1	NA	NA	53.0	kg	NA
+Huet1980	I11	patients	age	1	NA	NA	38.0	yr	NA
+Huet1980	I11	patients	weight	1	NA	NA	61.0	kg	NA
+Huet1980	I12	patients	age	1	NA	NA	35.0	yr	NA
+Huet1980	I12	patients	weight	1	NA	NA	64.0	kg	NA
+Huet1980	I13	patients	age	1	NA	NA	45.0	yr	NA
+Huet1980	I13	patients	weight	1	NA	NA	71.0	kg	NA
+Huet1980	I14	patients	age	1	NA	NA	58.0	yr	NA
+Huet1980	I14	patients	weight	1	NA	NA	57.0	kg	NA
+Huet1980	I15	patients	age	1	NA	NA	27.0	yr	NA
+Huet1980	I15	patients	weight	1	NA	NA	51.0	kg	NA

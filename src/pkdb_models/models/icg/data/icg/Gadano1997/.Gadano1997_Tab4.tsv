@@ -1,7 +1,7 @@
-study	group	measurement	tissue	substance	intervention	mean	se	unit
-Gadano1997	T4 Controls	MAP	blood	NA	MEP, Fib/Con Inf1, Fib/Con Inf2	90.0	2.0	mmHg
-Gadano1997	T4 Controls	azygos_blood_flow	blood	NA	MEP, Fib/Con Inf1, Fib/Con Inf2	0.17	0.03	l/min
-Gadano1997	T4 Hepatic Fibrosis	MAP	blood	NA	MEP, Fib/Con Inf1, Fib/Con Inf2	90.0	2.0	mmHg
-Gadano1997	T4 Hepatic Fibrosis	azygos_blood_flow	blood	NA	MEP, Fib/Con Inf1, Fib/Con Inf2	0.43	0.05	l/min
-Gadano1997	T4 Cirrhosis	MAP	blood	NA	MEP, Cir Inf1, Cir Inf2	86.0	1.0	mmHg
-Gadano1997	T4 Cirrhosis	azygos_blood_flow	blood	NA	MEP, Cir Inf1, Cir Inf2	0.53	0.02	l/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Gadano1997	T4 Cirrhosis	NA	172	Cir Inf1,Cir Inf2,MEP	azygos_blood_flow	sample mean	NA	NA	blood	NA	azygos_blood_flow_blood_Cir_Inf1_Cir_Inf2_MEP_T4_Cirrhosis	NA	NA	NA	0.53	NA	0.26229754097208	0.02	0.49490102070203773	NA	NA	NA	NA	NA	l/min	NA
+Gadano1997	T4 Cirrhosis	NA	172	Cir Inf1,Cir Inf2,MEP	MAP	sample mean	NA	NA	blood	NA	MAP_blood_Cir_Inf1_Cir_Inf2_MEP_T4_Cirrhosis	NA	NA	NA	86.0	NA	13.114877048604	1.0	0.15249857033260467	NA	NA	NA	NA	NA	mmHg	NA
+Gadano1997	T4 Controls	NA	4	Fib/Con Inf1,Fib/Con Inf2,MEP	azygos_blood_flow	sample mean	NA	NA	blood	NA	azygos_blood_flow_blood_Fib_Con_Inf1_Fib_Con_Inf2_MEP_T4_Controls	NA	NA	NA	0.17	NA	0.06	0.03	0.3529411764705882	NA	NA	NA	NA	NA	l/min	NA
+Gadano1997	T4 Controls	NA	4	Fib/Con Inf1,Fib/Con Inf2,MEP	MAP	sample mean	NA	NA	blood	NA	MAP_blood_Fib_Con_Inf1_Fib_Con_Inf2_MEP_T4_Controls	NA	NA	NA	90.0	NA	4.0	2.0	0.044444444444444446	NA	NA	NA	NA	NA	mmHg	NA
+Gadano1997	T4 Hepatic Fibrosis	NA	10	Fib/Con Inf1,Fib/Con Inf2,MEP	azygos_blood_flow	sample mean	NA	NA	blood	NA	azygos_blood_flow_blood_Fib_Con_Inf1_Fib_Con_Inf2_MEP_T4_Hepatic_Fibrosis	NA	NA	NA	0.43	NA	0.158113883008419	0.05	0.36770670467074185	NA	NA	NA	NA	NA	l/min	NA
+Gadano1997	T4 Hepatic Fibrosis	NA	10	Fib/Con Inf1,Fib/Con Inf2,MEP	MAP	sample mean	NA	NA	blood	NA	MAP_blood_Fib_Con_Inf1_Fib_Con_Inf2_MEP_T4_Hepatic_Fibrosis	NA	NA	NA	90.0	NA	6.324555320336759	2.0	0.07027283689263066	NA	NA	NA	NA	NA	mmHg	NA

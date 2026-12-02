@@ -3,15 +3,14 @@
 from typing import ClassVar, override
 
 import numpy as np
-from matplotlib.axes import Axes
-from pkpdsim.scan import start_values
 from sbmlsim import Q
 from sbmlsim.data import Data, DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
+from sbmlsim.result.scan import start_values
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 from pkdb_models.models.icg.icg_pk import PK_SELECTIONS, summarize
 from pkdb_models.models.icg.nhanes.sampling import sampled_changes
 
@@ -60,18 +59,16 @@ class Thomas2015(ICGSimulationExperiment):
         dsets = {}
         df_thomas = self.load_dataframe("Fig3")
         for label, key in [
-            ("Fig3c_liver_remnant", "Fig3C_ICG_Thomas2015"),
-            ("Fig3b_icgpdrt1", "Fig3B_ICG_Thomas2015"),
-            ("Fig3a_preopicgpdr", "Fig3A_ICG_Thomas2015"),
+            ("Fig3C", "Fig3C_ICG_Thomas2015"),
+            ("Fig3B", "Fig3B_ICG_Thomas2015"),
+            ("Fig3A", "Fig3A_ICG_Thomas2015"),
         ]:
-            df_subset = df_thomas.copy()[df_thomas.x_label == label]
+            df_subset = df_thomas.copy()[df_thomas.label == label]
             dsets[self.to_sid(key)] = DataSet.from_df(df_subset, self.ureg)
 
-        dframes_stockmann = self.load_dataframes_by_substance(
-            "Fig3", study="Stockmann2009"
+        dsets["Fig3_ICG_Stockmann2009"] = DataSet.from_df(
+            self.load_dataframe("Fig3", study="Stockmann2009"), self.ureg
         )
-        for df in dframes_stockmann.values():
-            dsets["Fig3_ICG_Stockmann2009"] = DataSet.from_df(df, self.ureg)
 
         return dsets
 
@@ -151,7 +148,7 @@ class Thomas2015(ICGSimulationExperiment):
         return tcscans
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
 
         return {
@@ -192,24 +189,26 @@ class Thomas2015(ICGSimulationExperiment):
             .reshape(xres.ds.sizes["dim_rr_bf"], -1)[:, 0]
         )
 
-    def _legend(self, ax: Axes) -> None:
-        """Draw the legend of a figure right of the axes."""
-        ax.legend(
-            fontsize=self.legend_font_size, loc="upper left", bbox_to_anchor=(1.02, 1.0)
-        )
+    @staticmethod
+    def _chart(x_label: str, y_label: str) -> tuple[Chart, ChartPlot]:
+        """Get the chart of a figure, its legend right of the panel."""
+        chart = Chart(6 * INCH, 6 * INCH, fonts=FONTS, legend_position="outside")
+        plot = chart.plot(x=ChartAxis(label=x_label), y=ChartAxis(label=y_label))
+        return chart, plot
 
-    def fig_pre_vs_post(self) -> dict[str, FigureMPL]:
+    def fig_pre_vs_post(self) -> dict[str, Chart]:
         """Postoperative vs preoperative ICG-PDR."""
-        f, ax = base_figure()
-        ax.set_xlabel("Preoperative ICG-PDR [%/min]", fontdict=self.font)
-        ax.set_ylabel("Postoperative ICG-PDR [%/min]", fontdict=self.font)
+        chart, plot = self._chart(
+            "Preoperative ICG-PDR [%/min]", "Postoperative ICG-PDR [%/min]"
+        )
 
         for key in self.cirrhosis_map:
             pdr, _, _ = self._pdr(f"scan_rr_{key}")
-            ax.plot(
+            plot.curve(
                 np.full_like(pdr, pdr[0]),
                 pdr,
-                marker="o",
+                marker="circle",
+                width=1.5,
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
             )
@@ -217,23 +216,22 @@ class Thomas2015(ICGSimulationExperiment):
         # add data
         x = self._datasets["Fig3A_ICG_Thomas2015"].get_quantity("x")
         y = self._datasets["Fig3A_ICG_Thomas2015"].get_quantity("y")
-        ax.plot(
+        plot.curve(
             x.magnitude,
             y.magnitude,
-            marker="s",
-            linestyle="",
+            marker="square",
+            line="none",
             color="dimgrey",
             label="Thomas 2015 (intraoperative)",
         )
-        self._legend(ax)
 
-        return {"fig_Thomas_pre_vs_post": f}
+        return {"fig_Thomas_pre_vs_post": chart}
 
-    def _plot_remnant_data(self, ax: Axes, white: bool) -> None:
+    def _plot_remnant_data(self, plot: ChartPlot, white: bool) -> None:
         """Plot the post/preoperative ICG-PDR of Thomas2015 and Stockmann2009.
 
         Args:
-            ax: the axes of the figure.
+            plot: the panel of the figure.
             white: white markers with a black edge on top of the simulations.
         """
         one = Q(1, "dimensionless")
@@ -245,76 +243,75 @@ class Thomas2015(ICGSimulationExperiment):
         x_stockmann = one - dset_stockmann.get_quantity("y").to("dimensionless")
         y_stockmann = dset_stockmann.get_quantity("x").to("dimensionless")
         for x, y, marker, label in [
-            (x_thomas, y_thomas, "D", "Thomas 2015 (after resection)"),
-            (x_stockmann, y_stockmann, "s", "Stockmann 2009 (POD1)"),
+            (x_thomas, y_thomas, "diamond", "Thomas 2015 (after resection)"),
+            (x_stockmann, y_stockmann, "square", "Stockmann 2009 (POD1)"),
         ]:
             if white:
-                ax.plot(
+                plot.curve(
                     x.magnitude,
                     y.magnitude,
                     marker=marker,
-                    linestyle="",
-                    color="white",
-                    ms=8,
-                    markeredgecolor="black",
+                    line="none",
+                    color="black",
+                    marker_fill="white",
+                    size=8,
                     label=label,
-                    zorder=2,
                 )
             else:
-                ax.plot(
+                plot.curve(
                     x.magnitude,
                     y.magnitude,
                     marker=marker,
-                    linestyle="",
+                    line="none",
                     color="dimgrey",
                     label=label,
                 )
 
-    def fig_icgpk_vs_remnant_vli(self) -> dict[str, FigureMPL]:
+    def fig_icgpk_vs_remnant_vli(self) -> dict[str, Chart]:
         """Change in ICG-PDR after hepatectomy."""
-        f, ax = base_figure()
-        ax.set_xlabel("Resection rate [-]", fontdict=self.font)
-        ax.set_ylabel("Post/preoperative ICG-PDR [-]", fontdict=self.font)
+        chart, plot = self._chart("Resection rate [-]", "Post/preoperative ICG-PDR [-]")
 
         for key in self.cirrhosis_map:
             pdr, lower, upper = self._pdr(f"scan_rr_{key}")
             if self.uncertainty is not None:
-                ax.fill_between(
+                plot.band(
                     self.resection_rates,
                     lower / pdr[0],
                     upper / pdr[0],
                     color=self.cirrhosis_colors[key],
-                    alpha=0.2,
+                    fill_opacity=0.2,
+                    line="none",
                 )
-            ax.plot(
+            plot.curve(
                 self.resection_rates,
                 pdr / pdr[0],
-                marker="o",
+                marker="circle",
+                width=1.5,
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
             )
 
-        self._plot_remnant_data(ax, white=False)
-        self._legend(ax)
+        self._plot_remnant_data(plot, white=False)
 
-        return {"fig_Thomas_Stockmann": f}
+        return {"fig_Thomas_Stockmann": chart}
 
-    def fig_pdrvli_vs_pdrqh(self) -> dict[str, FigureMPL]:
+    def fig_pdrvli_vs_pdrqh(self) -> dict[str, Chart]:
         """The ICG-PDR under trial clamping vs after the resection, Fig 3b.
 
         The clamping is the resection of the clamped part, the model predicts
         the same PDR (the line of identity of every stage).
         """
-        f, ax = base_figure()
-        ax.set_xlabel("ICG-PDR trial clamping [%/min]", fontdict=self.font)
-        ax.set_ylabel("Postoperative ICG-PDR [%/min]", fontdict=self.font)
+        chart, plot = self._chart(
+            "ICG-PDR trial clamping [%/min]", "Postoperative ICG-PDR [%/min]"
+        )
 
         for key in self.cirrhosis_map:
             pdr, _, _ = self._pdr(f"scan_rr_{key}")
-            ax.plot(
+            plot.curve(
                 pdr,
                 pdr,
-                marker="o",
+                marker="circle",
+                width=1.5,
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
             )
@@ -322,81 +319,75 @@ class Thomas2015(ICGSimulationExperiment):
         # add data
         x_data = self._datasets["Fig3B_ICG_Thomas2015"].get_quantity("x")
         y_data = self._datasets["Fig3B_ICG_Thomas2015"].get_quantity("y")
-        ax.plot(
+        plot.curve(
             x_data.magnitude,
             y_data.magnitude,
-            marker="s",
-            linestyle="",
+            marker="square",
+            line="none",
             color="dimgrey",
             label="Thomas 2015 (intraoperative)",
         )
-        self._legend(ax)
 
-        return {"fig3b": f}
+        return {"fig3b": chart}
 
-    def fig_icgpk_vs_remnant_vli_bfvar(self) -> dict[str, FigureMPL]:
+    def fig_icgpk_vs_remnant_vli_bfvar(self) -> dict[str, Chart]:
         """Change in ICG-PDR after hepatectomy with sampled postoperative blood flow."""
-        f, ax = base_figure()
-        ax.set_xlabel("Resection rate [-]", fontdict=self.font)
-        ax.set_ylabel("Post/preoperative ICG-PDR [-]", fontdict=self.font)
+        chart, plot = self._chart("Resection rate [-]", "Post/preoperative ICG-PDR [-]")
 
         for key in self.cirrhosis_map:
             pdr_ref, _, _ = self._pdr(f"scan_rr_{key}")
             pdr, _, _ = self._pdr(f"sampled_rr_bf_{key}")
-            ax.plot(
+            plot.curve(
                 self._sampled_resection_rates(key),
                 pdr / pdr_ref[0],
-                marker="o",
-                linestyle="",
+                marker="circle",
+                line="none",
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
-                alpha=self.alpha_resection[key],
+                opacity=self.alpha_resection[key],
             )
 
-        self._plot_remnant_data(ax, white=True)
-        self._legend(ax)
+        self._plot_remnant_data(plot, white=True)
 
-        return {"fig_Thomas_Stockmann_bfvar": f}
+        return {"fig_Thomas_Stockmann_bfvar": chart}
 
-    def fig_pdrvli_vs_pdrqh_bfvar(self) -> dict[str, FigureMPL]:
+    def fig_pdrvli_vs_pdrqh_bfvar(self) -> dict[str, Chart]:
         """The ICG-PDR under trial clamping vs after the resection, sampled.
 
         As `fig_pdrvli_vs_pdrqh` with a sampled blood flow after the resection:
         the PDR under the clamping is the PDR of the resection with the blood
         flow unchanged (interpolated in `scan_rr`).
         """
-        f, ax = base_figure()
-        ax.set_xlabel("ICG-PDR trial clamping [%/min]", fontdict=self.font)
-        ax.set_ylabel("Postoperative ICG-PDR [%/min]", fontdict=self.font)
+        chart, plot = self._chart(
+            "ICG-PDR trial clamping [%/min]", "Postoperative ICG-PDR [%/min]"
+        )
 
         for key in self.cirrhosis_map:
             pdr_clamping, _, _ = self._pdr(f"scan_rr_{key}")
             pdr_post, _, _ = self._pdr(f"scan_rr_long_{key}")
             x = np.interp(self.resection_rates_long, self.resection_rates, pdr_clamping)
-            ax.plot(
+            plot.curve(
                 x,
                 pdr_post,
-                marker="o",
-                linestyle="",
+                marker="circle",
+                line="none",
                 color=self.cirrhosis_colors[key],
                 label=f"Sim: {key}",
-                alpha=self.alpha_clamping[key],
+                opacity=self.alpha_clamping[key],
             )
 
         # add data
         x_data = self._datasets["Fig3B_ICG_Thomas2015"].get_quantity("x")
         y_data = self._datasets["Fig3B_ICG_Thomas2015"].get_quantity("y")
-        ax.plot(
+        plot.curve(
             x_data.magnitude,
             y_data.magnitude,
-            marker="s",
-            linestyle="",
-            color="white",
-            ms=8,
-            markeredgecolor="black",
+            marker="square",
+            line="none",
+            color="black",
+            marker_fill="white",
+            size=8,
             label="Thomas 2015 (intraoperative)",
-            zorder=2,
         )
-        self._legend(ax)
 
-        return {"fig3b_bfvar": f}
+        return {"fig3b_bfvar": chart}

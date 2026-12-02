@@ -1,2 +1,2 @@
-study	count	group	intervention	measurement	tissue	substance	mean	min	max	mean_se	mean_sd	time	time_unit	mean_unit	count_unit
-Gadano1997	356	Cirrhosis	MEP, Cir Inf1, Cir Inf2	clearance	plasma	indocyanine green	182.0	62.0	852.0	5.0	94.339811320566	25	min	ml/min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Gadano1997	Cirrhosis		356	dimensionless	Cir Inf1,Cir Inf2,MEP	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_Cir_Inf1_Cir_Inf2_MEP_Cirrhosis	21.5	min		ml/min	182.0	94.33981132056603	5.0	ml/min		ml/min	0.5183506116514617	62.0	852.0		ml/min		dimensionless		

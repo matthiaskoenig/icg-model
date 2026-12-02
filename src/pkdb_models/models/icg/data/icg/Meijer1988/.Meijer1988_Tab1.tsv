@@ -1,61 +1,61 @@
-study	individual	intervention	measurement_type	tissue	substance	time	time_start	time_end	time_unit	value	unit
-Meijer1988	S1	0.5icg	bile_flow	bile duct	na	2	0	4	hr	56	ml/(4*hr)
-Meijer1988	S2	0.5icg	bile_flow	bile duct	na	2	0	4	hr	34	ml/(4*hr)
-Meijer1988	S3	0.5icg	bile_flow	bile duct	na	2	0	4	hr	73	ml/(4*hr)
-Meijer1988	S4	0.5icg	bile_flow	bile duct	na	2	0	4	hr	64	ml/(4*hr)
-Meijer1988	S5	0.5icg	bile_flow	bile duct	na	2	0	4	hr	90	ml/(4*hr)
-Meijer1988	S6	0.5icg	bile_flow	bile duct	na	2	0	4	hr	34	ml/(4*hr)
-Meijer1988	S7	1.0icg	bile_flow	bile duct	na	2	0	4	hr	60	ml/(4*hr)
-Meijer1988	S8	1.0icg	bile_flow	bile duct	na	2	0	4	hr	57	ml/(4*hr)
-Meijer1988	S9	1.0icg	bile_flow	bile duct	na	2	0	4	hr	144	ml/(4*hr)
-Meijer1988	S10	1.0icg	bile_flow	bile duct	na	2	0	4	hr	47	ml/(4*hr)
-Meijer1988	S11	1.0icg	bile_flow	bile duct	na	2	0	4	hr	38	ml/(4*hr)
-Meijer1988	S12	2.0icg	bile_flow	bile duct	na	2	0	4	hr	87	ml/(4*hr)
-Meijer1988	S13	2.0icg	bile_flow	bile duct	na	2	0	4	hr	96	ml/(4*hr)
-Meijer1988	S14	2.0icg	bile_flow	bile duct	na	2	0	4	hr	65	ml/(4*hr)
-Meijer1988	S15	2.0icg	bile_flow	bile duct	na	2	0	4	hr	41	ml/(4*hr)
-Meijer1988	S1	0.5icg	bile_flow	bile duct	na	6	4	8	hr	30	ml/(4*hr)
-Meijer1988	S2	0.5icg	bile_flow	bile duct	na	6	4	8	hr	32	ml/(4*hr)
-Meijer1988	S3	0.5icg	bile_flow	bile duct	na	6	4	8	hr	57	ml/(4*hr)
-Meijer1988	S4	0.5icg	bile_flow	bile duct	na	6	4	8	hr	25	ml/(4*hr)
-Meijer1988	S5	0.5icg	bile_flow	bile duct	na	6	4	8	hr	68	ml/(4*hr)
-Meijer1988	S6	0.5icg	bile_flow	bile duct	na	6	4	8	hr	33	ml/(4*hr)
-Meijer1988	S7	1.0icg	bile_flow	bile duct	na	6	4	8	hr	54	ml/(4*hr)
-Meijer1988	S8	1.0icg	bile_flow	bile duct	na	6	4	8	hr	50	ml/(4*hr)
-Meijer1988	S9	1.0icg	bile_flow	bile duct	na	6	4	8	hr	148	ml/(4*hr)
-Meijer1988	S10	1.0icg	bile_flow	bile duct	na	6	4	8	hr	38	ml/(4*hr)
-Meijer1988	S11	1.0icg	bile_flow	bile duct	na	6	4	8	hr	35	ml/(4*hr)
-Meijer1988	S12	2.0icg	bile_flow	bile duct	na	6	4	8	hr	90	ml/(4*hr)
-Meijer1988	S13	2.0icg	bile_flow	bile duct	na	6	4	8	hr	93	ml/(4*hr)
-Meijer1988	S14	2.0icg	bile_flow	bile duct	na	6	4	8	hr	47	ml/(4*hr)
-Meijer1988	S15	2.0icg	bile_flow	bile duct	na	6	4	8	hr	30	ml/(4*hr)
-Meijer1988	S1	0.5icg	bile_flow	bile duct	na	10	8	12	hr	32	ml/(4*hr)
-Meijer1988	S2	0.5icg	bile_flow	bile duct	na	10	8	12	hr	49	ml/(4*hr)
-Meijer1988	S3	0.5icg	bile_flow	bile duct	na	10	8	12	hr	45	ml/(4*hr)
-Meijer1988	S4	0.5icg	bile_flow	bile duct	na	10	8	12	hr	25	ml/(4*hr)
-Meijer1988	S5	0.5icg	bile_flow	bile duct	na	10	8	12	hr	66	ml/(4*hr)
-Meijer1988	S6	0.5icg	bile_flow	bile duct	na	10	8	12	hr	33	ml/(4*hr)
-Meijer1988	S7	1.0icg	bile_flow	bile duct	na	10	8	12	hr	50	ml/(4*hr)
-Meijer1988	S8	1.0icg	bile_flow	bile duct	na	10	8	12	hr	28	ml/(4*hr)
-Meijer1988	S9	1.0icg	bile_flow	bile duct	na	10	8	12	hr	124	ml/(4*hr)
-Meijer1988	S10	1.0icg	bile_flow	bile duct	na	10	8	12	hr	47	ml/(4*hr)
-Meijer1988	S11	1.0icg	bile_flow	bile duct	na	10	8	12	hr	32	ml/(4*hr)
-Meijer1988	S12	2.0icg	bile_flow	bile duct	na	10	8	12	hr	64	ml/(4*hr)
-Meijer1988	S13	2.0icg	bile_flow	bile duct	na	10	8	12	hr	75	ml/(4*hr)
-Meijer1988	S14	2.0icg	bile_flow	bile duct	na	10	8	12	hr	47	ml/(4*hr)
-Meijer1988	S15	2.0icg	bile_flow	bile duct	na	10	8	12	hr	31	ml/(4*hr)
-Meijer1988	S1	0.5icg	bile_flow	bile duct	na	13	12	14	hr	43	ml/(4*hr)
-Meijer1988	S2	0.5icg	bile_flow	bile duct	na	13	12	14	hr	41	ml/(4*hr)
-Meijer1988	S3	0.5icg	bile_flow	bile duct	na	13	12	14	hr	46	ml/(4*hr)
-Meijer1988	S4	0.5icg	bile_flow	bile duct	na	13	12	14	hr	45	ml/(4*hr)
-Meijer1988	S5	0.5icg	bile_flow	bile duct	na	13	12	14	hr	62	ml/(4*hr)
-Meijer1988	S6	0.5icg	bile_flow	bile duct	na	13	12	14	hr	34	ml/(4*hr)
-Meijer1988	S7	1.0icg	bile_flow	bile duct	na	13	12	14	hr	44	ml/(4*hr)
-Meijer1988	S8	1.0icg	bile_flow	bile duct	na	13	12	14	hr	34	ml/(4*hr)
-Meijer1988	S9	1.0icg	bile_flow	bile duct	na	13	12	14	hr	135	ml/(4*hr)
-Meijer1988	S10	1.0icg	bile_flow	bile duct	na	13	12	14	hr	57	ml/(4*hr)
-Meijer1988	S11	1.0icg	bile_flow	bile duct	na	13	12	14	hr	32	ml/(4*hr)
-Meijer1988	S12	2.0icg	bile_flow	bile duct	na	13	12	14	hr	51	ml/(4*hr)
-Meijer1988	S13	2.0icg	bile_flow	bile duct	na	13	12	14	hr	57	ml/(4*hr)
-Meijer1988	S14	2.0icg	bile_flow	bile duct	na	13	12	14	hr	48	ml/(4*hr)
-Meijer1988	S15	2.0icg	bile_flow	bile duct	na	13	12	14	hr	35	ml/(4*hr)
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Meijer1988	ICG0.5	S1	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S1	2.0	hr	56.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S1	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S1	6.0	hr	30.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S1	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S1	10.0	hr	32.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S1	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S1	13.0	hr	43.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S2	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S2	2.0	hr	34.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S2	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S2	6.0	hr	32.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S2	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S2	10.0	hr	49.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S2	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S2	13.0	hr	41.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S3	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S3	2.0	hr	73.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S3	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S3	6.0	hr	57.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S3	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S3	10.0	hr	45.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S3	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S3	13.0	hr	46.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S4	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S4	2.0	hr	64.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S4	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S4	6.0	hr	25.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S4	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S4	10.0	hr	25.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S4	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S4	13.0	hr	45.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S5	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S5	2.0	hr	90.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S5	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S5	6.0	hr	68.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S5	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S5	10.0	hr	66.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S5	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S5	13.0	hr	62.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S6	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S6	2.0	hr	34.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S6	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S6	6.0	hr	33.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S6	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S6	10.0	hr	33.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG0.5	S6	1	0.5icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_0_5icg_S6	13.0	hr	34.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S7	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S7	2.0	hr	60.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S7	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S7	6.0	hr	54.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S7	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S7	10.0	hr	50.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S7	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S7	13.0	hr	44.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S8	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S8	2.0	hr	57.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S8	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S8	6.0	hr	50.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S8	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S8	10.0	hr	28.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S8	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S8	13.0	hr	34.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S9	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S9	2.0	hr	144.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S9	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S9	6.0	hr	148.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S9	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S9	10.0	hr	124.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S9	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S9	13.0	hr	135.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S10	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S10	2.0	hr	47.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S10	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S10	6.0	hr	38.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S10	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S10	10.0	hr	47.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S10	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S10	13.0	hr	57.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S11	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S11	2.0	hr	38.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S11	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S11	6.0	hr	35.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S11	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S11	10.0	hr	32.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG1.0	S11	1	1.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_1_0icg_S11	13.0	hr	32.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S12	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S12	2.0	hr	87.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S12	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S12	6.0	hr	90.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S12	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S12	10.0	hr	64.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S12	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S12	13.0	hr	51.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S13	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S13	2.0	hr	96.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S13	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S13	6.0	hr	93.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S13	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S13	10.0	hr	75.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S13	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S13	13.0	hr	57.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S14	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S14	2.0	hr	65.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S14	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S14	6.0	hr	47.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S14	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S14	10.0	hr	47.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S14	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S14	13.0	hr	48.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S15	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S15	2.0	hr	41.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S15	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S15	6.0	hr	30.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S15	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S15	10.0	hr	31.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA
+Meijer1988	ICG2.0	S15	1	2.0icg	bile_flow	NA	NA	NA	bile duct	NA	bile_flow_bile_duct_2_0icg_S15	13.0	hr	35.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/(4*hr)	NA

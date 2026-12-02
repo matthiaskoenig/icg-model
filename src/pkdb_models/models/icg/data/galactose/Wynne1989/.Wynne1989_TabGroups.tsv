@@ -1,0 +1,4 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Wynne1989	all	65	NA	healthy	65	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wynne1989	all	65	NA	sex	65	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Wynne1989	all	65	NA	species	65	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

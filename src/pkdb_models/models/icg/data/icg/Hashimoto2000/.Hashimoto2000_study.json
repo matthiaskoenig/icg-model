@@ -1,0 +1,19 @@
+{
+  "study": "Hashimoto2000",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "9fa171ddd181c59c2ec2357f60bb7c7b79bcac06",
+  "updated": "2026-10-25",
+  "released": "2021-08-11",
+  "pkdb_id": "PKDB00503",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Hashimoto2000_Tab1.tsv": "55a3c32aa79a47f5bbe844d9b3d5b5aedb7ebd4147fdd32a90e950c166198fc9",
+    ".Hashimoto2000_TabGroups.tsv": "6d6146c5264c20d69f5fa71811ec32fe399f5ce7c834cb21fc5965b25a92fe21",
+    ".Hashimoto2000_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Hashimoto2000_TabInterventions.tsv": "913d7002cd0f00635fa4eef53c4bd4649ded35c06bd44f343aaf98d52e5f5828"
+  },
+  "versions": {}
+}

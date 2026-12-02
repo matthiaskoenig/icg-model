@@ -1,2 +1,2 @@
-study	group	count	substance	intervention	measurement	tissue	mean	mean_sd	time	time_unit	mean_unit	count_unit
-Caesar1961	Controls	4	indocyanine green	ICG_inf	extraction_ratio	plasma	62.0	7.08872343937891	60.0	min	percent	dimensionless
+time	time_unit	count	count_unit	mean	mean_sd	mean_unit
+60.0	min	4	dimensionless	61.75	7.088723439378913	percent

@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -240,8 +240,8 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <tr><td class="mono">Huet_clearance_cirrhosis</td><td><a href="datasets/ICGPKBodyweightScan_Huet_clearance_cirrhosis.tsv">datasets/ICGPKBodyweightScan_Huet_clearance_cirrhosis.tsv</a></td></tr>
       <tr><td class="mono">Huet_weight_hepatitis</td><td><a href="datasets/ICGPKBodyweightScan_Huet_weight_hepatitis.tsv">datasets/ICGPKBodyweightScan_Huet_weight_hepatitis.tsv</a></td></tr>
       <tr><td class="mono">Huet_weight_cirrhosis</td><td><a href="datasets/ICGPKBodyweightScan_Huet_weight_cirrhosis.tsv">datasets/ICGPKBodyweightScan_Huet_weight_cirrhosis.tsv</a></td></tr>
-      <tr><td class="mono">Haimerl_pdr</td><td><a href="datasets/ICGPKBodyweightScan_Haimerl_pdr.tsv">datasets/ICGPKBodyweightScan_Haimerl_pdr.tsv</a></td></tr>
       <tr><td class="mono">Haimerl_liver_volume</td><td><a href="datasets/ICGPKBodyweightScan_Haimerl_liver_volume.tsv">datasets/ICGPKBodyweightScan_Haimerl_liver_volume.tsv</a></td></tr>
+      <tr><td class="mono">Haimerl_pdr</td><td><a href="datasets/ICGPKBodyweightScan_Haimerl_pdr.tsv">datasets/ICGPKBodyweightScan_Haimerl_pdr.tsv</a></td></tr>
       <tr><td class="mono">Haimerl_weight</td><td><a href="datasets/ICGPKBodyweightScan_Haimerl_weight.tsv">datasets/ICGPKBodyweightScan_Haimerl_weight.tsv</a></td></tr>
       </tbody>
     </table>
@@ -254,41 +254,37 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_thalf_kel</span>
       <span class="exp">
-<a href="ICGPKBodyweightScan_fig_thalf_kel.svg">svg</a>      </span>
+<a href="ICGPKBodyweightScan_fig_thalf_kel.svg">svg</a><a href="ICGPKBodyweightScan_fig_thalf_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBodyweightScan_fig_thalf_kel.svg" alt="fig_thalf_kel">
-    </figure>
+    <figure data-figure="fig_thalf_kel">
+  <img loading="lazy" src="ICGPKBodyweightScan_fig_thalf_kel.svg" alt="fig_thalf_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_thalf_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Body weight [kg]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","max":125.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":75.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[3.73114,3.72654,3.72948,3.73335,3.7136722019905513,3.73437,3.73194,3.73578,3.73155,3.72206,3.71662,3.73109,3.73522,3.73606,3.72418,3.731,3.72804,3.7412830589879036,3.72769,3.74106]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[6.03995,6.04313,6.03948,6.04999,6.03838,6.03907,6.04412,6.04347,6.05064,6.03723,6.034936898528022,6.03751,6.04857,6.05042,6.03754,6.03595,6.03651,6.04998,6.03532,6.050922270145633]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[11.9309,11.9253,11.9235,11.9253,11.93704338021042,11.9324,11.9251,11.9231,11.9227,11.9284,11.9283,11.9257,11.93,11.9233,11.9285,11.9264,11.9274,11.9265,11.92248430984519,11.9242]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[19.2465,19.2494,19.243,19.2334,19.2419,19.2365,19.237,19.2414,19.2391,19.25048171246678,19.2402,19.2376,19.2419,19.2425,19.2453,19.2415,19.244,19.2369,19.2331,19.23253795899755]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl_kel</span>
       <span class="exp">
-<a href="ICGPKBodyweightScan_fig_cl_kel.svg">svg</a>      </span>
+<a href="ICGPKBodyweightScan_fig_cl_kel.svg">svg</a><a href="ICGPKBodyweightScan_fig_cl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBodyweightScan_fig_cl_kel.svg" alt="fig_cl_kel">
-    </figure>
+    <figure data-figure="fig_cl_kel">
+  <img loading="lazy" src="ICGPKBodyweightScan_fig_cl_kel.svg" alt="fig_cl_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Body weight [kg]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","max":1000.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":75.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[316.9691552607539,350.3,384.083,417.058,451.208,484.183,517.581,550.283,583.756,618.103,651.717,683.949,717.692,751.038,784.388,817.677,850.987,884.74,917.202,951.3938860416868]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[188.35925609757655,208.128,228.038,247.638,267.703,287.505,307.212,327.039,346.678,366.866,386.773,406.509,425.981,445.755,465.967,485.887,505.702,524.978,545.392,564.5445817714036]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[94.46860251888172,104.449,114.414,124.354,134.196,144.18,154.194,164.167,174.121,183.994,193.947,203.918,213.821,223.862,233.717,243.698,253.624,263.6,273.605,283.5324005389037]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[58.48628419195451,64.6341,70.8122,77.0027,83.1291,89.3091,95.4667,101.607,107.777,113.874,120.084,126.257,132.395,138.549,144.684,150.865,157.007,163.218,169.402,175.56923328804294]},{"id":"e5","kind":"curve","label":"Huet 1983 cirrhosis Mean\u00b1SE","legend":"Huet 1983 cirrhosis Mean\u00b1SE","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[69.5],"y":[225.52750000000003],"xerr":[2.0],"yerr":[15.290000000000001],"error_width":1.5}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr</span>
       <span class="exp">
-<a href="ICGPKBodyweightScan_fig_icgpdr.svg">svg</a>      </span>
+<a href="ICGPKBodyweightScan_fig_icgpdr.svg">svg</a><a href="ICGPKBodyweightScan_fig_icgpdr.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBodyweightScan_fig_icgpdr.svg" alt="fig_icgpdr">
-    </figure>
+    <figure data-figure="fig_icgpdr">
+  <img loading="lazy" src="ICGPKBodyweightScan_fig_icgpdr.svg" alt="fig_icgpdr" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgpdr">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Body weight [kg]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","max":45.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":75.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[18.5774,18.6003,18.5856,18.5663,18.664737835192188,18.5613,18.5734,18.5543,18.5753,18.6227,18.6499,18.5776,18.5571,18.5529,18.6121,18.578,18.5928,18.526991131952904,18.5946,18.5281]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[11.476,11.47,11.4769,11.457,11.479,11.4777,11.4681,11.4694,11.4558,11.4812,11.485574616844966,11.4807,11.4597,11.4562,11.4806,11.4836,11.4826,11.457,11.4849,11.45523194009337]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[5.80967,5.81241,5.81327,5.81241,5.806690639233706,5.80897,5.81251,5.813500897653859,5.81369,5.81089,5.81095,5.8122,5.81013,5.8134,5.81084,5.81186,5.81137,5.81182,5.813781444757846,5.81293]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[3.60142,3.60088,3.60207,3.60388,3.60229,3.60328,3.60319,3.60237,3.6028,3.600674470972106,3.60259,3.60309,3.60229,3.60217,3.60164,3.60235,3.60189,3.60321,3.60392,3.6040338619774857]},{"id":"e5","kind":"curve","label":"Haimerl 2016 controls","legend":"Haimerl 2016 controls","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[79.7],"y":[25.8],"xerr":[18.1],"yerr":[6.8],"error_width":1.5},{"id":"e6","kind":"curve","label":"Haimerl 2016 CTP A-C","legend":"Haimerl 2016 CTP A-C","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[78.6],"y":[15.2],"xerr":[13.9],"yerr":[3.9],"error_width":1.5},{"id":"e7","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[79.5],"y":[7.7],"xerr":[15.5],"yerr":[3.0],"error_width":1.5},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[75.3],"y":[5.0],"xerr":[12.5],"yerr":[1.8],"error_width":1.5}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgr15</span>
       <span class="exp">
-<a href="ICGPKBodyweightScan_fig_icgr15.svg">svg</a>      </span>
+<a href="ICGPKBodyweightScan_fig_icgr15.svg">svg</a><a href="ICGPKBodyweightScan_fig_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBodyweightScan_fig_icgr15.svg" alt="fig_icgr15">
-    </figure>
+    <figure data-figure="fig_icgr15">
+  <img loading="lazy" src="ICGPKBodyweightScan_fig_icgr15.svg" alt="fig_icgr15" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgr15">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Body weight [kg]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-R15 [%]","scale":"linear","max":110.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":75.0},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[6.81614,6.78725,6.764496953192293,6.78287,6.77808,6.76311,6.76076,6.81516,6.78436,6.746697203982027,6.75039,6.81604,6.81158,6.79984,6.78526,6.81185,6.839907718300394,6.837502926484993,6.76706,6.82947]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[18.5657,18.5152,18.643,18.5752,18.5138,18.3719,18.660807483267682,18.3814,18.5267,18.5495,18.6342,18.324130630766714,18.4791,18.38,18.3607,18.3982,18.3777,18.4821,18.4468,18.4098]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[42.56504929339979,42.1594,42.2615,42.0528,42.38,42.3341,42.2672,42.1004,42.1347,42.1988,42.2699,42.1311,42.4657,42.272,42.1053,42.1096,42.006909759394624,42.1373,42.1009,42.1853]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[37.5,41.4474,45.3947,49.3421,53.2895,57.2368,61.1842,65.1316,69.0789,73.0263,76.9737,80.9211,84.8684,88.8158,92.7632,96.7105,100.6579,104.6053,108.5526,112.5],"y":[58.889940253499994,58.6298,58.7582,58.483,58.4814,58.4618,58.464,58.6491,58.7824,58.687,58.4796,58.4477,58.7576,58.7436,58.7677,58.8778,58.7083,58.5048,58.42325370288973,58.5842]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -296,19 +292,19 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py">pkicg_bodyweight_scan.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py">pkicg_bodyweight_scan.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Dependency of the pharmacokinetic parameters of indocyanine green on body weight.&#34;&#34;&#34;
 
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class ICGPKBodyweightScan(ICGSimulationExperiment):
@@ -324,25 +320,31 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
 
         df = self.load_dataframe(&#34;Tab1&#34;, study=&#34;Huet1983&#34;)
         for group in [&#34;hepatitis&#34;, &#34;cirrhosis&#34;]:
-            df_subset = df.copy()[(df.measurement == &#34;clearance&#34;) &amp; (df.group == group)]
+            df_subset = df.copy()[
+                (df.measurement_type == &#34;clearance&#34;) &amp; (df.group == group)
+            ]
             dsets[self.to_sid(f&#34;Huet_clearance_{group}&#34;)] = DataSet.from_df(
                 df_subset, ureg=self.ureg
             )
         df = self.load_dataframe(&#34;TabGroups&#34;, study=&#34;Huet1983&#34;)
         for group in [&#34;hepatitis&#34;, &#34;cirrhosis&#34;]:
-            df_subset = df.copy()[(df.measurement == &#34;weight&#34;) &amp; (df.name == group)]
+            df_subset = df.copy()[
+                (df.measurement_type == &#34;weight&#34;) &amp; (df.name == group)
+            ]
             dsets[self.to_sid(f&#34;Huet_weight_{group}&#34;)] = DataSet.from_df(
                 df_subset, ureg=self.ureg
             )
 
         df = self.load_dataframe(&#34;Tab1&#34;, study=&#34;Haimerl2016&#34;)
-        for measurement in df.measurement.unique():
-            df_subset = df.copy()[(df.measurement == measurement) &amp; (df.group != &#34;all&#34;)]
+        for measurement in df.measurement_type.unique():
+            df_subset = df.copy()[
+                (df.measurement_type == measurement) &amp; (df.group != &#34;all&#34;)
+            ]
             dset = DataSet.from_df(df_subset, self.ureg)
             dsets[self.to_sid(f&#34;Haimerl_{measurement}&#34;)] = dset
 
         df = self.load_dataframe(&#34;TabGroups&#34;, study=&#34;Haimerl2016&#34;)
-        df_subset = df.copy()[(df.measurement == &#34;weight&#34;) &amp; (df.name != &#34;all&#34;)]
+        df_subset = df.copy()[(df.measurement_type == &#34;weight&#34;) &amp; (df.name != &#34;all&#34;)]
         dsets[&#34;Haimerl_weight&#34;] = DataSet.from_df(df_subset, self.ureg)
 
         return dsets
@@ -369,11 +371,11 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, Figure]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_bodyweight()
 
-    def fig_icgpk_vs_bodyweight(self) -&gt; dict[str, Figure]:
+    def fig_icgpk_vs_bodyweight(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plot the pharmacokinetic parameters against the body weight.
 
         Returns:
@@ -382,8 +384,16 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-            ax.axvline(x=75, color=&#34;grey&#34;, linestyle=&#34;--&#34;)
+            chart, plot = base_chart(
+                x=ChartAxis(label=&#34;Body weight [kg]&#34;),
+                y=ChartAxis(
+                    label=f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                75, orientation=&#34;vertical&#34;, color=&#34;grey&#34;, line=&#34;dashed&#34;, width=1.5
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f&#34;scan_BW_{key}&#34;
@@ -392,7 +402,7 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, &#34;BW&#34;, &#34;kg&#34;)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -412,15 +422,15 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
                 bw_se = bw_dset[&#34;mean_se&#34;].to_numpy()
                 cl = cl_dset[&#34;mean&#34;].to_numpy() * bw * (1 - hct)
                 cl_se = cl_dset[&#34;mean_se&#34;].to_numpy() * bw * (1 - hct)
-                ax.errorbar(
+                errorbar(
+                    plot,
                     bw,
                     cl,
                     xerr=bw_se,
                     yerr=cl_se,
-                    linestyle=&#34;&#34;,
-                    marker=&#34;s&#34;,
+                    marker=&#34;square&#34;,
                     color=&#34;purple&#34;,
-                    label=rf&#34;Huet 1983 {group} Mean$\pm$SE&#34;,
+                    label=f&#34;Huet 1983 {group} Mean±SE&#34;,
                 )
 
             if pk_key == &#34;icgpdr&#34;:
@@ -430,37 +440,29 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
                 x_sd = bw_dset[&#34;mean_sd&#34;].to_numpy()
                 y_data = pdr_dset[&#34;mean&#34;].to_numpy()
                 y_sd = pdr_dset[&#34;mean_sd&#34;].to_numpy()
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x_data[0],
                     y_data[0],
                     xerr=x_sd[0],
                     yerr=y_sd[0],
-                    marker=&#34;s&#34;,
+                    marker=&#34;square&#34;,
                     color=&#34;black&#34;,
                     label=&#34;Haimerl 2016 controls&#34;,
-                    linestyle=&#34;&#34;,
                 )
                 for k, color in enumerate(list(self.cirrhosis_colors.values())[1:]):
-                    ax.errorbar(
+                    errorbar(
+                        plot,
                         x_data[k + 1],
                         y_data[k + 1],
                         xerr=x_sd[k + 1],
                         yerr=y_sd[k + 1],
-                        marker=&#34;s&#34;,
+                        marker=&#34;square&#34;,
                         color=color,
                         label=&#34;Haimerl 2016 CTP A-C&#34; if k == 0 else None,
-                        linestyle=&#34;&#34;,
                     )
 
-            ax.set_xlabel(&#34;Body weight [kg]&#34;, fontdict=self.font)
-            ax.set_ylabel(
-                f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
-                fontdict=self.font,
-            )
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f&#34;fig_{pk_key}&#34;] = f
+            figures[f&#34;fig_{pk_key}&#34;] = chart
         return figures
 </code></pre>
   </div>
@@ -469,11 +471,10 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py">pkicg_bodyweight_scan.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bodyweight_scan.py">pkicg_bodyweight_scan.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -587,14 +588,31 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

@@ -1,6 +1,6 @@
-study	measurement_type	substance	tissue	group	intervention	mean	sd	unit
-Niemann2000	heart rate 	na	blood	all	PROP	50.0	8.0	1/min
-Niemann2000	vd_ss	indocyanine green	blood	all	ICG, APY, FEN	0.071	0.012	l/kg
-Niemann2000	vd_ss	indocyanine green	blood	all	PROP, ICG, APY, FEN	0.062	0.007	l/kg
-Niemann2000	clearance	indocyanine green	blood	all	ICG, APY, FEN	0.015	0.002	l/min/kg
-Niemann2000	clearance	indocyanine green	blood	all	PROP, ICG, APY, FEN	0.01	0.001	l/min/kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Niemann2000	all	NA	4	APY,FEN,ICG	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_APY_FEN_ICG_all	NA	NA	NA	0.015	NA	0.002	0.001	0.13333333333333333	NA	NA	NA	NA	NA	l/min/kg	CLE of Table 1, printed in mL/min/kg; the values are l/min/kg (Table 2: CLE 1.20 and 0.83 l/min at 80 kg). From the blood concentrations (plasma x (1 - hematocrit)).
+Niemann2000	all	NA	4	APY,FEN,ICG	vd_ss	sample mean	NA	indocyanine green	blood	NA	vd_ss_indocyanine_green_blood_APY_FEN_ICG_all	NA	NA	NA	0.071	NA	0.012	0.006	0.16901408450704228	NA	NA	NA	NA	NA	l/kg	VSS of Table 1, from the blood concentrations (plasma x (1 - hematocrit)).
+Niemann2000	all	NA	4	APY,FEN,ICG,PROP	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_APY_FEN_ICG_PROP_all	NA	NA	NA	0.01	NA	0.001	0.0005	0.1	NA	NA	NA	NA	NA	l/min/kg	CLE of Table 1, printed in mL/min/kg; the values are l/min/kg (Table 2: CLE 1.20 and 0.83 l/min at 80 kg). From the blood concentrations (plasma x (1 - hematocrit)).
+Niemann2000	all	NA	4	APY,FEN,ICG,PROP	vd_ss	sample mean	NA	indocyanine green	blood	NA	vd_ss_indocyanine_green_blood_APY_FEN_ICG_PROP_all	NA	NA	NA	0.062	NA	0.007	0.0035	0.11290322580645161	NA	NA	NA	NA	NA	l/kg	VSS of Table 1, from the blood concentrations (plasma x (1 - hematocrit)).
+Niemann2000	all	NA	4	PROP	heart rate	sample mean	NA	NA	blood	NA	heart_rate_blood_PROP_all	NA	NA	NA	50.0	NA	8.0	4.0	0.16	NA	NA	NA	NA	NA	1/min	NA

@@ -1,0 +1,37 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Gadano1997	all	451	NA	healthy	451.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	all	451	NA	overnight fast	451.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	all	451	NA	sex	451.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	all	451	NA	species	451.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	age	356.0	NA	NA	57.0	NA	NA	10.0	20.0	72.0	yr	NA
+Gadano1997	Cirrhosis	356	all	alcohol	120.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	alcohol	236.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	child-pugh score	86.0	NA	child-pugh class A	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	child-pugh score	196.0	NA	child-pugh class B	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	child-pugh score	74.0	NA	child-pugh class C	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	disease	80.0	NA	hepatitis	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	disease	356.0	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	disease	10.0	NA	pbc	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	healthy	356.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	overnight fast	356.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	sex	108.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	sex	248.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Cirrhosis	356	all	symptom	216.0	NA	ascites	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	T4 Cirrhosis	172	Cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Controls	59	all	age	59.0	NA	NA	46.0	NA	NA	11.0	18.0	67.0	yr	NA
+Gadano1997	Controls	59	all	disease	59.0	NA	chronic hepatitis	NA	NA	NA	NA	NA	NA	NA	persistent or moderate active chronic hepatitis B or C with normal liver architecture and without hepatic fibrosis (Methods)
+Gadano1997	Controls	59	all	healthy	59.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Controls	59	all	overnight fast	59.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Controls	59	all	sex	16.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Controls	59	all	sex	43.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	T4 Controls	4	Controls	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	age	36.0	NA	NA	59.0	NA	NA	13.0	21.0	72.0	yr	NA
+Gadano1997	Hepatic Fibrosis	36	all	alcohol	22.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	alcohol	14.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	disease	22.0	NA	hepatitis	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	disease	36.0	NA	liver fibrosis	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	healthy	36.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	overnight fast	36.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	sex	11.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	Hepatic Fibrosis	36	all	sex	25.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Gadano1997	T4 Hepatic Fibrosis	10	Hepatic Fibrosis	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

@@ -1,0 +1,19 @@
+{
+  "study": "Ma2008",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": "2021-03-31",
+  "pkdb_id": "PKDB00423",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Ma2008_Fig1.tsv": "f7b464724ddb1f53b71432512eb94e727fba1b5370708cf6dbe81fceb543efb6",
+    ".Ma2008_TabGroups.tsv": "0ea7e50263fb5fce945113ad15b02210a688e4ac0cd28ea8d65008904d0f34d8",
+    ".Ma2008_TabIndividuals.tsv": "4f28f2d175aada0cc60b4f2255be9f7e6dbe01fee7445f8ed75c0a93b90eecb4",
+    ".Ma2008_TabInterventions.tsv": "1fd1418e891bf0c1f3164c8ab7df0043f587c9f0c4a320daa2e46866a030dd08"
+  },
+  "versions": {}
+}

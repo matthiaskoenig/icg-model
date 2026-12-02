@@ -40,21 +40,15 @@ class Kamimori2000(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        fig_id = "Fig2A"
-        for substance, df in self.load_dataframes_by_substance(fig_id).items():
-            dset = DataSet.from_df(df, self.ureg)
-            if substance == "indocyanine green":
-                dset.unit_conversion("mean", 1 / self.Mr.icg)
-            for group in df.group.unique():
-                if "Follicular" in group:
-                    group_type = "Follicular"
-                elif "Ovulatory" in group:
-                    group_type = "Ovulatory"
-                else:
-                    group_type = "Luteal"
-                dsets[self.to_sid(f"{fig_id}_{substance} {group_type}")] = dset[
-                    dset.group == group
-                ]
+        # Fig 2A: the means of the phases (the individual profiles of the
+        # figure are not used)
+        fig_id = "Fig2"
+        df = self.load_dataframe(fig_id)
+        df = df[df.individual.isna() & (df.substance == "indocyanine green")]
+        dset = DataSet.from_df(df, self.ureg)
+        dset.unit_conversion("mean", 1 / self.Mr.icg)
+        for phase in ["Follicular", "Ovulatory", "Luteal"]:
+            dsets[f"{fig_id}_icg_{phase}"] = dset[dset.group == phase]
         return dsets
 
     @override
@@ -84,16 +78,12 @@ class Kamimori2000(ICGSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=self.to_sid(f"Fig2A_indocyanine green {phase}"),
+                    dataset=f"Fig2_icg_{phase}",
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",
                     # the smallest number of subjects of the time points
-                    count=int(
-                        self._datasets[self.to_sid(f"Fig2A_indocyanine green {phase}")][
-                            "count"
-                        ].min()
-                    ),
+                    count=int(self._datasets[f"Fig2_icg_{phase}"]["count"].min()),
                 ),
                 observable=FitData(
                     self, task="task_icg_iv", xid="time", yid="[Cve_icg]"
@@ -147,7 +137,7 @@ class Kamimori2000(ICGSimulationExperiment):
             ("Luteal", "green"),
         ]:
             plots[0].add_data(
-                dataset=self.to_sid(f"Fig2A_indocyanine green {phase}"),
+                dataset=f"Fig2_icg_{phase}",
                 xid="time",
                 yid="mean",
                 yid_sd="mean_sd",

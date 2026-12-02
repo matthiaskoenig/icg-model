@@ -1,20 +1,20 @@
-study	name	group_count	parent	measurement_type	choice	count
-Branch1976	all	26	na	species	homo sapiens	26
-Branch1976	all	26	na	overnight fast	Y	26
-Branch1976	all	26	na	sex	M	18
-Branch1976	all	26	na	sex	F	8
-Branch1976	all	26	all	healthy	N	20
-Branch1976	all	26	all	healthy	Y	6
-Branch1976	control	6	all	healthy	Y	6
-Branch1976	control	6	all	sex	M	4
-Branch1976	control	6	all	sex	F	2
-Branch1976	patients	20	all	healthy	N	20
-Branch1976	patients	20	all	sex	M	14
-Branch1976	patients	20	all	sex	F	6
-Branch1976	patients	20	all	disease	liver disease	20
-Branch1976	SerAlb<3	9	all	sex	M	6
-Branch1976	SerAlb<3	9	all	sex	F	3
-Branch1976	SerAlb>3	11	all	sex	M	8
-Branch1976	SerAlb>3	11	all	sex	F	3
-Branch1976	SerAlb>3 Shunt	6	SerAlb>3	sex	NR	6
-Branch1976	SerAlb>3 NoShunt	5	SerAlb>3	sex	NR	5
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Branch1976	all	26	NA	healthy	20	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	all	26	NA	healthy	6	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	all	26	NA	overnight fast	26	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	all	26	NA	sex	8	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	all	26	NA	sex	18	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	all	26	NA	species	26	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	control	6	all	healthy	6	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	control	6	all	sex	2	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	control	6	all	sex	4	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	patients	20	all	disease	20	NA	liver disease	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	patients	20	all	healthy	20	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	patients	20	all	sex	6	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	patients	20	all	sex	14	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	SerAlb<3	9	all	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	SerAlb<3	9	all	sex	6	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	SerAlb>3	11	all	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	SerAlb>3	11	all	sex	8	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	SerAlb>3 NoShunt	5	SerAlb>3	sex	5	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Branch1976	SerAlb>3 Shunt	6	SerAlb>3	sex	6	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA

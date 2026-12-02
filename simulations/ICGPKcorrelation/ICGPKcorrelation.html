@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -243,61 +243,55 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_icgpdr_vs_thalf_kel</span>
       <span class="exp">
-<a href="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg">svg</a>      </span>
+<a href="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg">svg</a><a href="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg" alt="fig_icgpdr_vs_thalf_kel">
-    </figure>
+    <figure data-figure="fig_icgpdr_vs_thalf_kel">
+  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg" alt="fig_icgpdr_vs_thalf_kel" width="461" height="346">  <script type="application/json" data-figure-spec="fig_icgpdr_vs_thalf_kel">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[3.57319,3.565429850047266,3.56751,3.56995,3.566500200560944,3.57861,3.57405,3.56749,3.57436,3.58216,3.59911,3.62417,3.66567,3.70471,3.7423,3.79893,3.84498,3.93549,4.21656,5.181206803898277],"y":[19.39858,19.440774596946746,19.42945,19.41613,19.43494,19.36918,19.3939,19.42956,19.39223,19.34997,19.25884,19.12567,18.90915,18.70987,18.52197,18.24585,18.02733,17.61275,16.4387,13.37810295544331]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[3.7260786774153445,3.72041,3.7126054545672122],"y":[18.602591103652117,18.63096,18.670100796927994]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr_vs_cl_kel</span>
       <span class="exp">
-<a href="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg">svg</a>      </span>
+<a href="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg">svg</a><a href="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg" alt="fig_icgpdr_vs_cl_kel">
-    </figure>
+    <figure data-figure="fig_icgpdr_vs_cl_kel">
+  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg" alt="fig_icgpdr_vs_cl_kel" width="461" height="346">  <script type="application/json" data-figure-spec="fig_icgpdr_vs_cl_kel">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[647.5636649432463,647.41,647.229,647.537,647.103,646.963,646.751,646.585,646.167,645.351,644.415,643.033,640.11,636.429,632.438,625.5503120470166,613.906,588.412,525.543,398.21954999021386],"y":[19.39858,19.440774596946746,19.42945,19.41613,19.43494,19.36918,19.3939,19.42956,19.39223,19.34997,19.25884,19.12567,18.90915,18.70987,18.52197,18.24585,18.02733,17.61275,16.4387,13.37810295544331]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[570.7269986124978,635.019,699.2197875505929],"y":[18.602591103652117,18.63096,18.670100796927994]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr_vs_icgr15</span>
       <span class="exp">
-<a href="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg">svg</a>      </span>
+<a href="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg">svg</a><a href="ICGPKcorrelation_fig_icgpdr_vs_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg" alt="fig_icgpdr_vs_icgr15">
-    </figure>
+    <figure data-figure="fig_icgpdr_vs_icgr15">
+  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg" alt="fig_icgpdr_vs_icgr15" width="461" height="346">  <script type="application/json" data-figure-spec="fig_icgpdr_vs_icgr15">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[5.8083,5.7202,5.64505,5.68971,5.644478182788318,5.75729,5.68829,5.7362,5.76772,5.80552,5.93386,6.17107,6.34262,6.60313,6.91618,7.23929,7.47201,7.92205,9.09897,13.404775348541111],"y":[19.39858,19.440774596946746,19.42945,19.41613,19.43494,19.36918,19.3939,19.42956,19.39223,19.34997,19.25884,19.12567,18.90915,18.70987,18.52197,18.24585,18.02733,17.61275,16.4387,13.37810295544331]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[6.81697,6.840967286528348,6.800080124890466],"y":[18.602591103652117,18.63096,18.670100796927994]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_thalf_kel_vs_cl_kel</span>
       <span class="exp">
-<a href="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg">svg</a>      </span>
+<a href="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg">svg</a><a href="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg" alt="fig_thalf_kel_vs_cl_kel">
-    </figure>
+    <figure data-figure="fig_thalf_kel_vs_cl_kel">
+  <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg" alt="fig_thalf_kel_vs_cl_kel" width="461" height="346">  <script type="application/json" data-figure-spec="fig_thalf_kel_vs_cl_kel">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[647.5636649432463,647.41,647.229,647.537,647.103,646.963,646.751,646.585,646.167,645.351,644.415,643.033,640.11,636.429,632.438,625.5503120470166,613.906,588.412,525.543,398.21954999021386],"y":[3.57319,3.565429850047266,3.56751,3.56995,3.566500200560944,3.57861,3.57405,3.56749,3.57436,3.58216,3.59911,3.62417,3.66567,3.70471,3.7423,3.79893,3.84498,3.93549,4.21656,5.181206803898277]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[570.7269986124978,635.019,699.2197875505929],"y":[3.7260786774153445,3.72041,3.7126054545672122]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_thalf_kel_vs_icgr15</span>
       <span class="exp">
-<a href="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg">svg</a>      </span>
+<a href="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg">svg</a><a href="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg" alt="fig_thalf_kel_vs_icgr15">
-    </figure>
+    <figure data-figure="fig_thalf_kel_vs_icgr15">
+  <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg" alt="fig_thalf_kel_vs_icgr15" width="461" height="346">  <script type="application/json" data-figure-spec="fig_thalf_kel_vs_icgr15">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[5.8083,5.7202,5.64505,5.68971,5.644478182788318,5.75729,5.68829,5.7362,5.76772,5.80552,5.93386,6.17107,6.34262,6.60313,6.91618,7.23929,7.47201,7.92205,9.09897,13.404775348541111],"y":[3.57319,3.565429850047266,3.56751,3.56995,3.566500200560944,3.57861,3.57405,3.56749,3.57436,3.58216,3.59911,3.62417,3.66567,3.70471,3.7423,3.79893,3.84498,3.93549,4.21656,5.181206803898277]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[6.81697,6.840967286528348,6.800080124890466],"y":[3.7260786774153445,3.72041,3.7126054545672122]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl_kel_vs_icgr15</span>
       <span class="exp">
-<a href="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg">svg</a>      </span>
+<a href="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg">svg</a><a href="ICGPKcorrelation_fig_cl_kel_vs_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg" alt="fig_cl_kel_vs_icgr15">
-    </figure>
+    <figure data-figure="fig_cl_kel_vs_icgr15">
+  <img loading="lazy" src="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg" alt="fig_cl_kel_vs_icgr15" width="461" height="346">  <script type="application/json" data-figure-spec="fig_cl_kel_vs_icgr15">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[5.8083,5.7202,5.64505,5.68971,5.644478182788318,5.75729,5.68829,5.7362,5.76772,5.80552,5.93386,6.17107,6.34262,6.60313,6.91618,7.23929,7.47201,7.92205,9.09897,13.404775348541111],"y":[647.5636649432463,647.41,647.229,647.537,647.103,646.963,646.751,646.585,646.167,645.351,644.415,643.033,640.11,636.429,632.438,625.5503120470166,613.906,588.412,525.543,398.21954999021386]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[6.81697,6.840967286528348,6.800080124890466],"y":[570.7269986124978,635.019,699.2197875505929]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -305,18 +299,18 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py">pk_correlation.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py">pk_correlation.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Correlation between the pharmacokinetic parameters of indocyanine green.&#34;&#34;&#34;
 
 from typing import override
 
-import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import INCH
 
 
 class ICGPKcorrelation(ICGSimulationExperiment):
@@ -361,11 +355,11 @@ class ICGPKcorrelation(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, Figure]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_pk()
 
-    def fig_icgpk_vs_pk(self) -&gt; dict[str, Figure]:
+    def fig_icgpk_vs_pk(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plot the parameters of the liver function test against each other.
 
         In a run over the draws of the fitted parameters the medians of the
@@ -384,31 +378,40 @@ class ICGPKcorrelation(ICGSimulationExperiment):
 
         for pk_key, corr_keys in plotmap.items():
             for corr_key in corr_keys:
-                f, ax = plt.subplots()
-                f.subplots_adjust(wspace=0.3, hspace=0.3)
+                # the default size and fonts of matplotlib but the bold labels
+                chart = Chart(
+                    6.4 * INCH,
+                    4.8 * INCH,
+                    fonts={
+                        &#34;label&#34;: self.font[&#34;size&#34;],
+                        &#34;label_weight&#34;: self.font[&#34;weight&#34;],
+                        &#34;tick&#34;: 10,
+                        &#34;legend&#34;: 10,
+                    },
+                )
+                plot = chart.plot(
+                    x=ChartAxis(
+                        label=f&#34;{self.pk_labels[corr_key]} [{self.pk_units[corr_key]}]&#34;
+                    ),
+                    y=ChartAxis(
+                        label=f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;
+                    ),
+                )
 
-                for sim_key, df in self.pk_dfs.items():
+                for k, (sim_key, df) in enumerate(self.pk_dfs.items()):
                     x, _, _ = self.pk_band(df, corr_key, self.pk_units[corr_key])
                     y, _, _ = self.pk_band(df, pk_key, self.pk_units[pk_key])
                     label_token = &#34;Dose&#34; if sim_key == &#34;scan_dose&#34; else &#34;Bodyweight&#34;
-                    ax.plot(
+                    plot.curve(
                         x,
                         y,
                         label=f&#34;Scan: {label_token}&#34;,
-                        marker=&#34;s&#34;,
-                        linestyle=&#34;-&#34;,
+                        marker=&#34;square&#34;,
+                        width=1.5,
+                        color=f&#34;C{k}&#34;,
                     )
-                ax.set_xlabel(
-                    f&#34;{self.pk_labels[corr_key]} [{self.pk_units[corr_key]}]&#34;,
-                    fontdict=self.font,
-                )
-                ax.set_ylabel(
-                    f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
-                    fontdict=self.font,
-                )
-                ax.legend()
 
-                figures[f&#34;fig_{pk_key}_vs_{corr_key}&#34;] = f
+                figures[f&#34;fig_{pk_key}_vs_{corr_key}&#34;] = chart
         return figures
 </code></pre>
   </div>
@@ -417,11 +420,10 @@ class ICGPKcorrelation(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py">pk_correlation.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pk_correlation.py">pk_correlation.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -535,14 +537,31 @@ class ICGPKcorrelation(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

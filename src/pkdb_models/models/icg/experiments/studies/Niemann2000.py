@@ -58,23 +58,20 @@ class Niemann2000(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        fig_id = "Fig2B"
-        for substance, df in self.load_dataframes_by_substance(fig_id).items():
-            if substance != "indocyanine green":
-                continue
-            # the data are blood concentrations, the plasma concentrations of
-            # the paper times (1 - Hct); back to plasma, the observable
-            df["value"] = df["value"] / (1 - self.hematocrit)
-            dset = DataSet.from_df(df, self.ureg)
-            dset.unit_conversion("value", 1 / self.Mr.icg)
-            for intervention, suffix in [
-                ("ICG, APY, FEN", ""),
-                ("PROP, ICG, APY, FEN", "_propranolol"),
-            ]:
-                # only the data points after the mixing (> 2 min)
-                dsets[self.to_sid(f"{fig_id}_{substance}{suffix}")] = dset[
-                    (dset.intervention == intervention) & (dset.time >= 2.0)
-                ]
+        # Fig 2B: the curves of 10 min (labels Control and Propranolol; the
+        # curves "... Short" are the first minutes of Fig 2A)
+        df = self.load_dataframe("Fig2")
+        df = df[df.substance == "indocyanine green"].copy()
+        # the data are blood concentrations, the plasma concentrations of the
+        # paper times (1 - Hct); back to plasma, the observable
+        df["value"] = df["value"] / (1 - self.hematocrit)
+        dset = DataSet.from_df(df, self.ureg)
+        dset.unit_conversion("value", 1 / self.Mr.icg)
+        for label, suffix in [("Control", ""), ("Propranolol", "_propranolol")]:
+            # only the data points after the mixing (> 2 min)
+            dsets[f"Fig2B_indocyanine_green{suffix}"] = dset[
+                (dset.label == label) & (dset.time >= 2.0)
+            ]
         return dsets
 
     def _simulation(self, changes: dict[str, Quantity]) -> Simulation:

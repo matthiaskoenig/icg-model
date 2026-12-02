@@ -1,0 +1,19 @@
+{
+  "study": "Moeller1998",
+  "collected": "2021-03-12",
+  "dating": "git",
+  "dating_commit": "f1037579790d00409199595bacbaffb5f9a8e106",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00409",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Moeller1998_Tab2.tsv": "ee671556c6847aa20061cf1b59140ab8f7a51438491f36d6f6a6c6343ae120b5",
+    ".Moeller1998_TabGroups.tsv": "0e42c6933dda56c9d2e816410dac3c0a9cfac8e052b76e6948704bff4ced958b",
+    ".Moeller1998_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Moeller1998_TabInterventions.tsv": "a5a66d25d152f8101740e55d880b37b49b5ab8ef5537a1b61983dbc96b6f9e33"
+  },
+  "versions": {}
+}

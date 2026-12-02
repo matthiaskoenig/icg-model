@@ -1,0 +1,23 @@
+{
+  "study": "Meijer1988",
+  "collected": "2020-06-27",
+  "dating": "git",
+  "dating_commit": "c6b8cc078ef52c6d0f486a93099ddef0eb270fac",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00408",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Meijer1988_Fig2.tsv": "3eee2d9d38dca808db195ad40f3bae9379dd8bbfdbbdf6968ab1279e4fcd907c",
+    ".Meijer1988_Fig3.tsv": "42f851757f37ce94beb847557ed28e3444a7adf1c5cbba26fe9a48f2aadefdc8",
+    ".Meijer1988_Fig4.tsv": "b5754db2ad374e477e3fc278082e0ccd30202f9bbd8022998f81530378911f9c",
+    ".Meijer1988_Tab1.tsv": "36010594c92a5de11ec811f40b8a6c750eafd86c354983d0a2dce8dab5804938",
+    ".Meijer1988_Tab2.tsv": "e340900227d9393f4418f2ecebd2ceaa67def5591bc22698a8b36761a91f41cf",
+    ".Meijer1988_TabGroups.tsv": "3a07e80a54ada84965cbe0775eb4637c44c4d3c73d31ef0002e33392a8116b17",
+    ".Meijer1988_TabIndividuals.tsv": "addb4613008659898e4d382136a0c6d5d0a96689b3256865e2f982dbfd764bab",
+    ".Meijer1988_TabInterventions.tsv": "fe85e175a8dca2534e4efaf4e78cbbf2bdb5ba2117f0db0944007edfbaf68324"
+  },
+  "versions": {}
+}

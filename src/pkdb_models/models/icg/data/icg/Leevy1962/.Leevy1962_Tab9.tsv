@@ -1,7 +1,13 @@
-study	individual	intervention	measurement	substance	tissue	value	unit	time	time_unit	comments	count
-Leevy1962	S50	ICG0.15	extraction_ratio	indocyanine green	plasma	69.0	percent	8	min	time is not reported, samples every 2 min for 14 min, the middle 8 min is set for the simulation experiment	1
-Leevy1962	S50	ICG0.25	extraction_ratio	indocyanine green	plasma	68.0	percent	8	min	time is not reported, samples every 2 min for 14 min, the middle 8 min is set for the simulation experiment	1
-Leevy1962	S50	ICG0.5	extraction_ratio	indocyanine green	plasma	67.0	percent	8	min	time is not reported, samples every 2 min for 14 min, the middle 8 min is set for the simulation experiment	1
-Leevy1962	S51	ICG0.15	extraction_ratio	indocyanine green	plasma	74.8	percent	8	min	time is not reported, samples every 2 min for 14 min, the middle 8 min is set for the simulation experiment	1
-Leevy1962	S51	ICG0.25	extraction_ratio	indocyanine green	plasma	77.1	percent	8	min	time is not reported, samples every 2 min for 14 min, the middle 8 min is set for the simulation experiment	1
-Leevy1962	S51	ICG0.5	extraction_ratio	indocyanine green	plasma	81.2	percent	8	min	time is not reported, samples every 2 min for 14 min, the middle 8 min is set for the simulation experiment	1
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leevy1962	controls	S50	1	ICG0.5	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG0_5_S50	NA	NA	67.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S50	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_S50	NA	NA	18.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Disappearance rate of Table IX, printed in %, taken as the per cent disappearance rate per minute.
+Leevy1962	controls	S50	1	ICG0.15	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG0_15_S50	NA	NA	69.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S50	1	ICG0.15	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_15_S50	NA	NA	17.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Disappearance rate of Table IX, printed in %, taken as the per cent disappearance rate per minute.
+Leevy1962	controls	S50	1	ICG0.25	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG0_25_S50	NA	NA	68.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S50	1	ICG0.25	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_25_S50	NA	NA	19.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Disappearance rate of Table IX, printed in %, taken as the per cent disappearance rate per minute.
+Leevy1962	controls	S51	1	ICG0.5	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG0_5_S51	NA	NA	81.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S51	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_S51	NA	NA	19.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Disappearance rate of Table IX, printed in %, taken as the per cent disappearance rate per minute.
+Leevy1962	controls	S51	1	ICG0.15	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG0_15_S51	NA	NA	74.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S51	1	ICG0.15	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_15_S51	NA	NA	19.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Disappearance rate of Table IX, printed in %, taken as the per cent disappearance rate per minute.
+Leevy1962	controls	S51	1	ICG0.25	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG0_25_S51	NA	NA	77.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S51	1	ICG0.25	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_25_S51	NA	NA	20.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	Disappearance rate of Table IX, printed in %, taken as the per cent disappearance rate per minute.

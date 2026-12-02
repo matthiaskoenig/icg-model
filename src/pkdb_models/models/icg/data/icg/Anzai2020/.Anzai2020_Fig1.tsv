@@ -1,39 +1,39 @@
-study	individual	intervention	measurement	tissue	substance	value	unit	label	group
-Anzai2020	W1	ICG	retention ratio	plasma	indocyanine green	3.7543294	percent	Fig1_r15	wildtype
-Anzai2020	W2	ICG	retention ratio	plasma	indocyanine green	4.419185	percent	Fig1_r15	wildtype
-Anzai2020	W3	ICG	retention ratio	plasma	indocyanine green	4.8713055	percent	Fig1_r15	wildtype
-Anzai2020	W4	ICG	retention ratio	plasma	indocyanine green	6.370986	percent	Fig1_r15	wildtype
-Anzai2020	W5	ICG	retention ratio	plasma	indocyanine green	6.8754888	percent	Fig1_r15	wildtype
-Anzai2020	W6	ICG	retention ratio	plasma	indocyanine green	7.4817348	percent	Fig1_r15	wildtype
-Anzai2020	W7	ICG	retention ratio	plasma	indocyanine green	7.5467553	percent	Fig1_r15	wildtype
-Anzai2020	W8	ICG	retention ratio	plasma	indocyanine green	9.099734	percent	Fig1_r15	wildtype
-Anzai2020	W9	ICG	retention ratio	plasma	indocyanine green	10.7730465	percent	Fig1_r15	wildtype
-Anzai2020	W10	ICG	retention ratio	plasma	indocyanine green	12.047444	percent	Fig1_r15	wildtype
-Anzai2020	W11	ICG	retention ratio	plasma	indocyanine green	12.106146	percent	Fig1_r15	wildtype
-Anzai2020	W12	ICG	retention ratio	plasma	indocyanine green	12.3322525	percent	Fig1_r15	wildtype
-Anzai2020	W13	ICG	retention ratio	plasma	indocyanine green	14.277734	percent	Fig1_r15	wildtype
-Anzai2020	Het1	ICG	retention ratio	plasma	indocyanine green	3.8340023	percent	Fig1_r15	heterozygote
-Anzai2020	Het2	ICG	retention ratio	plasma	indocyanine green	4.44327	percent	Fig1_r15	heterozygote
-Anzai2020	Het3	ICG	retention ratio	plasma	indocyanine green	5.671422	percent	Fig1_r15	heterozygote
-Anzai2020	Het4	ICG	retention ratio	plasma	indocyanine green	14.413269	percent	Fig1_r15	heterozygote
-Anzai2020	Het5	ICG	retention ratio	plasma	indocyanine green	16.361864	percent	Fig1_r15	heterozygote
-Anzai2020	Homo1	ICG	retention ratio	plasma	indocyanine green	79.86045	percent	Fig1_r15	homozygote
-Anzai2020	W1	ICG	kel	plasma	indocyanine green	0.1484192	1/min	Fig1_kel	wildtype
-Anzai2020	W2	ICG	kel	plasma	indocyanine green	0.15462975	1/min	Fig1_kel	wildtype
-Anzai2020	W3	ICG	kel	plasma	indocyanine green	0.16231982	1/min	Fig1_kel	wildtype
-Anzai2020	W4	ICG	kel	plasma	indocyanine green	0.16333511	1/min	Fig1_kel	wildtype
-Anzai2020	W5	ICG	kel	plasma	indocyanine green	0.17607255	1/min	Fig1_kel	wildtype
-Anzai2020	W6	ICG	kel	plasma	indocyanine green	0.17926635	1/min	Fig1_kel	wildtype
-Anzai2020	W7	ICG	kel	plasma	indocyanine green	0.18427514	1/min	Fig1_kel	wildtype
-Anzai2020	W8	ICG	kel	plasma	indocyanine green	0.18931277	1/min	Fig1_kel	wildtype
-Anzai2020	W9	ICG	kel	plasma	indocyanine green	0.21125837	1/min	Fig1_kel	wildtype
-Anzai2020	W10	ICG	kel	plasma	indocyanine green	0.21111019	1/min	Fig1_kel	wildtype
-Anzai2020	W11	ICG	kel	plasma	indocyanine green	0.217134	1/min	Fig1_kel	wildtype
-Anzai2020	W12	ICG	kel	plasma	indocyanine green	0.238084	1/min	Fig1_kel	wildtype
-Anzai2020	W13	ICG	kel	plasma	indocyanine green	0.23941451	1/min	Fig1_kel	wildtype
-Anzai2020	Het1	ICG	kel	plasma	indocyanine green	0.1341018	1/min	Fig1_kel	heterozygote
-Anzai2020	Het2	ICG	kel	plasma	indocyanine green	0.14264901	1/min	Fig1_kel	heterozygote
-Anzai2020	Het3	ICG	kel	plasma	indocyanine green	0.2101909	1/min	Fig1_kel	heterozygote
-Anzai2020	Het4	ICG	kel	plasma	indocyanine green	0.23080543	1/min	Fig1_kel	heterozygote
-Anzai2020	Het5	ICG	kel	plasma	indocyanine green	0.24840292	1/min	Fig1_kel	heterozygote
-Anzai2020	Homo1	ICG	kel	plasma	indocyanine green	0.018555071	1/min	Fig1_kel	homozygote
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Anzai2020	heterozygote	Het1	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Het1	NA	NA	0.1341018	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	heterozygote	Het1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Het1	NA	NA	3.8340023	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	heterozygote	Het2	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Het2	NA	NA	0.14264901	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	heterozygote	Het2	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Het2	NA	NA	4.44327	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	heterozygote	Het3	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Het3	NA	NA	0.2101909	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	heterozygote	Het3	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Het3	NA	NA	5.671422	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	heterozygote	Het4	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Het4	NA	NA	0.23080543	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	heterozygote	Het4	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Het4	NA	NA	14.413269	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	heterozygote	Het5	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Het5	NA	NA	0.24840292	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	heterozygote	Het5	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Het5	NA	NA	16.361864	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	all	Homo1	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_Homo1	NA	NA	0.018555071	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	all	Homo1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_Homo1	NA	NA	79.86045	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W1	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W1	NA	NA	0.1484192	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W1	NA	NA	3.7543294	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W2	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W2	NA	NA	0.15462975	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W2	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W2	NA	NA	4.419185	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W3	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W3	NA	NA	0.16231982	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W3	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W3	NA	NA	4.8713055	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W4	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W4	NA	NA	0.16333511	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W4	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W4	NA	NA	6.370986	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W5	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W5	NA	NA	0.17607255	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W5	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W5	NA	NA	6.8754888	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W6	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W6	NA	NA	0.17926635	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W6	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W6	NA	NA	7.4817348	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W7	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W7	NA	NA	0.18427514	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W7	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W7	NA	NA	7.5467553	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W8	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W8	NA	NA	0.18931277	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W8	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W8	NA	NA	9.099734	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W9	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W9	NA	NA	0.21125837	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W9	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W9	NA	NA	10.7730465	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W10	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W10	NA	NA	0.21111019	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W10	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W10	NA	NA	12.047444	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W11	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W11	NA	NA	0.217134	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W11	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W11	NA	NA	12.106146	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W12	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W12	NA	NA	0.238084	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W12	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W12	NA	NA	12.3322525	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Anzai2020	wildtype	W13	1	ICG	kel	NA	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_W13	NA	NA	0.23941451	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Anzai2020	wildtype	W13	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_W13	NA	NA	14.277734	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

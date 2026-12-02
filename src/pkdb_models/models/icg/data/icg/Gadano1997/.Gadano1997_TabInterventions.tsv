@@ -1,0 +1,6 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Gadano1997	Cir Inf1	0.0	NA	min	NA	NA	iv	constant infusion	qualitative dosing	NA	indocyanine green	4.0	mg/min	NA
+Gadano1997	Cir Inf2	3.0	NA	min	NA	NA	iv	constant infusion	qualitative dosing	NA	indocyanine green	0.4	mg/min	NA
+Gadano1997	Fib/Con Inf1	0.0	NA	min	NA	NA	iv	constant infusion	qualitative dosing	NA	indocyanine green	4.0	mg/min	NA
+Gadano1997	Fib/Con Inf2	6.0	NA	min	NA	NA	iv	constant infusion	qualitative dosing	NA	indocyanine green	0.8	mg/min	NA
+Gadano1997	MEP	-20.0	NA	min	NA	NA	intramuscular	single dose	qualitative dosing	NA	meperidine	50.0	mg	NA

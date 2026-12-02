@@ -54,8 +54,12 @@ class Keiding1993(ICGSimulationExperiment):
         dsets = {}
         df = self.load_dataframe("Fig1")
         # the first period, before the infusion of dextran
-        df = df[df.comment != "after macrodex infusion"]
-        for label in ["er", "ar", "hv"]:
+        df_interventions = self.load_dataframe("TabInterventions")
+        start_dextran = df_interventions.set_index("name").time["Macrodex"]
+        df = df[df.time < start_dextran]
+        # the hepatic venous concentrations are not in the data (no tissue
+        # term), only the extraction ratio computed from them
+        for label in ["er", "ar"]:
             dsets[self.to_sid(f"Fig1_ICG_{label}")] = DataSet.from_df(
                 df[df.label == f"Fig1_{label}"], self.ureg
             )
@@ -122,16 +126,6 @@ class Keiding1993(ICGSimulationExperiment):
                     count="count",
                     label="Keiding 1993 ar cirrhosis",
                     color="red",
-                )
-                plots[0].add_data(
-                    dataset="Fig1_ICG_hv",
-                    xid="time",
-                    yid="value",
-                    xunit=self.unit_time,
-                    yunit=self.unit_icg,
-                    count="count",
-                    label="Keiding 1993 hv cirrhosis",
-                    color="blue",
                 )
             else:
                 plots[0].set_yaxis("ICG extraction ratio", self.unit_er)

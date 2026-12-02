@@ -1,77 +1,86 @@
-study	individual	measurement_type	substance	tissue	intervention	label	time	value	time_unit	unit
-Kamimori2000	F2	concentration	indocyanine green	plasma	ICG	F2_ICG	5.012136	5.7906976	min	microg/ml
-Kamimori2000	F2	concentration	indocyanine green	plasma	ICG	F2_ICG	10.024272	1.2790698	min	microg/ml
-Kamimori2000	F2	concentration	indocyanine green	plasma	ICG	F2_ICG	14.951456	0.4883721	min	microg/ml
-Kamimori2000	F2	concentration	indocyanine green	plasma	ICG	F2_ICG	20.048544	0.046511628	min	microg/ml
-Kamimori2000	F3	concentration	indocyanine green	plasma	ICG	F3_ICG	5.012136	3.6976745	min	microg/ml
-Kamimori2000	F3	concentration	indocyanine green	plasma	ICG	F3_ICG	10.024272	1.0465117	min	microg/ml
-Kamimori2000	F3	concentration	indocyanine green	plasma	ICG	F3_ICG	14.951456	0.27906978	min	microg/ml
-Kamimori2000	F4	concentration	indocyanine green	plasma	ICG	F4_ICG	10.024272	5.0465117	min	microg/ml
-Kamimori2000	F4	concentration	indocyanine green	plasma	ICG	F4_ICG	14.951456	1.8837209	min	microg/ml
-Kamimori2000	F4	concentration	indocyanine green	plasma	ICG	F4_ICG	19.963593	1.3023256	min	microg/ml
-Kamimori2000	F4	concentration	indocyanine green	plasma	ICG	F4_ICG	29.987864	1.1395348	min	microg/ml
-Kamimori2000	F8	concentration	indocyanine green	plasma	ICG	F8_ICG	4.9271846	4.581395	min	microg/ml
-Kamimori2000	F8	concentration	indocyanine green	plasma	ICG	F8_ICG	10.024272	0.7209302	min	microg/ml
-Kamimori2000	F8	concentration	indocyanine green	plasma	ICG	F8_ICG	15.036407	0.093023255	min	microg/ml
-Kamimori2000	F9	concentration	indocyanine green	plasma	ICG	F9_ICG	5.012136	5.0	min	microg/ml
-Kamimori2000	F9	concentration	indocyanine green	plasma	ICG	F9_ICG	10.109223	1.6744186	min	microg/ml
-Kamimori2000	F9	concentration	indocyanine green	plasma	ICG	F9_ICG	14.951456	0.4883721	min	microg/ml
-Kamimori2000	F12	concentration	indocyanine green	plasma	ICG	F12_ICG	5.012136	6.7906976	min	microg/ml
-Kamimori2000	F12	concentration	indocyanine green	plasma	ICG	F12_ICG	10.024272	1.8837209	min	microg/ml
-Kamimori2000	F12	concentration	indocyanine green	plasma	ICG	F12_ICG	15.036407	0.7209302	min	microg/ml
-Kamimori2000	F12	concentration	indocyanine green	plasma	ICG	F12_ICG	20.048544	0.30232558	min	microg/ml
-Kamimori2000	F12	concentration	indocyanine green	plasma	ICG	F12_ICG	29.987864	0.11627907	min	microg/ml
-Kamimori2000	F13	concentration	indocyanine green	plasma	ICG	F13_ICG	5.012136	5.0930233	min	microg/ml
-Kamimori2000	F13	concentration	indocyanine green	plasma	ICG	F13_ICG	10.024272	0.55813956	min	microg/ml
-Kamimori2000	F13	concentration	indocyanine green	plasma	ICG	F13_ICG	15.036407	0.023255814	min	microg/ml
-Kamimori2000	O1	concentration	indocyanine green	plasma	ICG	O1_ICG	5.084746	5.6811595	min	microg/ml
-Kamimori2000	O1	concentration	indocyanine green	plasma	ICG	O1_ICG	10.0	2.0173912	min	microg/ml
-Kamimori2000	O1	concentration	indocyanine green	plasma	ICG	O1_ICG	15.0	0.742029	min	microg/ml
-Kamimori2000	O1	concentration	indocyanine green	plasma	ICG	O1_ICG	20.0	0.20869565	min	microg/ml
-Kamimori2000	O1	concentration	indocyanine green	plasma	ICG	O1_ICG	30.0	0.09275363	min	microg/ml
-Kamimori2000	O2	concentration	indocyanine green	plasma	ICG	O2_ICG	5.0	4.846377	min	microg/ml
-Kamimori2000	O2	concentration	indocyanine green	plasma	ICG	O2_ICG	10.0	2.0173912	min	microg/ml
-Kamimori2000	O2	concentration	indocyanine green	plasma	ICG	O2_ICG	15.0	0.30144927	min	microg/ml
-Kamimori2000	O4	concentration	indocyanine green	plasma	ICG	O4_ICG	5.084746	3.942029	min	microg/ml
-Kamimori2000	O4	concentration	indocyanine green	plasma	ICG	O4_ICG	10.0	0.8347826	min	microg/ml
-Kamimori2000	O4	concentration	indocyanine green	plasma	ICG	O4_ICG	15.0	0.09275363	min	microg/ml
-Kamimori2000	O7	concentration	indocyanine green	plasma	ICG	O7_ICG	5.0	4.3362317	min	microg/ml
-Kamimori2000	O7	concentration	indocyanine green	plasma	ICG	O7_ICG	10.0	1.2985507	min	microg/ml
-Kamimori2000	O7	concentration	indocyanine green	plasma	ICG	O7_ICG	14.915255	0.32463768	min	microg/ml
-Kamimori2000	O9	concentration	indocyanine green	plasma	ICG	O9_ICG	5.0	5.7971015	min	microg/ml
-Kamimori2000	O9	concentration	indocyanine green	plasma	ICG	O9_ICG	10.0	1.6695652	min	microg/ml
-Kamimori2000	O9	concentration	indocyanine green	plasma	ICG	O9_ICG	15.0	0.4173913	min	microg/ml
-Kamimori2000	O12	concentration	indocyanine green	plasma	ICG	O12_ICG	5.0	5.402899	min	microg/ml
-Kamimori2000	O12	concentration	indocyanine green	plasma	ICG	O12_ICG	10.0	2.0405798	min	microg/ml
-Kamimori2000	O12	concentration	indocyanine green	plasma	ICG	O12_ICG	14.915255	0.25507247	min	microg/ml
-Kamimori2000	O13	concentration	indocyanine green	plasma	ICG	O13_ICG	5.0	4.8231883	min	microg/ml
-Kamimori2000	O13	concentration	indocyanine green	plasma	ICG	O13_ICG	10.0	0.8811594	min	microg/ml
-Kamimori2000	O13	concentration	indocyanine green	plasma	ICG	O13_ICG	14.915255	0.18550725	min	microg/ml
-Kamimori2000	O13	concentration	indocyanine green	plasma	ICG	O13_ICG	20.084745	0.046376813	min	microg/ml
-Kamimori2000	O13	concentration	indocyanine green	plasma	ICG	O13_ICG	29.915255	0.069565214	min	microg/ml
-Kamimori2000	L1	concentration	indocyanine green	plasma	ICG	L1_ICG	5.1358094	5.7539067	min	microg/ml
-Kamimori2000	L1	concentration	indocyanine green	plasma	ICG	L1_ICG	10.097819	1.473117	min	microg/ml
-Kamimori2000	L1	concentration	indocyanine green	plasma	ICG	L1_ICG	15.005042	0.5681295	min	microg/ml
-Kamimori2000	L1	concentration	indocyanine green	plasma	ICG	L1_ICG	20.001114	0.12551698	min	microg/ml
-Kamimori2000	L2	concentration	indocyanine green	plasma	ICG	L2_ICG	5.0438824	4.9447083	min	microg/ml
-Kamimori2000	L2	concentration	indocyanine green	plasma	ICG	L2_ICG	10.011227	1.265079	min	microg/ml
-Kamimori2000	L2	concentration	indocyanine green	plasma	ICG	L2_ICG	15.00299	0.336914	min	microg/ml
-Kamimori2000	L2	concentration	indocyanine green	plasma	ICG	L2_ICG	20.00132	0.14863853	min	microg/ml
-Kamimori2000	L2	concentration	indocyanine green	plasma	ICG	L2_ICG	30.00126	0.14203237	min	microg/ml
-Kamimori2000	L3	concentration	indocyanine green	plasma	ICG	L3_ICG	5.1337576	5.5226912	min	microg/ml
-Kamimori2000	L3	concentration	indocyanine green	plasma	ICG	L3_ICG	10.180102	1.1956024	min	microg/ml
-Kamimori2000	L3	concentration	indocyanine green	plasma	ICG	L3_ICG	15.000527	0.059455413	min	microg/ml
-Kamimori2000	L6	concentration	indocyanine green	plasma	ICG	L6_ICG	5.1362195	5.80015	min	microg/ml
-Kamimori2000	L6	concentration	indocyanine green	plasma	ICG	L6_ICG	10.096177	1.2881446	min	microg/ml
-Kamimori2000	L6	concentration	indocyanine green	plasma	ICG	L6_ICG	15.00299	0.336914	min	microg/ml
-Kamimori2000	L7	concentration	indocyanine green	plasma	ICG	L7_ICG	5.1222663	4.2278843	min	microg/ml
-Kamimori2000	L7	concentration	indocyanine green	plasma	ICG	L7_ICG	10.094536	1.1031722	min	microg/ml
-Kamimori2000	L7	concentration	indocyanine green	plasma	ICG	L7_ICG	14.919065	0.42945617	min	microg/ml
-Kamimori2000	L9	concentration	indocyanine green	plasma	ICG	L9_ICG	5.037316	4.2048187	min	microg/ml
-Kamimori2000	L9	concentration	indocyanine green	plasma	ICG	L9_ICG	10.103154	2.0742772	min	microg/ml
-Kamimori2000	L9	concentration	indocyanine green	plasma	ICG	L9_ICG	15.007504	0.8455881	min	microg/ml
-Kamimori2000	L9	concentration	indocyanine green	plasma	ICG	L9_ICG	20.00173	0.19488163	min	microg/ml
-Kamimori2000	L12	concentration	indocyanine green	plasma	ICG	L12_ICG	5.1388874	6.10073	min	microg/ml
-Kamimori2000	L12	concentration	indocyanine green	plasma	ICG	L12_ICG	10.02518	2.8373444	min	microg/ml
-Kamimori2000	L12	concentration	indocyanine green	plasma	ICG	L12_ICG	15.006888	0.7762234	min	microg/ml
-Kamimori2000	L12	concentration	indocyanine green	plasma	ICG	L12_ICG	20.001934	0.21800318	min	microg/ml
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Kamimori2000	Follicular	F2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F2_ICG	5.0	min	5.7906976	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F2_ICG	10.0	min	1.2790698	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F2_ICG	15.0	min	0.4883721	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F2_ICG	20.0	min	0.046511628	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F3	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F3_ICG	5.0	min	3.6976745	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F3	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F3_ICG	10.0	min	1.0465117	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F3	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F3_ICG	15.0	min	0.27906978	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F4_ICG	10.0	min	5.0465117	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F4_ICG	15.0	min	1.8837209	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F4_ICG	20.0	min	1.3023256	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F4_ICG	30.0	min	1.1395348	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F8	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F8_ICG	5.0	min	4.581395	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F8	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F8_ICG	10.0	min	0.7209302	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F8	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F8_ICG	15.0	min	0.093023255	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F9_ICG	5.0	min	5.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F9_ICG	10.0	min	1.6744186	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F9_ICG	15.0	min	0.4883721	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F12_ICG	5.0	min	6.7906976	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F12_ICG	10.0	min	1.8837209	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F12_ICG	15.0	min	0.7209302	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F12_ICG	20.0	min	0.30232558	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F12_ICG	30.0	min	0.11627907	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F13_ICG	5.0	min	5.0930233	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F13_ICG	10.0	min	0.55813956	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	F13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	F13_ICG	15.0	min	0.023255814	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Follicular	NA	6	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Follicular_ICG	5.0	min	NA	5.16	NA	1.05453426211944	0.43051180974583264	0.20436710506190697	3.6976745	6.7906976	NA	NA	NA	microg/ml	Mean, SD, min and max of the 6 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Follicular	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Follicular_ICG	10.0	min	NA	1.74	NA	1.53223875455462	0.5791318133895517	0.8805969853762184	0.55813956	5.0465117	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Follicular	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Follicular_ICG	15.0	min	NA	0.57	NA	0.628890566404875	0.23769829151169297	1.1033167831664474	0.023255814	1.8837209	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Luteal	L1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L1_ICG	5.0	min	5.7539067	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L1_ICG	10.0	min	1.473117	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L1_ICG	15.0	min	0.5681295	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L1_ICG	20.0	min	0.12551698	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L2_ICG	5.0	min	4.9447083	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L2_ICG	10.0	min	1.265079	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L2_ICG	15.0	min	0.336914	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L2_ICG	20.0	min	0.14863853	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L2_ICG	30.0	min	0.14203237	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L3	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L3_ICG	5.0	min	5.5226912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L3	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L3_ICG	10.0	min	1.1956024	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L3	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L3_ICG	15.0	min	0.059455413	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L6	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L6_ICG	5.0	min	5.80015	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L6	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L6_ICG	10.0	min	1.2881446	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L6	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L6_ICG	15.0	min	0.336914	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L7	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L7_ICG	5.0	min	4.2278843	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L7	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L7_ICG	10.0	min	1.1031722	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L7	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L7_ICG	15.0	min	0.42945617	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L9_ICG	5.0	min	4.2048187	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L9_ICG	10.0	min	2.0742772	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L9_ICG	15.0	min	0.8455881	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L9_ICG	20.0	min	0.19488163	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L12_ICG	5.0	min	6.10073	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L12_ICG	10.0	min	2.8373444	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L12_ICG	15.0	min	0.7762234	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	L12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	L12_ICG	20.0	min	0.21800318	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Luteal	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Luteal_ICG	5.0	min	NA	5.22	NA	0.772396505111806	0.29193843800875263	0.14796867914019274	4.2048187	6.10073	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Luteal	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Luteal_ICG	10.0	min	NA	1.61	NA	0.631356696844722	0.23863040120376175	0.3921470166737403	1.1031722	2.8373444	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Luteal	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Luteal_ICG	15.0	min	NA	0.48	NA	0.27371571387365	0.10345481554859855	0.5702410705701042	0.059455413	0.8455881	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Ovulatory	O1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O1_ICG	5.0	min	5.6811595	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O1_ICG	10.0	min	2.0173912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O1_ICG	15.0	min	0.742029	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O1_ICG	20.0	min	0.20869565	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O1	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O1_ICG	30.0	min	0.09275363	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O2_ICG	5.0	min	4.846377	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O2_ICG	10.0	min	2.0173912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O2	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O2_ICG	15.0	min	0.30144927	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O4_ICG	5.0	min	3.942029	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O4_ICG	10.0	min	0.8347826	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O4	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O4_ICG	15.0	min	0.09275363	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O7	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O7_ICG	5.0	min	4.3362317	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O7	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O7_ICG	10.0	min	1.2985507	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O7	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O7_ICG	15.0	min	0.32463768	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O9_ICG	5.0	min	5.7971015	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O9_ICG	10.0	min	1.6695652	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O9	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O9_ICG	15.0	min	0.4173913	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O12_ICG	5.0	min	5.402899	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O12_ICG	10.0	min	2.0405798	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O12	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O12_ICG	15.0	min	0.25507247	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O13_ICG	5.0	min	4.8231883	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O13_ICG	10.0	min	0.8811594	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O13_ICG	15.0	min	0.18550725	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O13_ICG	20.0	min	0.046376813	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	O13	1	ICG	concentration	NA	NA	indocyanine green	plasma	NA	O13_ICG	30.0	min	0.069565214	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	microg/ml	NA
+Kamimori2000	Ovulatory	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Ovulatory_ICG	5.0	min	NA	4.98	NA	0.691887767453773	0.2615089954071961	0.1389332866373038	3.942029	5.7971015	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Ovulatory	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Ovulatory_ICG	10.0	min	NA	1.54	NA	0.534292643006241	0.20194363724656106	0.3469432746793773	0.8347826	2.0405798	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.
+Kamimori2000	Ovulatory	NA	7	ICG	concentration	sample mean	NA	indocyanine green	plasma	NA	Ovulatory_ICG	15.0	min	NA	0.33	NA	0.20857292860293206	0.07883315704339838	0.6320391775846426	0.09275363	0.742029	NA	NA	NA	microg/ml	Mean, SD, min and max of the 7 subjects plotted at this time in Fig 2, computed by the curator from the digitized curves; the paper prints no means. Means at 20 and 30 min are left out: only 1 - 4 of the 7 subjects have a value there.

@@ -3,13 +3,13 @@
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class ICGPKLiverVolumeScan(ICGSimulationExperiment):
@@ -22,21 +22,29 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        df = self.load_dataframe("Fig1B", study="Roberts1976")
-        for measurement in df.measurement.unique():
-            df_subset = df.copy()[df.measurement == measurement]
-            dset = DataSet.from_df(df_subset, self.ureg)
-            dsets[self.to_sid(f"Roberts1976_{measurement}")] = dset
+        # Fig 1: the clearance of indocyanine green (y) against the liver
+        # volume (x) of every subject
+        df = self.load_dataframe("Fig1", study="Roberts1976")
+        dsets["Roberts1976_Fig1"] = DataSet.from_df(
+            df[df.label == "ICG_Cl_vs_Liver_Volume"], self.ureg
+        )
 
-        for sid in ["Hashimoto2000_Tab1", "Haimerl2016_Tab1"]:
-            study, fig_id = sid.split("_", 1)
-            df = self.load_dataframe(fig_id, study=study)
-            for measurement in df.measurement.unique():
-                df_subset = df.copy()[
-                    (df.measurement == measurement) & (df.group != "all")
-                ]
+        # the groups in the order of the figures, the control first
+        groups = {
+            "Hashimoto2000": ["controls", "cirrhosis"],
+            "Haimerl2016": ["controls", "ctpa", "ctpb", "ctpc"],
+        }
+        for study, study_groups in groups.items():
+            df = self.load_dataframe("Tab1", study=study)
+            for measurement in df.measurement_type.unique():
+                df_subset = (
+                    df[df.measurement_type == measurement]
+                    .set_index("group")
+                    .loc[study_groups]
+                    .reset_index()
+                )
                 dset = DataSet.from_df(df_subset, self.ureg)
-                dsets[self.to_sid(f"{sid}_{measurement}")] = dset
+                dsets[self.to_sid(f"{study}_Tab1_{measurement}")] = dset
 
         return dsets
 
@@ -59,11 +67,11 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_livervolume()
 
-    def fig_icgpk_vs_livervolume(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_livervolume(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the liver volume.
 
         Returns:
@@ -72,8 +80,17 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-            ax.axvline(x=1.575, color="grey", linestyle="--")
+            chart, plot = base_chart(
+                x=ChartAxis(label="Liver volume [l]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    min=-5 if pk_key == "thalf_kel" else None,
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                1.575, orientation="vertical", color="grey", line="dashed", width=1.5
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f"scan_FVli_{key}"
@@ -82,7 +99,7 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "Vli", "l")
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -90,35 +107,30 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
                     color=self.cirrhosis_colors[key],
                     label=key,
                 )
-                ax.set_xlabel("Liver volume [l]", fontdict=self.font)
-                ax.set_ylabel(
-                    f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                    fontdict=self.font,
-                )
 
             if pk_key == "cl_kel":
                 # the clearances of Roberts1976 (700 - 1700 ml/min) are taken
                 # as blood clearances, the plasma clearance with the hematocrit
                 # of the model
                 hct = float(np.asarray(xres["HCT"].values).flat[0])
-                x_data = self._datasets["Roberts1976_organ_volume"]["value"] / 1000
-                y_data = self._datasets["Roberts1976_clearance"]["value"] * (1 - hct)
-                ax.plot(
+                x_data = self._datasets["Roberts1976_Fig1"]["x"] / 1000
+                y_data = self._datasets["Roberts1976_Fig1"]["y"] * (1 - hct)
+                errorbar(
+                    plot,
                     x_data,
                     y_data,
                     color="black",
-                    linestyle="",
-                    marker="s",
+                    marker="square",
                     label="Roberts 1976 controls",
                 )
-                ax.errorbar(
+                errorbar(
+                    plot,
                     np.mean(x_data),
                     np.mean(y_data),
                     xerr=np.std(x_data),
                     yerr=np.std(y_data),
-                    linestyle="",
                     color="black",
-                    marker="s",
+                    marker="square",
                 )
 
             if pk_key == "icgpdr":
@@ -128,26 +140,26 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
                 x_sd = lv_dset["mean_sd"].to_numpy() / 1000  # ml->l
                 y_data = pdr_dset["mean"].to_numpy()
                 y_sd = pdr_dset["mean_sd"].to_numpy()
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x_data[0],
                     y_data[0],
                     xerr=x_sd[0],
                     yerr=y_sd[0],
-                    marker="s",
+                    marker="square",
                     color="black",
                     label="Haimerl 2016 controls",
-                    linestyle="",
                 )
                 for k, color in enumerate(list(self.cirrhosis_colors.values())[1:]):
-                    ax.errorbar(
+                    errorbar(
+                        plot,
                         x_data[k + 1],
                         y_data[k + 1],
                         xerr=x_sd[k + 1],
                         yerr=y_sd[k + 1],
-                        marker="s",
+                        marker="square",
                         color=color,
                         label="Haimerl 2016 CTP A-C" if k == 0 else None,
-                        linestyle="",
                     )
 
             if pk_key in ["icgpdr", "icgr15"]:
@@ -162,32 +174,26 @@ class ICGPKLiverVolumeScan(ICGSimulationExperiment):
                     r15_dset = self._datasets["Hashimoto2000_Tab1_retention_ratio"]
                     y_data = r15_dset["mean"].to_numpy()
                     y_sd = r15_dset["mean_sd"].to_numpy()
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x_data[0],
                     y_data[0],
                     xerr=x_sd[0],
                     yerr=y_sd[0],
-                    marker="D",
+                    marker="diamond",
                     color="black",
                     label="Hashimoto 2000 controls",
-                    linestyle="",
                 )
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x_data[1],
                     y_data[1],
                     xerr=x_sd[1],
                     yerr=y_sd[1],
-                    marker="D",
+                    marker="diamond",
                     color="purple",
                     label="Hashimoto 2000 cirrhosis",
-                    linestyle="",
                 )
 
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            if pk_key == "thalf_kel":
-                ax.set_ylim(bottom=-5)
-
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f"fig_{pk_key}"] = f
+            figures[f"fig_{pk_key}"] = chart
         return figures

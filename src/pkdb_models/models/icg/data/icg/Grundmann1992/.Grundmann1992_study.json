@@ -1,0 +1,26 @@
+{
+  "study": "Grundmann1992",
+  "collected": "2020-05-20",
+  "dating": "git",
+  "dating_commit": "5a9256a7b7ce9ba530e9ffbfd5da7b36028141a2",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00396",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Grundmann1992_Fig2.tsv": "5cc2a48754c14d95a3b828a5e7c2bbde69743f86def9e5dfcf680e15dd36d085",
+    ".Grundmann1992_Fig3.tsv": "cd155bf1d0980f990d32650318012f0eba958967a96f7911f8e11f2b4c7da192",
+    ".Grundmann1992_Fig4.tsv": "f44e84ab49d3136881b46f4f2117bb802f6cd59c1ed7075c27cac3b41bdbd4a7",
+    ".Grundmann1992_Tab1.tsv": "698e0fc4c1aa343f9bc2409dd6e48de6911c62c61ddc2cac130253b1705e9835",
+    ".Grundmann1992_Tab2.tsv": "207a0964a71d9c815e74cfcc5256054bdd48c7777e56b856731ee8a1d5658c46",
+    ".Grundmann1992_Tab3.tsv": "4b755c226a95c6d81760345c2ae043720d93ebc3c1cc1c1c8ed0a8f90b4002e2",
+    ".Grundmann1992_Tab4.tsv": "ee5a437b7bc0ea334250a524cd0128f37968a37b22b107ad35f356103cd11253",
+    ".Grundmann1992_Tab5.tsv": "ac71023f06bd0221366c4dbc9e0282c280247af8e338c97979e7833a503b66c3",
+    ".Grundmann1992_TabGroups.tsv": "4a584df29549be5cb7b3eb5c46dc14cdb4fda316949c372164f960874bb3dd03",
+    ".Grundmann1992_TabIndividuals.tsv": "d20cc379c65a93922ecffc534c833b67a0c8e71781b41d872abb4a9fec966e27",
+    ".Grundmann1992_TabInterventions.tsv": "e830fd4817ab1a7add2f3b1f02b8dbab84f1cba286911fc2ca53122462a95d66"
+  },
+  "versions": {}
+}

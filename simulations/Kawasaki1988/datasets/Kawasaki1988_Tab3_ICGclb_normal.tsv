@@ -1,6 +1,6 @@
-study	individual	intervention	measurement_type	tissue	substance	value	group	bilirubin	value_unit
-Kawasaki1988	I1	ICG	clearance	blood	indocyanine green	11.95	normal	0.3	ml/min/kg
-Kawasaki1988	I2	ICG	clearance	blood	indocyanine green	14.54	normal	0.9	ml/min/kg
-Kawasaki1988	I3	ICG	clearance	blood	indocyanine green	9.69	normal	0.8	ml/min/kg
-Kawasaki1988	I4	ICG	clearance	blood	indocyanine green	13.74	normal	0.5	ml/min/kg
-Kawasaki1988	I5	ICG	clearance	blood	indocyanine green	10.74	normal	0.4	ml/min/kg
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	bilirubin
+Kawasaki1988	normal	I1	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I1			11.95	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.3
+Kawasaki1988	normal	I2	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I2			14.54	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.9
+Kawasaki1988	normal	I3	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I3			9.69	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.8
+Kawasaki1988	normal	I4	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I4			13.74	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.5
+Kawasaki1988	normal	I5	1	dimensionless	ICG	clearance			indocyanine green	blood		clearance_indocyanine_green_blood_ICG_I5			10.74	ml/min/kg				ml/min/kg		ml/min/kg					ml/min/kg		dimensionless		CL_B,ICG = dose/AUC x 1/(1 - Hct) of the plasma curve	0.4

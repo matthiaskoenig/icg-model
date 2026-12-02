@@ -18,13 +18,13 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Change, Dimension, Scan, Simulation
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 
 
 class Gadano1997(ICGSimulationExperiment):
@@ -67,13 +67,19 @@ class Gadano1997(ICGSimulationExperiment):
         for group in self.groups:
             # a data set holds the rows of one measurement, each in its unit
             for measurement, key in [("extraction_ratio", "er"), ("clearance", "cl")]:
-                df_subset = df[(df.measurement == measurement) & (df.group == group)]
+                df_subset = df[
+                    (df.measurement_type == measurement) & (df.group == group)
+                ]
                 dset = DataSet.from_df(df_subset, self.ureg)
                 if measurement == "extraction_ratio":
                     dset.unit_conversion("mean", factor=1 / Q(100, "percent"))
                 dsets[self.to_sid(f"Tab3_{key}_{group}")] = dset
 
+        # the points of the scatter have the group of their subject
         df = self.load_dataframe("Fig1")
+        df_individuals = self.load_dataframe("TabIndividuals")
+        groups = df_individuals.drop_duplicates("name").set_index("name").group
+        df["group"] = df.individual.map(groups)
         for group in self.groups:
             dset = DataSet.from_df(df, self.ureg)
             dsets[self.to_sid(f"Fig1_hbfvsCl_{group}")] = dset[dset.group == group]
@@ -166,21 +172,36 @@ class Gadano1997(ICGSimulationExperiment):
         return {"fig_icg": self._figure_icg()}
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         return {"fig_1": self._figure_bloodflow_vs_clearance()}
 
-    def _figure_bloodflow_vs_clearance(self) -> FigureMPL:
+    def _figure_bloodflow_vs_clearance(self) -> Chart:
         """Figure of the clearance against the hepatic blood flow (Fig 1).
 
         The model curves are the steady state of the infusion of the study at
         the end of the scans; the dashed line is the hepatic blood flow of the
         model at 75 kg.
         """
-        f, ax = base_figure()
-        ax.axvline(
-            x=self.hepatic_bloodflow().to(self.unit_bloodflow).magnitude,
+        chart = Chart(
+            6 * INCH, 6 * INCH, fonts={**FONTS, "legend": self.legend_font_size - 3}
+        )
+        plot = chart.plot(
+            x=ChartAxis(
+                label=f"Hepatic blood flow [{self.unit_bloodflow}]", min=0, max=4
+            ),
+            y=ChartAxis(
+                label=f"{self.pk_labels['cl']} [{self.unit_clearance}]",
+                min=0,
+                max=1050,
+            ),
+            legend_loc="upper right",
+        )
+        plot.rule(
+            self.hepatic_bloodflow().to(self.unit_bloodflow).magnitude,
+            orientation="vertical",
             color="grey",
-            linestyle="--",
+            line="dashed",
+            width=1.5,
         )
 
         for key in self.cirrhosis_map:
@@ -188,35 +209,27 @@ class Gadano1997(ICGSimulationExperiment):
             # the blood flow is constant, the value at the last time point
             x = self.scan_values(xres, "Qh", self.unit_bloodflow)
             self.plot_band(
-                ax,
+                plot,
                 x,
                 *self.scan_at_end(xres, "CLinfusion_icg", self.unit_clearance),
                 color=self.cirrhosis_colors[key],
                 label=key,
             )
-        ax.set_xlabel(f"Hepatic blood flow [{self.unit_bloodflow}]", fontdict=self.font)
-        ax.set_ylabel(
-            f"{self.pk_labels['cl']} [{self.unit_clearance}]", fontdict=self.font
-        )
 
         # data
         for group in self.groups:
             dset = self._datasets[self.to_sid(f"Fig1_hbfvsCl_{group}")]
-            ax.plot(
+            plot.curve(
                 dset.get_quantity("x").magnitude,
                 dset.get_quantity("y").magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
+                line="none",
                 color=self.group_colors[group],
                 label=f"Gadano 1997 {group.lower()}",
-                ms=3,
-                alpha=0.7,
+                size=3,
+                opacity=0.7,
             )
-
-        ax.set_xlim(left=0, right=4)
-        ax.set_ylim(bottom=0, top=1050)
-        ax.legend(fontsize=self.legend_font_size - 3, loc="upper right")
-        return f
+        return chart
 
     def _figure_icg(self) -> Figure:
         """Figure of the extraction ratio of indocyanine green (Table 3)."""

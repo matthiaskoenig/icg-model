@@ -1,0 +1,11 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Grundmann1992	all	NA	NA	healthy	NA	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	all	NA	NA	sex	40.0	NA	M	NA	NA	NA	NA	NA	NA	NA	the 40 patients are male; the sex of the volunteers of Fig 2 is not reported
+Grundmann1992	all	NA	NA	species	NA	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	patients	40.0	all	age	40.0	NA	NA	NA	NA	NA	NA	18.0	45.0	yr	NA
+Grundmann1992	patients	40.0	all	sex	40.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	1.3MacIso	10.0	patients	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	1MacEnf	10.0	patients	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	1MacHal	10.0	patients	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	1MacIso	10.0	patients	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Grundmann1992	volunteers	NA	all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

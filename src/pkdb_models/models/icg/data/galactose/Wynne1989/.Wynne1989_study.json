@@ -1,0 +1,19 @@
+{
+  "study": "Wynne1989",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "d09d3e058743ea3df52362559436813bc48b3292",
+  "updated": "2026-10-25",
+  "released": null,
+  "pkdb_id": null,
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Wynne1989_TabA.tsv": "dfb7b04e08e492c7cae3b46a642a0024449a09460584bfaad9976931ff9fc11d",
+    ".Wynne1989_TabGroups.tsv": "4f93169111929293bd9c6a6168c7f577e7c2f62f04748f9c7f5ab45122758ee8",
+    ".Wynne1989_TabIndividuals.tsv": "1e4543042642471883ddb2f0e02bf4bd0adb51ff3caabd02ee418b1a1b9830e1",
+    ".Wynne1989_TabInterventions.tsv": "95c8f82d30fc18377ae4944269f25ca6e1f499f5d4d9bc202076fa3de0284518"
+  },
+  "versions": {}
+}

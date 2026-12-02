@@ -3,12 +3,12 @@
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart
 
 
 class ICGPKHepatectomyScan(ICGSimulationExperiment):
@@ -38,11 +38,11 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_resection()
 
-    def fig_icgpk_vs_resection(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_resection(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the resection rate.
 
         Returns:
@@ -51,7 +51,12 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
+            chart, plot = base_chart(
+                x=ChartAxis(label="Resection rate [-]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]"
+                ),
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f"scan_rr_{key}"
@@ -60,7 +65,7 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "resection_rate")
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -68,12 +73,6 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
                     color=self.cirrhosis_colors[key],
                     label=key,
                 )
-                ax.set_xlabel("Resection rate [-]", fontdict=self.font)
-                ax.set_ylabel(
-                    f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                    fontdict=self.font,
-                )
-                ax.legend(fontsize=self.legend_font_size)
 
-            figures[f"fig_{pk_key}"] = f
+            figures[f"fig_{pk_key}"] = chart
         return figures

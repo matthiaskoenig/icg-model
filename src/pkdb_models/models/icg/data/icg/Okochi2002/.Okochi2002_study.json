@@ -1,0 +1,21 @@
+{
+  "study": "Okochi2002",
+  "collected": "2021-01-19",
+  "dating": "git",
+  "dating_commit": "9f4caba0fba115ec940e9df1f3d320cf0f202a03",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00415",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Okochi2002_Fig1.tsv": "ceba21bd642c49e343feab14cc35ed8b511429cc3e7cc87d6cec59cee6c3408c",
+    ".Okochi2002_Fig2.tsv": "191487ac912f975f86e3a7214b0bbd1bbe4d4f0728b4bd5e91e51bdd1aac9949",
+    ".Okochi2002_Tab1.tsv": "5c658c9a9ceb0ec8b81898944354eace69749cecdffd5d5e73bb3caf7224c9a3",
+    ".Okochi2002_TabGroups.tsv": "add37bf9380a6a6467b469795fb2375f08f8632879c94723e1b352657f9115b5",
+    ".Okochi2002_TabIndividuals.tsv": "6b4d84004e5b4214eb94bdd5f3e904a330fdf98ab35fe2887a18c3eb9dd4d99d",
+    ".Okochi2002_TabInterventions.tsv": "e027035108351e32cd7734d91ca7e4e35651d71b0086d8fd5972416f5e52bf5d"
+  },
+  "versions": {}
+}

@@ -1,4 +1,4 @@
-subject	group	kel	kel_unit	r20	r20_unit	bilirubin	bilirubin_unit
+individual	group	kel	kel_unit	r20	r20_unit	bilirubin	bilirubin_unit
 Cirrhosis11	Cirrhosis	0.133	1/min	7.0	percent	1.0	mg/dl
 Cirrhosis12	Cirrhosis	0.131	1/min	8.0	percent	0.9	mg/dl
 Cirrhosis13	Cirrhosis	0.131	1/min	8.1	percent	0.9	mg/dl

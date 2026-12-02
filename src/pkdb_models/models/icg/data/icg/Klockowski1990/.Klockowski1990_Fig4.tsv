@@ -1,55 +1,55 @@
-study	individual	measurement_type	substance	tissue	intervention	value	unit
-Klockowski1990	S1	clearance	indocyanine green	plasma	ICG	10.409486	ml/min/kg
-Klockowski1990	S1	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	9.502523	ml/min/kg
-Klockowski1990	S1	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.501108	ml/min/kg
-Klockowski1990	S2	clearance	indocyanine green	plasma	ICG	10.294181	ml/min/kg
-Klockowski1990	S2	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	11.504645	ml/min/kg
-Klockowski1990	S2	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	10.943456	ml/min/kg
-Klockowski1990	S3	clearance	indocyanine green	plasma	ICG	10.168465	ml/min/kg
-Klockowski1990	S3	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	12.227892	ml/min/kg
-Klockowski1990	S3	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	9.811374	ml/min/kg
-Klockowski1990	S4	clearance	indocyanine green	plasma	ICG	9.686225	ml/min/kg
-Klockowski1990	S4	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	12.364146	ml/min/kg
-Klockowski1990	S4	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	10.041997	ml/min/kg
-Klockowski1990	S5	clearance	indocyanine green	plasma	ICG	9.29841	ml/min/kg
-Klockowski1990	S5	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	9.827501	ml/min/kg
-Klockowski1990	S5	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.993745	ml/min/kg
-Klockowski1990	S6	clearance	indocyanine green	plasma	ICG	8.5017605	ml/min/kg
-Klockowski1990	S6	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	9.649275	ml/min/kg
-Klockowski1990	S6	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	9.67509	ml/min/kg
-Klockowski1990	S7	clearance	indocyanine green	plasma	ICG	8.386456	ml/min/kg
-Klockowski1990	S7	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	10.760392	ml/min/kg
-Klockowski1990	S7	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.867972	ml/min/kg
-Klockowski1990	S8	clearance	indocyanine green	plasma	ICG	8.0091095	ml/min/kg
-Klockowski1990	S8	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	9.303361	ml/min/kg
-Klockowski1990	S8	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.899433	ml/min/kg
-Klockowski1990	S9	clearance	indocyanine green	plasma	ICG	7.9462156	ml/min/kg
-Klockowski1990	S9	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	7.9616766	ml/min/kg
-Klockowski1990	S9	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.658327	ml/min/kg
-Klockowski1990	S10	clearance	indocyanine green	plasma	ICG	7.9042726	ml/min/kg
-Klockowski1990	S10	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	8.097918	ml/min/kg
-Klockowski1990	S10	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.249548	ml/min/kg
-Klockowski1990	S11	clearance	indocyanine green	plasma	ICG	7.7994504	ml/min/kg
-Klockowski1990	S11	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	11.148207	ml/min/kg
-Klockowski1990	S11	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	12.725422	ml/min/kg
-Klockowski1990	S12	clearance	indocyanine green	plasma	ICG	7.453579	ml/min/kg
-Klockowski1990	S12	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	9.188085	ml/min/kg
-Klockowski1990	S12	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.794597	ml/min/kg
-Klockowski1990	S13	clearance	indocyanine green	plasma	ICG	7.3592105	ml/min/kg
-Klockowski1990	S13	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	9.1356735	ml/min/kg
-Klockowski1990	S13	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.721235	ml/min/kg
-Klockowski1990	S14	clearance	indocyanine green	plasma	ICG	7.327721	ml/min/kg
-Klockowski1990	S14	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	5.687031	ml/min/kg
-Klockowski1990	S14	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	8.81556	ml/min/kg
-Klockowski1990	S15	clearance	indocyanine green	plasma	ICG	6.384376	ml/min/kg
-Klockowski1990	S15	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	8.810739	ml/min/kg
-Klockowski1990	S15	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	7.494813	ml/min/kg
-Klockowski1990	S16	clearance	indocyanine green	plasma	ICG	6.3109865	ml/min/kg
-Klockowski1990	S16	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	11.336901	ml/min/kg
-Klockowski1990	S16	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	10.366961	ml/min/kg
-Klockowski1990	S17	clearance	indocyanine green	plasma	ICG	6.2061496	ml/min/kg
-Klockowski1990	S17	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	8.527732	ml/min/kg
-Klockowski1990	S17	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	7.505295	ml/min/kg
-Klockowski1990	S18	clearance	indocyanine green	plasma	ICG	5.8078246	ml/min/kg
-Klockowski1990	S18	clearance	indocyanine green	plasma	ICG, I -48, I -36, I -24, I -12, I +0	6.6513824	ml/min/kg
-Klockowski1990	S18	clearance	indocyanine green	plasma	ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0	7.18036	ml/min/kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Klockowski1990	all	S1	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S1	NA	NA	8.501108	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S1	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S1	NA	NA	9.502523	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S1	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S1	NA	NA	10.409486	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S2	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S2	NA	NA	10.943456	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S2	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S2	NA	NA	11.504645	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S2	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S2	NA	NA	10.294181	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S3	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S3	NA	NA	9.811374	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S3	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S3	NA	NA	12.227892	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S3	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S3	NA	NA	10.168465	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S4	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S4	NA	NA	10.041997	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S4	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S4	NA	NA	12.364146	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S4	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S4	NA	NA	9.686225	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S5	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S5	NA	NA	8.993745	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S5	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S5	NA	NA	9.827501	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S5	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S5	NA	NA	9.29841	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S6	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S6	NA	NA	9.67509	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S6	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S6	NA	NA	9.649275	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S6	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S6	NA	NA	8.5017605	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S7	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S7	NA	NA	8.867972	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S7	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S7	NA	NA	10.760392	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S7	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S7	NA	NA	8.386456	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S8	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S8	NA	NA	8.899433	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S8	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S8	NA	NA	9.303361	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S8	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S8	NA	NA	8.0091095	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S9	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S9	NA	NA	8.658327	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S9	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S9	NA	NA	7.9616766	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S9	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S9	NA	NA	7.9462156	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S10	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S10	NA	NA	8.249548	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S10	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S10	NA	NA	8.097918	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S10	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S10	NA	NA	7.9042726	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S11	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S11	NA	NA	12.725422	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S11	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S11	NA	NA	11.148207	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S11	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S11	NA	NA	7.7994504	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S12	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S12	NA	NA	8.794597	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S12	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S12	NA	NA	9.188085	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S12	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S12	NA	NA	7.453579	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S13	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S13	NA	NA	8.721235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S13	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S13	NA	NA	9.1356735	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S13	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S13	NA	NA	7.3592105	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S14	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S14	NA	NA	8.81556	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S14	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S14	NA	NA	5.687031	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S14	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S14	NA	NA	7.327721	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S15	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S15	NA	NA	7.494813	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S15	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S15	NA	NA	8.810739	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S15	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S15	NA	NA	6.384376	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S16	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S16	NA	NA	10.366961	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S16	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S16	NA	NA	11.336901	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S16	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S16	NA	NA	6.3109865	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S17	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S17	NA	NA	7.505295	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S17	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S17	NA	NA	8.527732	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S17	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S17	NA	NA	6.2061496	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S18	1	D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_D_0_D_8_D_16_D_24_D_32_D_40_D_48_ICG_S18	NA	NA	7.18036	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S18	1	I +0,I -12,I -24,I -36,I -48,ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_I_0_I_12_I_24_I_36_I_48_ICG_S18	NA	NA	6.6513824	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Klockowski1990	all	S18	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_S18	NA	NA	5.8078246	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA

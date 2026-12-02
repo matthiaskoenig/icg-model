@@ -1,5 +1,5 @@
-study	group	interventions	measurement	tissue	substance	mean	mean_sd	label	mean_unit
-Haimerl2016	controls	ICG	pdr	plasma	indocyanine green	25.8	6.8	Tab1pk	percent/min
-Haimerl2016	ctpa	ICG	pdr	plasma	indocyanine green	15.2	3.9	Tab1pk	percent/min
-Haimerl2016	ctpb	ICG	pdr	plasma	indocyanine green	7.7	3.0	Tab1pk	percent/min
-Haimerl2016	ctpc	ICG	pdr	plasma	indocyanine green	5.0	1.8	Tab1pk	percent/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Haimerl2016	controls		49	dimensionless	ICG	pdr	sample mean		indocyanine green	plasma		pdr_indocyanine_green_plasma_ICG_controls				percent/min	25.8	6.8	0.9714285714285714	percent/min		percent/min	0.2635658914728682				percent/min		dimensionless		
+Haimerl2016	ctpa		22	dimensionless	ICG	pdr	sample mean		indocyanine green	plasma		pdr_indocyanine_green_plasma_ICG_ctpa				percent/min	15.2	3.9	0.8314827937868806	percent/min		percent/min	0.2565789473684211				percent/min		dimensionless		
+Haimerl2016	ctpb		20	dimensionless	ICG	pdr	sample mean		indocyanine green	plasma		pdr_indocyanine_green_plasma_ICG_ctpb				percent/min	7.7	3.0	0.6708203932499369	percent/min		percent/min	0.38961038961038963				percent/min		dimensionless		
+Haimerl2016	ctpc		16	dimensionless	ICG	pdr	sample mean		indocyanine green	plasma		pdr_indocyanine_green_plasma_ICG_ctpc				percent/min	5.0	1.8	0.45	percent/min		percent/min	0.36				percent/min		dimensionless		

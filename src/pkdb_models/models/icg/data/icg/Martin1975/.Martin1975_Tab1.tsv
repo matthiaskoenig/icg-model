@@ -1,9 +1,9 @@
-study	group	intervention	measurement_type	substance	tissue	mean	se	unit	dose	dose_unit
-Martin1975	allWomen	ICG0.5	kel	indocyanine green	plasma	0.243	0.006	1/min	0.5	mg/kg
-Martin1975	allMen	ICG0.5	kel	indocyanine green	plasma	0.205	0.005	1/min	0.5	mg/kg
-Martin1975	additionalWomen	ICG2.0	kel	indocyanine green	plasma	0.204	0.009	1/min	2.0	mg/kg
-Martin1975	additionalMen	ICG2.0	kel	indocyanine green	plasma	0.179	0.007	1/min	2.0	mg/kg
-Martin1975	additionalWomen	ICG3.5	kel	indocyanine green	plasma	0.172	0.007	1/min	3.5	mg/kg
-Martin1975	additionalMen	ICG3.5	kel	indocyanine green	plasma	0.181	0.011	1/min	3.5	mg/kg
-Martin1975	additionalWomen	ICG5.0	kel	indocyanine green	plasma	0.178	0.005	1/min	5.0	mg/kg
-Martin1975	additionalMen	ICG5.0	kel	indocyanine green	plasma	0.179	0.008	1/min	5.0	mg/kg
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Martin1975	additionalMen	NA	9	ICG2.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG2_0_additionalMen	NA	NA	NA	0.179	NA	0.021	0.007	0.11731843575418996	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	additionalMen	NA	9	ICG3.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG3_5_additionalMen	NA	NA	NA	0.181	NA	0.033	0.011	0.18232044198895028	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	additionalMen	NA	9	ICG5.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG5_0_additionalMen	NA	NA	NA	0.179	NA	0.024	0.008	0.1340782122905028	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	additionalWomen	NA	10	ICG2.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG2_0_additionalWomen	NA	NA	NA	0.204	NA	0.028460498941515415	0.009	0.13951224971331086	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	additionalWomen	NA	10	ICG3.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG3_5_additionalWomen	NA	NA	NA	0.172	NA	0.02213594362117866	0.007	0.12869734663475965	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	additionalWomen	NA	10	ICG5.0	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG5_0_additionalWomen	NA	NA	NA	0.178	NA	0.0158113883008419	0.005	0.08882802416203314	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	allMen	NA	18	ICG0.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_allMen	NA	NA	NA	0.205	NA	0.021213203435596423	0.005	0.10347904114925086	NA	NA	NA	NA	NA	1/min	NA
+Martin1975	allWomen	NA	33	ICG0.5	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG0_5_allWomen	NA	NA	NA	0.243	NA	0.03446737587922817	0.006	0.14184105300093897	NA	NA	NA	NA	NA	1/min	NA

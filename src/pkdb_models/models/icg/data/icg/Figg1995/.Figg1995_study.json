@@ -1,0 +1,21 @@
+{
+  "study": "Figg1995",
+  "collected": "2021-02-23",
+  "dating": "git",
+  "dating_commit": "9804f1440e5e7e98bafbf4ba9cd55dbe3ff0120a",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00393",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Figg1995_Fig1.tsv": "cdcde76583df39d933b8d6631442b192fc4147e6c9d1a4c25c2cff3f61011127",
+    ".Figg1995_Fig1Scatter.tsv": "3125b247b56cbef92685e232fdf1fc21d7a68c6f0dee5e55390506fcf05bbb20",
+    ".Figg1995_Tab3.tsv": "8bad3fcfb370bf68fce8060a80dd21448dc790577670794895077d649b41451d",
+    ".Figg1995_TabGroups.tsv": "25fe67d6a0866c4a6bf894c6fc471fdc906aad306c5dec293fae34255fa02db7",
+    ".Figg1995_TabIndividuals.tsv": "d25f03f828c616d97e119bb4d0774f8b5780b8ad57d4404ee72c8ef499d9cbe6",
+    ".Figg1995_TabInterventions.tsv": "4e2c37a3effc13201859861e5a5e630de797736c6757c5b3e89f1b938b64b594"
+  },
+  "versions": {}
+}

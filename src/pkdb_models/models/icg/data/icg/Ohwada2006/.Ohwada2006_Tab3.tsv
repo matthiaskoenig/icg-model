@@ -1,13 +1,13 @@
-study	group	intervention	tissue	substance	measurement	mean	sd	unit	time	time_unit
-Ohwada2006	no_hepatic_failure	NA	plasma	indocyanine green	concentration_ss	3.9	0.4	g/dl	NA	NA
-Ohwada2006	no_hepatic_failure	NA	plasma	indocyanine green	concentration_ss	0.8	0.1	mg/dl	NA	NA
-Ohwada2006	no_hepatic_failure	ICG	plasma	indocyanine green	retention ratio	12.7	5.4	percent	15.0	min
-Ohwada2006	no_hepatic_failure	ICG	plasma	indocyanine green	kel	0.16	0.033	1/min	NA	NA
-Ohwada2006	no_hepatic_failure	ICG	plasma	indocyanine green	kel	0.113	0.023	1/min	NA	NA
-Ohwada2006	no_hepatic_failure	ICG	plasma	indocyanine green	kel	0.12	0.025	1/min	NA	NA
-Ohwada2006	hepatic_failure	NA	plasma	indocyanine green	concentration_ss	3.9	0.6	g/dl	NA	NA
-Ohwada2006	hepatic_failure	NA	plasma	indocyanine green	concentration_ss	0.7	0.3	mg/dl	NA	NA
-Ohwada2006	hepatic_failure	ICG	plasma	indocyanine green	retention ratio	15.9	6.2	percent	15.0	min
-Ohwada2006	hepatic_failure	ICG	plasma	indocyanine green	kel	0.129	0.029	1/min	NA	NA
-Ohwada2006	hepatic_failure	ICG	plasma	indocyanine green	kel	0.079	0.012	1/min	NA	NA
-Ohwada2006	hepatic_failure	ICG	plasma	indocyanine green	kel	0.076	0.009	1/min	NA	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Ohwada2006	hepatic_failure	NA	8	NA	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_hepatic_failure	NA	NA	NA	3.9	NA	0.6	0.21213203435596423	0.15384615384615385	NA	NA	NA	NA	NA	g/dl	Preoperative albumin of Table 3.
+Ohwada2006	hepatic_failure	NA	8	NA	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_hepatic_failure	NA	NA	NA	0.7	NA	0.3	0.10606601717798211	0.4285714285714286	NA	NA	NA	NA	NA	mg/dl	Preoperative total bilirubin of Table 3.
+Ohwada2006	hepatic_failure	NA	8	hepatectomy,ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_hepatectomy_ICG_hepatic_failure	NA	NA	NA	0.076	NA	0.009	0.0031819805153394634	0.11842105263157894	NA	NA	NA	NA	NA	1/min	Post-hepatectomy K of Table 3 (pulse dye densitometry just after hepatectomy).
+Ohwada2006	hepatic_failure	NA	8	hepatectomy,ICG	kel	sample mean	NA	indocyanine green	plasma	calculated	kel_indocyanine_green_plasma_hepatectomy_ICG_hepatic_failure	NA	NA	NA	0.079	NA	0.012	0.004242640687119285	0.1518987341772152	NA	NA	NA	NA	NA	1/min	Estimated remnant K of Table 3, calculated as the preoperative K x the future remnant functional liver volume.
+Ohwada2006	hepatic_failure	NA	8	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_hepatic_failure	NA	NA	NA	0.129	NA	0.029	0.01025304832720494	0.2248062015503876	NA	NA	NA	NA	NA	1/min	Preoperative K of Table 3 (pulse dye densitometry before surgery).
+Ohwada2006	hepatic_failure	NA	8	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_hepatic_failure	15.0	min	NA	15.9	NA	6.2	2.1920310216782974	0.389937106918239	NA	NA	NA	NA	NA	percent	NA
+Ohwada2006	no_hepatic_failure	NA	67	NA	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_no_hepatic_failure	NA	NA	NA	3.9	NA	0.4	0.04886777774252209	0.10256410256410257	NA	NA	NA	NA	NA	g/dl	Preoperative albumin of Table 3.
+Ohwada2006	no_hepatic_failure	NA	67	NA	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_no_hepatic_failure	NA	NA	NA	0.8	NA	0.1	0.012216944435630522	0.125	NA	NA	NA	NA	NA	mg/dl	Preoperative total bilirubin of Table 3.
+Ohwada2006	no_hepatic_failure	NA	67	hepatectomy,ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_hepatectomy_ICG_no_hepatic_failure	NA	NA	NA	0.12	NA	0.025	0.0030542361089076304	0.20833333333333334	NA	NA	NA	NA	NA	1/min	Post-hepatectomy K of Table 3 (pulse dye densitometry just after hepatectomy).
+Ohwada2006	no_hepatic_failure	NA	67	hepatectomy,ICG	kel	sample mean	NA	indocyanine green	plasma	calculated	kel_indocyanine_green_plasma_hepatectomy_ICG_no_hepatic_failure	NA	NA	NA	0.113	NA	0.023	0.0028098972201950198	0.20353982300884954	NA	NA	NA	NA	NA	1/min	Estimated remnant K of Table 3, calculated as the preoperative K x the future remnant functional liver volume.
+Ohwada2006	no_hepatic_failure	NA	67	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_no_hepatic_failure	NA	NA	NA	0.16	NA	0.033	0.004031591663758072	0.20625000000000002	NA	NA	NA	NA	NA	1/min	Preoperative K of Table 3 (pulse dye densitometry before surgery).
+Ohwada2006	no_hepatic_failure	NA	67	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_no_hepatic_failure	15.0	min	NA	12.7	NA	5.4	0.6597149995240482	0.42519685039370086	NA	NA	NA	NA	NA	percent	NA

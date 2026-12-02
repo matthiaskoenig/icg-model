@@ -1,0 +1,21 @@
+{
+  "study": "Caesar1961",
+  "collected": "2020-11-18",
+  "dating": "git",
+  "dating_commit": "224e639db97258f43b44b1853887676d87ff1d41",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00389",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Caesar1961_Tab1.tsv": "f15ebdf527597724ad727b2f2de10f738490dc07f17ba76a3b6407225e4c06d6",
+    ".Caesar1961_Tab2.tsv": "128d5896ba0c4c894754b952dd2dcd2d7ae079ec20fe766ac33a0615faef3200",
+    ".Caesar1961_Tab3.tsv": "749723b7dbf0795aa06ff455700385e5fe97e32754e118dd885520ce303223b8",
+    ".Caesar1961_TabGroups.tsv": "b741f1663c6fa55af2d6d4f1442d1eb1cbc850bfb8f77878196e6e093f561df0",
+    ".Caesar1961_TabIndividuals.tsv": "020e3addf8cfad260fab63d711afa8e7c3f48ca10b807d8042d972b014481b5a",
+    ".Caesar1961_TabInterventions.tsv": "835abcaf0c2fd7c162c7257458571e828da3142670ab3795dbe60700194e6b5f"
+  },
+  "versions": {}
+}

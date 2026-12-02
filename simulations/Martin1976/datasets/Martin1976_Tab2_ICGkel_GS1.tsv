@@ -1,5 +1,5 @@
-study	group	intervention	measurement	substance	tissue	mean	mean_sd	dose	dose_unit	mean_unit
-Martin1976	GS1	ICG0.5	kel	indocyanine green	plasma	0.214	0.037	0.5	mg/kg	1/min
-Martin1976	GS1	ICG2.0	kel	indocyanine green	plasma	0.202	0.034	2.0	mg/kg	1/min
-Martin1976	GS1	ICG3.5	kel	indocyanine green	plasma	0.184	0.049	3.5	mg/kg	1/min
-Martin1976	GS1	ICG5.0	kel	indocyanine green	plasma	0.186	0.041	5.0	mg/kg	1/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments	dose	dose_unit
+Martin1976	GS1		15	dimensionless	ICG0.5	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG0_5_GS1				1/min	0.214	0.037	0.009553358920644961	1/min		1/min	0.17289719626168223				1/min		dimensionless			0.5	mg/kg
+Martin1976	GS1		15	dimensionless	ICG2.0	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG2_0_GS1				1/min	0.202	0.034	0.008778762251403479	1/min		1/min	0.16831683168316833				1/min		dimensionless			2.0	mg/kg
+Martin1976	GS1		15	dimensionless	ICG3.5	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG3_5_GS1				1/min	0.184	0.049	0.012651745597610895	1/min		1/min	0.266304347826087				1/min		dimensionless			3.5	mg/kg
+Martin1976	GS1		15	dimensionless	ICG5.0	kel	sample mean		indocyanine green	plasma		kel_indocyanine_green_plasma_ICG5_0_GS1				1/min	0.186	0.041	0.010586154479633606	1/min		1/min	0.22043010752688172				1/min		dimensionless			5.0	mg/kg

@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -249,11 +249,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig2b</span>
       <span class="exp">
-<a href="Niemann2000_fig2b.svg">svg</a>      </span>
+<a href="Niemann2000_fig2b.svg">svg</a><a href="Niemann2000_fig2b.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Niemann2000_fig2b.svg" alt="fig2b">
-    </figure>
+    <figure data-figure="fig2b">
+  <img loading="lazy" src="Niemann2000_fig2b.svg" alt="fig2b" width="432" height="432">  <script type="application/json" data-figure-spec="fig2b">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","label":"Sim: control (arterial plasma) (5-95 %)","legend":"Sim: control (arterial plasma) (5-95 %)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[-0.05,-0.05,-0.0493196,-0.045334,-0.0407662,-0.0338789,-0.0261891,-0.0164329,-0.00503477,0.00839639,0.0258135,0.0461997,0.0693392,0.0949711,0.108232,0.125149,0.14298,0.15991,0.178316,0.19967,0.222023,0.248226,0.274194,0.300436,0.327213,0.355242,0.37294977876796503,0.385661,0.398992,0.418459,0.438443,0.457758,0.477686,0.497423,0.503494,0.510088,0.533946,0.564451,0.598387,0.633404,0.672271,0.712229,0.863666,0.937484,0.996382,1.05598,1.13024,1.21928,1.31847,1.40896,1.51954,1.63136,1.94169,2.60266,3.36612,3.92137,4.40766,5.29919,5.94758,6.51492,6.97223,7.24435,7.73065,8.46008,8.78427,9.27056,10.0],"low":[0.0,1.9732424675431254e-32,6.87198e-06,0.00144646,0.00773117,0.0270879,0.0615528,0.122341,0.213775,0.344235,0.54068,0.796293,1.10343,1.44724,1.62179,1.83801,2.05575,2.25099,2.44926,2.6599,2.85751,3.05957,3.22953,3.37256,3.49096,3.58823,3.637,3.66653,3.69285,3.72356,3.74636,3.76096,3.76923,3.7714616619966805,3.77109,3.77015,3.76249,3.74456,3.7161,3.67989,3.63408,3.58323,3.38386,3.29282,3.22511,3.16119,3.08765,3.00731,2.92596,2.85755,2.77957,2.70536,2.51542,2.16029,1.81461,1.60012,1.43438,1.17566,1.01864,0.900845,0.816936,0.771293,0.696543,0.597795,0.558848,0.505741,0.436609],"high":[0.0,1.9732424675431254e-32,6.87198e-06,0.00144646,0.00773117,0.0270879,0.0615528,0.122345,0.213784,0.344246,0.540706,0.79632,1.10351,1.44744,1.62208,1.83851,2.05649,2.25212,2.45089,2.66228,2.86094,3.06464,3.23661,3.38202,3.50349,3.60438,3.65571,3.6872,3.71572,3.74976,3.77625,3.79463,3.80696,3.81341,3.81437,3.8148858369789482,3.81266,3.80191,3.78178,3.75433,3.71844,3.67787,3.51679,3.4434,3.38917,3.33829,3.2802,3.21725,3.15401,3.10109,3.04089,2.98353,2.83546,2.54994,2.25752,2.06713,1.91432,1.66444,1.50464,1.37827,1.28471,1.23231,1.14438,1.02498,0.976317,0.908031,0.815222],"median":[0.0,1.9732424675431254e-32,6.87198e-06,0.00144646,0.00773117,0.0270879,0.0615528,0.122345,0.21378,0.344241,0.540685,0.796303,1.10346,1.44732,1.6219,1.83819,2.05603,2.25141,2.44988,2.66079,2.85874,3.06144,3.23216,3.37596,3.49553,3.59408,3.64376,3.67392,3.70105,3.73293,3.75703,3.77296,3.78265,3.78639,3.7864561349986148,3.78602,3.78028,3.76486,3.73929,3.70612,3.66375,3.61645,3.43027,3.34527,3.28216,3.22267,3.15437,3.07989,3.00461,2.94136,2.86927,2.8006,2.62419,2.28991,1.95823,1.74864,1.58426,1.32353,1.16245,1.04063,0.952608,0.903584,0.82207,0.715127,0.672746,0.614419,0.5373503151473173],"median_z":0.0},{"id":"e1","kind":"curve","label":"Niemann 2000 control (n=1)","legend":"Niemann 2000 control (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[2.2917325,2.78816,3.28402,3.79131,4.79471,5.77548,7.79368,9.78955],"y":[1.7122861473043876,1.54482,1.50703,1.34208,1.12858,1.10237,0.711625,0.5131435431536238]},{"id":"e2","kind":"band","label":"Sim: propranolol (arterial plasma) (5-95 %)","legend":"Sim: propranolol (arterial plasma) (5-95 %)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[-0.05,-0.05,-0.0492935,-0.0477376,-0.0450938,-0.04040501627598348,-0.0336056,-0.0261889,-0.0163561,-0.00468947,0.00966424,0.027197,0.046927,0.0701487,0.0862382,0.0990197,0.112424,0.129477,0.146298,0.167916,0.184754,0.206362,0.227995,0.253643,0.279627,0.304976,0.330341,0.344248,0.362799,0.376508,0.395293,0.414599,0.434808,0.453224,0.473245,0.492688,0.517339,0.525157,0.550248,0.579486,0.608511,0.647633,0.715228,0.873131,0.961887,1.06415,1.16573,1.28369,1.40887,1.56979,1.7748,2.93244,4.07422,5.64679,6.70781,7.3254,8.21694,9.10847,10.0],"low":[0.0,1.9732424675431254e-32,7.643e-06,0.000209984,0.00164474,0.00845574,0.0280894,0.0615535,0.122887,0.216844,0.357611,0.557318,0.805807,1.11444,1.33087,1.50124,1.67663,1.89268,2.09604,2.3408,2.51731,2.7248,2.91085,3.10374,3.26997,3.40556,3.51722,3.56904,3.62874,3.66633,3.70971,3.74524,3.77372,3.79272,3.80669,3.81449,3.8172424864786487,3.81667,3.8107,3.79717,3.77819,3.7463,3.68098,3.51815,3.43434,3.34846,3.27349,3.19657,3.12332,3.03716,2.93493,2.42955,2.01944,1.56944,1.32576,1.20337,1.04754,0.914,0.797505],"high":[0.0,1.9732424675431254e-32,7.643e-06,0.000209984,0.00164474,0.00845574,0.0280894,0.0615535,0.122891,0.216874,0.357641,0.557339,0.805815,1.11447,1.33092,1.50133,1.67675,1.89287,2.09632,2.34127,2.51798,2.72581,2.91223,3.10585,3.27286,3.40945,3.52232,3.57492,3.63573,3.67422,3.71888,3.7559,3.78602,3.80664,3.82252,3.83225,3.83761,3.8378491146291074,3.83476,3.82469,3.80932,3.78249,3.72629,3.58541,3.51367,3.44112,3.37871,3.31553,3.25599,3.18633,3.10366,2.68572,2.33109,1.9212,1.68812,1.56641,1.40688,1.2646,1.13754],"median":[0.0,1.9732424675431254e-32,7.643e-06,0.000209984,0.00164474,0.00845574,0.0280894,0.0615535,0.122888,0.216847,0.357614,0.55732,0.805811,1.11445,1.33089,1.50127,1.67667,1.89274,2.09614,2.34097,2.51754,2.72514,2.91134,3.10449,3.27098,3.40691,3.51896,3.57109,3.63111,3.66905,3.71283,3.74886,3.77789,3.79742,3.81205,3.82047,3.824104763206495,3.8238,3.8188,3.80638,3.78861,3.75839,3.69606,3.54041,3.46053,3.37897,3.30809,3.23561,3.16679,3.08594,2.98998,2.51127,2.11629,1.67463,1.43158,1.30857,1.15057,1.01229,0.891687],"median_z":0.0},{"id":"e3","kind":"curve","label":"Niemann 2000 propranolol (n=1)","legend":"Niemann 2000 propranolol (n=1)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d62728","edge":"#000000","edge_width":1.0}},"x":[2.2368789,2.70042,3.20711,3.72499,4.7066,5.70841,7.70455,9.7006035],"y":[1.9629980454175426,1.91482,1.85592,1.69645,1.47373,1.54651,1.07243,0.7534243010380944]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -261,7 +260,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py">Niemann2000.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py">Niemann2000.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Niemann2000.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -322,23 +321,20 @@ class Niemann2000(ICGSimulationExperiment):
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
         dsets = {}
-        fig_id = &#34;Fig2B&#34;
-        for substance, df in self.load_dataframes_by_substance(fig_id).items():
-            if substance != &#34;indocyanine green&#34;:
-                continue
-            # the data are blood concentrations, the plasma concentrations of
-            # the paper times (1 - Hct); back to plasma, the observable
-            df[&#34;value&#34;] = df[&#34;value&#34;] / (1 - self.hematocrit)
-            dset = DataSet.from_df(df, self.ureg)
-            dset.unit_conversion(&#34;value&#34;, 1 / self.Mr.icg)
-            for intervention, suffix in [
-                (&#34;ICG, APY, FEN&#34;, &#34;&#34;),
-                (&#34;PROP, ICG, APY, FEN&#34;, &#34;_propranolol&#34;),
-            ]:
-                # only the data points after the mixing (&gt; 2 min)
-                dsets[self.to_sid(f&#34;{fig_id}_{substance}{suffix}&#34;)] = dset[
-                    (dset.intervention == intervention) &amp; (dset.time &gt;= 2.0)
-                ]
+        # Fig 2B: the curves of 10 min (labels Control and Propranolol; the
+        # curves &#34;... Short&#34; are the first minutes of Fig 2A)
+        df = self.load_dataframe(&#34;Fig2&#34;)
+        df = df[df.substance == &#34;indocyanine green&#34;].copy()
+        # the data are blood concentrations, the plasma concentrations of the
+        # paper times (1 - Hct); back to plasma, the observable
+        df[&#34;value&#34;] = df[&#34;value&#34;] / (1 - self.hematocrit)
+        dset = DataSet.from_df(df, self.ureg)
+        dset.unit_conversion(&#34;value&#34;, 1 / self.Mr.icg)
+        for label, suffix in [(&#34;Control&#34;, &#34;&#34;), (&#34;Propranolol&#34;, &#34;_propranolol&#34;)]:
+            # only the data points after the mixing (&gt; 2 min)
+            dsets[f&#34;Fig2B_indocyanine_green{suffix}&#34;] = dset[
+                (dset.label == label) &amp; (dset.time &gt;= 2.0)
+            ]
         return dsets
 
     def _simulation(self, changes: dict[str, Quantity]) -&gt; Simulation:
@@ -436,11 +432,10 @@ class Niemann2000(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py">Niemann2000.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Niemann2000.py">Niemann2000.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -554,14 +549,31 @@ class Niemann2000(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

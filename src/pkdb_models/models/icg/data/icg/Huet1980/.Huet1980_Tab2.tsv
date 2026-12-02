@@ -1,55 +1,66 @@
-study	individual	intervention	measurement_type	tissue	substance	value	unit	group
-Huet1980	I1	Lidor, Lidiv	clearance	plasma	lidocaine	10.4	ml/min/kg	controls
-Huet1980	I1	Lidor, Lidiv	clearance_other	plasma	lidocaine	17.34	ml/min/kg	controls
-Huet1980	I1	Lidor, Lidiv	hbf	liver	lidocaine	25.99	ml/min/kg	controls
-Huet1980	I1	ICG	clearance	blood	indocyanine green	7.56	ml/min/kg	controls
-Huet1980	I2	Lidor, Lidiv	clearance	plasma	lidocaine	15.11	ml/min/kg	controls
-Huet1980	I2	Lidor, Lidiv	clearance_other	plasma	lidocaine	31.65	ml/min/kg	controls
-Huet1980	I2	Lidor, Lidiv	hbf	liver	lidocaine	28.93	ml/min/kg	controls
-Huet1980	I2	ICG	clearance	blood	indocyanine green	11.59	ml/min/kg	controls
-Huet1980	I3	Lidor, Lidiv	clearance	plasma	lidocaine	14.95	ml/min/kg	controls
-Huet1980	I3	Lidor, Lidiv	clearance_other	plasma	lidocaine	36.99	ml/min/kg	controls
-Huet1980	I3	Lidor, Lidiv	hbf	liver	lidocaine	25.1	ml/min/kg	controls
-Huet1980	I3	ICG	clearance	blood	indocyanine green	8.37	ml/min/kg	controls
-Huet1980	I4	Lidor, Lidiv	clearance	plasma	lidocaine	10.09	ml/min/kg	controls
-Huet1980	I4	Lidor, Lidiv	clearance_other	plasma	lidocaine	23.54	ml/min/kg	controls
-Huet1980	I4	Lidor, Lidiv	hbf	liver	lidocaine	17.68	ml/min/kg	controls
-Huet1980	I4	ICG	clearance	blood	indocyanine green	6.8	ml/min/kg	controls
-Huet1980	I6	Lidor, Lidiv	clearance	plasma	lidocaine	15.47	ml/min/kg	controls
-Huet1980	I6	Lidor, Lidiv	clearance_other	plasma	lidocaine	46.45	ml/min/kg	controls
-Huet1980	I6	Lidor, Lidiv	hbf	liver	lidocaine	23.21	ml/min/kg	controls
-Huet1980	I6	ICG	clearance	blood	indocyanine green	7.99	ml/min/kg	controls
-Huet1980	I7	Lidor, Lidiv	clearance	plasma	lidocaine	12.3	ml/min/kg	controls
-Huet1980	I7	Lidor, Lidiv	clearance_other	plasma	lidocaine	114.47	ml/min/kg	controls
-Huet1980	I7	Lidor, Lidiv	hbf	liver	lidocaine	13.78	ml/min/kg	controls
-Huet1980	I7	ICG	clearance	blood	indocyanine green	9.48	ml/min/kg	controls
-Huet1980	I8	Lidor, Lidiv	clearance	plasma	lidocaine	17.94	ml/min/kg	controls
-Huet1980	I8	Lidor, Lidiv	clearance_other	plasma	lidocaine	84.99	ml/min/kg	controls
-Huet1980	I8	Lidor, Lidiv	hbf	liver	lidocaine	22.74	ml/min/kg	controls
-Huet1980	I8	ICG	clearance	blood	indocyanine green	10.06	ml/min/kg	controls
-Huet1980	I9	Lidor, Lidiv	clearance	plasma	lidocaine	16.06	ml/min/kg	controls
-Huet1980	I9	Lidor, Lidiv	hbf	liver	lidocaine	16.06	ml/min/kg	controls
-Huet1980	I9	ICG	clearance	blood	indocyanine green	10.86	ml/min/kg	controls
-Huet1980	I10	Lidor, Lidiv	clearance	plasma	lidocaine	19.35	ml/min/kg	patients
-Huet1980	I10	Lidor, Lidiv	clearance_other	plasma	lidocaine	43.79	ml/min/kg	patients
-Huet1980	I10	Lidor, Lidiv	hbf	liver	lidocaine	34.66	ml/min/kg	patients
-Huet1980	I10	ICG	clearance	blood	indocyanine green	11.25	ml/min/kg	patients
-Huet1980	I11	Lidor, Lidiv	clearance	plasma	lidocaine	18.68	ml/min/kg	patients
-Huet1980	I11	Lidor, Lidiv	clearance_other	plasma	lidocaine	39.09	ml/min/kg	patients
-Huet1980	I11	Lidor, Lidiv	hbf	liver	lidocaine	35.78	ml/min/kg	patients
-Huet1980	I11	ICG	clearance	blood	indocyanine green	12.15	ml/min/kg	patients
-Huet1980	I12	Lidor, Lidiv	clearance	plasma	lidocaine	19.01	ml/min/kg	patients
-Huet1980	I12	Lidor, Lidiv	clearance_other	plasma	lidocaine	82.45	ml/min/kg	patients
-Huet1980	I12	Lidor, Lidiv	hbf	liver	lidocaine	24.7	ml/min/kg	patients
-Huet1980	I12	ICG	clearance	blood	indocyanine green	10.77	ml/min/kg	patients
-Huet1980	I13	Lidor, Lidiv	clearance	plasma	lidocaine	14.61	ml/min/kg	patients
-Huet1980	I13	Lidor, Lidiv	clearance_other	plasma	lidocaine	49.3	ml/min/kg	patients
-Huet1980	I13	Lidor, Lidiv	hbf	liver	lidocaine	20.78	ml/min/kg	patients
-Huet1980	I13	ICG	clearance	blood	indocyanine green	6.42	ml/min/kg	patients
-Huet1980	I14	Lidor, Lidiv	clearance	plasma	lidocaine	20.83	ml/min/kg	patients
-Huet1980	I14	Lidor, Lidiv	hbf	liver	lidocaine	20.83	ml/min/kg	patients
-Huet1980	I14	ICG	clearance	blood	indocyanine green	11.04	ml/min/kg	patients
-Huet1980	I15	Lidor, Lidiv	clearance	plasma	lidocaine	32.08	ml/min/kg	patients
-Huet1980	I15	Lidor, Lidiv	clearance_other	plasma	lidocaine	351.5	ml/min/kg	patients
-Huet1980	I15	Lidor, Lidiv	hbf	liver	lidocaine	35.3	ml/min/kg	patients
-Huet1980	I15	ICG	clearance	blood	indocyanine green	21.1	ml/min/kg	patients
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Huet1980	controls	NA	8	ICG	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_controls	NA	NA	NA	9.09	NA	1.5839191898578666	0.56	0.17424853573793914	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit); mean of the 8 normal subjects with ICG (subject 5 received no ICG)
+Huet1980	controls	NA	9	Lidiv,Lidor	clearance	sample mean	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_controls	NA	NA	NA	14.34	NA	2.7600000000000002	0.92	0.19246861924686195	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	NA	8	Lidiv,Lidor	clearance_other	sample mean	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_controls	NA	NA	NA	49.7	NA	33.23401871576774	11.75	0.6686925294923086	NA	NA	NA	NA	NA	ml/min/kg	mean of 8 normal subjects (subject 9 NC, not calculable)
+Huet1980	controls	NA	9	Lidiv,Lidor	hbf	sample mean	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_controls	NA	NA	NA	22.31	NA	5.3100000000000005	1.77	0.23800986104885705	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I1	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I1	NA	NA	7.56	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I1	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I1	NA	NA	10.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I1	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I1	NA	NA	17.34	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I1	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I1	NA	NA	25.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I2	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I2	NA	NA	11.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I2	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I2	NA	NA	15.11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I2	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I2	NA	NA	31.65	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I2	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I2	NA	NA	28.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I3	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I3	NA	NA	8.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I3	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I3	NA	NA	14.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I3	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I3	NA	NA	36.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I3	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I3	NA	NA	25.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I4	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I4	NA	NA	6.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I4	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I4	NA	NA	10.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I4	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I4	NA	NA	23.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I4	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I4	NA	NA	17.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I5	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I5	NA	NA	16.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I5	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I5	NA	NA	42.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I5	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I5	NA	NA	27.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I6	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I6	NA	NA	7.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I6	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I6	NA	NA	15.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I6	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I6	NA	NA	46.45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I6	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I6	NA	NA	23.21	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I7	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I7	NA	NA	9.48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I7	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I7	NA	NA	12.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I7	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I7	NA	NA	114.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I7	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I7	NA	NA	13.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I8	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I8	NA	NA	10.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I8	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I8	NA	NA	17.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I8	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I8	NA	NA	84.99	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I8	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I8	NA	NA	22.74	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	controls	I9	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I9	NA	NA	10.86	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	controls	I9	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I9	NA	NA	16.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	controls	I9	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I9	NA	NA	16.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	NA	6	ICG	clearance	sample mean	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_patients	NA	NA	NA	12.12	NA	4.825494793282861	1.97	0.39814313475931196	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	NA	6	Lidiv,Lidor	clearance	sample mean	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_patients	NA	NA	NA	20.76	NA	5.92776517753529	2.42	0.2855378216539157	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	NA	5	Lidiv,Lidor	clearance_other	sample mean	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_patients	NA	NA	NA	113.23	NA	122.55888584676349	54.81	1.082388817864201	NA	NA	NA	NA	NA	ml/min/kg	mean of 5 patients (patient 14 NC, not calculable)
+Huet1980	patients	NA	6	Lidiv,Lidor	hbf	sample mean	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_patients_Tab2	NA	NA	NA	28.68	NA	5.364382536695159	2.19	0.18704262680248115	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	I10	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I10	NA	NA	11.25	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	I10	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I10	NA	NA	19.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I10	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I10	NA	NA	43.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I10	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I10	NA	NA	34.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	I11	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I11	NA	NA	12.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	I11	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I11	NA	NA	18.68	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I11	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I11	NA	NA	39.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I11	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I11	NA	NA	35.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	I12	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I12	NA	NA	10.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	I12	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I12	NA	NA	19.01	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I12	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I12	NA	NA	82.45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I12	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I12	NA	NA	24.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	I13	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I13	NA	NA	6.42	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	I13	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I13	NA	NA	14.61	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I13	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I13	NA	NA	49.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I13	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I13	NA	NA	20.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	I14	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I14	NA	NA	11.04	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	I14	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I14	NA	NA	20.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I14	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I14	NA	NA	20.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"
+Huet1980	patients	I15	1	ICG	clearance	NA	NA	indocyanine green	blood	NA	clearance_indocyanine_green_blood_ICG_I15	NA	NA	21.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	ICG Cls of the blood levels (serum levels converted to blood levels by the hematocrit)
+Huet1980	patients	I15	1	Lidiv,Lidor	clearance	NA	NA	lidocaine	plasma	NA	clearance_lidocaine_plasma_Lidiv_Lidor_I15	NA	NA	32.08	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I15	1	Lidiv,Lidor	clearance_other	NA	NA	lidocaine	plasma	NA	clearance_other_lidocaine_plasma_Lidiv_Lidor_I15	NA	NA	351.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	NA
+Huet1980	patients	I15	1	Lidiv,Lidor	hbf	NA	NA	NA	blood	NA	hbf_blood_Lidiv_Lidor_I15	NA	NA	35.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/kg	"apparent hepatic blood flow ""Q"" of lidocaine (Div/AUCiv - Do/AUCo), not an ICG measurement"

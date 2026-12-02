@@ -1,43 +1,43 @@
-study	group	intervention	measurement_type	tissue	substance	mean	sd	min	max	unit
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	antipyrine	0.5	0.03	0.4	0.7	l/kg
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	antipyrine	15.5	1.2	10.1	19.4	l/m^2
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	antipyrine	22.9	2.9	9.2	36.7	l
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	antipyrine	0.7	0.09	0.3	1.0	ml/min/kg
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	antipyrine	20.7	2.0	12.2	29.6	ml/min/m^2
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	antipyrine	27.9	3.0	16.2	34.7	ml/min
-Kearns1990	Control	ICG, Lor, AP	kel	plasma	antipyrine	0.08	0.01	0.04	0.1	1/hr
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	lorazepam	0.8	0.06	0.4	1.1	l/kg
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	lorazepam	25.0	2.0	11.9	32.2	l/m^2
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	lorazepam	36.2	5.4	15.9	61.4	l
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	lorazepam	0.8	0.08	0.4	1.1	ml/min/kg
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	lorazepam	25.9	1.9	14.9	31.7	ml/min/m^2
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	lorazepam	36.3	4.5	22.2	61.7	ml/min
-Kearns1990	Control	ICG, Lor, AP	kel	plasma	lorazepam	0.06	0.01	0.04	0.09	1/hr
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	indocyanine green	0.03	0.006	0.01	0.06	l/kg
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	indocyanine green	1.0	0.2	0.2	1.9	l/m^2
-Kearns1990	Control	ICG, Lor, AP	vd_ss	plasma	indocyanine green	1.4	0.4	0.2	3.7	l
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	indocyanine green	8.1	1.4	1.6	16.1	ml/min/kg
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	indocyanine green	256.5	41.7	50.8	432.7	ml/min/m^2
-Kearns1990	Control	ICG, Lor, AP	clearance	plasma	indocyanine green	364.6	76.2	75.7	865.3	ml/min
-Kearns1990	Control	ICG, Lor, AP	kel	plasma	indocyanine green	17.9	1.0	14.4	24.3	1/min
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	antipyrine	0.7	0.04	0.5	1.0	l/kg
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	antipyrine	22.7	1.4	15.5	34.8	l/m^2
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	antipyrine	31.9	3.2	16.9	62.7	l
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	antipyrine	0.9	0.1	0.4	2.2	ml/min/kg
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	antipyrine	27.2	3.8	12.2	65.1	ml/min/m^2
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	antipyrine	37.5	5.2	14.3	80.1	ml/min
-Kearns1990	CF	ICG, Lor, AP	kel	plasma	antipyrine	0.1	0.04	0.03	0.2	1/hr
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	lorazepam	1.5	0.1	1.2	2.2	l/kg
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	lorazepam	48.2	2.9	37.5	73.5	l/m^2
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	lorazepam	67.6	6.4	41.9	132.4	l
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	lorazepam	1.8	0.2	1.2	3.7	ml/min/kg
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	lorazepam	56.5	5.2	33.7	108.6	ml/min/m^2
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	lorazepam	78.1	7.3	35.5	133.6	ml/min
-Kearns1990	CF	ICG, Lor, AP	kel	plasma	lorazepam	0.1	0.01	0.04	0.1	1/hr
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	indocyanine green	0.1	0.03	0.04	0.4	l/kg
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	indocyanine green	4.0	0.8	1.6	12.4	l/m^2
-Kearns1990	CF	ICG, Lor, AP	vd_ss	plasma	indocyanine green	5.6	1.2	2.1	19.1	l
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	indocyanine green	29.0	5.4	11.7	89.1	ml/min/kg
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	indocyanine green	892.5	176.4	416.9	2962.8	ml/min/m^2
-Kearns1990	CF	ICG, Lor, AP	clearance	plasma	indocyanine green	1238.5	273.0	533.8	4562.8	ml/min
-Kearns1990	CF	ICG, Lor, AP	kel	plasma	indocyanine green	12.0	1.0	6.2	22.2	1/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	0.9	NA	0.1	0.02672612419124244	0.11111111111111112	0.4	2.2	NA	NA	NA	ml/min/kg	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	27.2	NA	3.8	1.0155927192672127	0.13970588235294118	12.2	65.1	NA	NA	NA	ml/min/m^2	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	37.5	NA	5.2	1.389758457944607	0.13866666666666666	14.3	80.1	NA	NA	NA	ml/min	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	1238.5	NA	273.0	72.96231904209186	0.2204279370205894	533.8	4562.8	NA	NA	NA	ml/min	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	29.0	NA	5.4	1.4432107063270918	0.18620689655172415	11.7	89.1	NA	NA	NA	ml/min/kg	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	892.5	NA	176.4	47.144883073351664	0.19764705882352943	416.9	2962.8	NA	NA	NA	ml/min/m^2	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	lorazepam	plasma	NA	clearance_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	1.8	NA	0.2	0.05345224838248488	0.11111111111111112	1.2	3.7	NA	NA	NA	ml/min/kg	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	lorazepam	plasma	NA	clearance_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	56.5	NA	5.2	1.389758457944607	0.0920353982300885	33.7	108.6	NA	NA	NA	ml/min/m^2	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	clearance	sample mean	NA	lorazepam	plasma	NA	clearance_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	78.1	NA	7.3	1.951007065960698	0.09346991037131883	35.5	133.6	NA	NA	NA	ml/min	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	kel	sample mean	NA	antipyrine	plasma	NA	kel_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	0.1	NA	0.04	0.010690449676496976	0.39999999999999997	0.03	0.2	NA	NA	NA	1/hr	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	12.0	NA	1.0	0.2672612419124244	0.08333333333333333	6.2	22.2	NA	NA	NA	1/min	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	kel	sample mean	NA	lorazepam	plasma	NA	kel_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	0.1	NA	0.01	0.002672612419124244	0.09999999999999999	0.04	0.1	NA	NA	NA	1/hr	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	antipyrine	plasma	NA	vd_ss_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	0.7	NA	0.04	0.010690449676496976	0.05714285714285715	0.5	1.0	NA	NA	NA	l/kg	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	antipyrine	plasma	NA	vd_ss_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	22.7	NA	1.4	0.3741657386773941	0.06167400881057269	15.5	34.8	NA	NA	NA	l/m^2	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	antipyrine	plasma	NA	vd_ss_antipyrine_plasma_AP_ICG_Lor_CF	NA	NA	NA	31.9	NA	3.2	0.855235974119758	0.10031347962382446	16.9	62.7	NA	NA	NA	l	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	0.1	NA	0.03	0.00801783725737273	0.3	0.04	0.4	NA	NA	NA	l/kg	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	4.0	NA	0.8	0.2138089935299395	0.2	1.6	12.4	NA	NA	NA	l/m^2	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_AP_ICG_Lor_CF	NA	NA	NA	5.6	NA	1.2	0.32071349029490925	0.2142857142857143	2.1	19.1	NA	NA	NA	l	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	lorazepam	plasma	NA	vd_ss_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	1.5	NA	0.1	0.02672612419124244	0.06666666666666667	1.2	2.2	NA	NA	NA	l/kg	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	lorazepam	plasma	NA	vd_ss_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	48.2	NA	2.9	0.7750576015460307	0.060165975103734434	37.5	73.5	NA	NA	NA	l/m^2	NA
+Kearns1990	CF	NA	14	AP,ICG,Lor	vd_ss	sample mean	NA	lorazepam	plasma	NA	vd_ss_lorazepam_plasma_AP_ICG_Lor_CF	NA	NA	NA	67.6	NA	6.4	1.710471948239516	0.09467455621301776	41.9	132.4	NA	NA	NA	l	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.7	NA	0.09	0.03	0.1285714285714286	0.3	1.0	NA	NA	NA	ml/min/kg	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	20.7	NA	2.0	0.6666666666666666	0.0966183574879227	12.2	29.6	NA	NA	NA	ml/min/m^2	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	27.9	NA	3.0	1.0	0.10752688172043011	16.2	34.7	NA	NA	NA	ml/min	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	256.5	NA	41.7	13.9	0.1625730994152047	50.8	432.7	NA	NA	NA	ml/min/m^2	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	364.6	NA	76.2	25.400000000000002	0.20899616017553482	75.7	865.3	NA	NA	NA	ml/min	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	8.1	NA	1.4	0.4666666666666666	0.1728395061728395	1.6	16.1	NA	NA	NA	ml/min/kg	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	lorazepam	plasma	NA	clearance_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.8	NA	0.08	0.02666666666666667	0.09999999999999999	0.4	1.1	NA	NA	NA	ml/min/kg	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	lorazepam	plasma	NA	clearance_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	25.9	NA	1.9	0.6333333333333333	0.07335907335907337	14.9	31.7	NA	NA	NA	ml/min/m^2	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	clearance	sample mean	NA	lorazepam	plasma	NA	clearance_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	36.3	NA	4.5	1.5	0.12396694214876033	22.2	61.7	NA	NA	NA	ml/min	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	kel	sample mean	NA	antipyrine	plasma	NA	kel_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.08	NA	0.01	0.0033333333333333335	0.125	0.04	0.1	NA	NA	NA	1/hr	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	17.9	NA	1.0	0.3333333333333333	0.0558659217877095	14.4	24.3	NA	NA	NA	1/min	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	kel	sample mean	NA	lorazepam	plasma	NA	kel_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.06	NA	0.01	0.0033333333333333335	0.16666666666666669	0.04	0.09	NA	NA	NA	1/hr	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	antipyrine	plasma	NA	vd_ss_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.5	NA	0.03	0.01	0.06	0.4	0.7	NA	NA	NA	l/kg	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	antipyrine	plasma	NA	vd_ss_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	15.5	NA	1.2	0.39999999999999997	0.07741935483870968	10.1	19.4	NA	NA	NA	l/m^2	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	antipyrine	plasma	NA	vd_ss_antipyrine_plasma_AP_ICG_Lor_Control	NA	NA	NA	22.9	NA	2.9	0.9666666666666667	0.12663755458515286	9.2	36.7	NA	NA	NA	l	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.03	NA	0.006	0.002	0.2	0.01	0.06	NA	NA	NA	l/kg	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	1.0	NA	0.2	0.06666666666666667	0.2	0.2	1.9	NA	NA	NA	l/m^2	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	indocyanine green	plasma	NA	vd_ss_indocyanine_green_plasma_AP_ICG_Lor_Control	NA	NA	NA	1.4	NA	0.4	0.13333333333333333	0.28571428571428575	0.2	3.7	NA	NA	NA	l	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	lorazepam	plasma	NA	vd_ss_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	0.8	NA	0.06	0.02	0.075	0.4	1.1	NA	NA	NA	l/kg	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	lorazepam	plasma	NA	vd_ss_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	25.0	NA	2.0	0.6666666666666666	0.08	11.9	32.2	NA	NA	NA	l/m^2	NA
+Kearns1990	Control	NA	9	AP,ICG,Lor	vd_ss	sample mean	NA	lorazepam	plasma	NA	vd_ss_lorazepam_plasma_AP_ICG_Lor_Control	NA	NA	NA	36.2	NA	5.4	1.8	0.14917127071823205	15.9	61.4	NA	NA	NA	l	NA

@@ -1,15 +1,15 @@
-study	individual	intervention	measurement	substance	tissue	value	unit	time	time_unit	group	count
-Leevy1962	S25	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.44	mg/dl	50	min	Controls	1
-Leevy1962	S26	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.66	mg/dl	50	min	Controls	1
-Leevy1962	S27	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.16	mg/dl	50	min	Controls	1
-Leevy1962	S28	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.44	mg/dl	50	min	Controls	1
-Leevy1962	S30	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.9	mg/dl	50	min	Cirrhosis	1
-Leevy1962	S31	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	2.22	mg/dl	50	min	Cirrhosis	1
-Leevy1962	S32	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.57	mg/dl	50	min	Cirrhosis	1
-Leevy1962	S25	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	84.0	percent	50	min	Controls	1
-Leevy1962	S26	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	89.0	percent	50	min	Controls	1
-Leevy1962	S27	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	76.0	percent	50	min	Controls	1
-Leevy1962	S28	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	70.0	percent	50	min	Controls	1
-Leevy1962	S30	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	75.0	percent	50	min	Cirrhosis	1
-Leevy1962	S31	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	56.0	percent	50	min	Cirrhosis	1
-Leevy1962	S32	ICG_Inf_1.5	extraction_ratio	indocyanine green	plasma	77.0	percent	50	min	Cirrhosis	1
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leevy1962	controls	S25	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S25_Tab4	NA	NA	1.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	controls	S25	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S25_Tab4	NA	NA	84.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S26	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S26_Tab4	NA	NA	1.66	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	controls	S26	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S26_Tab4	NA	NA	89.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S27	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S27_Tab4	NA	NA	1.16	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	controls	S27	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S27_Tab4	NA	NA	76.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S28	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S28_Tab4	NA	NA	1.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	controls	S28	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S28_Tab4	NA	NA	70.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S30	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S30	NA	NA	1.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	patients	S30	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S30	NA	NA	75.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S31	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S31	NA	NA	2.22	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	patients	S31	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S31	NA	NA	56.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S32	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S32	NA	NA	1.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Peripheral conc. of Table IV in mg%, peripheral arterial blood (Methods).
+Leevy1962	patients	S32	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S32	NA	NA	77.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

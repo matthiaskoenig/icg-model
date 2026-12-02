@@ -4,7 +4,6 @@ from typing import ClassVar, Literal, override
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
 from pkpdsim.metadata import (
     ApplicationForm,
     DataType,
@@ -20,12 +19,18 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from sbmlsim.simulation import Change, Dimension, Scan, Simulation
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure, scan_color
+from pkdb_models.models.icg.experiments.fig_templates import (
+    FONTS,
+    INCH,
+    base_chart,
+    scan_colors,
+    scatter,
+)
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -70,6 +75,8 @@ class Caesar1961(ICGSimulationExperiment):
     infusion_start: ClassVar[float] = 21.0
     #: the second loading dose [mg]
     loading_dose: ClassVar[float] = 6.0
+    #: the time at which the means of Table 3 are compared [min]
+    sampling_end: ClassVar[float] = 60.0
 
     @override
     def datasets(self) -> dict[str, DataSet]:
@@ -84,9 +91,11 @@ class Caesar1961(ICGSimulationExperiment):
             "bilirubin": "concentration_ss",
         }
         frames = [
-            df[df.measurement == measurement][["subject", "group", "value", "unit"]]
+            df[df.measurement_type == measurement][
+                ["individual", "group", "value", "unit"]
+            ]
             .rename(columns={"value": key, "unit": f"{key}_unit"})
-            .set_index(["subject", "group"])
+            .set_index(["individual", "group"])
             for key, measurement in columns.items()
         ]
         df_subjects = pd.concat(frames, axis=1, join="inner").reset_index()
@@ -95,22 +104,33 @@ class Caesar1961(ICGSimulationExperiment):
                 df_subjects[df_subjects.group == group], self.ureg
             )
 
-        # Table 3: the means of the infusion
-        df = self.load_dataframe("Tab3Mean")
+        # Table 3: the infusion, the means and SDs of the patients of a group
+        # (the arterial P, the hepatic venous H, stored as plasma, and E),
+        # compared at the end of the sampling (60 min)
+        df = self.load_dataframe("Tab3")
+        df = df[df.substance == "indocyanine green"]
         for key, measurement, tissue in [
             ("ER", "extraction_ratio", "plasma"),
-            ("Chv", "concentration_ss", "hepatic vein plasma"),
+            ("Chv", "concentration_ss", "plasma"),
             ("Car", "concentration_ss", "arterial plasma"),
         ]:
             for group in self.colors:
-                dset = DataSet.from_df(
-                    df[
-                        (df.measurement == measurement)
-                        & (df.tissue == tissue)
-                        & (df.group == group)
-                    ],
-                    self.ureg,
+                rows = df[
+                    (df.measurement_type == measurement)
+                    & (df.tissue == tissue)
+                    & (df.group == group)
+                ]
+                df_mean = pd.DataFrame(
+                    {
+                        "time": [self.sampling_end],
+                        "time_unit": ["min"],
+                        "count": [len(rows)],
+                        "mean": [rows.value.mean()],
+                        "mean_sd": [rows.value.std()],
+                        "unit": [rows.unit.iloc[0]],
+                    }
                 )
+                dset = DataSet.from_df(df_mean, self.ureg)
                 if measurement == "concentration_ss":
                     dset.unit_conversion("mean", 1 / self.Mr.icg)
                 dsets[f"Tab3_{key}_{group}"] = dset
@@ -213,7 +233,7 @@ class Caesar1961(ICGSimulationExperiment):
         return {"fig_infusion": self._figure_infusion()}
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(
             scans=[
                 "scan_cirrhosis_bolus",
@@ -234,72 +254,61 @@ class Caesar1961(ICGSimulationExperiment):
             return df[key].to_numpy(dtype=float)
         return summarize(df, key, self.uncertainty.quantiles)["median"].to_numpy()
 
-    def _figure_kel_vs_r20(self) -> FigureMPL:
-        """Figure of the retention after 20 min against the elimination rate."""
+    def _figure_kel_vs_r20(self) -> Chart:
+        """Figure of the retention after 20 min against the elimination rate.
+
+        The legend lists the scan, the stages of cirrhosis and the data.
+        """
         x = self._median("scan_cirrhosis_bolus", "kel")
         y = self._median("scan_cirrhosis_bolus", "icgr20")
         x_stars = self._median("four_cirrhosis_scan", "kel")
         y_stars = self._median("four_cirrhosis_scan", "icgr20")
 
-        f, ax = base_figure()
-        ax.set_xlabel(
-            f"{self.pk_labels['kel']} [{self.pk_units['kel']}]", fontdict=self.font
+        chart, plot = base_chart(
+            x=ChartAxis(label=f"{self.pk_labels['kel']} [{self.pk_units['kel']}]"),
+            y=ChartAxis(
+                label=f"{self.pk_labels['icgr20']} [{self.pk_units['icgr20']}]",
+                scale="log",
+                # the decades, as matplotlib
+                ticks=[1.0, 10.0, 100.0],
+                tick_labels=["10^{0}", "10^{1}", "10^{2}"],
+            ),
         )
-        ax.set_ylabel(
-            f"{self.pk_labels['icgr20']} [{self.pk_units['icgr20']}]",
-            fontdict=self.font,
-        )
-        ax.scatter(
+        plot.curve(x, y, color="grey", width=1.5)
+        scatter(
+            plot,
             x,
             y,
-            marker="o",
-            c=np.linspace(0, 1, len(x)),
+            scan_colors(np.linspace(0, 1, len(x))),
             label="Scan: cirrhosis",
-            cmap=scan_color(9),
-            s=16,
+            size=4,
         )
-        ax.plot(x, y, linestyle="-", color="grey", zorder=0)
         for k, (key, color) in enumerate(self.cirrhosis_colors.items()):
-            ax.plot(
-                x_stars[k],
-                y_stars[k],
-                marker="*",
-                linestyle="",
+            plot.curve(
+                [x_stars[k]],
+                [y_stars[k]],
+                marker="star",
+                line="none",
                 color=color,
                 label=key,
-                ms=20,
+                size=20,
             )
 
         # data
         for group, color in self.colors.items():
             dset = self._datasets[f"Tab1_{group}"]
-            ax.plot(
+            plot.curve(
                 dset.get_quantity("kel").to(self.pk_units["kel"]).magnitude,
                 dset.get_quantity("r20").to(self.pk_units["icgr20"]).magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
+                line="none",
                 color=color,
                 label=f"Caesar 1961 {group.lower()}",
             )
-
-        # the legend in the order: scan, stages of cirrhosis, data
-        handles, labels = ax.get_legend_handles_labels()
-        order = [
-            "Scan: cirrhosis",
-            *self.cirrhosis_colors,
-            *(f"Caesar 1961 {group.lower()}" for group in self.colors),
-        ]
-        by_label = dict(zip(labels, handles, strict=True))
-        ax.legend(
-            [by_label[label] for label in order],
-            order,
-            fontsize=self.legend_font_size,
-        )
-        ax.set_yscale("log")
-        return f
+        return chart
 
     def _plot_scan(
-        self, ax: Axes, sim_key: str, key: str, color: str, label: str
+        self, plot: ChartPlot, sim_key: str, key: str, color: str, label: str
     ) -> None:
         """Plot a parameter of a scan of the bilirubin, with the band of the draws."""
         x = self.bilirubin_scan_changes()["[LI__bil_ext]"].to(self.unit_bilirubin)
@@ -318,35 +327,43 @@ class Caesar1961(ICGSimulationExperiment):
                 convert(summary[column].to_numpy())
                 for column in ["median", "lower", "upper"]
             )
-            ax.fill_between(
-                x.magnitude, lower, upper, color=color, alpha=0.2, linewidth=0
+            plot.band(
+                x.magnitude, lower, upper, color=color, fill_opacity=0.2, line="none"
             )
-        ax.plot(x.magnitude, y, marker="o", linestyle="-", color=color, label=label)
+        plot.curve(x.magnitude, y, marker="circle", width=1.5, color=color, label=label)
 
-    def _figures_pk_vs_bilirubin(self) -> dict[str, FigureMPL]:
+    def _figures_pk_vs_bilirubin(self) -> dict[str, Chart]:
         """Figures of the elimination rate and the retention against the bilirubin."""
-        figures: dict[str, FigureMPL] = {}
+        figures: dict[str, Chart] = {}
         # the upper limit of the axis leaves room for the legend above the data
         settings: list[tuple[str, str, float, Literal["upper right", "upper left"]]] = [
             ("kel", "kel", 0.5, "upper right"),
             ("icgr20", "r20", 130, "upper left"),
         ]
         for pk_key, data_key, top, loc in settings:
-            f, ax = base_figure()
-            ax.set_xlabel("Plasma bilirubin [mmole/l]", fontdict=self.font)
-            ax.set_ylabel(
-                f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                fontdict=self.font,
+            chart = Chart(
+                6 * INCH, 6 * INCH, fonts={**FONTS, "legend": self.legend_font_size - 2}
+            )
+            plot = chart.plot(
+                x=ChartAxis(label="Plasma bilirubin [mmole/l]", scale="log"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    min=0,
+                    max=top,
+                ),
+                legend_loc=loc,
             )
             # the upper limit of normal bilirubin, 1.2 mg/dl
-            ax.axvline(
-                x=self.bilirubin_mM(1.2, "mg/dl").magnitude,
+            plot.rule(
+                self.bilirubin_mM(1.2, "mg/dl").magnitude,
+                orientation="vertical",
                 color="grey",
-                linestyle="--",
+                line="dashed",
+                width=1.5,
             )
             for key in self.cirrhosis_map:
                 self._plot_scan(
-                    ax,
+                    plot,
                     sim_key=self.to_sid(f"scan_bilirubin_{key}"),
                     key=pk_key,
                     color=self.cirrhosis_colors[key],
@@ -357,19 +374,15 @@ class Caesar1961(ICGSimulationExperiment):
             for group, color in self.colors.items():
                 dset = self._datasets[f"Tab1_{group}"]
                 x = dset.get_quantity("bilirubin")
-                ax.plot(
+                plot.curve(
                     self.bilirubin_mM(x.magnitude, str(x.units)).magnitude,
                     dset.get_quantity(data_key).to(self.pk_units[pk_key]).magnitude,
-                    marker="s",
-                    linestyle="",
+                    marker="square",
+                    line="none",
                     color=color,
                     label=f"Caesar 1961 {group.lower()}",
                 )
-
-            ax.set_xscale("log")
-            ax.set_ylim(bottom=0, top=top)
-            ax.legend(fontsize=self.legend_font_size - 2, loc=loc)
-            figures[f"fig_{pk_key}_vs_bilirubin"] = f
+            figures[f"fig_{pk_key}_vs_bilirubin"] = chart
         return figures
 
     def _figure_infusion(self) -> Figure:

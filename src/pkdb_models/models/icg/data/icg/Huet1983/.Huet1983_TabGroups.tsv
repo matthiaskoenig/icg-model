@@ -1,13 +1,13 @@
-study	name	group_count	parent	measurement	choice	mean	sd	se	unit	count
-Huet1983	all	65	NA	species	homo sapiens	NA	NA	NA	NA	65
-Huet1983	all	65	NA	healthy	N	NA	NA	NA	NA	65
-Huet1983	all	65	NA	sex	MF	NA	NA	NA	NA	65
-Huet1983	cirrhosis	53	all	sex	M	NA	NA	NA	NA	39
-Huet1983	cirrhosis	53	all	sex	F	NA	NA	NA	NA	14
-Huet1983	cirrhosis	53	all	healthy	N	NA	NA	NA	NA	53
-Huet1983	cirrhosis	53	all	disease	liver cirrhosis	NA	NA	NA	NA	53
-Huet1983	cirrhosis	53	all	weight	NA	69.5	14.56022	2.0	kg	53
-Huet1983	hepatitis	12	all	sex	NR	NA	NA	NA	NA	12
-Huet1983	hepatitis	12	all	disease	chronic hepatitis	NA	NA	NA	NA	12
-Huet1983	hepatitis	12	all	healthy	N	NA	NA	NA	NA	12
-Huet1983	hepatitis	12	all	weight	NA	66.3	12.124356	3.5	kg	12
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Huet1983	all	65	NA	healthy	65	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	all	65	NA	sex	65	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	all	65	NA	species	65	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	cirrhosis	53	all	weight	53	NA	NA	69.5	NA	NA	2.0	NA	NA	kg	NA
+Huet1983	cirrhosis	53	all	disease	53	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	cirrhosis	53	all	healthy	53	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	cirrhosis	53	all	sex	14	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	cirrhosis	53	all	sex	39	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	hepatitis	12	all	weight	12	NA	NA	66.3	NA	NA	3.5	NA	NA	kg	NA
+Huet1983	hepatitis	12	all	disease	12	NA	chronic hepatitis	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	hepatitis	12	all	healthy	12	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Huet1983	hepatitis	12	all	sex	12	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA

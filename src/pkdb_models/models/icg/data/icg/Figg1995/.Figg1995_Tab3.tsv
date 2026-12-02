@@ -1,10 +1,10 @@
-study	group	intervention	measurement	tissue	substance	mean	sd	unit	label
-Figg1995	Mild_cirrhosis	NA	concentration_ss	plasma	bilirubin	0.7	0.18	mg/dl	Tab3_patientinfo
-Figg1995	Moderate_cirrhosis	NA	concentration_ss	plasma	bilirubin	2.0	0.89	mg/dl	Tab3_patientinfo
-Figg1995	Severe_cirrhosis	NA	concentration_ss	plasma	bilirubin	3.1	1.28	mg/dl	Tab3_patientinfo
-Figg1995	Mild_cirrhosis	NA	concentration_ss	plasma	albumin	3.6	0.4	g/dl	Tab3_patientinfo
-Figg1995	Moderate_cirrhosis	NA	concentration_ss	plasma	albumin	3.1	0.5	g/dl	Tab3_patientinfo
-Figg1995	Severe_cirrhosis	NA	concentration_ss	plasma	albumin	2.6	0.2	g/dl	Tab3_patientinfo
-Figg1995	Mild_cirrhosis	NA	prothrombin time	plasma	NA	12.9	1.2	s	Tab3_patientinfo
-Figg1995	Moderate_cirrhosis	NA	prothrombin time	plasma	NA	15.2	3.2	s	Tab3_patientinfo
-Figg1995	Severe_cirrhosis	NA	prothrombin time	plasma	NA	18.3	1.2	s	Tab3_patientinfo
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Figg1995	Mild_cirrhosis	NA	4	NA	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_Mild_cirrhosis	NA	NA	NA	3.6	NA	0.4	0.2	0.11111111111111112	NA	NA	NA	NA	NA	g/dl	NA
+Figg1995	Mild_cirrhosis	NA	4	NA	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_Mild_cirrhosis	NA	NA	NA	0.7	NA	0.18	0.09	0.2571428571428572	NA	NA	NA	NA	NA	mg/dl	NA
+Figg1995	Mild_cirrhosis	NA	4	NA	prothrombin time	sample mean	NA	NA	plasma	NA	prothrombin_time_plasma_Mild_cirrhosis	NA	NA	NA	12.9	NA	1.2	0.6	0.09302325581395349	NA	NA	NA	NA	NA	s	NA
+Figg1995	Moderate_cirrhosis	NA	4	NA	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_Moderate_cirrhosis	NA	NA	NA	3.1	NA	0.5	0.25	0.16129032258064516	NA	NA	NA	NA	NA	g/dl	NA
+Figg1995	Moderate_cirrhosis	NA	4	NA	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_Moderate_cirrhosis	NA	NA	NA	2.0	NA	0.89	0.445	0.445	NA	NA	NA	NA	NA	mg/dl	NA
+Figg1995	Moderate_cirrhosis	NA	4	NA	prothrombin time	sample mean	NA	NA	plasma	NA	prothrombin_time_plasma_Moderate_cirrhosis	NA	NA	NA	15.2	NA	3.2	1.6	0.2105263157894737	NA	NA	NA	NA	NA	s	NA
+Figg1995	Severe_cirrhosis	NA	4	NA	concentration_ss	sample mean	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_Severe_cirrhosis	NA	NA	NA	2.6	NA	0.2	0.1	0.07692307692307693	NA	NA	NA	NA	NA	g/dl	NA
+Figg1995	Severe_cirrhosis	NA	4	NA	concentration_ss	sample mean	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_Severe_cirrhosis	NA	NA	NA	3.1	NA	1.28	0.64	0.4129032258064516	NA	NA	NA	NA	NA	mg/dl	NA
+Figg1995	Severe_cirrhosis	NA	4	NA	prothrombin time	sample mean	NA	NA	plasma	NA	prothrombin_time_plasma_Severe_cirrhosis	NA	NA	NA	18.3	NA	1.2	0.6	0.06557377049180327	NA	NA	NA	NA	NA	s	NA

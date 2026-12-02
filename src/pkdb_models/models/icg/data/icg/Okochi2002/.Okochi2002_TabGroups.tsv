@@ -1,9 +1,9 @@
-study	name	group_count	parent	measurement	choice	mean	unit	se	count
-Okochi2002	all	22	NA	species	homo sapiens	NA	NA	NA	22
-Okochi2002	all	22	NA	age	NA	53.0	yr	2.9	22
-Okochi2002	all	22	NA	healthy	N	NA	NA	NA	22
-Okochi2002	all	22	NA	sex	NR	NA	NA	NA	22
-Okochi2002	cirrhotic	11	all	disease	liver cirrhosis	NA	NA	NA	11
-Okochi2002	cirrhotic	11	all	age	NA	49.5	yr	4.6	11
-Okochi2002	noncirrhotic	11	all	disease	non-cirrhotic liver disease	NA	NA	NA	11
-Okochi2002	noncirrhotic	11	all	age	NA	56.6	yr	3.5	11
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Okochi2002	all	22	NA	age	22	NA	NA	53.0	NA	NA	2.9	NA	NA	yr	NA
+Okochi2002	all	22	NA	healthy	22	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Okochi2002	all	22	NA	sex	22	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Okochi2002	all	22	NA	species	22	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Okochi2002	cirrhotic	11	all	age	11	NA	NA	49.5	NA	NA	4.6	NA	NA	yr	NA
+Okochi2002	cirrhotic	11	all	disease	11	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Okochi2002	noncirrhotic	11	all	age	11	NA	NA	56.6	NA	NA	3.5	NA	NA	yr	NA
+Okochi2002	noncirrhotic	11	all	disease	11	NA	non-cirrhotic liver disease	NA	NA	NA	NA	NA	NA	NA	NA

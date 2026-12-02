@@ -68,16 +68,16 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <vCard4:family-name>König</vCard4:family-name>
                   <vCard4:given-name>Matthias</vCard4:given-name>
                 </vCard4:hasName>
-                <vCard4:hasEmail>koenigmx@hu-berlin.de</vCard4:hasEmail>
-                <vCard4:organization-name>Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering</vCard4:organization-name>
+                <vCard4:hasEmail>matthias.koenig@uni-luebeck.de</vCard4:hasEmail>
+                <vCard4:organization-name>University of Lübeck, Lübeck, Germany; University Hospital Schleswig-Holstein, Campus Lübeck, First Department of Medicine, Lübeck, Germany; Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Berlin, Germany</vCard4:organization-name>
               </rdf:li>
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-10-24T11:47:02Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-02T21:46:09Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-10-24T11:47:02Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-02T21:46:09Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:occursIn>
             <rdf:Bag>
@@ -353,6 +353,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
               <bqbiol:isPartOf>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -383,6 +384,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -398,6 +400,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -513,6 +516,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -527,12 +531,14 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -569,6 +575,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
@@ -598,6 +605,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -615,6 +623,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
@@ -622,6 +631,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -647,6 +657,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -661,6 +672,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
@@ -668,6 +680,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -827,7 +840,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/efo:0004338"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C25208"/>
-                  <rdf:li rdf:resource="https://identifiers.org/CMO:0000012"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/CMO:0000012"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -920,7 +933,7 @@ ICRP2002 reference values Cardiac output: 6.5 l/min (male); 5.9 l/min (female)</
           </rdf:RDF>
         </annotation>
       </parameter>
-      <parameter sboTerm="SBO:0000002" id="Fblood" name="blood fraction of organ volume" value="0.02" units="dimensionless" constant="false">
+      <parameter sboTerm="SBO:0000002" id="Fblood" name="blood fraction of organ volume" value="0.02" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>A certain volume of an organ is occupied by large vessels (in the low
@@ -999,6 +1012,7 @@ flows, which are the convective flows of the model.</p>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1014,6 +1028,7 @@ flows, which are the convective flows of the model.</p>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1093,6 +1108,7 @@ flows, which are the convective flows of the model.</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1138,6 +1154,7 @@ flows, which are the convective flows of the model.</p>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1157,6 +1174,7 @@ flows, which are the convective flows of the model.</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1271,20 +1289,20 @@ output and the flow of the rest of the body is negative.</p>
           </rdf:RDF>
         </annotation>
       </parameter>
+      <parameter sboTerm="SBO:0000002" id="Qlu" name="blood flow lung" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qre" name="blood flow rest of body" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qh" name="blood flow hepatic (venous side)" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qgi" name="blood flow gastrointestinal tract" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qpo" name="blood flow portal vein" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qha" name="blood flow hepatic artery" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qlu_plasma" name="plasma flow lung" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qre_plasma" name="plasma flow rest of body" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qgi_plasma" name="plasma flow gastrointestinal tract" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qh_plasma" name="plasma flow hepatic (venous side)" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qha_plasma" name="plasma flow hepatic artery" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qpo_plasma" name="plasma flow portal vein" value="1" units="l_per_min" constant="false"/>
-      <parameter id="Qlu" name="blood flow lung" units="l_per_min" constant="false"/>
-      <parameter id="Qre" name="blood flow rest of body" units="l_per_min" constant="false"/>
-      <parameter id="Qh" name="blood flow hepatic (venous side)" units="l_per_min" constant="false"/>
-      <parameter id="Qgi" name="blood flow gastrointestinal tract" units="l_per_min" constant="false"/>
-      <parameter id="Qpo" name="blood flow portal vein" units="l_per_min" constant="false"/>
-      <parameter id="Qha" name="blood flow hepatic artery" units="l_per_min" constant="false"/>
-      <parameter id="ER_icg" name="extraction ratio ICG" units="dimensionless" constant="false"/>
-      <parameter id="CLinfusion_icg" name="infusion clearance (steady state)" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="ER_icg" name="extraction ratio ICG" units="dimensionless" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="CLinfusion_icg" name="infusion clearance (steady state)" units="l_per_min" constant="false"/>
     </listOfParameters>
     <listOfRules>
       <assignmentRule name="rest body volume" variable="FVre">
@@ -1628,7 +1646,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow lung" variable="Qlu">
+      <assignmentRule variable="Qlu">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1637,7 +1655,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow rest of body" variable="Qre">
+      <assignmentRule variable="Qre">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1646,7 +1664,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow hepatic (venous side)" variable="Qh">
+      <assignmentRule variable="Qh">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1656,7 +1674,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow gastrointestinal tract" variable="Qgi">
+      <assignmentRule variable="Qgi">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1666,12 +1684,12 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow portal vein" variable="Qpo">
+      <assignmentRule variable="Qpo">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <ci> Qgi </ci>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow hepatic artery" variable="Qha">
+      <assignmentRule variable="Qha">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <minus/>
@@ -1909,7 +1927,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="extraction ratio ICG" variable="ER_icg">
+      <assignmentRule variable="ER_icg">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>handling division by zero with very small offset</p>
@@ -1931,7 +1949,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="infusion clearance (steady state)" variable="CLinfusion_icg">
+      <assignmentRule variable="CLinfusion_icg">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Clearance calculated during steady state in continuous infusion.
@@ -2019,6 +2037,7 @@ handling division by zero with very small offset</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -2053,6 +2072,7 @@ handling division by zero with very small offset</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>

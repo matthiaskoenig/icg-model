@@ -1,15 +1,15 @@
-study	name	substance	measurement_type	time	time_unit	route	form	value	unit	application
-Klockowski1990	ICG	indocyanine green	dosing	0	hr	iv	solution	0.5	mg/kg	single dose
-Klockowski1990	AP	antipyrine	dosing	0	hr	oral	solution	1.2	mg	single dose
-Klockowski1990	I -48	isradipine	dosing	-48	hr	oral	NR	5.0	mg	single dose
-Klockowski1990	I -36	isradipine	dosing	-36	hr	oral	NR	5.0	mg	single dose
-Klockowski1990	I -24	isradipine	dosing	-24	hr	oral	NR	5.0	mg	single dose
-Klockowski1990	I -12	isradipine	dosing	-12	hr	oral	NR	5.0	mg	single dose
-Klockowski1990	I +0	isradipine	dosing	0	hr	oral	NR	5.0	mg	single dose
-Klockowski1990	D -48	diltiazem	dosing	-48	hr	oral	NR	90.0	mg	single dose
-Klockowski1990	D -40	diltiazem	dosing	-40	hr	oral	NR	90.0	mg	single dose
-Klockowski1990	D -32	diltiazem	dosing	-32	hr	oral	NR	90.0	mg	single dose
-Klockowski1990	D -24	diltiazem	dosing	-24	hr	oral	NR	90.0	mg	single dose
-Klockowski1990	D -16	diltiazem	dosing	-16	hr	oral	NR	90.0	mg	single dose
-Klockowski1990	D -8	diltiazem	dosing	-8	hr	oral	NR	90.0	mg	single dose
-Klockowski1990	D +0	diltiazem	dosing	0	hr	oral	NR	90.0	mg	single dose
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Klockowski1990	AP	0.5	NA	hr	NA	NA	oral	single dose	dosing	solution	antipyrine	1.2	mg	30 min after the indocyanine green bolus (2 hours after the last treatment dose).
+Klockowski1990	D +0	-1.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (+0 h), the time counts from the indocyanine green bolus.
+Klockowski1990	D -8	-9.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-8 h), the time counts from the indocyanine green bolus.
+Klockowski1990	D -16	-17.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-16 h), the time counts from the indocyanine green bolus.
+Klockowski1990	D -24	-25.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-24 h), the time counts from the indocyanine green bolus.
+Klockowski1990	D -32	-33.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-32 h), the time counts from the indocyanine green bolus.
+Klockowski1990	D -40	-41.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-40 h), the time counts from the indocyanine green bolus.
+Klockowski1990	D -48	-49.5	NA	hr	NA	NA	oral	single dose	dosing	NR	diltiazem	90.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-48 h), the time counts from the indocyanine green bolus.
+Klockowski1990	I +0	-1.5	NA	hr	NA	NA	oral	single dose	dosing	NR	isradipine	5.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (+0 h), the time counts from the indocyanine green bolus.
+Klockowski1990	I -12	-13.5	NA	hr	NA	NA	oral	single dose	dosing	NR	isradipine	5.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-12 h), the time counts from the indocyanine green bolus.
+Klockowski1990	I -24	-25.5	NA	hr	NA	NA	oral	single dose	dosing	NR	isradipine	5.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-24 h), the time counts from the indocyanine green bolus.
+Klockowski1990	I -36	-37.5	NA	hr	NA	NA	oral	single dose	dosing	NR	isradipine	5.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-36 h), the time counts from the indocyanine green bolus.
+Klockowski1990	I -48	-49.5	NA	hr	NA	NA	oral	single dose	dosing	NR	isradipine	5.0	mg	The paper counts the treatment from its last dose (time 0), 90 min before the indocyanine green bolus; the name keeps the hour of that schedule (-48 h), the time counts from the indocyanine green bolus.
+Klockowski1990	ICG	0.0	NA	hr	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.5	mg/kg	NA

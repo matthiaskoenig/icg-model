@@ -1,0 +1,13 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Kanstrup1987	all	17	NA	healthy	17	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	all	17	NA	sex	17	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	all	17	NA	species	17	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	Group A	7	all	age	7	NA	NA	24.0	NA	NA	NA	22.0	27.0	yr	NA
+Kanstrup1987	Group A	7	all	healthy	7	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	Group A	7	all	sex	7	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	Group A	7	all	weight	7	NA	NA	74.0	NA	NA	NA	63.0	88.0	kg	NA
+Kanstrup1987	Group B	10	all	age	10	NA	NA	65.0	NA	NA	NA	50.0	74.0	yr	NA
+Kanstrup1987	Group B	10	all	healthy	10	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	Group B	10	all	sex	5	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	Group B	10	all	sex	5	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Kanstrup1987	Group B	10	all	weight	10	NA	NA	54.0	NA	NA	NA	41.0	75.0	kg	NA

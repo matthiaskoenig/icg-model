@@ -1,0 +1,11 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Grundmann1992	1.3ISO	20.0	NA	min	NA	NA	inhalation	single dose	qualitative dosing	NA	isoflurane	1.3	mg	adriankl: time of inhalation was not given specifically, instead estimated
+Grundmann1992	1ISO	20.0	NA	min	NA	NA	inhalation	single dose	qualitative dosing	NA	isoflurane	1.0	mg	adriankl: time of inhalation was not given specifically, instead estimated
+Grundmann1992	ENF	20.0	NA	min	NA	NA	inhalation	single dose	qualitative dosing	NA	enflurane	1.0	mg	adriankl: time of inhalation was not given specifically, instead estimated
+Grundmann1992	ETO	15.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	etomidate	0.3	mg/kg	NA
+Grundmann1992	FEN	15.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	fentanyl	2.0	microg/kg	NA
+Grundmann1992	HAL	20.0	NA	min	NA	NA	inhalation	single dose	qualitative dosing	NA	halothane	1.0	mg	adriankl: time of inhalation was not given specifically, instead estimated
+Grundmann1992	ICG1	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.3	mg/kg	NA
+Grundmann1992	ICG2	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	indocyanine green	0.3	mg/kg	NA
+Grundmann1992	SUX	15.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	succinylcholine	1.5	mg/kg	NA
+Grundmann1992	VEC	15.0	NA	min	NA	NA	iv	single dose	qualitative dosing	NA	vecuronium bromide	1.0	mg	NA

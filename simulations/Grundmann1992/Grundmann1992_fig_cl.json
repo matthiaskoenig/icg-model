@@ -1,0 +1,153 @@
+{
+  "contract": "figure/1",
+  "width": 432.0,
+  "height": 432.0,
+  "fonts": {
+    "label": 18.0,
+    "label_weight": "bold",
+    "title": 18.0,
+    "title_weight": "bold",
+    "plot_title": 18.0,
+    "tick": 15.0,
+    "legend": 13.0
+  },
+  "grid": {
+    "rows": 1,
+    "columns": 1,
+    "wspace": 0.3,
+    "hspace": 0.3
+  },
+  "legend": {
+    "scope": "plot",
+    "position": "inside"
+  },
+  "plots": [
+    {
+      "id": "p0",
+      "row": 0,
+      "column": 0,
+      "row_span": 1,
+      "column_span": 1,
+      "x": {
+        "label": "Hepatic blood flow [l/min]",
+        "scale": "linear",
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "y": {
+        "label": "ICG-clearance [ml/min]",
+        "scale": "linear",
+        "min": 0.0,
+        "max": 1200.0,
+        "reverse": false,
+        "grid": false,
+        "label_visible": true,
+        "ticks_visible": true,
+        "tick_rotation": 0.0
+      },
+      "legend": true,
+      "elements": [
+        {
+          "id": "e0",
+          "kind": "curve",
+          "label": "Blood flow scan",
+          "legend": "Blood flow scan",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "solid",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "circle",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            0.1434375,
+            0.286875,
+            0.4303125,
+            0.57375,
+            0.7171875,
+            0.860625,
+            1.0040624999999999,
+            1.1475,
+            1.2909374999999998,
+            1.4343749999999997,
+            1.5778124999999998,
+            1.72125,
+            1.8646875,
+            2.0081249999999997,
+            2.1515625,
+            2.295,
+            2.4384375,
+            2.581875,
+            2.7253125,
+            2.86875
+          ],
+          "y": [
+            77.14199565219869,
+            150.75125360363046,
+            221.00065117810703,
+            288.13655602763896,
+            352.2980086644984,
+            413.77319531778414,
+            472.93888597907005,
+            530.0843831231178,
+            585.3892461791238,
+            638.8241910699462,
+            691.6325194877047,
+            743.5217880513837,
+            795.1245803688005,
+            846.555945458004,
+            897.5627344684756,
+            949.9832629496673,
+            1004.7338902981937,
+            1058.8375844072625,
+            1114.049026333863,
+            1168.7949787179032
+          ]
+        },
+        {
+          "id": "e1",
+          "kind": "curve",
+          "label": "Grundmann 1992 (n=40)\nat CL/(1 - Hct)",
+          "legend": "Grundmann 1992 (n=40)\nat CL/(1 - Hct)",
+          "axis": "y",
+          "style": {
+            "color": "#000000",
+            "opacity": 1.0,
+            "line": {
+              "type": "none",
+              "width": 1.5
+            },
+            "marker": {
+              "type": "square",
+              "size": 6.0,
+              "edge_width": 1.0
+            }
+          },
+          "x": [
+            1.3
+          ],
+          "y": [
+            762.0
+          ],
+          "xerr": [
+            0.3
+          ],
+          "yerr": [
+            178.0
+          ],
+          "error_width": 1.5
+        }
+      ]
+    }
+  ]
+}

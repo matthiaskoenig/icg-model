@@ -1,11 +1,11 @@
-study	name	group_count	parent	measurement_type	choice	count	mean	sd	unit
-Kamimori2000	all	13	NA	species	homo sapiens	13	NA	NA	NA
-Kamimori2000	all	13	NA	sex	F	13	NA	NA	NA
-Kamimori2000	all	13	NA	healthy	Y	13	NA	NA	NA
-Kamimori2000	all	13	NA	overnight fast	Y	13	NA	NA	NA
-Kamimori2000	all	13	NA	smoking	N	13	NA	NA	NA
-Kamimori2000	all	13	NA	age	na	13	23.5	4.7	yr
-Kamimori2000	all	13	NA	weight	na	13	58.6	11.2	kg
-Kamimori2000	Follicular	13	all	menstrual status	follicular phase	13	NA	NA	NA
-Kamimori2000	Ovulatory	13	all	menstrual status	ovulatory phase	13	NA	NA	NA
-Kamimori2000	Luteal	13	all	menstrual status	luteal phase	13	NA	NA	NA
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Kamimori2000	all	13	NA	age	13	NA	NA	23.5	NA	4.7	NA	NA	NA	yr	NA
+Kamimori2000	all	13	NA	healthy	13	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	all	13	NA	overnight fast	13	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	all	13	NA	sex	13	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	all	13	NA	smoking	13	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	all	13	NA	species	13	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	all	13	NA	weight	13	NA	NA	58.6	NA	11.2	NA	NA	NA	kg	NA
+Kamimori2000	Follicular	11	all	menstrual status	11	NA	follicular phase	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	Luteal	11	all	menstrual status	11	NA	luteal phase	NA	NA	NA	NA	NA	NA	NA	NA
+Kamimori2000	Ovulatory	11	all	menstrual status	11	NA	ovulatory phase	NA	NA	NA	NA	NA	NA	NA	NA

@@ -1,0 +1,16 @@
+{
+  "study": "Kawasaki1991",
+  "collected": "2021-07-20",
+  "dating": "git",
+  "dating_commit": "2ab2edc8b058a87ac536d1ec6a94bef4a2d0d72a",
+  "updated": "2026-10-09",
+  "released": null,
+  "pkdb_id": null,
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Kawasaki1991_Fig2.tsv": "a911b123f6d612e4219579db56ac88c6be340f4cbde53970d204ced0420508a4"
+  },
+  "versions": {}
+}

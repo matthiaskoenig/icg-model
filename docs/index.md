@@ -5,11 +5,28 @@
 [![Documentation](https://github.com/matthiaskoenig/icg-model/actions/workflows/docs.yml/badge.svg)](https://matthiaskoenig.github.io/icg-model/)
 [![CI](https://github.com/matthiaskoenig/icg-model/actions/workflows/ci.yml/badge.svg)](https://github.com/matthiaskoenig/icg-model/actions/workflows/ci.yml)
 [![Docker](https://img.shields.io/docker/v/matthiaskoenig/icg?sort=semver&label=docker)](https://hub.docker.com/r/matthiaskoenig/icg)
-[![Python](https://img.shields.io/badge/python-3.14-blue)](https://www.python.org)
+[![Python](https://img.shields.io/badge/python-3.14%20%7C%203.15-blue)](https://www.python.org)
 [![Code license: MIT](https://img.shields.io/badge/code%20license-MIT-blue)](https://opensource.org/license/MIT)
 [![Model license: CC BY-SA 4.0](https://img.shields.io/badge/model%20license-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 This repository provides the indocyanine green (ICG) physiologically based pharmacokinetic (PBPK) model of the ICG liver function tests: the distribution of ICG in the plasma, its hepatic uptake, its reflux into the plasma and its biliary excretion, with the effects of cirrhosis, hepatectomy, hepatic blood flow and bilirubin.
+
+The model as an app, simulated in your browser. [Open the app on its own page](app.md) for a larger view.
+
+<iframe id="model-app" src="icg_app.html" title="Physiologically based pharmacokinetic (PBPK) model of indocyanine green, app" style="width: 100%; height: 1200px; border: 0;"></iframe>
+<script>
+(() => {
+  const frame = document.getElementById("model-app");
+  const fit = () => {
+    const page = frame.contentDocument?.body;
+    if (page) frame.style.height = `${page.scrollHeight}px`;
+  };
+  frame.addEventListener("load", () => {
+    fit();
+    if (frame.contentDocument) new ResizeObserver(fit).observe(frame.contentDocument.body);
+  });
+})();
+</script>
 
 ![model overview](images/icg_model.png)
 

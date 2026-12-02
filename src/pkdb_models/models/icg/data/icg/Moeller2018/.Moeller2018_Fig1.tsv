@@ -1,39 +1,39 @@
-study	individual	intervention	tissue	substance	y_measurement	x_measurement	y	x	time	time_unit	y_unit	x_unit	y_label	x_label
-Moeller2018	Fig1_1	ICG	plasma	indocyanine green	clearance	retention ratio	588.45935	3.1345692	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_2	ICG	plasma	indocyanine green	clearance	retention ratio	680.5087	3.6398866	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_3	ICG	plasma	indocyanine green	clearance	retention ratio	734.1823	5.9310083	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_4	ICG	plasma	indocyanine green	clearance	retention ratio	451.4186	8.092392	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_5	ICG	plasma	indocyanine green	clearance	retention ratio	439.3344	10.775199	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_6	ICG	plasma	indocyanine green	clearance	retention ratio	380.1563	10.769863	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_7	ICG	plasma	indocyanine green	clearance	retention ratio	449.1887	11.571316	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_8	ICG	plasma	indocyanine green	clearance	retention ratio	249.72575	12.547367	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_9	ICG	plasma	indocyanine green	clearance	retention ratio	432.72638	13.75671	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_10	ICG	plasma	indocyanine green	clearance	retention ratio	362.56543	15.9372635	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_11	ICG	plasma	indocyanine green	clearance	retention ratio	450.2345	16.143974	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_12	ICG	plasma	indocyanine green	clearance	retention ratio	247.48277	17.219133	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_13	ICG	plasma	indocyanine green	clearance	retention ratio	395.38113	21.506823	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_14	ICG	plasma	indocyanine green	clearance	retention ratio	284.69293	21.795053	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_15	ICG	plasma	indocyanine green	clearance	retention ratio	326.3237	22.99165	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_16	ICG	plasma	indocyanine green	clearance	retention ratio	307.6892	23.387583	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_17	ICG	plasma	indocyanine green	clearance	retention ratio	341.64764	24.682892	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_18	ICG	plasma	indocyanine green	clearance	retention ratio	244.07309	28.352026	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_19	ICG	plasma	indocyanine green	clearance	retention ratio	293.33588	33.127842	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_20	ICG	plasma	indocyanine green	clearance	retention ratio	150.84398	35.50068	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_21	ICG	plasma	indocyanine green	clearance	retention ratio	229.73936	36.30302	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_22	ICG	plasma	indocyanine green	clearance	retention ratio	277.9422	37.79842	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_23	ICG	plasma	indocyanine green	clearance	retention ratio	199.0272	38.78534	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_24	ICG	plasma	indocyanine green	clearance	retention ratio	192.42136	41.568047	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_25	ICG	plasma	indocyanine green	clearance	retention ratio	152.84186	53.194695	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_26	ICG	plasma	indocyanine green	clearance	retention ratio	121.07192	52.197796	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_27	ICG	plasma	indocyanine green	clearance	retention ratio	129.82924	53.093216	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_28	ICG	plasma	indocyanine green	clearance	retention ratio	82.69506	54.083004	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_29	ICG	plasma	indocyanine green	clearance	retention ratio	130.8783	57.367664	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_30	ICG	plasma	indocyanine green	clearance	retention ratio	129.76389	59.057426	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_31	ICG	plasma	indocyanine green	clearance	retention ratio	93.57989	60.84343	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_32	ICG	plasma	indocyanine green	clearance	retention ratio	61.732616	66.904175	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_33	ICG	plasma	indocyanine green	clearance	retention ratio	46.30627	74.55686	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_34	ICG	plasma	indocyanine green	clearance	retention ratio	34.23296	76.24563	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_35	ICG	plasma	indocyanine green	clearance	retention ratio	62.715214	77.24223	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_36	ICG	plasma	indocyanine green	clearance	retention ratio	9.002424	78.52964	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_37	ICG	plasma	indocyanine green	clearance	retention ratio	29.789482	81.712425	15	min	ml/min	percent	clearance	icgr15
-Moeller2018	Fig1_38	ICG	plasma	indocyanine green	clearance	retention ratio	49.507885	82.410034	15	min	ml/min	percent	clearance	icgr15
+study	individual	group	count	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Moeller2018	Fig1_1	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	588.45935	588.45935	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	3.1345692	3.1345692	percent	NA
+Moeller2018	Fig1_2	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	680.5087	680.5087	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	3.6398866	3.6398866	percent	NA
+Moeller2018	Fig1_3	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	734.1823	734.1823	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	5.9310083	5.9310083	percent	NA
+Moeller2018	Fig1_4	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	451.4186	451.4186	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	8.092392	8.092392	percent	NA
+Moeller2018	Fig1_5	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	439.3344	439.3344	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	10.775199	10.775199	percent	NA
+Moeller2018	Fig1_6	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	380.1563	380.1563	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	10.769863	10.769863	percent	NA
+Moeller2018	Fig1_7	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	449.1887	449.1887	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	11.571316	11.571316	percent	NA
+Moeller2018	Fig1_8	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	249.72575	249.72575	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	12.547367	12.547367	percent	NA
+Moeller2018	Fig1_9	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	432.72638	432.72638	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	13.75671	13.75671	percent	NA
+Moeller2018	Fig1_10	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	362.56543	362.56543	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	15.9372635	15.9372635	percent	NA
+Moeller2018	Fig1_11	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	450.2345	450.2345	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	16.143974	16.143974	percent	NA
+Moeller2018	Fig1_12	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	247.48277	247.48277	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	17.219133	17.219133	percent	NA
+Moeller2018	Fig1_13	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	395.38113	395.38113	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	21.506823	21.506823	percent	NA
+Moeller2018	Fig1_14	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	284.69293	284.69293	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	21.795053	21.795053	percent	NA
+Moeller2018	Fig1_15	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	326.3237	326.3237	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	22.99165	22.99165	percent	NA
+Moeller2018	Fig1_16	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	307.6892	307.6892	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	23.387583	23.387583	percent	NA
+Moeller2018	Fig1_17	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	341.64764	341.64764	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	24.682892	24.682892	percent	NA
+Moeller2018	Fig1_18	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	244.07309	244.07309	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	28.352026	28.352026	percent	NA
+Moeller2018	Fig1_19	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	293.33588	293.33588	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	33.127842	33.127842	percent	NA
+Moeller2018	Fig1_20	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	150.84398	150.84398	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	35.50068	35.50068	percent	NA
+Moeller2018	Fig1_21	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	229.73936	229.73936	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	36.30302	36.30302	percent	NA
+Moeller2018	Fig1_22	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	277.9422	277.9422	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	37.79842	37.79842	percent	NA
+Moeller2018	Fig1_23	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	199.0272	199.0272	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	38.78534	38.78534	percent	NA
+Moeller2018	Fig1_24	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	192.42136	192.42136	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	41.568047	41.568047	percent	NA
+Moeller2018	Fig1_25	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	152.84186	152.84186	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	53.194695	53.194695	percent	NA
+Moeller2018	Fig1_26	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	121.07192	121.07192	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	52.197796	52.197796	percent	NA
+Moeller2018	Fig1_27	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	129.82924	129.82924	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	53.093216	53.093216	percent	NA
+Moeller2018	Fig1_28	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	82.69506	82.69506	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	54.083004	54.083004	percent	NA
+Moeller2018	Fig1_29	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	130.8783	130.8783	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	57.367664	57.367664	percent	NA
+Moeller2018	Fig1_30	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	129.76389	129.76389	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	59.057426	59.057426	percent	NA
+Moeller2018	Fig1_31	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	93.57989	93.57989	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	60.84343	60.84343	percent	NA
+Moeller2018	Fig1_32	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	61.732616	61.732616	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	66.904175	66.904175	percent	NA
+Moeller2018	Fig1_33	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	46.30627	46.30627	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	74.55686	74.55686	percent	NA
+Moeller2018	Fig1_34	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	34.23296	34.23296	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	76.24563	76.24563	percent	NA
+Moeller2018	Fig1_35	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	62.715214	62.715214	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	77.24223	77.24223	percent	NA
+Moeller2018	Fig1_36	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	9.002424	9.002424	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	78.52964	78.52964	percent	NA
+Moeller2018	Fig1_37	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	29.789482	29.789482	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	81.712425	81.712425	percent	NA
+Moeller2018	Fig1_38	NA	1	ICG	cl_vs_r15	15.0	min	clearance	indocyanine green	plasma	NA	cl_vs_r15_x	49.507885	49.507885	ml/min	retention ratio	indocyanine green	plasma	NA	cl_vs_r15_y	82.410034	82.410034	percent	NA

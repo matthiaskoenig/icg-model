@@ -1,0 +1,19 @@
+{
+  "study": "Seyama2009",
+  "collected": "2021-02-22",
+  "dating": "git",
+  "dating_commit": "1e11c58f24a0849d5f13d3d126e6e8faebb32492",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00416",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Seyama2009_Fig3.tsv": "1b374a520eecd4731bf8f8c475814775b45dcd25961f87285d4dc7172d1dd747",
+    ".Seyama2009_TabGroups.tsv": "6455cdb487bb1d799aa30b9509a2dcd97ae4e48f4603e50036fee1102fe0d227",
+    ".Seyama2009_TabIndividuals.tsv": "c3bc4185bf364df6142de58f7a6c661eefbedef8290584a27a061ba7934988d6",
+    ".Seyama2009_TabInterventions.tsv": "2da32afcce638b678a71492985ec99b26a33b2f7e17c100a52dd12896f03c3b2"
+  },
+  "versions": {}
+}

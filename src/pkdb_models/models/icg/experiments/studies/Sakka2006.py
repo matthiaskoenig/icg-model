@@ -2,17 +2,17 @@
 
 from typing import override
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from pkpdsim.scan import scan_dimensions, start_values
 from sbmlsim import Q
 from sbmlsim.data import Data, DataSet
-from sbmlsim.model import RoadrunnerSBMLModel
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.model import SBMLModel
+from sbmlsim.plot.chart import Chart, ChartAxis
+from sbmlsim.result.scan import scan_dimensions, start_values
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 from pkdb_models.models.icg.icg_pk import PK_SELECTIONS
 from pkdb_models.models.icg.nhanes.sampling import sampled_changes
 
@@ -36,16 +36,9 @@ class Sakka2006(ICGSimulationExperiment):
 
     @override
     def datasets(self) -> dict[str, DataSet]:
-        dsets = {}
-        for df in self.load_dataframes_by_substance("Fig1").values():
-            # the clearance and the plasma disappearance rate, each in its
-            # unit: a data set holds the rows of one measurement (sbmlsim reads a
-            # column in one unit)
-            for measurement in df.measurement.unique():
-                dsets[f"Fig1_ICG{measurement}"] = DataSet.from_df(
-                    df[df.measurement == measurement], self.ureg
-                )
-        return dsets
+        # Fig 1: the plasma disappearance rate (y) against the blood clearance
+        # (x) of every patient
+        return {"Fig1": DataSet.from_df(self.load_dataframe("Fig1"), self.ureg)}
 
     @override
     def data(self) -> dict[str, Data]:
@@ -62,9 +55,9 @@ class Sakka2006(ICGSimulationExperiment):
 
         # the fitted uptake of the model
         model = self._models["model"]
-        if not isinstance(model, RoadrunnerSBMLModel) or model.r is None:
+        if not isinstance(model, SBMLModel):
             raise TypeError(f"The model of '{self.sid}' is not loaded: '{model}'.")
-        vmax_ref = Q(model.r["LI__ICGIM_Vmax"], model.uinfo["LI__ICGIM_Vmax"])
+        vmax_ref = Q(model.value("LI__ICGIM_Vmax"), model.uinfo["LI__ICGIM_Vmax"])
         vmax_scan = Q(
             np.linspace(vmax_ref.magnitude * 0.2, vmax_ref.magnitude * 4, n_samples),
             vmax_ref.units,
@@ -104,7 +97,7 @@ class Sakka2006(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {**self._figure_icgpdr()}
 
@@ -142,28 +135,30 @@ class Sakka2006(ICGSimulationExperiment):
         bsa = Q(self._start_values(sim_key, df, "BSA"), "m**2")
         return (cl_kel / (1 - hct) / bsa).to("ml/min/m**2").magnitude
 
-    def _figure_icgpdr(self) -> dict[str, FigureMPL]:
+    def _figure_icgpdr(self) -> dict[str, Chart]:
         """Plasma disappearance rate vs blood clearance per body surface area.
 
         In a run over the draws of the fitted parameters every point is the
         median of its draws.
         """
-        f, ax = plt.subplots(figsize=(6, 6))
-        ax.set_xlabel("ICG-blood clearance [ml/min/m²]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['icgpdr']} [%/min]", fontdict=self.font)
-        ax.tick_params(axis="both", labelsize=self.tick_font_size)
+        # the legend right of the panel
+        chart = Chart(6 * INCH, 6 * INCH, fonts=FONTS, legend_position="outside")
+        plot = chart.plot(
+            x=ChartAxis(label="ICG-blood clearance [ml/min/m²]", min=0),
+            y=ChartAxis(label=f"{self.pk_labels['icgpdr']} [%/min]", min=0),
+        )
 
         # data
-        y = self._datasets["Fig1_ICGpdr"].get_quantity("value")
-        x = self._datasets["Fig1_ICGclearance"].get_quantity("value")
-        ax.plot(
+        y = self._datasets["Fig1"].get_quantity("y")
+        x = self._datasets["Fig1"].get_quantity("x")
+        plot.curve(
             x.to("ml/min/m**2").magnitude,
             y.to("percent/min").magnitude,
-            marker="s",
-            linestyle="",
+            marker="square",
+            line="none",
             color="black",
             label="Sakka 2006",
-            ms=3,
+            size=3,
         )
 
         # label and color of the scans
@@ -181,20 +176,14 @@ class Sakka2006(ICGSimulationExperiment):
                 .magnitude
             )
             points = df.groupby("point")[["clb_bsa", "pdr"]].median()
-            ax.plot(
+            plot.curve(
                 points["clb_bsa"].to_numpy(),
                 points["pdr"].to_numpy(),
-                marker="o",
-                linestyle="",
+                marker="circle",
+                line="none",
                 color=color,
-                ms=4,
+                size=4,
                 label=label,
             )
 
-        ax.set_xlim(left=0)
-        ax.set_ylim(bottom=0)
-        ax.legend(
-            fontsize=self.legend_font_size, loc="upper left", bbox_to_anchor=(1.02, 1.0)
-        )
-
-        return {"fig_icgpdr_vs_clearance": f}
+        return {"fig_icgpdr_vs_clearance": chart}

@@ -1,16 +1,16 @@
 """Base class of the indocyanine green simulation experiments."""
 
 from collections.abc import Mapping, Sequence
-from typing import ClassVar, NamedTuple
+from typing import ClassVar, Literal, NamedTuple
 
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
 from pkpdsim.experiment import PKPDSimulationExperiment
-from pkpdsim.scan import end_values, start_values
 from sbmlsim import Q
-from sbmlsim.model import RoadrunnerSBMLModel
+from sbmlsim.model import SBMLModel
+from sbmlsim.plot.chart import ChartPlot
 from sbmlsim.result import ScanResult
+from sbmlsim.result.scan import end_values, start_values
 from sbmlsim.simulation import Scan, Simulation
 from sbmlsim.simulation.sampling import local, parameters_of
 from sbmlsim.units import Quantity
@@ -21,6 +21,9 @@ from pkdb_models.models.icg.icg_pk import (
     calculate_icg_parameters,
     summarize,
 )
+
+#: the type of a line of a chart
+type LineType = Literal["solid", "dashed", "dotted", "dashdot", "none"]
 
 
 class MolecularWeights(NamedTuple):
@@ -38,6 +41,8 @@ def exclude_parameters_icg(pid: str) -> bool:
     if pid.startswith(("Mr_", "ti_")):
         return True
     if pid in {
+        # a scenario parameter, not varied: the blood fraction of the organs
+        "Fblood",
         "f_bloodflow",
         "f_cardiac_output",
         "f_shunts",
@@ -326,6 +331,23 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
             "[LI__bil_ext]": bil_array,
         }
 
+    def with_doses(self, df: pd.DataFrame, study: str | None = None) -> pd.DataFrame:
+        """Add the dose of the intervention of every row (`dose`, `dose_unit`).
+
+        Args:
+            df: rows of a table of the study with a single intervention.
+            study: the study, by default the study of the experiment.
+
+        Returns:
+            The rows with the value and the unit of their intervention.
+        """
+        df_interventions = self.load_dataframe("TabInterventions", study=study)
+        doses = df_interventions.set_index("name")
+        return df.assign(
+            dose=df.intervention.map(doses.value),
+            dose_unit=df.intervention.map(doses.unit),
+        )
+
     def calculate_icg_pk(
         self,
         scans: Sequence[str] | None = None,
@@ -367,7 +389,7 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
         the body weight) shows the spread of the samples; in a run over the
         draws of the fitted parameters it would run every sample for every
         draw. The fitted values, set by the dimension of the samples, keep the
-        scan out of the draws (`pkpdsim.uncertainty.apply_uncertainty`), so it
+        scan out of the draws (`sbmlsim.experiment.draws.apply_uncertainty`), so it
         runs once with the fitted model.
 
         Args:
@@ -384,10 +406,10 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
         if run is None:
             return {}
         model = self._models["model"]
-        if not isinstance(model, RoadrunnerSBMLModel) or model.r is None:
+        if not isinstance(model, SBMLModel):
             raise TypeError(f"The model of '{self.sid}' is not loaded: '{model}'.")
         return {
-            pid: Q(np.full(size, float(model.r[pid])), model.uinfo[pid])
+            pid: Q(np.full(size, float(model.value(pid))), model.uinfo[pid])
             for pid in run.dimension.values
         }
 
@@ -480,7 +502,7 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
 
     def plot_band(
         self,
-        ax: Axes,
+        plot: ChartPlot,
         x: np.ndarray,
         values: np.ndarray,
         lower: np.ndarray | None,
@@ -488,48 +510,54 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
         *,
         color: str,
         label: str | None = None,
-        marker: str = "o",
-        linestyle: str = "-",
-        linewidth: float = 1.5,
-        markersize: float = 6.0,
+        marker: str = "circle",
+        line: LineType = "solid",
+        width: float = 1.5,
+        size: float = 6.0,
     ) -> np.ndarray:
         """Plot values against `x` with the band of the draws, if any.
 
         Args:
-            ax: the axes.
+            plot: the panel of a chart.
             x: the values of the scanned variable at the points.
             values: the values at the points (the median of the draws).
             lower: the lower quantile of the draws, `None` without draws.
             upper: the upper quantile of the draws, `None` without draws.
             color: the color of the line and the band.
-            label: the label of the line.
+            label: the label of the line, also its legend group.
             marker: the marker of the points.
-            linestyle: the style of the line.
-            linewidth: the width of the line.
-            markersize: the size of the markers.
+            line: the type of the line.
+            width: the width of the line in pixels.
+            size: the size of the markers in pixels.
 
         Returns:
             The values.
         """
         if lower is not None and upper is not None:
-            ax.fill_between(
-                x, lower, upper, color=color, alpha=self.band_alpha, linewidth=0
+            plot.band(
+                x,
+                lower,
+                upper,
+                color=color,
+                fill_opacity=self.band_alpha,
+                line="none",
             )
-        ax.plot(
+        plot.curve(
             x,
             values,
             color=color,
             label=label,
+            legend=label,
             marker=marker,
-            linestyle=linestyle,
-            linewidth=linewidth,
-            markersize=markersize,
+            line=line,
+            width=width,
+            size=size,
         )
         return values
 
     def plot_pk(
         self,
-        ax: Axes,
+        plot: ChartPlot,
         x: np.ndarray,
         df: pd.DataFrame,
         key: str,
@@ -537,15 +565,15 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
         *,
         color: str,
         label: str | None = None,
-        marker: str = "o",
-        linestyle: str = "-",
-        linewidth: float = 1.5,
-        markersize: float = 6.0,
+        marker: str = "circle",
+        line: LineType = "solid",
+        width: float = 1.5,
+        size: float = 6.0,
     ) -> np.ndarray:
         """Plot a parameter of a scan against `x`, with the band of the draws.
 
         Args:
-            ax: the axes.
+            plot: the panel of a chart.
             x: the values of the scanned variable at the points.
             df: the parameters of the scan.
             key: the parameter.
@@ -553,16 +581,16 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
             color: the color of the line and the band.
             label: the label of the line.
             marker: the marker of the points.
-            linestyle: the style of the line.
-            linewidth: the width of the line.
-            markersize: the size of the markers.
+            line: the type of the line.
+            width: the width of the line in pixels.
+            size: the size of the markers in pixels.
 
         Returns:
             The values at the points, the median of the draws in a run over them.
         """
         values, lower, upper = self.pk_band(df, key, unit)
         return self.plot_band(
-            ax,
+            plot,
             x,
             values,
             lower,
@@ -570,9 +598,9 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
             color=color,
             label=label,
             marker=marker,
-            linestyle=linestyle,
-            linewidth=linewidth,
-            markersize=markersize,
+            line=line,
+            width=width,
+            size=size,
         )
 
     def with_sensitivity(
@@ -597,7 +625,7 @@ class ICGSimulationExperiment(PKPDSimulationExperiment):
             The simulations and their sensitivity scans.
         """
         model = self._models["model"]
-        if not isinstance(model, RoadrunnerSBMLModel):
+        if not isinstance(model, SBMLModel):
             raise TypeError(f"The model of '{self.sid}' is not loaded: '{model}'.")
         scans: dict[str, Simulation | Scan] = dict(simulations)
         for sim_key, sim in simulations.items():

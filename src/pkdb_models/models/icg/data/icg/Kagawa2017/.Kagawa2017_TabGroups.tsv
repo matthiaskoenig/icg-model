@@ -1,5 +1,5 @@
-study	name	group_count	parent	measurement	choice	count
-Kagawa2017	all	4	NA	species	homo sapiens	4
-Kagawa2017	all	4	NA	sex	F	3
-Kagawa2017	all	4	NA	sex	M	1
-Kagawa2017	all	4	NA	healthy	N	4
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Kagawa2017	all	4	NA	healthy	4	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Kagawa2017	all	4	NA	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Kagawa2017	all	4	NA	sex	1	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Kagawa2017	all	4	NA	species	4	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

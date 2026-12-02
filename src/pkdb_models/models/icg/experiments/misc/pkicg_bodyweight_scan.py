@@ -3,13 +3,13 @@
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class ICGPKBodyweightScan(ICGSimulationExperiment):
@@ -25,25 +25,31 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
 
         df = self.load_dataframe("Tab1", study="Huet1983")
         for group in ["hepatitis", "cirrhosis"]:
-            df_subset = df.copy()[(df.measurement == "clearance") & (df.group == group)]
+            df_subset = df.copy()[
+                (df.measurement_type == "clearance") & (df.group == group)
+            ]
             dsets[self.to_sid(f"Huet_clearance_{group}")] = DataSet.from_df(
                 df_subset, ureg=self.ureg
             )
         df = self.load_dataframe("TabGroups", study="Huet1983")
         for group in ["hepatitis", "cirrhosis"]:
-            df_subset = df.copy()[(df.measurement == "weight") & (df.name == group)]
+            df_subset = df.copy()[
+                (df.measurement_type == "weight") & (df.name == group)
+            ]
             dsets[self.to_sid(f"Huet_weight_{group}")] = DataSet.from_df(
                 df_subset, ureg=self.ureg
             )
 
         df = self.load_dataframe("Tab1", study="Haimerl2016")
-        for measurement in df.measurement.unique():
-            df_subset = df.copy()[(df.measurement == measurement) & (df.group != "all")]
+        for measurement in df.measurement_type.unique():
+            df_subset = df.copy()[
+                (df.measurement_type == measurement) & (df.group != "all")
+            ]
             dset = DataSet.from_df(df_subset, self.ureg)
             dsets[self.to_sid(f"Haimerl_{measurement}")] = dset
 
         df = self.load_dataframe("TabGroups", study="Haimerl2016")
-        df_subset = df.copy()[(df.measurement == "weight") & (df.name != "all")]
+        df_subset = df.copy()[(df.measurement_type == "weight") & (df.name != "all")]
         dsets["Haimerl_weight"] = DataSet.from_df(df_subset, self.ureg)
 
         return dsets
@@ -70,11 +76,11 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_bodyweight()
 
-    def fig_icgpk_vs_bodyweight(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_bodyweight(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the body weight.
 
         Returns:
@@ -83,8 +89,16 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-            ax.axvline(x=75, color="grey", linestyle="--")
+            chart, plot = base_chart(
+                x=ChartAxis(label="Body weight [kg]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                75, orientation="vertical", color="grey", line="dashed", width=1.5
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f"scan_BW_{key}"
@@ -93,7 +107,7 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "BW", "kg")
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -113,15 +127,15 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
                 bw_se = bw_dset["mean_se"].to_numpy()
                 cl = cl_dset["mean"].to_numpy() * bw * (1 - hct)
                 cl_se = cl_dset["mean_se"].to_numpy() * bw * (1 - hct)
-                ax.errorbar(
+                errorbar(
+                    plot,
                     bw,
                     cl,
                     xerr=bw_se,
                     yerr=cl_se,
-                    linestyle="",
-                    marker="s",
+                    marker="square",
                     color="purple",
-                    label=rf"Huet 1983 {group} Mean$\pm$SE",
+                    label=f"Huet 1983 {group} Mean±SE",
                 )
 
             if pk_key == "icgpdr":
@@ -131,35 +145,27 @@ class ICGPKBodyweightScan(ICGSimulationExperiment):
                 x_sd = bw_dset["mean_sd"].to_numpy()
                 y_data = pdr_dset["mean"].to_numpy()
                 y_sd = pdr_dset["mean_sd"].to_numpy()
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x_data[0],
                     y_data[0],
                     xerr=x_sd[0],
                     yerr=y_sd[0],
-                    marker="s",
+                    marker="square",
                     color="black",
                     label="Haimerl 2016 controls",
-                    linestyle="",
                 )
                 for k, color in enumerate(list(self.cirrhosis_colors.values())[1:]):
-                    ax.errorbar(
+                    errorbar(
+                        plot,
                         x_data[k + 1],
                         y_data[k + 1],
                         xerr=x_sd[k + 1],
                         yerr=y_sd[k + 1],
-                        marker="s",
+                        marker="square",
                         color=color,
                         label="Haimerl 2016 CTP A-C" if k == 0 else None,
-                        linestyle="",
                     )
 
-            ax.set_xlabel("Body weight [kg]", fontdict=self.font)
-            ax.set_ylabel(
-                f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                fontdict=self.font,
-            )
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f"fig_{pk_key}"] = f
+            figures[f"fig_{pk_key}"] = chart
         return figures

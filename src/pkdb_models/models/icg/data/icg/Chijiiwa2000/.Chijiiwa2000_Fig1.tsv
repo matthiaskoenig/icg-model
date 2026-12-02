@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement	tissue	substance	label	dose	dose_unit	time	time_unit	meanraw	sdraw	unitraw	mean	sd	unit
-Chijiiwa2000	all	14	ICG	excretion rate	bile	indocyanine green	excretion rate	0.5	mg/kg	0.5	hr	2.0	2.408163	percent/hr	0.01	0.012040815	mg/kg/hr
-Chijiiwa2000	all	14	ICG	excretion rate	bile	indocyanine green	excretion rate	0.5	mg/kg	1.5	hr	8.0	7.755102	percent/hr	0.04	0.03877551	mg/kg/hr
-Chijiiwa2000	all	14	ICG	excretion rate	bile	indocyanine green	excretion rate	0.5	mg/kg	2.5	hr	12.489796	6.530613	percent/hr	0.06244898	0.032653065	mg/kg/hr
-Chijiiwa2000	all	14	ICG	excretion rate	bile	indocyanine green	excretion rate	0.5	mg/kg	3.5	hr	10.285714	6.938776	percent/hr	0.05142857	0.03469388	mg/kg/hr
-Chijiiwa2000	all	14	ICG	excretion rate	bile	indocyanine green	excretion rate	0.5	mg/kg	4.5	hr	6.163265	4.734694	percent/hr	0.030816325	0.02367347	mg/kg/hr
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Chijiiwa2000	all	NA	14	ICG	excretion rate	sample mean	NA	indocyanine green	bile	NA	excretion rate	0.5	hr	NA	0.01	NA	0.012040815	0.0032180431705377483	1.2040815	NA	NA	NA	NA	NA	mg/kg/hr	NA
+Chijiiwa2000	all	NA	14	ICG	excretion rate	sample mean	NA	indocyanine green	bile	NA	excretion rate	1.5	hr	NA	0.04	NA	0.03877551	0.010363190958387631	0.96938775	NA	NA	NA	NA	NA	mg/kg/hr	NA
+Chijiiwa2000	all	NA	14	ICG	excretion rate	sample mean	NA	indocyanine green	bile	NA	excretion rate	2.5	hr	NA	0.06244898	NA	0.032653065	0.008726898704147118	0.522875874033491	NA	NA	NA	NA	NA	mg/kg/hr	NA
+Chijiiwa2000	all	NA	14	ICG	excretion rate	sample mean	NA	indocyanine green	bile	NA	excretion rate	3.5	hr	NA	0.05142857	NA	0.03469388	0.009272329455560623	0.6746032409612012	NA	NA	NA	NA	NA	mg/kg/hr	NA
+Chijiiwa2000	all	NA	14	ICG	excretion rate	sample mean	NA	indocyanine green	bile	NA	excretion rate	4.5	hr	NA	0.030816325	NA	0.02367347	0.006327000992576521	0.768211978553575	NA	NA	NA	NA	NA	mg/kg/hr	NA

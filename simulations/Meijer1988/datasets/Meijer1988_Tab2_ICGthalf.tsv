@@ -1,4 +1,4 @@
-study	group	intervention	measurement_type	tissue	substance	mean	mean_se	mean_unit
-Meijer1988	ICG0.5	0.5icg	thalf	plasma	indocyanine green	3.28	0.4	min
-Meijer1988	ICG1.0	1.0icg	thalf	plasma	indocyanine green	3.42	1.15	min
-Meijer1988	ICG2.0	2.0icg	thalf	plasma	indocyanine green	4.4	0.85	min
+study	group	count	count_unit	intervention	measurement_type	calculation_type	substance	tissue	label	mean	mean_sd	mean_se	mean_unit	cv
+Meijer1988	ICG0.5	6	dimensionless	0.5icg	thalf	sample mean	indocyanine green	plasma	thalf_indocyanine_green_plasma_0_5icg_ICG0_5	3.28	0.9797958971132712	0.4	min	0.2987182613150217
+Meijer1988	ICG1.0	5	dimensionless	1.0icg	thalf	sample mean	indocyanine green	plasma	thalf_indocyanine_green_plasma_1_0icg_ICG1_0	3.42	2.571478174124758	1.15	min	0.7518942029604556
+Meijer1988	ICG2.0	4	dimensionless	2.0icg	thalf	sample mean	indocyanine green	plasma	thalf_indocyanine_green_plasma_2_0icg_ICG2_0	4.4	1.7	0.85	min	0.3863636363636363

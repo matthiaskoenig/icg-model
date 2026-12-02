@@ -59,7 +59,8 @@ class Chijiiwa2000(ICGSimulationExperiment):
         fig_id = "Fig1"
         df = self.load_dataframe(fig_id)
         df = df[
-            (df.measurement == "excretion rate") & (df.substance == "indocyanine green")
+            (df.measurement_type == "excretion rate")
+            & (df.substance == "indocyanine green")
         ]
         # the rate in mg/kg/h is the fraction of the dose of 0.5 mg/kg per hour
         dset = DataSet.from_df(df, self.ureg)
@@ -68,7 +69,8 @@ class Chijiiwa2000(ICGSimulationExperiment):
         # the cumulative excretion at the end of every hour, the sum of the
         # hourly fractions (no SD), and the excretion of 5 h of the text
         dose = self.dose().magnitude
-        fractions = df.meanraw.to_numpy() / 100
+        rates = Q(df["mean"].to_numpy(dtype=float), df.unit.iloc[0])
+        fractions = (rates * Q(1, "hr") / Q(0.5, "mg/kg")).to("dimensionless").magnitude
         cumulative = pd.DataFrame(
             {
                 "time": df.time.to_numpy() + 0.5,

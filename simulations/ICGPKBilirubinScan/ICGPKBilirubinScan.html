@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -243,41 +243,37 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_bil_cirthalf_kel</span>
       <span class="exp">
-<a href="ICGPKBilirubinScan_fig_bil_cirthalf_kel.svg">svg</a>      </span>
+<a href="ICGPKBilirubinScan_fig_bil_cirthalf_kel.svg">svg</a><a href="ICGPKBilirubinScan_fig_bil_cirthalf_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_cirthalf_kel.svg" alt="fig_bil_cirthalf_kel">
-    </figure>
+    <figure data-figure="fig_bil_cirthalf_kel">
+  <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_cirthalf_kel.svg" alt="fig_bil_cirthalf_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_bil_cirthalf_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Plasma bilirubin [mmole/l]","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","max":125.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.02},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[3.4486673525834117,3.46082,3.47681,3.49591,3.52473,3.55849,3.60263,3.6683,3.75478,3.8808,4.03912,4.23803,4.51163,4.86897,5.33337,5.9436,6.74179,7.82189,9.28497,11.210129329634578]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[5.626678543576097,5.64253,5.66576,5.69809,5.73481,5.79051,5.86602,5.96067,6.09535,6.27238,6.50523,6.82273,7.25971,7.82737,8.59045,9.60996,10.9374,12.7504,15.1612,18.36651173570297]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[11.161987843515975,11.1995,11.2404,11.2957,11.3705,11.4716,11.6077,11.7922,12.0413,12.3807,12.8333,13.4445,14.2616,15.3747,16.8554,18.8391,21.5115,25.0522,29.8107,36.20949863635721]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[18.02280818484152,18.0708,18.1398,18.2277,18.3465,18.5072,18.7243,19.0175,19.4272,19.9616,20.6809,21.6505,22.9749,24.7472,27.0981,30.2921,34.5502,40.23,47.9338,58.086701484464086]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_bil_circl_kel</span>
       <span class="exp">
-<a href="ICGPKBilirubinScan_fig_bil_circl_kel.svg">svg</a>      </span>
+<a href="ICGPKBilirubinScan_fig_bil_circl_kel.svg">svg</a><a href="ICGPKBilirubinScan_fig_bil_circl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_circl_kel.svg" alt="fig_bil_circl_kel">
-    </figure>
+    <figure data-figure="fig_bil_circl_kel">
+  <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_circl_kel.svg" alt="fig_bil_circl_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_bil_circl_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Plasma bilirubin [mmole/l]","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","max":1000.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.02},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[677.8554025684639,676.073,673.671,670.455,665.805,660.207,652.62,642.466,629.335,611.318,589.342,562.404,529.327,490.792,447.093,399.693,350.42,300.319,251.659,207.1492176467723]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[402.0487024831597,401.004,399.547,397.546,395.099,391.674,387.079,381.245,373.427,363.501,350.996,335.3,315.942,293.479,267.762,239.514,210.235,180.199,151.293,124.614677179488]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[201.49618619594457,200.876,200.171,199.226,197.96,196.273,194.044,191.101,187.262,182.28,176.007,168.181,158.709,147.402,134.588,120.514,105.603,90.6782,76.1875,62.69850943914519]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[124.74325749849496,124.419,123.961,123.375,122.593,121.54971216998098,120.168,118.351,115.91,112.859,108.992,104.178,98.2521,91.2884,83.4222,74.6794,65.5069,56.2726,47.2376,38.974874313212716]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_bil_ciricgpdr</span>
       <span class="exp">
-<a href="ICGPKBilirubinScan_fig_bil_ciricgpdr.svg">svg</a>      </span>
+<a href="ICGPKBilirubinScan_fig_bil_ciricgpdr.svg">svg</a><a href="ICGPKBilirubinScan_fig_bil_ciricgpdr.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_ciricgpdr.svg" alt="fig_bil_ciricgpdr">
-    </figure>
+    <figure data-figure="fig_bil_ciricgpdr">
+  <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_ciricgpdr.svg" alt="fig_bil_ciricgpdr" width="432" height="432">  <script type="application/json" data-figure-spec="fig_bil_ciricgpdr">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Plasma bilirubin [mmole/l]","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","max":45.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.02},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[20.098986353111318,20.0284,19.9363,19.8274,19.6652,19.4787,19.24,18.8956,18.4604,17.8609,17.1608,16.3554,15.3636,14.236,12.9964,11.6621,10.2814,8.86164,7.46526,6.183221978782828]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[12.318940476016744,12.2843,12.234,12.1645,12.0867,11.9704,11.8163,11.6287,11.3717,11.0508,10.6552,10.1594,9.54787,8.85543,8.06881,7.2128,6.33739,5.43628,4.57184,3.7739729271101865]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[6.209890122417542,6.18907,6.16656,6.13638,6.09602,6.04229,5.97147,5.878,5.7564,5.59862,5.40115,5.15563,4.86022,4.50835,4.11231,3.6793,3.22221,2.76681,2.32517,1.9142689257342285]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[3.8459443914124996,3.83573,3.82115,3.80272,3.77808,3.74528,3.70185,3.64479,3.56791,3.47241,3.35163,3.20153,3.01697,2.80092,2.55791,2.28821,2.0062,1.72296,1.44605,1.1932975411684117]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_bil_ciricgr15</span>
       <span class="exp">
-<a href="ICGPKBilirubinScan_fig_bil_ciricgr15.svg">svg</a>      </span>
+<a href="ICGPKBilirubinScan_fig_bil_ciricgr15.svg">svg</a><a href="ICGPKBilirubinScan_fig_bil_ciricgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_ciricgr15.svg" alt="fig_bil_ciricgr15">
-    </figure>
+    <figure data-figure="fig_bil_ciricgr15">
+  <img loading="lazy" src="ICGPKBilirubinScan_fig_bil_ciricgr15.svg" alt="fig_bil_ciricgr15" width="432" height="432">  <script type="application/json" data-figure-spec="fig_bil_ciricgr15">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Plasma bilirubin [mmole/l]","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-R15 [%]","scale":"linear","max":110.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.02},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[5.3914720488965795,5.52706,5.56919,5.68015,5.73974,5.98953,6.17175,6.49973,6.97964,7.65735,8.42411,9.44741,11.0205,13.0059,15.4835,18.9461,22.9955,28.2784,34.3236,41.24433380174411]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[16.233667497235675,16.3286,16.3644,16.7023,16.7311,17.3291,17.5962,18.2425,18.8778,19.9007,20.906,22.6109,24.8609,27.666,30.9976,35.0745,39.9038,45.7025,51.7356,57.775029919898394]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[39.757612750686114,39.8829,40.0415,40.2538,40.537,40.9135,41.4465,41.6316,42.4937,43.4796,44.9275,46.5844,48.8981,51.7626,54.5764,58.3163,62.5736,66.7342,71.2213,75.77774200639666]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[56.6445,56.298107377178155,56.8033,56.9848,57.2281,57.1278,57.5643,58.1422,58.9082,59.8103,61.07495658348747,62.2872,64.2175,66.2327,68.5799,71.6046,74.4296,77.748,81.0244,84.03772812764988]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -285,16 +281,16 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py">pkicg_bilirubin_scan.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py">pkicg_bilirubin_scan.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Dependency of the pharmacokinetic parameters of indocyanine green on bilirubin.&#34;&#34;&#34;
 
 from typing import override
 
-from matplotlib.figure import Figure
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart
 
 
 class ICGPKBilirubinScan(ICGSimulationExperiment):
@@ -320,11 +316,11 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, Figure]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_bil()
 
-    def fig_icgpk_vs_bil(self) -&gt; dict[str, Figure]:
+    def fig_icgpk_vs_bil(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plot the pharmacokinetic parameters against the plasma bilirubin.
 
         Returns:
@@ -333,9 +329,18 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-
-            ax.axvline(x=0.02, color=&#34;grey&#34;, linestyle=&#34;--&#34;)
+            chart, plot = base_chart(
+                x=ChartAxis(
+                    label=f&#34;Plasma bilirubin [{self.unit_bilirubin}]&#34;, scale=&#34;log&#34;
+                ),
+                y=ChartAxis(
+                    label=f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                0.02, orientation=&#34;vertical&#34;, color=&#34;grey&#34;, line=&#34;dashed&#34;, width=1.5
+            )
             for key in self.cirrhosis_map:
                 sim_key = f&#34;scan_bilirubin_{key}&#34;
                 xres = self.results[self.to_sid(f&#34;task_{sim_key}&#34;)]
@@ -343,7 +348,7 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, &#34;[LI__bil_ext]&#34;, self.unit_bilirubin)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -352,19 +357,7 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
                     label=key,
                 )
 
-            ax.set_xlabel(
-                f&#34;Plasma bilirubin [{self.unit_bilirubin}]&#34;, fontdict=self.font
-            )
-            ax.set_ylabel(
-                f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
-                fontdict=self.font,
-            )
-
-            ax.set_xscale(&#34;log&#34;)
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f&#34;fig_bil_cir{pk_key}&#34;] = f
+            figures[f&#34;fig_bil_cir{pk_key}&#34;] = chart
         return figures
 </code></pre>
   </div>
@@ -373,11 +366,10 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py">pkicg_bilirubin_scan.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_bilirubin_scan.py">pkicg_bilirubin_scan.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -491,14 +483,31 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

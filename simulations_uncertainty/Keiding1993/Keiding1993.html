@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -201,15 +202,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <span class="sub">simulation experiment</span>
     <div class="badges">
 <span class="badge">models <b>1</b></span>
-<span class="badge">datasets <b>3</b></span>
+<span class="badge">datasets <b>2</b></span>
 <span class="badge">figures <b>2</b></span>
     </div>
   </div>
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -238,7 +238,6 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <tbody>
       <tr><td class="mono">Fig1_ICG_er</td><td><a href="datasets/Keiding1993_Fig1_ICG_er.tsv">datasets/Keiding1993_Fig1_ICG_er.tsv</a></td></tr>
       <tr><td class="mono">Fig1_ICG_ar</td><td><a href="datasets/Keiding1993_Fig1_ICG_ar.tsv">datasets/Keiding1993_Fig1_ICG_ar.tsv</a></td></tr>
-      <tr><td class="mono">Fig1_ICG_hv</td><td><a href="datasets/Keiding1993_Fig1_ICG_hv.tsv">datasets/Keiding1993_Fig1_ICG_hv.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -250,21 +249,19 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_hv_ar</span>
       <span class="exp">
-<a href="Keiding1993_fig_hv_ar.svg">svg</a>      </span>
+<a href="Keiding1993_fig_hv_ar.svg">svg</a><a href="Keiding1993_fig_hv_ar.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Keiding1993_fig_hv_ar.svg" alt="fig_hv_ar">
-    </figure>
+    <figure data-figure="fig_hv_ar">
+  <img loading="lazy" src="Keiding1993_fig_hv_ar.svg" alt="fig_hv_ar" width="432" height="432">  <script type="application/json" data-figure-spec="fig_hv_ar">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","min":0.0,"max":160.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","label":"Sim: ICG (arterial plasma) (5-95 %)","legend":"Sim: ICG (arterial plasma) (5-95 %)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,0.0425682,0.076221,0.147828,0.309273,0.999586,1.33185,1.68763,2.01819,2.39731,2.79328,3.18596,3.65155,4.09637,4.56737,5.08728,5.60838,6.15485,6.70981,7.28625,7.7384,8.0854,8.81446,9.55796,9.93381,10.4955,11.4306,12.2309,12.7293,13.2898,13.842,14.4083,14.971,15.81,16.3825,17.2383,17.8174,18.0645,18.6847,19.3548,19.9577,20.7382,21.9355,22.3966,23.6754,24.0757,24.5161,24.9338,25.8065,26.623,27.9145,28.7757,29.6807,30.6305,30.9677,31.7071,32.9195,33.5293,34.8387,36.129,36.669,37.348,38.6249,39.287,40.6072,41.2903,41.942,42.5806,43.3667,43.871,45.1613,45.5535,46.4516,47.9468,49.6302,50.3226,50.5414,51.6129,52.4387,54.4143,55.3267,57.3462,60.301,60.6452,61.2994,64.2664,67.0968,72.2581,73.33,77.4194,78.7097,83.871,89.0404,92.9032,94.1935,95.4839,98.1232,99.7604,104.548,107.097,107.973,112.258,122.581,132.903,135.484,136.654,145.806,154.839,160.0],"low":[0.0,3.26089e-05,0.000175646,0.00102952,0.00562312,0.0346446,0.0463518,0.0573968,0.0666333,0.0762321,0.0852693,0.0933516,0.101928,0.109229,0.116119,0.122851,0.128809,0.134327,0.139266,0.1437,0.146797,0.148972,0.153053,0.156765,0.158491,0.160878,0.164418,0.167105,0.168471,0.169849,0.171106,0.17248,0.173805,0.175644,0.176813,0.1784501026245327,0.179489,0.179918,0.180955,0.182019,0.182901,0.183745,0.184952,0.185392,0.186549,0.186894,0.187265,0.187609,0.188305,0.18893,0.189882,0.190529,0.191636,0.192759,0.193049,0.193312,0.193713,0.194075,0.19509,0.196076,0.196484,0.196991,0.197938,0.19842,0.199364,0.199843,0.200295,0.200415,0.200453,0.200476,0.200533,0.200669,0.201167,0.201285,0.202218,0.20249,0.202517,0.202646,0.20274,0.20297,0.203067,0.203263,0.203531,0.203613,0.203769,0.204441,0.205034,0.206009,0.20609,0.206096,0.206098,0.206102,0.206106,0.206108,0.206108,0.206108,0.206109,0.20611,0.206111,0.206111,0.206111,0.206112,0.206112,0.206113,0.206113,0.206113,0.206113,0.206113,0.2061131905939536],"high":[0.0,3.2611e-05,0.000175667,0.00102976,0.00563579,0.0359733,0.0492258,0.0623981,0.0739492,0.0865219,0.0989563,0.110636,0.123695,0.135426,0.147106,0.159175,0.17046,0.181494,0.191922,0.201991,0.209385,0.214772,0.225358,0.235204,0.239845,0.246396,0.256358,0.26404,0.268473,0.273158,0.277484,0.281651,0.285531,0.290884,0.294262,0.298937,0.301867,0.303062,0.305931,0.308828,0.311273,0.314223,0.318329,0.319788,0.323511,0.324587,0.325725,0.326764,0.32881,0.330586,0.333148,0.334706,0.336224,0.3377,0.338198,0.33924,0.340827,0.341568,0.34304989533405367,0.344371,0.344889,0.345511,0.3466,0.347127,0.348108,0.34858,0.349012,0.349416,0.349889,0.350177,0.35086,0.351057,0.351487,0.352149,0.35282,0.353075,0.353154,0.353521,0.353788,0.354373,0.354619,0.355117,0.355742,0.355808,0.355929,0.35642,0.356814,0.357379,0.357476,0.357794,0.35788,0.358164,0.358373,0.358493,0.358527,0.358559,0.358617,0.358649,0.358668,0.358672,0.358673,0.358678,0.358685,0.358688,0.358711,0.358945,0.359065,0.359167,0.36029064689064705],"median":[0.0,3.26106e-05,0.000175649613691921,0.00102959,0.00562929,0.0352102,0.047563,0.0594814,0.0696533,0.0804365,0.0907993,0.100246,0.110483,0.119378,0.127944,0.136484,0.144182,0.151427,0.158015,0.164132,0.168466,0.171543,0.177373,0.182538,0.18489,0.188112,0.193216,0.197189,0.199452,0.201822,0.203996,0.206033,0.2078,0.21022,0.21174,0.213846,0.215155,0.21561,0.216665,0.217677,0.218515,0.219512,0.220871,0.221243,0.222163,0.222829,0.223786,0.224201,0.225271,0.226285,0.227773,0.228336,0.228892,0.229442,0.229629,0.230025,0.230641,0.230934,0.231533,0.23294964522526423,0.233774,0.234605,0.235644,0.236168,0.236459,0.236794,0.237245,0.237679,0.238201,0.238411,0.23853,0.238563,0.238672,0.239056,0.239465,0.23976,0.239851,0.240469,0.241046,0.243132,0.243901,0.244674,0.24571,0.245824,0.245918,0.246043,0.246162,0.24688,0.24702,0.247526,0.247745,0.249049,0.250211,0.250997,0.251138,0.251473,0.251807,0.252239,0.253004,0.253666,0.253798,0.254086,0.255287,0.256266,0.256482,0.256576,0.257245,0.257802,0.2580810368584944],"median_z":0.0},{"id":"e1","kind":"band","label":"Sim: ICG (hepatic venous plasma) (5-95 %)","legend":"Sim: ICG (hepatic venous plasma) (5-95 %)","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,0.0728446,0.117106,0.194368,0.278582,0.359639,0.884682,1.16939,1.5349,1.9683,2.33492,2.71355,3.10871,3.54517,4.09637,4.56737,5.21239,5.74539,6.29558,6.99648,7.58818,8.25709,9.19032,9.74827,10.3226,10.4955,11.2423,12.0164,12.7293,13.842,14.6968,15.81,16.1085,16.6525,17.5128,17.8174,18.6847,19.6067,19.9577,20.7382,21.5521,21.9355,22.3966,23.2252,23.6754,24.9338,25.7777,26.623,27.0588,28.3871,28.7757,30.1641,31.1705,32.9195,34.1163,34.8387,35.4269,36.129,37.348,38.7097,39.9569,41.3233,41.942,42.6407,43.3667,44.0833,44.8187,45.5535,46.3109,47.1521,47.9468,48.7491,49.6302,50.3226,52.9032,55.3267,58.2938,59.3027,64.5161,69.6755,70.86,76.129,81.6372,87.5637,90.5068,92.0367,93.5548,95.4839,98.0645,102.924,104.548,105.806,109.814,120.0,130.323,132.903,134.296,135.484,143.892,152.258,153.548,160.0],"low":[0.0,1.14376e-05,6.92485e-05,0.00039484,0.00114866,0.00221656,0.011488,0.0160625,0.0212346,0.0266609,0.0308014,0.0347144,0.0384536,0.042217,0.0464923,0.0497764,0.0538023,0.0566862,0.0593334,0.0623239,0.0646123,0.0670984,0.0702083,0.0719088,0.0735535,0.0740065,0.0756231,0.0772058,0.0788005,0.0810868,0.0826993,0.0846389,0.0851305,0.086,0.0873053,0.0876909,0.0885898,0.0894908,0.0898211,0.0905305,0.0912394,0.0915625,0.0919434,0.0926065,0.0929563,0.093897,0.0945112,0.0951538,0.0956903,0.0972726,0.0976603,0.0981364,0.0984889,0.0998415,0.100754,0.101296,0.101735,0.102256,0.103144,0.104113,0.10497,0.105036,0.105063,0.105094,0.105221,0.105619,0.105788,0.10582,0.106148,0.106613,0.107045,0.107148,0.10725045322250128,0.107329,0.107621,0.107856,0.108141,0.108381,0.109522,0.110507,0.110661,0.110669,0.110674,0.110678,0.110679,0.110679,0.11068,0.110681,0.110681,0.110682,0.110682,0.110683,0.110683,0.110684,0.110684,0.110684,0.110684,0.110684,0.110684,0.11068450391988792,0.11068451105518795,0.1106845398885253],"high":[0.0,1.59966e-05,0.000103365,0.000621821,0.00185791,0.00363802,0.0197024,0.0280776,0.0379811,0.0488855,0.0575759,0.0661056,0.0745618,0.0834052,0.0938821,0.102263,0.112951,0.121146,0.12904977710392565,0.138367,0.145632,0.153236,0.162874,0.168148,0.173228,0.174693,0.180692,0.186394,0.191225,0.198043,0.202751,0.208276,0.209652,0.212051,0.215584,0.216763,0.219932,0.223018,0.224122,0.22644972924889392,0.228703,0.229706,0.23087,0.232838,0.23385009708838636,0.236472,0.238076,0.239574,0.240305,0.24238,0.242947,0.244831,0.246074,0.248022,0.249213,0.249886,0.250406,0.250999,0.251963,0.252947,0.253769,0.254595,0.254938,0.255306,0.25567,0.256013,0.256348,0.256668,0.256981,0.257311,0.257607,0.25789,0.258185,0.258406,0.259148,0.259743,0.260361,0.260546,0.261342,0.261919,0.262028,0.26243,0.262736,0.26297,0.26306,0.263101,0.263138,0.26318,0.26323,0.263241,0.263243,0.263245,0.263249,0.263256,0.263259,0.26326,0.263504,0.26353,0.263639,0.263734,0.263903,0.26531562314286383],"median":[0.0,1.37304e-05,8.5408e-05,0.000497319,0.00146186,0.00283551,0.0149541,0.0210733,0.0281226,0.0356648,0.0414878,0.0470565,0.052432,0.0578963,0.0641581,0.0689981,0.0749474,0.079337,0.0834255,0.0880592,0.0915296,0.0950274,0.0994015,0.102004,0.104506,0.105223,0.108152,0.110924,0.113092,0.11607,0.11813,0.120571,0.121105,0.121946,0.12313,0.123519,0.124557,0.125553,0.125902,0.126458,0.126973,0.127555,0.128543,0.129403,0.129969,0.131494,0.132456,0.132996,0.133262,0.13403,0.134242,0.134964,0.135453,0.1363,0.137705,0.138819,0.139392,0.139962,0.140885,0.141108,0.141949,0.14286,0.143026,0.143089,0.143151,0.143206,0.14339,0.143577,0.143764,0.143967,0.144252,0.144638,0.145147,0.145647,0.148356,0.149307,0.150341,0.150503,0.150701,0.151395,0.151551,0.152202,0.153602,0.154927,0.155522,0.155711,0.156076,0.156321,0.156887,0.157657,0.158122,0.158369,0.15864,0.159813,0.160801,0.161018,0.161131,0.161225,0.161832,0.162349,0.162421,0.16276104846342812],"median_z":0.0},{"id":"e2","kind":"curve","label":"Keiding 1993 ar cirrhosis (n=1)","legend":"Keiding 1993 ar cirrhosis (n=1)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[90.01,95.05,100.07,104.97,109.97],"y":[0.3336,0.3316,0.3284,0.3422,0.3441]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_er</span>
       <span class="exp">
-<a href="Keiding1993_fig_er.svg">svg</a>      </span>
+<a href="Keiding1993_fig_er.svg">svg</a><a href="Keiding1993_fig_er.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Keiding1993_fig_er.svg" alt="fig_er">
-    </figure>
+    <figure data-figure="fig_er">
+  <img loading="lazy" src="Keiding1993_fig_er.svg" alt="fig_er" width="432" height="432">  <script type="application/json" data-figure-spec="fig_er">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","min":0.0,"max":160.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","label":"Sim: ICG extraction ratio (5-95 %)","legend":"Sim: ICG extraction ratio (5-95 %)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,0.0104601,0.17826,0.309273,0.477159,0.589676,0.730813,0.884682,1.06881,1.29032,1.43971,1.57946,1.74663,1.9683,2.23353,2.49405,2.79328,3.18596,3.54517,3.9913,4.45428,4.94714,5.74539,6.70981,7.58818,8.25709,9.37053,10.1184,10.4955,10.68,12.4656,14.1208,15.5331,16.3825,17.8174,18.9732,19.2934,19.6067,19.9577,20.6452,22.7953,23.2252,24.0757,24.4972,26.1971,26.623,28.7757,29.2187,29.6807,30.1641,30.9677,31.7071,32.2581,33.5484,34.1163,35.4269,36.0641,37.4194,38.0031,38.6249,40.6072,41.942,43.3667,45.1613,45.5535,46.4516,47.1521,49.6302,54.4143,55.4839,61.2994,67.0968,68.3871,72.2581,78.7097,83.871,86.4516,89.0404,90.3226,92.0367,94.1935,99.3548,101.935,106.292,116.031,126.452,129.032,146.401,160.0],"low":[0.0,0.987680468517503,0.714891,0.561314,0.457514,0.418463,0.387432,0.366542,0.351128,0.339795,0.334583,0.330773,0.327129,0.323326,0.319778,0.316995,0.314378,0.311582,0.309467,0.307246,0.305284,0.303471,0.30096,0.298406,0.296392,0.295006,0.292915,0.291633,0.291019,0.290726,0.2881,0.285954,0.284304,0.283382,0.28193,0.280851,0.280565,0.280291,0.27999,0.279417,0.277771,0.277467,0.276886,0.276609,0.275559,0.275312,0.274153,0.273933,0.273709,0.273481,0.273115,0.272795,0.272565,0.272053,0.271841,0.271375,0.271167,0.270755,0.270587,0.270415,0.269907,0.269597,0.269293,0.268945,0.268873,0.268716,0.2686,0.268224,0.267638,0.267528,0.26704,0.266695,0.266633,0.266473,0.266275,0.266163,0.266118,0.266079,0.266066,0.266064,0.266062,0.266057,0.266055,0.266053,0.26605007525977903,0.266048,0.265848,0.265695,0.263608],"high":[0.0,0.9882015000431121,0.81741,0.729897,0.671406,0.649298,0.631549,0.619378,0.610167,0.603131,0.599739,0.597155,0.594564,0.591687,0.58878,0.586287,0.58372,0.580665,0.57808,0.575052,0.572051,0.56898,0.565221,0.560925,0.555877,0.552087,0.545902,0.543257,0.541869,0.540901,0.532098,0.524795,0.519167,0.516981,0.513596,0.511014,0.51032,0.509651,0.50891,0.507494,0.503312,0.502495,0.500921,0.499811,0.494436,0.493514,0.491817,0.491293,0.490376,0.489429,0.487884,0.486465,0.485426,0.483038,0.482003,0.479676,0.478572,0.476285,0.476051,0.475987,0.4758,0.474227,0.473962,0.471616,0.471118,0.470864,0.470683,0.470041,0.469027,0.46884,0.465883,0.463355,0.463043,0.463031,0.463017,0.46301,0.463007,0.463005,0.463004,0.463002,0.463001,0.462999,0.462998,0.462996,0.462995,0.462994,0.462994,0.462993,0.462993],"median":[0.0,0.9878584237434415,0.770771,0.65588,0.578868,0.549859,0.526677,0.510924,0.499159,0.490341,0.486188,0.483092,0.480062,0.476894,0.473997,0.471672,0.469434,0.466979,0.465069,0.463011,0.461145,0.459381,0.456873,0.454252,0.452051,0.449641,0.444725,0.441648,0.440508,0.439977,0.435008,0.430674,0.428796,0.42774,0.426097,0.425423,0.424616,0.423416,0.422552,0.421652,0.417362,0.416752,0.415956,0.415573,0.414104,0.413754,0.412083,0.411759,0.411428,0.410759,0.409109,0.40709,0.405845,0.40407,0.403316,0.402962,0.40238,0.400815,0.400165,0.399915,0.399689,0.399234,0.398658,0.397527,0.397147,0.396289,0.395397,0.391088,0.388309,0.387975,0.387655,0.386408,0.386149,0.385413,0.382911,0.381158,0.380359,0.379846,0.379305,0.37898,0.378234,0.377012,0.376001,0.375566,0.373896,0.372438,0.372122,0.370366,0.369343],"median_z":0.0},{"id":"e1","kind":"curve","label":"Keiding 1993 cirrhosis (n=1)","legend":"Keiding 1993 cirrhosis (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[90.01,95.05,100.07,104.97,109.97],"y":[0.2905,0.2859,0.2847,0.2867,0.2909]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -272,7 +269,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py">Keiding1993.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py">Keiding1993.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Keiding1993.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -329,8 +326,12 @@ class Keiding1993(ICGSimulationExperiment):
         dsets = {}
         df = self.load_dataframe(&#34;Fig1&#34;)
         # the first period, before the infusion of dextran
-        df = df[df.comment != &#34;after macrodex infusion&#34;]
-        for label in [&#34;er&#34;, &#34;ar&#34;, &#34;hv&#34;]:
+        df_interventions = self.load_dataframe(&#34;TabInterventions&#34;)
+        start_dextran = df_interventions.set_index(&#34;name&#34;).time[&#34;Macrodex&#34;]
+        df = df[df.time &lt; start_dextran]
+        # the hepatic venous concentrations are not in the data (no tissue
+        # term), only the extraction ratio computed from them
+        for label in [&#34;er&#34;, &#34;ar&#34;]:
             dsets[self.to_sid(f&#34;Fig1_ICG_{label}&#34;)] = DataSet.from_df(
                 df[df.label == f&#34;Fig1_{label}&#34;], self.ureg
             )
@@ -398,16 +399,6 @@ class Keiding1993(ICGSimulationExperiment):
                     label=&#34;Keiding 1993 ar cirrhosis&#34;,
                     color=&#34;red&#34;,
                 )
-                plots[0].add_data(
-                    dataset=&#34;Fig1_ICG_hv&#34;,
-                    xid=&#34;time&#34;,
-                    yid=&#34;value&#34;,
-                    xunit=self.unit_time,
-                    yunit=self.unit_icg,
-                    count=&#34;count&#34;,
-                    label=&#34;Keiding 1993 hv cirrhosis&#34;,
-                    color=&#34;blue&#34;,
-                )
             else:
                 plots[0].set_yaxis(&#34;ICG extraction ratio&#34;, self.unit_er)
                 # simulation
@@ -438,11 +429,10 @@ class Keiding1993(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py">Keiding1993.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Keiding1993.py">Keiding1993.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -556,14 +546,31 @@ class Keiding1993(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

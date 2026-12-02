@@ -1,0 +1,8 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Wood1979	all	24	NA	healthy	24.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Wood1979	all	24	NA	medication	24.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Wood1979	all	24	NA	sex	24.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Wood1979	all	24	NA	species	24.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Wood1979	AP	20	all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+Wood1979	nonsmokers	9	AP	smoking	9.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Wood1979	smokers	11	AP	smoking	11.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA

@@ -1,19 +1,19 @@
-study	name	group_count	parent	measurement	choice	mean	sd	unit	count
-Moeller2018	all	84.0	NA	species	homo sapiens	NA	NA	NA	84.0
-Moeller2018	all	84.0	NA	sex	MF	NA	NA	NA	84.0
-Moeller2018	all	84.0	NA	healthy	Y	NA	NA	NA	16.0
-Moeller2018	all	84.0	NA	healthy	N	NA	NA	NA	68.0
-Moeller2018	Controls	16.0	all	healthy	Y	NA	NA	NA	16.0
-Moeller2018	Cirrhosis	68.0	all	disease	liver cirrhosis	NA	NA	NA	68.0
-Moeller2018	Cirrhosis	68.0	all	age	NA	60.2	9.7	yr	68.0
-Moeller2018	Cirrhosis	68.0	all	height	NA	176.0	9.0	m	68.0
-Moeller2018	Cirrhosis	68.0	all	weight	NA	79.2	18.5	kg	68.0
-Moeller2018	Cirrhosis	68.0	all	sex	M	NA	NA	NA	52.0
-Moeller2018	Cirrhosis	68.0	all	sex	F	NA	NA	NA	16.0
-Moeller2018	Cirrhosis	68.0	all	body surface area	NA	1.9	0.3	m^2	68.0
-Moeller2018	Cirrhosis	68.0	all	bmi	NA	25.4	4.7	kg/m^2	68.0
-Moeller2018	Cirrhosis	68.0	all	disease	ascites	NA	NA	NA	42.0
-Moeller2018	Cirrhosis	68.0	all	child-pugh score numeric	NA	7.1	2.2	dimensionless	68.0
-Moeller2018	Child_A	17.0	Cirrhosis	child-pugh score	child-pugh class A	NA	NA	NA	17.0
-Moeller2018	Child_B	37.0	Cirrhosis	child-pugh score	child-pugh class B	NA	NA	NA	37.0
-Moeller2018	Child_C	14.0	Cirrhosis	child-pugh score	child-pugh class C	NA	NA	NA	14.0
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Moeller2018	all	84	NA	healthy	68	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	all	84	NA	healthy	16	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	all	84	NA	sex	84	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	all	84	NA	species	84	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Cirrhosis	68	all	age	68	NA	NA	60.2	NA	9.7	NA	NA	NA	yr	NA
+Moeller2018	Cirrhosis	68	all	bmi	68	NA	NA	25.4	NA	4.7	NA	NA	NA	kg/m^2	NA
+Moeller2018	Cirrhosis	68	all	body surface area	68	NA	NA	1.9	NA	0.3	NA	NA	NA	m^2	NA
+Moeller2018	Cirrhosis	68	all	child-pugh score numeric	68	NA	NA	7.1	NA	2.2	NA	NA	NA	dimensionless	NA
+Moeller2018	Cirrhosis	68	all	disease	68	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Cirrhosis	68	all	height	68	NA	NA	176.0	NA	9.0	NA	NA	NA	m	NA
+Moeller2018	Cirrhosis	68	all	sex	16	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Cirrhosis	68	all	sex	52	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Cirrhosis	68	all	symptom	42	NA	ascites	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Cirrhosis	68	all	weight	68	NA	NA	79.2	NA	18.5	NA	NA	NA	kg	NA
+Moeller2018	Child_A	17	Cirrhosis	child-pugh score	17	NA	child-pugh class A	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Child_B	37	Cirrhosis	child-pugh score	37	NA	child-pugh class B	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Child_C	14	Cirrhosis	child-pugh score	14	NA	child-pugh class C	NA	NA	NA	NA	NA	NA	NA	NA
+Moeller2018	Controls	16	all	healthy	16	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA

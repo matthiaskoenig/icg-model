@@ -1,6 +1,6 @@
-study	individual	intervention	measurement	substance	tissue	value	value_unit
-Leevy1962	S15	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	29.0	percent
-Leevy1962	S16	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	40.0	percent
-Leevy1962	S17	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	43.0	percent
-Leevy1962	S18	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	26.0	percent
-Leevy1962	S19	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	15.0	percent
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Leevy1962	patients	S15	1	dimensionless	ICG_Inf_0.3,ICG_load	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S15	50.0	min	29.0	percent				percent		percent					percent		dimensionless		
+Leevy1962	patients	S16	1	dimensionless	ICG_Inf_0.3,ICG_load	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S16	50.0	min	40.0	percent				percent		percent					percent		dimensionless		
+Leevy1962	patients	S17	1	dimensionless	ICG_Inf_0.3,ICG_load	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S17	50.0	min	43.0	percent				percent		percent					percent		dimensionless		
+Leevy1962	patients	S18	1	dimensionless	ICG_Inf_0.3,ICG_load	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S18	50.0	min	26.0	percent				percent		percent					percent		dimensionless		
+Leevy1962	patients	S19	1	dimensionless	ICG_Inf_0.3,ICG_load	extraction_ratio			indocyanine green	plasma		extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S19	50.0	min	15.0	percent				percent		percent					percent		dimensionless		

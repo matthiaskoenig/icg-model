@@ -1,0 +1,17 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Burns1991	all	18	NA	healthy	12	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	all	18	NA	healthy	6	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	all	18	NA	overnight fast	18	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	all	18	NA	sex	18	NA	MF	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	all	18	NA	species	18	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 1	6	all	disease	6	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 1	6	all	healthy	6	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 1	6	all	overnight fast	6	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 1	6	all	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 1	6	all	sex	3	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 2 Controls	6	all	healthy	6	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 2 Controls	6	all	sex	6	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 2 Patients	6	all	disease	6	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 2 Patients	6	all	healthy	6	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 2 Patients	6	all	overnight fast	6	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Burns1991	Exp 2 Patients	6	all	sex	6	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA

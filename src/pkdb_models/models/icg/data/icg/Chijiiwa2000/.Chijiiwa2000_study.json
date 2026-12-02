@@ -1,0 +1,21 @@
+{
+  "study": "Chijiiwa2000",
+  "collected": "2020-08-07",
+  "dating": "git",
+  "dating_commit": "af3f4b45bd51b9e8f91f194fef9c3514bbbb69c5",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00391",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Chijiiwa2000_Fig1.tsv": "06ca70265aa3f20fb978528b816c2b86a57edf8afdc333eb00783fb442ec628e",
+    ".Chijiiwa2000_Tab1.tsv": "f610d0482a2b7eeffcbc6da668ff5bebc3ad13b1aa91d72bb2c8425949d624e7",
+    ".Chijiiwa2000_TabGroups.tsv": "95ab8fcd8a64b86dfe0df56d2bb6606ac637a2d3ffbddc9228aa27fc1301dbfb",
+    ".Chijiiwa2000_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Chijiiwa2000_TabInterventions.tsv": "afe8c911b95a796747af1c2114dea8b20309a1edef7a548ae5b27b1e1d0a76ca",
+    ".Chijiiwa2000_TabText1.tsv": "13ef56d117921ec20325b89f0f8a25729076b19c819c5c447c346f82b31c5490"
+  },
+  "versions": {}
+}

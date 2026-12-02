@@ -1,8 +1,9 @@
 {
   "experiment_id": "Burns1991",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -121,11 +122,11 @@
           "unit": "milligram"
         },
         "f_tissue_loss": {
-          "value": 0.7,
+          "value": 0.6979591836734694,
           "unit": "dimensionless"
         },
         "f_shunts": {
-          "value": 0.7,
+          "value": 0.6979591836734694,
           "unit": "dimensionless"
         }
       },
@@ -2412,7 +2413,7 @@
             },
             "yaxis": {
               "sid": "Fig_timecourse__plot0_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -2457,11 +2458,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_timecourse__plot0_curve1",
-                "name": "Sim: cirrhosis 0.7",
+                "name": "Sim: cirrhosis (CTP B)",
                 "x": "task_icg_iv_cirrhotic__time",
                 "y": "task_icg_iv_cirrhotic__conc__Cve_icg",
                 "xerr": null,
@@ -2489,6 +2492,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2521,6 +2526,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -2553,6 +2560,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -2585,11 +2594,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -2604,7 +2617,7 @@
             "name": null,
             "xaxis": {
               "sid": "Fig_timecourse__plot1_xaxis",
-              "name": "Time [hr]",
+              "name": "Time [h]",
               "label": "Time",
               "unit": "hr",
               "scale": "LINEAR",
@@ -2616,7 +2629,7 @@
             },
             "yaxis": {
               "sid": "Fig_timecourse__plot1_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LOG10",
@@ -2661,11 +2674,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_timecourse__plot1_curve1",
-                "name": "Sim: cirrhosis 0.7",
+                "name": "Sim: cirrhosis (CTP B)",
                 "x": "task_icg_iv_cirrhotic__time",
                 "y": "task_icg_iv_cirrhotic__conc__Cve_icg",
                 "xerr": null,
@@ -2693,6 +2708,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2725,6 +2742,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -2757,6 +2776,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -2789,18 +2810,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

@@ -1,37 +1,37 @@
-study	name	group_count	parent	measurement	choice	mean	sd	unit	count
-Haimerl2016	all	107	NA	species	homo sapiens	NA	NA	NA	107
-Haimerl2016	all	107	NA	sex	M	NA	NA	NA	73
-Haimerl2016	all	107	NA	sex	F	NA	NA	NA	34
-Haimerl2016	all	107	NA	healthy	N	NA	NA	NA	58
-Haimerl2016	all	107	NA	healthy	Y	NA	NA	NA	49
-Haimerl2016	all	107	NA	age	NA	55.1	13.5	yr	107
-Haimerl2016	all	107	NA	height	NA	171.0	8.0	cm	107
-Haimerl2016	all	107	NA	weight	NA	78.8	15.9	kg	107
-Haimerl2016	all	107	NA	disease	liver cirrhosis	NA	NA	NA	58
-Haimerl2016	controls	49	all	age	NA	50.3	13.9	yr	49
-Haimerl2016	controls	49	all	sex	M	NA	NA	NA	25
-Haimerl2016	controls	49	all	sex	F	NA	NA	NA	24
-Haimerl2016	controls	49	all	height	NA	172.0	8.0	cm	49
-Haimerl2016	controls	49	all	weight	NA	79.7	18.1	kg	49
-Haimerl2016	controls	49	all	healthy	Y	NA	NA	NA	49
-Haimerl2016	ctpa	22	all	age	NA	62.3	11.7	yr	22
-Haimerl2016	ctpa	22	all	sex	M	NA	NA	NA	18
-Haimerl2016	ctpa	22	all	sex	F	NA	NA	NA	4
-Haimerl2016	ctpa	22	all	height	NA	171.0	7.0	cm	22
-Haimerl2016	ctpa	22	all	weight	NA	78.6	13.9	kg	22
-Haimerl2016	ctpa	22	all	healthy	N	NA	NA	NA	22
-Haimerl2016	ctpa	22	all	disease	liver cirrhosis	NA	NA	NA	22
-Haimerl2016	ctpb	20	all	age	NA	58.4	7.3	yr	20
-Haimerl2016	ctpb	20	all	sex	M	NA	NA	NA	17
-Haimerl2016	ctpb	20	all	sex	F	NA	NA	NA	3
-Haimerl2016	ctpb	20	all	height	NA	172.0	7.0	cm	20
-Haimerl2016	ctpb	20	all	weight	NA	79.5	15.5	kg	20
-Haimerl2016	ctpb	20	all	healthy	N	NA	NA	NA	20
-Haimerl2016	ctpb	20	all	disease	liver cirrhosis	NA	NA	NA	20
-Haimerl2016	ctpc	16	all	age	NA	55.9	NA	yr	16
-Haimerl2016	ctpc	16	all	sex	M	NA	NA	NA	13
-Haimerl2016	ctpc	16	all	sex	F	NA	NA	NA	3
-Haimerl2016	ctpc	16	all	height	NA	174.0	8.0	cm	16
-Haimerl2016	ctpc	16	all	weight	NA	75.3	12.5	kg	16
-Haimerl2016	ctpc	16	all	healthy	N	NA	NA	NA	16
-Haimerl2016	ctpc	16	all	disease	liver cirrhosis	NA	NA	NA	16
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Haimerl2016	all	107	NA	age	107	NA	NA	55.1	NA	13.5	NA	NA	NA	yr	NA
+Haimerl2016	all	107	NA	disease	58	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	all	107	NA	healthy	58	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	all	107	NA	healthy	49	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	all	107	NA	height	107	NA	NA	171.0	NA	8.0	NA	NA	NA	cm	NA
+Haimerl2016	all	107	NA	sex	34	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	all	107	NA	sex	73	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	all	107	NA	species	107	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	all	107	NA	weight	107	NA	NA	78.8	NA	15.9	NA	NA	NA	kg	NA
+Haimerl2016	controls	49	all	age	49	NA	NA	50.3	NA	13.9	NA	NA	NA	yr	NA
+Haimerl2016	controls	49	all	healthy	49	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	controls	49	all	height	49	NA	NA	172.0	NA	8.0	NA	NA	NA	cm	NA
+Haimerl2016	controls	49	all	sex	24	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	controls	49	all	sex	25	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	controls	49	all	weight	49	NA	NA	79.7	NA	18.1	NA	NA	NA	kg	NA
+Haimerl2016	ctpa	22	all	age	22	NA	NA	62.3	NA	11.7	NA	NA	NA	yr	NA
+Haimerl2016	ctpa	22	all	disease	22	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpa	22	all	healthy	22	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpa	22	all	height	22	NA	NA	171.0	NA	7.0	NA	NA	NA	cm	NA
+Haimerl2016	ctpa	22	all	sex	4	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpa	22	all	sex	18	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpa	22	all	weight	22	NA	NA	78.6	NA	13.9	NA	NA	NA	kg	NA
+Haimerl2016	ctpb	20	all	age	20	NA	NA	58.4	NA	7.3	NA	NA	NA	yr	NA
+Haimerl2016	ctpb	20	all	disease	20	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpb	20	all	healthy	20	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpb	20	all	height	20	NA	NA	172.0	NA	7.0	NA	NA	NA	cm	NA
+Haimerl2016	ctpb	20	all	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpb	20	all	sex	17	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpb	20	all	weight	20	NA	NA	79.5	NA	15.5	NA	NA	NA	kg	NA
+Haimerl2016	ctpc	16	all	age	16	NA	NA	55.9	NA	NA	NA	NA	NA	yr	NA
+Haimerl2016	ctpc	16	all	disease	16	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpc	16	all	healthy	16	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpc	16	all	height	16	NA	NA	174.0	NA	8.0	NA	NA	NA	cm	NA
+Haimerl2016	ctpc	16	all	sex	3	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpc	16	all	sex	13	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Haimerl2016	ctpc	16	all	weight	16	NA	NA	75.3	NA	12.5	NA	NA	NA	kg	NA

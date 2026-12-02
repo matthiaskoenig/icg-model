@@ -68,16 +68,16 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <vCard4:family-name>König</vCard4:family-name>
                   <vCard4:given-name>Matthias</vCard4:given-name>
                 </vCard4:hasName>
-                <vCard4:hasEmail>koenigmx@hu-berlin.de</vCard4:hasEmail>
-                <vCard4:organization-name>Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering</vCard4:organization-name>
+                <vCard4:hasEmail>matthias.koenig@uni-luebeck.de</vCard4:hasEmail>
+                <vCard4:organization-name>University of Lübeck, Lübeck, Germany; University Hospital Schleswig-Holstein, Campus Lübeck, First Department of Medicine, Lübeck, Germany; Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Berlin, Germany</vCard4:organization-name>
               </rdf:li>
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-10-24T11:47:02Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-02T21:46:09Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-10-24T11:47:02Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-02T21:46:09Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:occursIn>
             <rdf:Bag>
@@ -111,6 +111,227 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
           </bqbiol:isDescribedBy>
         </rdf:Description>
       </rdf:RDF>
+      <panels xmlns="https://sbmlsim.org/ns/panel/2">
+        <panel id="plasma" title="Plasma ICG after the bolus" subtitle="indocyanine green in venous plasma after the intravenous bolus of 0.5 mg/kg" xLabel="time" yLabel="plasma conc.">
+          <simulation end="30.0" points="360" xUnit="min">
+            <derived target="f_tissue_loss" formula="cirrhosis / 100"/>
+            <derived target="f_shunts" formula="cirrhosis / 100"/>
+            <derived target="resection_rate" formula="resection / 100"/>
+            <derived target="f_bloodflow" formula="bloodflow / 100"/>
+            <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+            <uncertainty draws="64" maxDraws="64" level="0.9" seed="0"/>
+          </simulation>
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="mild (CTP A)" value="39.94897959183674"/>
+            <option label="moderate (CTP B)" value="69.79591836734694"/>
+            <option label="severe (CTP C)" value="81.27551020408164"/>
+          </knob>
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="25 %" value="25.0"/>
+            <option label="50 %" value="50.0"/>
+            <option label="75 %" value="75.0"/>
+          </knob>
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+            <option label="50 %" value="50.0"/>
+            <option label="propranolol (Niemann 2000)" value="69.0"/>
+            <option label="normal" value="100.0"/>
+            <option label="diltiazem (Klockowski 1990)" value="113.929"/>
+            <option label="isradipine (Klockowski 1990)" value="119.107"/>
+            <option label="150 %" value="150.0"/>
+            <option label="200 %" value="200.0"/>
+          </knob>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <curve id="[Cve_icg]" label="plasma" unit="µM" scale="linear"/>
+          <data id="andersen1999" label="Andersen 1999" curve="[Cve_icg]" dataset="Andersen1999_Fig1" x="time" y="value" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="ICGControl"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="burns1991" label="Burns 1991" curve="[Cve_icg]" dataset="Burns1991_Fig2" x="time" y="value" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="healthy representative timecourse"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="kamimori2000" label="Kamimori 2000" curve="[Cve_icg]" dataset="Kamimori2000_Fig2" x="time" y="mean" yerr="mean_sd" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="Luteal_ICG"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="klockowski1990" label="Klockowski 1990" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="control"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="klockowski1990_diltiazem" label="Klockowski 1990, diltiazem" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="diltiazem"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="113.929"/>
+          </data>
+          <data id="klockowski1990_isradipine" label="Klockowski 1990, isradipine" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="isradipine"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="119.107"/>
+          </data>
+          <data id="burns1991_cirrhosis" label="Burns 1991, cirrhosis" curve="[Cve_icg]" dataset="Burns1991_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
+            <select column="label" value="cirrhotic representative timecourse"/>
+            <at knob="cirrhosis" value="69.79591836734694"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+        </panel>
+        <panel id="retention" title="ICG retention (R15, PDR)" subtitle="plasma ICG relative to the bolus mixed into the plasma: its value at 15 min is the R15, its slope the PDR" xLabel="time" yLabel="retention">
+          <simulation end="30.0" points="360" xUnit="min">
+            <derived target="f_tissue_loss" formula="cirrhosis / 100"/>
+            <derived target="f_shunts" formula="cirrhosis / 100"/>
+            <derived target="resection_rate" formula="resection / 100"/>
+            <derived target="f_bloodflow" formula="bloodflow / 100"/>
+            <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+            <uncertainty draws="64" maxDraws="64" level="0.9" seed="0"/>
+          </simulation>
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="mild (CTP A)" value="39.94897959183674"/>
+            <option label="moderate (CTP B)" value="69.79591836734694"/>
+            <option label="severe (CTP C)" value="81.27551020408164"/>
+          </knob>
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="25 %" value="25.0"/>
+            <option label="50 %" value="50.0"/>
+            <option label="75 %" value="75.0"/>
+          </knob>
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+            <option label="50 %" value="50.0"/>
+            <option label="propranolol (Niemann 2000)" value="69.0"/>
+            <option label="normal" value="100.0"/>
+            <option label="diltiazem (Klockowski 1990)" value="113.929"/>
+            <option label="isradipine (Klockowski 1990)" value="119.107"/>
+            <option label="150 %" value="150.0"/>
+            <option label="200 %" value="200.0"/>
+          </knob>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <curve id="[Cve_icg]" label="retention" unit="%" scale="log">
+            <conversion factor="6.741724533135576" offset="0.0" unit="µM"/>
+          </curve>
+          <data id="andersen1999" label="Andersen 1999" curve="[Cve_icg]" dataset="Andersen1999_Fig1" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="ICGControl"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="burns1991" label="Burns 1991" curve="[Cve_icg]" dataset="Burns1991_Fig2" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="healthy representative timecourse"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="kamimori2000" label="Kamimori 2000" curve="[Cve_icg]" dataset="Kamimori2000_Fig2" x="time" y="mean" yerr="mean_sd" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="Luteal_ICG"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="klockowski1990" label="Klockowski 1990" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="control"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+          <data id="klockowski1990_diltiazem" label="Klockowski 1990, diltiazem" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="diltiazem"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="113.929"/>
+          </data>
+          <data id="klockowski1990_isradipine" label="Klockowski 1990, isradipine" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="isradipine"/>
+            <at knob="cirrhosis" value="0.0"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="119.107"/>
+          </data>
+          <data id="burns1991_cirrhosis" label="Burns 1991, cirrhosis" curve="[Cve_icg]" dataset="Burns1991_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
+            <select column="label" value="cirrhotic representative timecourse"/>
+            <at knob="cirrhosis" value="69.79591836734694"/>
+            <at knob="resection" value="0.0"/>
+            <at knob="bloodflow" value="100.0"/>
+          </data>
+        </panel>
+        <panel id="liver" title="Hepatic uptake and biliary excretion" subtitle="the amount of indocyanine green in the liver and the bile" xLabel="time" yLabel="amount">
+          <simulation end="30.0" points="360" xUnit="min">
+            <derived target="f_tissue_loss" formula="cirrhosis / 100"/>
+            <derived target="f_shunts" formula="cirrhosis / 100"/>
+            <derived target="resection_rate" formula="resection / 100"/>
+            <derived target="f_bloodflow" formula="bloodflow / 100"/>
+            <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+          </simulation>
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="mild (CTP A)" value="39.94897959183674"/>
+            <option label="moderate (CTP B)" value="69.79591836734694"/>
+            <option label="severe (CTP C)" value="81.27551020408164"/>
+          </knob>
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="25 %" value="25.0"/>
+            <option label="50 %" value="50.0"/>
+            <option label="75 %" value="75.0"/>
+          </knob>
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+            <option label="50 %" value="50.0"/>
+            <option label="propranolol (Niemann 2000)" value="69.0"/>
+            <option label="normal" value="100.0"/>
+            <option label="diltiazem (Klockowski 1990)" value="113.929"/>
+            <option label="isradipine (Klockowski 1990)" value="119.107"/>
+            <option label="150 %" value="150.0"/>
+            <option label="200 %" value="200.0"/>
+          </knob>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <curve id="LI__icg" label="liver" unit="µmol" scale="linear"/>
+          <curve id="LI__icg_bi" label="bile" unit="µmol" scale="linear"/>
+          <curve id="Afeces_icg" label="excreted" unit="µmol" scale="linear"/>
+        </panel>
+        <panel id="extraction" title="Hepatic extraction" subtitle="indocyanine green in the plasma of the artery and of the hepatic vein: the gap is what the liver extracts" xLabel="time" yLabel="plasma conc.">
+          <simulation end="30.0" points="360" xUnit="min">
+            <derived target="f_tissue_loss" formula="cirrhosis / 100"/>
+            <derived target="f_shunts" formula="cirrhosis / 100"/>
+            <derived target="resection_rate" formula="resection / 100"/>
+            <derived target="f_bloodflow" formula="bloodflow / 100"/>
+            <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+          </simulation>
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="mild (CTP A)" value="39.94897959183674"/>
+            <option label="moderate (CTP B)" value="69.79591836734694"/>
+            <option label="severe (CTP C)" value="81.27551020408164"/>
+          </knob>
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+            <option label="none" value="0.0"/>
+            <option label="25 %" value="25.0"/>
+            <option label="50 %" value="50.0"/>
+            <option label="75 %" value="75.0"/>
+          </knob>
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+            <option label="50 %" value="50.0"/>
+            <option label="propranolol (Niemann 2000)" value="69.0"/>
+            <option label="normal" value="100.0"/>
+            <option label="diltiazem (Klockowski 1990)" value="113.929"/>
+            <option label="isradipine (Klockowski 1990)" value="119.107"/>
+            <option label="150 %" value="150.0"/>
+            <option label="200 %" value="200.0"/>
+          </knob>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <curve id="[Car_icg]" label="arterial plasma" unit="µM" scale="linear"/>
+          <curve id="[Chv_icg]" label="hepatic vein plasma" unit="µM" scale="linear"/>
+        </panel>
+      </panels>
     </annotation>
     <listOfUnitDefinitions>
       <unitDefinition id="cm" name="cm">
@@ -389,6 +610,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
               <bqbiol:isPartOf>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -419,6 +641,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -434,6 +657,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -546,6 +770,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -560,12 +785,14 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -602,6 +829,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
@@ -631,6 +859,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -645,6 +874,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
@@ -652,6 +882,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -674,6 +905,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -688,6 +920,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C13356"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000131"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0001969"/>
                 </rdf:Bag>
               </bqbiol:is>
               <bqbiol:isPartOf>
@@ -695,6 +928,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -900,7 +1134,7 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/efo:0004338"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C25208"/>
-                  <rdf:li rdf:resource="https://identifiers.org/CMO:0000012"/>
+                  <rdf:li rdf:resource="https://bioregistry.io/CMO:0000012"/>
                 </rdf:Bag>
               </bqbiol:is>
             </rdf:Description>
@@ -993,7 +1227,7 @@ ICRP2002 reference values Cardiac output: 6.5 l/min (male); 5.9 l/min (female)</
           </rdf:RDF>
         </annotation>
       </parameter>
-      <parameter sboTerm="SBO:0000002" id="Fblood" name="blood fraction of organ volume" value="0.02" units="dimensionless" constant="false">
+      <parameter sboTerm="SBO:0000002" id="Fblood" name="blood fraction of organ volume" value="0.02" units="dimensionless" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>A certain volume of an organ is occupied by large vessels (in the low
@@ -1072,6 +1306,7 @@ flows, which are the convective flows of the model.</p>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7197"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000759"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12392"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002107"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1087,6 +1322,7 @@ flows, which are the convective flows of the model.</p>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1166,6 +1402,7 @@ flows, which are the convective flows of the model.</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1211,6 +1448,7 @@ flows, which are the convective flows of the model.</p>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:7195"/>
                   <rdf:li rdf:resource="https://identifiers.org/BTO:0000763"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C12468"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0002048"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1230,6 +1468,7 @@ flows, which are the convective flows of the model.</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isVersionOf>
             </rdf:Description>
@@ -1344,20 +1583,20 @@ output and the flow of the rest of the body is negative.</p>
           </rdf:RDF>
         </annotation>
       </parameter>
+      <parameter sboTerm="SBO:0000002" id="Qlu" name="blood flow lung" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qre" name="blood flow rest of body" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qh" name="blood flow hepatic (venous side)" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qgi" name="blood flow gastrointestinal tract" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qpo" name="blood flow portal vein" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="Qha" name="blood flow hepatic artery" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qlu_plasma" name="plasma flow lung" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qre_plasma" name="plasma flow rest of body" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qgi_plasma" name="plasma flow gastrointestinal tract" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qh_plasma" name="plasma flow hepatic (venous side)" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qha_plasma" name="plasma flow hepatic artery" value="1" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000002" id="Qpo_plasma" name="plasma flow portal vein" value="1" units="l_per_min" constant="false"/>
-      <parameter id="Qlu" name="blood flow lung" units="l_per_min" constant="false"/>
-      <parameter id="Qre" name="blood flow rest of body" units="l_per_min" constant="false"/>
-      <parameter id="Qh" name="blood flow hepatic (venous side)" units="l_per_min" constant="false"/>
-      <parameter id="Qgi" name="blood flow gastrointestinal tract" units="l_per_min" constant="false"/>
-      <parameter id="Qpo" name="blood flow portal vein" units="l_per_min" constant="false"/>
-      <parameter id="Qha" name="blood flow hepatic artery" units="l_per_min" constant="false"/>
-      <parameter id="ER_icg" name="extraction ratio ICG" units="dimensionless" constant="false"/>
-      <parameter id="CLinfusion_icg" name="infusion clearance (steady state)" units="l_per_min" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="ER_icg" name="extraction ratio ICG" units="dimensionless" constant="false"/>
+      <parameter sboTerm="SBO:0000002" id="CLinfusion_icg" name="infusion clearance (steady state)" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000186" id="LI__ICGIM_Vmax" name="Vmax for icg import" value="0.0981895740883823" units="LI__mmole_per_min_l" constant="true">
         <distrib:listOfUncertainties>
           <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
@@ -1381,7 +1620,7 @@ output and the flow of the rest of the body is negative.</p>
               </body>
             </notes>
             <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.0545126592160488" distrib:valueUpper="0.586021938419176"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0247511963020661" distrib:units="LI__mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0247511963020662" distrib:units="LI__mmole_per_min_l" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
@@ -1447,7 +1686,7 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
               </body>
             </notes>
             <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__per_min" distrib:type="confidenceInterval" distrib:valueLower="0.011735322818742" distrib:valueUpper="0.231447369780626"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.013234383121805" distrib:units="LI__per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0132343831218051" distrib:units="LI__per_min" distrib:type="standardError"/>
             <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
@@ -1939,7 +2178,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow lung" variable="Qlu">
+      <assignmentRule variable="Qlu">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1948,7 +2187,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow rest of body" variable="Qre">
+      <assignmentRule variable="Qre">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1957,7 +2196,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow hepatic (venous side)" variable="Qh">
+      <assignmentRule variable="Qh">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1967,7 +2206,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow gastrointestinal tract" variable="Qgi">
+      <assignmentRule variable="Qgi">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <times/>
@@ -1977,12 +2216,12 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow portal vein" variable="Qpo">
+      <assignmentRule variable="Qpo">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <ci> Qgi </ci>
         </math>
       </assignmentRule>
-      <assignmentRule name="blood flow hepatic artery" variable="Qha">
+      <assignmentRule variable="Qha">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
             <minus/>
@@ -2220,7 +2459,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="extraction ratio ICG" variable="ER_icg">
+      <assignmentRule variable="ER_icg">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>handling division by zero with very small offset</p>
@@ -2242,7 +2481,7 @@ FQre = (Qlu - Qh) / Qlu = 1 - Qh/Qlu
           </apply>
         </math>
       </assignmentRule>
-      <assignmentRule name="infusion clearance (steady state)" variable="CLinfusion_icg">
+      <assignmentRule variable="CLinfusion_icg">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
             <p>Clearance calculated during steady state in continuous infusion.
@@ -2330,6 +2569,7 @@ handling division by zero with very small offset</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>
@@ -2364,6 +2604,7 @@ handling division by zero with very small offset</p>
                 <rdf:Bag>
                   <rdf:li rdf:resource="https://identifiers.org/FMA:62955"/>
                   <rdf:li rdf:resource="https://identifiers.org/ncit:C14250"/>
+                  <rdf:li rdf:resource="https://identifiers.org/UBERON:0000468"/>
                 </rdf:Bag>
               </bqbiol:isPartOf>
             </rdf:Description>

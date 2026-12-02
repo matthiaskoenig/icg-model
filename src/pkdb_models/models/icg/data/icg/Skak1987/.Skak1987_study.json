@@ -1,0 +1,20 @@
+{
+  "study": "Skak1987",
+  "collected": "2021-08-10",
+  "dating": "git",
+  "dating_commit": "cc290f4c3042c51fdc12e26a6076a091d0de4b53",
+  "updated": "2026-10-25",
+  "released": "2021-08-11",
+  "pkdb_id": "PKDB00506",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Skak1987_Fig2.tsv": "437e9d045faa8f6aae4846b0b97abe0daca21db44e1ab4ed692a8883171a4f12",
+    ".Skak1987_Tab3.tsv": "9ea757de8d5b7c4c36695e48f3851b575d11decc6d6e9a5f62088a146d80e7ef",
+    ".Skak1987_TabGroups.tsv": "971b6c5fb86448f02eadc527fa5c08db97fd677383c195ce3f56ef0f1007f31b",
+    ".Skak1987_TabIndividuals.tsv": "1d92160d54af6b17d6678e7da46b7350d6e4500e2d708914c8300f58f752415b",
+    ".Skak1987_TabInterventions.tsv": "a5aaec2118a7668af38e8ab6f098c85d7e2a839edaf7496a461ef4df8f57bbec"
+  },
+  "versions": {}
+}

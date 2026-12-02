@@ -1,19 +1,19 @@
-study	group	intervention	measurement_type	substance	tissue	mean	sd	unit
-Grundmann1992	1MacHal	ICG1	cardiac output	na	blood	7.4	2.0	l/min
-Grundmann1992	1MacHal	ICG1	blood pressure systolic	na	blood	133.0	14.9	mmHg
-Grundmann1992	1MacHal	ICG1	blood pressure diastolic	na	blood	76.0	10.0	mmHg
-Grundmann1992	1MacHal	ICG1	MAP	na	blood	102.0	12.0	mmHg
-Grundmann1992	1MacHal	ICG1	heart rate	na	blood	65.0	8.0	1/min
-Grundmann1992	1MacHal	ICG1	vd	indocyanine green	plasma	2.92	0.48	l
-Grundmann1992	1MacHal	ICG1	thalf	indocyanine green	plasma	3.39	0.57	min
-Grundmann1992	1MacHal	ICG1	clearance	indocyanine green	plasma	767.0	219.0	ml/min
-Grundmann1992	1MacHal	ICG1	hbf	na	liver	1.35	0.4	l/min
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	cardiac output	na	blood	4.6	1.4	l/min
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	blood pressure systolic	na	blood	98.0	12.0	mmHg
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	blood pressure diastolic	na	blood	54.0	9.0	mmHg
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	MAP	na	blood	79.0	8.0	mmHg
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	heart rate	na	blood	56.0	9.0	1/min
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	vd	indocyanine green	plasma	2.99	0.55	l
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	thalf	indocyanine green	plasma	5.37	0.86	min
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	clearance	indocyanine green	plasma	451.0	126.0	ml/min
-Grundmann1992	1MacHal	VEC, ETO, FEN, SUX, HAL, ICG2	hbf	na	liver	0.8	0.24	l/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	blood pressure diastolic	sample mean	NA	NA	blood	NA	blood_pressure_diastolic_blood_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	54.0	NA	9.0	2.846049894151541	0.16666666666666666	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	blood pressure systolic	sample mean	NA	NA	blood	NA	blood_pressure_systolic_blood_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	98.0	NA	12.0	3.794733192202055	0.12244897959183673	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	4.6	NA	1.4	0.44271887242357305	0.30434782608695654	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	451.0	NA	126.0	39.844698518121575	0.2793791574279379	NA	NA	NA	NA	NA	ml/min	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	0.8	NA	0.24	0.0758946638440411	0.3	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	heart rate	sample mean	NA	NA	blood	NA	heart_rate_blood_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	56.0	NA	9.0	2.846049894151541	0.16071428571428573	NA	NA	NA	NA	NA	1/min	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	79.0	NA	8.0	2.5298221281347035	0.10126582278481013	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	5.37	NA	0.86	0.2719558787744806	0.1601489757914339	NA	NA	NA	NA	NA	min	NA
+Grundmann1992	1MacHal	NA	10	ETO,FEN,HAL,ICG2,SUX,VEC	vd	sample mean	NA	indocyanine green	plasma	NA	vd_indocyanine_green_plasma_ETO_FEN_HAL_ICG2_SUX_VEC_1MacHal	NA	NA	NA	2.99	NA	0.55	0.17392527130926086	0.18394648829431437	NA	NA	NA	NA	NA	l	NA
+Grundmann1992	1MacHal	NA	10	ICG1	blood pressure diastolic	sample mean	NA	NA	blood	NA	blood_pressure_diastolic_blood_ICG1_1MacHal	NA	NA	NA	76.0	NA	10.0	3.162277660168379	0.13157894736842105	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacHal	NA	10	ICG1	blood pressure systolic	sample mean	NA	NA	blood	NA	blood_pressure_systolic_blood_ICG1_1MacHal	NA	NA	NA	133.0	NA	14.9	4.711793713650885	0.11203007518796992	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacHal	NA	10	ICG1	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_ICG1_1MacHal	NA	NA	NA	7.4	NA	2.0	0.6324555320336759	0.27027027027027023	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacHal	NA	10	ICG1	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG1_1MacHal	NA	NA	NA	767.0	NA	219.0	69.2538807576875	0.28552803129074317	NA	NA	NA	NA	NA	ml/min	NA
+Grundmann1992	1MacHal	NA	10	ICG1	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG1_1MacHal	NA	NA	NA	1.35	NA	0.4	0.12649110640673517	0.2962962962962963	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacHal	NA	10	ICG1	heart rate	sample mean	NA	NA	blood	NA	heart_rate_blood_ICG1_1MacHal	NA	NA	NA	65.0	NA	8.0	2.5298221281347035	0.12307692307692308	NA	NA	NA	NA	NA	1/min	NA
+Grundmann1992	1MacHal	NA	10	ICG1	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ICG1_1MacHal	NA	NA	NA	102.0	NA	12.0	3.794733192202055	0.11764705882352941	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacHal	NA	10	ICG1	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG1_1MacHal	NA	NA	NA	3.39	NA	0.57	0.1802498266295976	0.16814159292035397	NA	NA	NA	NA	NA	min	NA
+Grundmann1992	1MacHal	NA	10	ICG1	vd	sample mean	NA	indocyanine green	plasma	NA	vd_indocyanine_green_plasma_ICG1_1MacHal	NA	NA	NA	2.92	NA	0.48	0.1517893276880822	0.1643835616438356	NA	NA	NA	NA	NA	l	NA

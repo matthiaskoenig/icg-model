@@ -1,0 +1,9 @@
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Geneve1990	all	9	NA	age	9.0	NA	NA	NA	NA	NA	NA	20.0	34.0	yr	NA
+Geneve1990	all	9	NA	healthy	9.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Geneve1990	all	9	NA	overnight fast	9.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Geneve1990	all	9	NA	sex	4.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Geneve1990	all	9	NA	sex	5.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Geneve1990	all	9	NA	species	9.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Geneve1990	all	9	NA	weight	9.0	NA	NA	65.6	NA	11.4	NA	NA	NA	kg	NA
+Geneve1990	placebo	5	all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	tissue	substance	label	time	time_unit	mean	comments	mean_unit	count_unit
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	0.22929937	hr	0.38384614	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	0.6730361	hr	11.682428	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	1.1868365	hr	22.593222	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	1.700637	hr	20.68307	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	3.0	hr	9.28515	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	5.0	hr	3.032881	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	8.0	hr	0.79201824	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
-Meijer1988	ICG1.0	5	1.0icg	excretion rate	bile duct	indocyanine green	fig3_1.0icg_excretion rate	12.0	hr	0.2453487	data points multiplied by 2 to account for unit	micromol/hr	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	0.22929937	hr		micromol/hr				micromol/hr		micromol/hr				0.38384614	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	0.6730361	hr		micromol/hr				micromol/hr		micromol/hr				11.682428	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	1.1868365	hr		micromol/hr				micromol/hr		micromol/hr				22.593222	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	1.700637	hr		micromol/hr				micromol/hr		micromol/hr				20.68307	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	3.0	hr		micromol/hr				micromol/hr		micromol/hr				9.28515	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	5.0	hr		micromol/hr				micromol/hr		micromol/hr				3.032881	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	8.0	hr		micromol/hr				micromol/hr		micromol/hr				0.79201824	micromol/hr		dimensionless		
+Meijer1988	ICG1.0		5	dimensionless	1.0icg	excretion rate	geometric mean		indocyanine green	bile duct		fig3_1.0icg_excretion rate	12.0	hr		micromol/hr				micromol/hr		micromol/hr				0.2453487	micromol/hr		dimensionless		

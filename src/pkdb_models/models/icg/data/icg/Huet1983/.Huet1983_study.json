@@ -1,0 +1,20 @@
+{
+  "study": "Huet1983",
+  "collected": "2020-12-23",
+  "dating": "git",
+  "dating_commit": "d7812fc46fdf66c8b81ea15282233636df127716",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00399",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Huet1983_Fig3.tsv": "c031f628098550d83985a490fc235b5cd1300c9d4c08e57d47f94554e69815b6",
+    ".Huet1983_Tab1.tsv": "2246c496d2eaa09c7eb3ac030b6a0c5c0ee8166520c1884224d9f3ad5444f70d",
+    ".Huet1983_TabGroups.tsv": "3f1b432360d632e4e2efb6d5dbfd56cd292d96bb0907efec190e6795b8ff04fb",
+    ".Huet1983_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Huet1983_TabInterventions.tsv": "bbeef6a12b67a20d79c9b6dca8ceb6b075845990b126c91f474e1146c3e42a2e"
+  },
+  "versions": {}
+}

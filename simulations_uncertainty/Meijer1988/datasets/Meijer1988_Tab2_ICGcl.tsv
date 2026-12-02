@@ -1,4 +1,4 @@
-study	group	intervention	measurement_type	tissue	substance	mean	mean_se	mean_unit
-Meijer1988	ICG0.5	0.5icg	clearance	plasma	indocyanine green	262.0	51.0	ml/min
-Meijer1988	ICG1.0	1.0icg	clearance	plasma	indocyanine green	287.0	41.0	ml/min
-Meijer1988	ICG2.0	2.0icg	clearance	plasma	indocyanine green	321.0	63.0	ml/min
+study	group	count	count_unit	intervention	measurement_type	calculation_type	substance	tissue	label	mean	mean_sd	mean_se	mean_unit	cv	comments
+Meijer1988	ICG0.5	6	dimensionless	0.5icg	clearance	sample mean	indocyanine green	plasma	clearance_indocyanine_green_plasma_0_5icg_ICG0_5	262.0	124.92397688194207	51.0	ml/min	0.47680907206848117	CL of Table 2, the total plasma clearance Dose/AUC.
+Meijer1988	ICG1.0	5	dimensionless	1.0icg	clearance	sample mean	indocyanine green	plasma	clearance_indocyanine_green_plasma_1_0icg_ICG1_0	287.0	91.67878707749138	41.0	ml/min	0.31943828249996997	CL of Table 2, the total plasma clearance Dose/AUC.
+Meijer1988	ICG2.0	4	dimensionless	2.0icg	clearance	sample mean	indocyanine green	plasma	clearance_indocyanine_green_plasma_2_0icg_ICG2_0	321.0	126.0	63.0	ml/min	0.3925233644859813	CL of Table 2, the total plasma clearance Dose/AUC.

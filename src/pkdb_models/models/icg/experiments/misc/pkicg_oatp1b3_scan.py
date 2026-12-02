@@ -3,13 +3,13 @@
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class ICGPKOatp1b3Scan(ICGSimulationExperiment):
@@ -24,11 +24,15 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
         df = self.load_dataframe("Fig1", study="Anzai2020")
-        for measurement in df.measurement.unique():
-            for group in df.group.unique():
-                df_subset = df.copy()[
-                    (df.measurement == measurement) & (df.group == group)
-                ]
+        # the homozygous subject has no group of its own (the group of all)
+        genotypes = {
+            "wildtype": df.group == "wildtype",
+            "heterozygote": df.group == "heterozygote",
+            "homozygote": df.individual == "Homo1",
+        }
+        for measurement in df.measurement_type.unique():
+            for group, mask in genotypes.items():
+                df_subset = df.copy()[(df.measurement_type == measurement) & mask]
                 dset = DataSet.from_df(df_subset, ureg=self.ureg)
                 dsets[self.to_sid(f"Anzai_{measurement}_{group}")] = dset
 
@@ -58,11 +62,11 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_oatp1b3()
 
-    def fig_icgpk_vs_oatp1b3(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_oatp1b3(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the OATP1B3 activity.
 
         Returns:
@@ -71,8 +75,16 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-            ax.axvline(x=1.0, color="grey", linestyle="--")
+            chart, plot = base_chart(
+                x=ChartAxis(label="OATP1B3 [-]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                1.0, orientation="vertical", color="grey", line="dashed", width=1.5
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f"scan_f_oatp1b3_{key}"
@@ -81,7 +93,7 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "LI__f_oatp1b3")
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -89,12 +101,6 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
                     color=self.cirrhosis_colors[key],
                     label=key,
                 )
-                ax.set_xlabel("OATP1B3 [-]", fontdict=self.font)
-                ax.set_ylabel(
-                    f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                    fontdict=self.font,
-                )
-            ax.set_ylim(top=self.pk_limits[pk_key])
             if pk_key == "icgr15":
                 # Anzai 2020
                 wy = self._datasets["Anzai_retention_ratio_wildtype"].get_quantity(
@@ -106,61 +112,61 @@ class ICGPKOatp1b3Scan(ICGSimulationExperiment):
                 homoy = self._datasets["Anzai_retention_ratio_homozygote"].get_quantity(
                     "value"
                 )
-                ax.errorbar(
+                # the points without errors first: matplotlib's legend lists
+                # them before the data with errors
+                errorbar(
+                    plot,
+                    np.zeros(np.size(homoy.magnitude)),
+                    homoy.magnitude,
+                    marker="star",
+                    color="black",
+                    size=10,
+                    label="Anzai 2020 homozygote",
+                )
+                errorbar(
+                    plot,
                     1,
                     np.mean(wy).magnitude,
                     yerr=np.std(wy).magnitude,
-                    linestyle="",
-                    marker="s",
+                    marker="square",
                     color="black",
-                    ms=5,
+                    size=5,
                     label="Anzai 2020 wildtype",
-                    zorder=100,
                 )
-                ax.errorbar(
+                errorbar(
+                    plot,
                     0.5,
                     np.mean(hety).magnitude,
                     yerr=np.std(hety).magnitude,
-                    linestyle="",
-                    marker="D",
+                    marker="diamond",
                     color="black",
-                    ms=5,
+                    size=5,
                     label="Anzai 2020 heterozygote",
-                )
-                ax.plot(
-                    0.0,
-                    homoy.magnitude,
-                    linestyle="",
-                    marker="*",
-                    color="black",
-                    ms=10,
-                    label="Anzai 2020 homozygote",
                 )
                 # Kagawa 2017
                 kagawa_y = self._datasets["Kagawa_r15"].get_quantity("value")
-                ax.errorbar(
+                errorbar(
+                    plot,
                     0.0,
                     np.mean(kagawa_y).magnitude,
                     yerr=np.std(kagawa_y).magnitude,
-                    linestyle="",
-                    marker="^",
+                    marker="triangle",
                     color="black",
-                    ms=7,
+                    size=7,
                     label="Kagawa 2017 homozygote",
                 )
 
             if pk_key == "icgpdr":
-                ax.errorbar(
-                    x=0.0,
-                    y=2.1,
+                errorbar(
+                    plot,
+                    0.0,
+                    2.1,
                     yerr=0.4,
-                    linestyle="",
-                    marker="",
+                    marker="none",
                     color="black",
-                    capsize=4,
+                    error_cap=4,
                     label="Namihisa 1981 excretory defect",
                 )
-            ax.legend(fontsize=self.legend_font_size)
 
-            figures[f"fig_{pk_key}"] = f
+            figures[f"fig_{pk_key}"] = chart
         return figures

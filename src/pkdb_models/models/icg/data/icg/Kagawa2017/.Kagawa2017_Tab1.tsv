@@ -1,5 +1,5 @@
-study	individual	measurement	substance	tissue	value	unit	label
-Kagawa2017	P1	retention ratio	indocyanine green	plasma	90.7	percent	tab1_pk
-Kagawa2017	P2	retention ratio	indocyanine green	plasma	79.3	percent	tab1_pk
-Kagawa2017	P3	retention ratio	indocyanine green	plasma	86.0	percent	tab1_pk
-Kagawa2017	P4	retention ratio	indocyanine green	plasma	70.8	percent	tab1_pk
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Kagawa2017	all	P1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_P1	NA	NA	90.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Kagawa2017	all	P2	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_P2	NA	NA	79.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Kagawa2017	all	P3	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_P3	NA	NA	86.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Kagawa2017	all	P4	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_P4	NA	NA	70.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

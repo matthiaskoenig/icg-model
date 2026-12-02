@@ -1,20 +1,22 @@
-study	group	name	measurement	choice
-Anzai2020	wildtype	W1	sex	MF
-Anzai2020	wildtype	W2	sex	MF
-Anzai2020	wildtype	W3	sex	MF
-Anzai2020	wildtype	W4	sex	MF
-Anzai2020	wildtype	W5	sex	MF
-Anzai2020	wildtype	W6	sex	MF
-Anzai2020	wildtype	W7	sex	MF
-Anzai2020	wildtype	W8	sex	MF
-Anzai2020	wildtype	W9	sex	MF
-Anzai2020	wildtype	W10	sex	MF
-Anzai2020	wildtype	W11	sex	MF
-Anzai2020	wildtype	W12	sex	MF
-Anzai2020	wildtype	W13	sex	MF
-Anzai2020	heterozygote	Het1	sex	MF
-Anzai2020	heterozygote	Het2	sex	MF
-Anzai2020	heterozygote	Het3	sex	MF
-Anzai2020	heterozygote	Het4	sex	MF
-Anzai2020	heterozygote	Het5	sex	MF
-Anzai2020	homozygote	Homo1	sex	MF
+study	name	group	measurement_type	count	substance	choice	value	unit	comments
+Anzai2020	Het1	heterozygote	sex	1	NA	MF	NA	NA	NA
+Anzai2020	Het2	heterozygote	sex	1	NA	MF	NA	NA	NA
+Anzai2020	Het3	heterozygote	sex	1	NA	MF	NA	NA	NA
+Anzai2020	Het4	heterozygote	sex	1	NA	MF	NA	NA	NA
+Anzai2020	Het5	heterozygote	sex	1	NA	MF	NA	NA	NA
+Anzai2020	Homo1	all	age	1	NA	NA	66.0	yr	NA
+Anzai2020	Homo1	all	sex	1	NA	M	NA	NA	NA
+Anzai2020	Homo1	all	weight	1	NA	NA	70.0	kg	NA
+Anzai2020	W1	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W2	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W3	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W4	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W5	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W6	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W7	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W8	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W9	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W10	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W11	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W12	wildtype	sex	1	NA	MF	NA	NA	NA
+Anzai2020	W13	wildtype	sex	1	NA	MF	NA	NA	NA

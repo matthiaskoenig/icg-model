@@ -1,0 +1,16 @@
+{
+  "study": "Peng2015",
+  "collected": "2021-08-04",
+  "dating": "git",
+  "dating_commit": "dadd9b4d2aabe50659eb699498ed5fa45217e3f4",
+  "updated": "2026-10-09",
+  "released": null,
+  "pkdb_id": null,
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Peng2015_Fig5.tsv": "0155c6397e81d780ccdcdea731e17acdfca5bde2dba751aee225001859c52ebb"
+  },
+  "versions": {}
+}

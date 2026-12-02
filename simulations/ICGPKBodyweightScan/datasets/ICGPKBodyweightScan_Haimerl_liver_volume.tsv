@@ -1,5 +1,5 @@
-study	group	interventions	measurement	tissue	substance	mean	mean_sd	label	mean_unit
-Haimerl2016	controls		liver volume	liver		1993.1	382.0	Tab1pk	ml
-Haimerl2016	ctpa		liver volume	liver		1911.0	442.1	Tab1pk	ml
-Haimerl2016	ctpb		liver volume	liver		1564.3	468.1	Tab1pk	ml
-Haimerl2016	ctpc		liver volume	liver		1860.0	798.6	Tab1pk	ml
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Haimerl2016	controls		49	dimensionless		liver volume	sample mean			liver		liver_volume_liver_controls				ml	1993.1	382.0	54.57142857142857	ml		ml	0.19166123124780493				ml		dimensionless		
+Haimerl2016	ctpa		22	dimensionless		liver volume	sample mean			liver		liver_volume_liver_ctpa				ml	1911.0	442.1	94.25603670081537	ml		ml	0.23134484563055993				ml		dimensionless		
+Haimerl2016	ctpb		20	dimensionless		liver volume	sample mean			liver		liver_volume_liver_ctpb				ml	1564.3	468.1	104.67034202676516	ml		ml	0.2992392763536406				ml		dimensionless		
+Haimerl2016	ctpc		16	dimensionless		liver volume	sample mean			liver		liver_volume_liver_ctpc				ml	1860.0	798.6	199.65	ml		ml	0.42935483870967744				ml		dimensionless		

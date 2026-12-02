@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -243,41 +243,37 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_thalf_kel</span>
       <span class="exp">
-<a href="ICGPKHepatectomyScan_fig_thalf_kel.svg">svg</a>      </span>
+<a href="ICGPKHepatectomyScan_fig_thalf_kel.svg">svg</a><a href="ICGPKHepatectomyScan_fig_thalf_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKHepatectomyScan_fig_thalf_kel.svg" alt="fig_thalf_kel">
-    </figure>
+    <figure data-figure="fig_thalf_kel">
+  <img loading="lazy" src="ICGPKHepatectomyScan_fig_thalf_kel.svg" alt="fig_thalf_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_thalf_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Resection rate [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[3.3911603698147634,3.42018,3.45299,3.49442,3.53295,3.57105,3.6222,3.66911,3.73311,3.81333,3.90696,4.01143,4.13802,4.30432,4.50999,4.76425,5.13868,5.6934,6.5634,8.284973197738967],"high":[4.736589844128838,4.83553,4.94726,5.06829,5.20766,5.34164,5.50823,5.71028,5.94981,6.21725,6.54242,6.92741,7.40634,8.01422,8.79594,9.85031,11.3368,13.5778,17.3181,24.7408180311759]},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[3.7705562910674306,3.82112,3.87508,3.93873,4.00526,4.08483,4.17199,4.27027,4.37778,4.50181,4.66107,4.83071,5.03443,5.30705,5.62546,6.08155,6.73159,7.68594,9.19286,12.220675929776522]},{"id":"e2","kind":"band","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[5.458679324007969,5.50144,5.54894,5.60197,5.65085,5.70362,5.77689,5.85951,5.94716,6.05709,6.18593,6.33209,6.52422,6.73701,7.05219,7.43885,8.01494,8.86306,10.2665,13.026041368202655],"high":[7.824438680080869,7.99331,8.1789,8.38598,8.61874,8.8827,9.18252,9.51802,9.91726,10.3857,10.9436,11.6137,12.4277,13.4737,14.8121,16.6122,19.1517,22.971,29.2888,41.75257247053508]},{"id":"e3","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[6.0648272037067406,6.13879,6.22285,6.30677,6.41082,6.52246,6.65547,6.78445,6.94234,7.14139,7.36071,7.64501,7.98539,8.41032,8.96487,9.71302,10.7511,12.3366,15.0078,20.30692172034474]},{"id":"e4","kind":"band","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[10.662330315083196,10.7214,10.8025,10.896,10.9992,11.107,11.2407,11.3808,11.5399,11.7477,11.9622,12.2431,12.577,12.9882,13.5426,14.2892,15.3322,16.9041,19.6037,24.89013614864383],"high":[15.641041402318715,15.981,16.3579,16.7784,17.254,17.7922,18.4029,19.1054,19.9055,20.8615,21.9981,23.3609,25.048,27.1451,29.873,33.5362,38.6472,46.3094,59.0206,83.9318012775966]},{"id":"e5","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[11.950801969444273,12.084,12.2427,12.4097,12.6003,12.8128,13.0656,13.3428,13.6725,14.057,14.5116,15.0624,15.7514,16.6114,17.7267,19.2012,21.3151,24.5361,29.8693,40.46385941128661]},{"id":"e6","kind":"band","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[17.163852838758093,17.2699,17.378,17.511,17.6577,17.826,18.016,18.2242,18.4773,18.7786,19.1179,19.5288,20.0402,20.7086,21.5411,22.7562,24.4779,27.0269,31.3244,40.064302195155825],"high":[25.33543727794893,25.8909,26.5079,27.1964,27.971,28.8279,29.8253,30.9712,32.3063,33.8598,35.6841,37.923,40.6802,44.0898,48.5072,54.4727,62.7806,75.2313,95.7284,135.9474833281402]},{"id":"e7","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[19.29859197669653,19.523,19.7637,20.0412,20.3496,20.7027,21.102,21.5568,22.0909,22.7132,23.4491,24.351,25.4712,26.859,28.6613,31.0793,34.5376,39.7461,48.4122,65.62004689474554]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl_kel</span>
       <span class="exp">
-<a href="ICGPKHepatectomyScan_fig_cl_kel.svg">svg</a>      </span>
+<a href="ICGPKHepatectomyScan_fig_cl_kel.svg">svg</a><a href="ICGPKHepatectomyScan_fig_cl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKHepatectomyScan_fig_cl_kel.svg" alt="fig_cl_kel">
-    </figure>
+    <figure data-figure="fig_cl_kel">
+  <img loading="lazy" src="ICGPKHepatectomyScan_fig_cl_kel.svg" alt="fig_cl_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Resection rate [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[483.75274475384634,473.787,463.11,451.822,439.755,427.561,414.13,399.358,383.326,366.441,348.049,328.359,306.861,283.421,257.996,230.199,199.87,166.759,130.638,91.36911332775006],"high":[712.5258545156571,708.082,703.13,698.116,692.36,685.866,678.86,671.265,662.612,652.413,641.066,627.274,610.861,591.635,568.204,538.668,500.822,452.263,390.96,307.3213006145035]},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[631.4879188834277,624.302,616.642,608.348,599.265,589.352,578.668,566.624,553.205,538.322,521.781,503.238,481.781,457.8,429.308,397.429,358.86,313.186,257.415,191.07927432704966]},{"id":"e2","kind":"band","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[288.6104764808098,282.594,276.235,269.464,262.236,254.497,246.231,237.516,227.99,217.736,206.664,194.746,181.955,167.853,152.663,136.105,118.045,98.3932,77.1281,54.06475931203206],"high":[420.74043851011436,418.252,415.486,412.447,409.087,405.346,401.635,397.01,391.776,385.674,378.922,370.999,361.122,349.479,335.5,319.091,298.837,271.626,235.619,186.02333307142635]},{"id":"e3","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[375.6993521003482,371.575,367.027,362.136,356.724,350.886,344.516,337.327,329.484,320.822,310.94,299.626,286.99,272.553,255.885,236.228,213.5,185.972,152.892,112.87974233286211]},{"id":"e4","kind":"band","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[144.0260799295238,140.988,137.763,134.333,130.657,126.731,122.549,118.064,113.325,108.151,102.58,96.60499746287346,90.1096,83.1479,75.557,67.3036,58.3945,48.7207,38.2147,26.857948733055636],"high":[211.50456410870078,210.234,208.863,207.36,205.698,203.824,201.746,199.537,196.901,194.023,190.523,186.636,181.841,176.316,169.594,161.459,150.202,136.181,117.676,92.73125230971569]},{"id":"e5","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[188.2206869282036,186.18,183.844,181.414,178.726,175.812,172.495,168.962,164.96,160.515,155.548,149.925,143.448,136.086,127.582,117.807,106.154,92.2431,75.7554,55.879974722108834]},{"id":"e6","kind":"band","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[88.89158158989754,86.9962,84.9828,82.8425,80.56,78.1705,75.5671,72.7811,69.7837,66.5887,63.1872,59.4634,55.4387,51.1504,46.4913,41.3996,35.9171,29.9674,23.5435,16.571314453198653],"high":[131.03309665332367,130.258,129.467,128.521,127.49,126.33,125.046,123.654,122.015,120.129,118.047,115.623,112.747,109.316,105.103,99.9115,93.5598,84.8862,72.958,57.00359219009922]},{"id":"e7","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[116.51746701157867,115.201,113.814,112.263,110.585,108.726,106.696,104.47,101.973,99.2065,96.1184,92.5897,88.5514,84.0001,78.74,72.6307,65.3769,56.8174,46.6412,34.39509733690256]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr</span>
       <span class="exp">
-<a href="ICGPKHepatectomyScan_fig_icgpdr.svg">svg</a>      </span>
+<a href="ICGPKHepatectomyScan_fig_icgpdr.svg">svg</a><a href="ICGPKHepatectomyScan_fig_icgpdr.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKHepatectomyScan_fig_icgpdr.svg" alt="fig_icgpdr">
-    </figure>
+    <figure data-figure="fig_icgpdr">
+  <img loading="lazy" src="ICGPKHepatectomyScan_fig_icgpdr.svg" alt="fig_icgpdr" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgpdr">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Resection rate [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[14.63390072520329,14.3345,14.0108,13.6762,13.3101,12.9763,12.5839,12.1386,11.6499,11.1489,10.5947,10.006,9.35894,8.64907,7.88044,7.03695,6.11427,5.10518,4.00261,2.8017708776014882],"high":[20.439824156379437,20.2664,20.0739,19.8358,19.6195,19.4102,19.1361,18.8914,18.5675,18.1769,17.7414,17.2793,16.7507,16.1035,15.3692,14.5489,13.4889,12.1747,10.5611,8.36648281251161]},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[18.383164255577558,18.1399,17.8873,17.5982,17.306,16.9689,16.6145,16.2321,15.8335,15.3975,14.8713,14.3491,13.7684,13.0615,12.3218,11.3975,10.297,9.01948,7.54042,5.672497214417917]},{"id":"e2","kind":"band","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[8.858824240029934,8.67168,8.4749,8.26562,8.04241,7.80341,7.54864,7.28257,6.9894,6.67415,6.33391,5.96847,5.57758,5.14458,4.67974,4.17266,3.61938,3.01761,2.36672,1.6602216829836083],"high":[12.698100427813065,12.5994,12.4916,12.3733,12.2663,12.1528,11.9986,11.8295,11.6551,11.4436,11.2053,10.9466,10.6242,10.2886,9.82883,9.31794,8.64821,7.82066,6.75157,5.321320758159421]},{"id":"e3","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[11.428988994510284,11.2913,11.1388,10.9906,10.8122,10.6272,10.4147,10.2167,9.98434,9.70605,9.41685,9.06666,8.68019,8.24164,7.73181,7.13627,6.44722,5.61866,4.61859,3.413414531174171]},{"id":"e4","kind":"band","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[4.431657965567469,4.33739,4.23746,4.13125,4.01739,3.89586,3.76658,3.62808,3.48226,3.32269,3.15103,2.96721,2.76736,2.55358,2.3204,2.06695,1.79361,1.49685,1.17448,0.8258925930391764],"high":[6.500898683794206,6.4651,6.41652,6.36146,6.30182,6.24065,6.16641,6.0905035895745705,6.00653,5.90029,5.794500696321745,5.66156,5.51125,5.33676,5.11831,4.8509,4.52091,4.10055,3.53594,2.784865273170225]},{"id":"e5","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[5.800006607520507,5.73606,5.66173,5.58553,5.50102,5.4098,5.30512,5.19492,5.06966,4.93098,4.77649,4.60184,4.40055,4.17271,3.9102,3.60992,3.25192,2.82502,2.32062,1.7130124798053759]},{"id":"e6","kind":"band","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[2.73592506156096,2.67723,2.61492,2.54872,2.47815,2.40448,2.32408,2.23809,2.1456,2.04716,1.94251,1.82784,1.70395,1.57219,1.42902,1.27252,1.10413,0.921399,0.724117,0.5098944181219112],"high":[4.0384131458626715,4.01362,3.98866,3.95836,3.92547,3.88841,3.84739,3.80345,3.75135,3.69115,3.62565,3.54935,3.45879,3.34715,3.21779,3.04597,2.83175,2.56468,2.21285,1.7301688221591063]},{"id":"e7","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[3.5917025248991115,3.55041,3.50717,3.45861,3.4062,3.3481,3.28476,3.21545,3.1377,3.05173,2.95596,2.84649,2.7213,2.58069,2.41841,2.23025,2.00693,1.74395,1.43176,1.0563076781508398]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgr15</span>
       <span class="exp">
-<a href="ICGPKHepatectomyScan_fig_icgr15.svg">svg</a>      </span>
+<a href="ICGPKHepatectomyScan_fig_icgr15.svg">svg</a><a href="ICGPKHepatectomyScan_fig_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKHepatectomyScan_fig_icgr15.svg" alt="fig_icgr15">
-    </figure>
+    <figure data-figure="fig_icgr15">
+  <img loading="lazy" src="ICGPKHepatectomyScan_fig_icgr15.svg" alt="fig_icgr15" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgr15">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Resection rate [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[5.298904188868085,5.46053,5.66915,5.89705,6.04106,6.35186,6.58313,6.9142,7.30572,7.69654,8.20553,8.89787,9.67406,10.4989,11.7301,13.2512,15.3534,18.5058,23.017,30.69379079968119],"high":[11.647554780829521,12.1942,12.8875,13.5366,14.2288,15.0451,15.8634,17.1408,18.2006,19.6542,21.2782,23.1666,25.4265,28.2609,31.532,35.6033,40.7683,47.398,55.3339,66.32297059763307]},{"id":"e1","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[7.138624950858794,7.40753,7.65138,8.01428,8.42456,8.78729,9.36058,9.93998,10.5399,11.2404,12.18,13.2121,14.3998,15.9736,17.9345,20.3154,23.6353,28.0736,34.8511,45.28658729125164]},{"id":"e2","kind":"band","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[15.580549971638774,15.8428,16.0633,16.172,16.5854,17.0241,17.484,17.8523,18.5263,19.0331,20.004,20.65,21.8549,22.9253,24.5262,26.7652,29.3399,33.3382,38.8708,47.483504959331924],"high":[26.900091301980574,27.6379,28.4037,29.5276,30.6423,31.6651,32.8291,34.0677,35.4804,37.5134,39.3196,41.533,43.8849,46.9924,50.3491,53.9314,58.8488,64.1809,70.4096,78.47190864748927]},{"id":"e3","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[18.761581163880564,19.2997,19.6565,20.2553,20.7616,21.3493,21.933,22.823,23.6255,24.6372,25.7967,27.3091,28.7196,30.7855,33.2922,36.2363,39.9466,44.9802,51.7989,61.485984329058624]},{"id":"e4","kind":"band","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[38.222010587214044,38.5095,38.7292,39.1687,39.5248,40.0536,40.2646,41.0445,41.4486,41.9736,42.7112,43.8906,44.6984,46.01498333570979,47.5969,49.7282,52.3678,55.8933,60.7392,68.07447679355153],"high":[51.72971879154968,52.4325,53.1866,54.0347,55.3129,56.2778,57.3177,58.458,59.6648,61.0115,62.859,64.66503728207566,66.4948,68.51500776014073,70.8765,73.8894,76.6434,80.358,84.0287,88.61087537083303]},{"id":"e5","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[42.45662386384308,42.9373,43.5107,43.8849,44.5301,45.0008,45.8839,46.5543,47.5381,48.5169,49.4096,50.8936,52.5295,54.3472,56.5669,59.0826,62.3728,66.4408,71.8032,78.25570897807702]},{"id":"e6","kind":"band","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"fill":{"opacity":0.2}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"low":[54.94328505148842,55.2098,55.5053,55.7028,55.8684,56.3168,56.6432,57.118,57.6952,58.0216,58.9391,59.6113,60.4505,61.5472,62.7402,64.5636,66.4955,69.2183,72.9288,78.49934259509892],"high":[66.46823228569451,67.3643,67.948,68.5729,69.2616,69.9657,70.7697,71.8968,72.8114,73.8773,74.9681,76.4099,77.7424,79.1825,80.9821,82.9247,85.0653,87.3568,89.8367,92.73754542087418]},{"id":"e7","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[58.81826777765617,59.1484,59.328,59.9701,60.4356,61.0878,61.5825,62.2443,63.014,63.7279,64.7708,65.743,67.004,68.6128,70.0761,72.1728,74.5544,77.5966,81.2477,85.951957751191]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -285,18 +281,18 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py">pkicg_hepatectomy_scan.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py">pkicg_hepatectomy_scan.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Dependency of the pharmacokinetic parameters of indocyanine green on hepatectomy.&#34;&#34;&#34;
 
 from typing import override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart
 
 
 class ICGPKHepatectomyScan(ICGSimulationExperiment):
@@ -326,11 +322,11 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, Figure]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_resection()
 
-    def fig_icgpk_vs_resection(self) -&gt; dict[str, Figure]:
+    def fig_icgpk_vs_resection(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plot the pharmacokinetic parameters against the resection rate.
 
         Returns:
@@ -339,7 +335,12 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
+            chart, plot = base_chart(
+                x=ChartAxis(label=&#34;Resection rate [-]&#34;),
+                y=ChartAxis(
+                    label=f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;
+                ),
+            )
 
             for key in self.cirrhosis_map:
                 sim_key = f&#34;scan_rr_{key}&#34;
@@ -348,7 +349,7 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, &#34;resection_rate&#34;)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -356,14 +357,8 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
                     color=self.cirrhosis_colors[key],
                     label=key,
                 )
-                ax.set_xlabel(&#34;Resection rate [-]&#34;, fontdict=self.font)
-                ax.set_ylabel(
-                    f&#34;{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]&#34;,
-                    fontdict=self.font,
-                )
-                ax.legend(fontsize=self.legend_font_size)
 
-            figures[f&#34;fig_{pk_key}&#34;] = f
+            figures[f&#34;fig_{pk_key}&#34;] = chart
         return figures
 </code></pre>
   </div>
@@ -372,11 +367,10 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py">pkicg_hepatectomy_scan.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_hepatectomy_scan.py">pkicg_hepatectomy_scan.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -490,14 +484,31 @@ class ICGPKHepatectomyScan(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

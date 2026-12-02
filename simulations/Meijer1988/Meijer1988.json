@@ -1,8 +1,9 @@
 {
   "experiment_id": "Meijer1988",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -1705,7 +1706,7 @@
             },
             "yaxis": {
               "sid": "Fig2__plot0_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -1750,13 +1751,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot0_curve1",
                 "name": "Meijer 1988 0.5 mg/kg (n=6)",
                 "x": "Fig2_indocyanine_green_0p5__time",
-                "y": "Fig2_indocyanine_green_0p5__mean",
+                "y": "Fig2_indocyanine_green_0p5__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1782,6 +1785,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -1814,13 +1819,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot0_curve3",
                 "name": "Meijer 1988 1.0 mg/kg (n=5)",
                 "x": "Fig2_indocyanine_green_1p0__time",
-                "y": "Fig2_indocyanine_green_1p0__mean",
+                "y": "Fig2_indocyanine_green_1p0__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1846,6 +1853,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -1878,13 +1887,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2__plot0_curve5",
                 "name": "Meijer 1988 2.0 mg/kg (n=4)",
                 "x": "Fig2_indocyanine_green_2p0__time",
-                "y": "Fig2_indocyanine_green_2p0__mean",
+                "y": "Fig2_indocyanine_green_2p0__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1910,11 +1921,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -1941,7 +1956,7 @@
             },
             "yaxis": {
               "sid": "Fig2__plot1_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LOG10",
@@ -1986,13 +2001,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot1_curve1",
                 "name": "Meijer 1988 0.5 mg/kg (n=6)",
                 "x": "Fig2_indocyanine_green_0p5__time",
-                "y": "Fig2_indocyanine_green_0p5__mean",
+                "y": "Fig2_indocyanine_green_0p5__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2018,6 +2035,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2050,13 +2069,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot1_curve3",
                 "name": "Meijer 1988 1.0 mg/kg (n=5)",
                 "x": "Fig2_indocyanine_green_1p0__time",
-                "y": "Fig2_indocyanine_green_1p0__mean",
+                "y": "Fig2_indocyanine_green_1p0__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2082,6 +2103,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -2114,13 +2137,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2__plot1_curve5",
                 "name": "Meijer 1988 2.0 mg/kg (n=4)",
                 "x": "Fig2_indocyanine_green_2p0__time",
-                "y": "Fig2_indocyanine_green_2p0__mean",
+                "y": "Fig2_indocyanine_green_2p0__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2146,18 +2171,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "fig_bile": {
       "sid": "Fig3",
@@ -2188,7 +2218,7 @@
             },
             "yaxis": {
               "sid": "Fig3__plot0_yaxis",
-              "name": "ICG bile excretion [\u00b5mole/min]",
+              "name": "ICG bile excretion [\u03bcmol/min]",
               "label": "ICG bile excretion",
               "unit": "\u00b5mole/min",
               "scale": "LINEAR",
@@ -2233,13 +2263,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig3__plot0_curve1",
                 "name": "Meijer 1988 0.5 mg/kg (n=6)",
                 "x": "Fig3_indocyanine_green_0p5__time",
-                "y": "Fig3_indocyanine_green_0p5__mean",
+                "y": "Fig3_indocyanine_green_0p5__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2265,6 +2297,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -2297,13 +2331,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig3__plot0_curve3",
                 "name": "Meijer 1988 1.0 mg/kg (n=5)",
                 "x": "Fig3_indocyanine_green_1p0__time",
-                "y": "Fig3_indocyanine_green_1p0__mean",
+                "y": "Fig3_indocyanine_green_1p0__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2329,6 +2365,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -2361,13 +2399,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig3__plot0_curve5",
                 "name": "Meijer 1988 2.0 mg/kg (n=4)",
                 "x": "Fig3_indocyanine_green_2p0__time",
-                "y": "Fig3_indocyanine_green_2p0__mean",
+                "y": "Fig3_indocyanine_green_2p0__gmean",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2393,11 +2433,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig3__plot0_curve6",
-                "name": "Chijiiwa 2000\u00b1SD (n=14)",
+                "name": "Chijiiwa 2000 \u00b1 SD (n=14)",
                 "x": "Chijiiwa2000_excretion_rate__time",
                 "y": "Chijiiwa2000_excretion_rate__mean",
                 "xerr": null,
@@ -2425,18 +2467,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

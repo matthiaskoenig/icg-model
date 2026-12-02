@@ -1,16 +1,19 @@
-study	individual	intervention	measurement	substance	tissue	value	unit
-Cherrik1960	JL	NA	concentration_ss	bilirubin	plasma	16.8	mg/dl
-Cherrik1960	JS	NA	concentration_ss	bilirubin	plasma	2.1	mg/dl
-Cherrik1960	BB	NA	concentration_ss	bilirubin	plasma	1.6	mg/dl
-Cherrik1960	AB	NA	concentration_ss	bilirubin	plasma	12.8	mg/dl
-Cherrik1960	ZM	NA	concentration_ss	bilirubin	plasma	0.5	mg/dl
-Cherrik1960	EC	NA	concentration_ss	bilirubin	plasma	0.4	mg/dl
-Cherrik1960	JM	NA	concentration_ss	bilirubin	plasma	1.8	mg/dl
-Cherrik1960	MS	NA	concentration_ss	bilirubin	plasma	1.7	mg/dl
-Cherrik1960	DG	NA	concentration_ss	bilirubin	plasma	1.4	mg/dl
-Cherrik1960	JC	NA	concentration_ss	bilirubin	plasma	3.9	mg/dl
-Cherrik1960	BM	NA	concentration_ss	bilirubin	plasma	0.6	mg/dl
-Cherrik1960	MM	NA	concentration_ss	bilirubin	plasma	0.5	mg/dl
-Cherrik1960	AV	NA	concentration_ss	bilirubin	plasma	0.2	mg/dl
-Cherrik1960	RR	NA	concentration_ss	bilirubin	plasma	0.4	mg/dl
-Cherrik1960	RB	NA	concentration_ss	bilirubin	plasma	5.8	mg/dl
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Cherrik1960	disease	AB	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_AB	NA	NA	12.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	AV	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_AV	NA	NA	0.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	BB	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_BB	NA	NA	1.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	BM	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_BM	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	DG	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_DG	NA	NA	1.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	EC	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_EC	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	EG	1	ICG0.5_EG1	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG0_5_EG1_EG	NA	NA	1.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Serum bilirubin of EG on 5/1/59, the day of the dye study ICG0.5_EG1.
+Cherrik1960	disease	EG	1	ICG0.5_EG2	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG0_5_EG2_EG	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Serum bilirubin of EG on 5/8/59, the day of the dye study ICG0.5_EG2.
+Cherrik1960	disease	EG	1	ICG0.5_EG3	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG0_5_EG3_EG	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	Serum bilirubin of EG on 5/18/59, the day of the dye study ICG0.5_EG3.
+Cherrik1960	disease	JC	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JC	NA	NA	3.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	JL	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JL	NA	NA	16.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	JM_disease	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JM_disease	NA	NA	1.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	JS	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_JS	NA	NA	2.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	MM	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_MM	NA	NA	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	MS	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_MS	NA	NA	1.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	RB	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_RB	NA	NA	5.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	RR	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_RR	NA	NA	0.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Cherrik1960	disease	ZM	1	NA	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ZM	NA	NA	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA

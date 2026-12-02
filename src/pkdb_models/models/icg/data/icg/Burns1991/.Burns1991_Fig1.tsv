@@ -1,7 +1,7 @@
-study	individual	substance	tissue	measurement	y_intervention	y	y_label	x_intervention	x	x_label	x_unit	y_unit
-Burns1991	Chronic active	indocyanine green	plasma	clearance	Exp1 Bolus2 ICG	74.148	bolus	Exp1 Infusion1 ICG	131.4035	infusion	ml/min	ml/min
-Burns1991	Alcoholic 1	indocyanine green	plasma	clearance	Exp1 Bolus2 ICG	115.47818	bolus	Exp1 Infusion1 ICG	166.90575	infusion	ml/min	ml/min
-Burns1991	Haemochromatosis	indocyanine green	plasma	clearance	Exp1 Bolus2 ICG	162.55061	bolus	Exp1 Infusion1 ICG	213.35736	infusion	ml/min	ml/min
-Burns1991	Alcoholic 2	indocyanine green	plasma	clearance	Exp1 Bolus2 ICG	217.57199	bolus	Exp1 Infusion1 ICG	218.15878	infusion	ml/min	ml/min
-Burns1991	Primary biliary	indocyanine green	plasma	clearance	Exp1 Bolus2 ICG	173.51099	bolus	Exp1 Infusion1 ICG	235.25505	infusion	ml/min	ml/min
-Burns1991	Wilson‘s disease	indocyanine green	plasma	clearance	Exp1 Bolus2 ICG	198.11343	bolus	Exp1 Infusion1 ICG	249.88933	infusion	ml/min	ml/min
+study	individual	group	count	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Burns1991	Alcoholic 1	NA	1	Exp1 Infusion1 ICG,Exp1 Bolus2 ICG	clearance_corr	NA	NA	clearance	indocyanine green	plasma	NA	clearance_corr_x	166.90575	166.90575	ml/min	clearance	indocyanine green	plasma	NA	clearance_corr_y	115.47818	115.47818	ml/min	NA
+Burns1991	Alcoholic 2	NA	1	Exp1 Infusion1 ICG,Exp1 Bolus2 ICG	clearance_corr	NA	NA	clearance	indocyanine green	plasma	NA	clearance_corr_x	218.15878	218.15878	ml/min	clearance	indocyanine green	plasma	NA	clearance_corr_y	217.57199	217.57199	ml/min	NA
+Burns1991	Chronic active	NA	1	Exp1 Infusion1 ICG,Exp1 Bolus2 ICG	clearance_corr	NA	NA	clearance	indocyanine green	plasma	NA	clearance_corr_x	131.4035	131.4035	ml/min	clearance	indocyanine green	plasma	NA	clearance_corr_y	74.148	74.148	ml/min	NA
+Burns1991	Haemochromatosis	NA	1	Exp1 Infusion1 ICG,Exp1 Bolus2 ICG	clearance_corr	NA	NA	clearance	indocyanine green	plasma	NA	clearance_corr_x	213.35736	213.35736	ml/min	clearance	indocyanine green	plasma	NA	clearance_corr_y	162.55061	162.55061	ml/min	NA
+Burns1991	Primary biliary	NA	1	Exp1 Infusion1 ICG,Exp1 Bolus2 ICG	clearance_corr	NA	NA	clearance	indocyanine green	plasma	NA	clearance_corr_x	235.25505	235.25505	ml/min	clearance	indocyanine green	plasma	NA	clearance_corr_y	173.51099	173.51099	ml/min	NA
+Burns1991	Wilson‘s disease	NA	1	Exp1 Infusion1 ICG,Exp1 Bolus2 ICG	clearance_corr	NA	NA	clearance	indocyanine green	plasma	NA	clearance_corr_x	249.88933	249.88933	ml/min	clearance	indocyanine green	plasma	NA	clearance_corr_y	198.11343	198.11343	ml/min	NA

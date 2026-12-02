@@ -1,32 +1,32 @@
-study	group	count	intervention	measurement_type	tissue	substance	label	time	time_unit	mean	unit
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	2.0	min	11.018375	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	4.0	min	8.708609	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	6.0	min	6.763365	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	8.0	min	4.5071454	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	10.0	min	3.6690392	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	15.0	min	1.7284093	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	20.0	min	1.3429102	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	30.0	min	0.8202349	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	40.0	min	0.7007368	nmol/ml
-Meijer1988	ICG0.5	6	0.5icg	concentration	plasma	indocyanine green	fig2_0.5icg_concentration	50.0	min	0.57449186	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	4.0	min	18.903242	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	6.0	min	11.85477	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	8.0	min	7.5812645	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	10.0	min	4.144458	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	15.0	min	2.5390909	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	20.0	min	1.784798	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	30.0	min	1.2506863	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	40.0	min	0.77903813	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	50.0	min	0.7356309	nmol/ml
-Meijer1988	ICG1.0	5	1.0icg	concentration	plasma	indocyanine green	fig2_1.0icg_concentration	60.0	min	0.6396334	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	2.0	min	40.14793	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	4.0	min	29.338516	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	6.0	min	21.524218	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	8.0	min	12.825919	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	10.0	min	11.907784	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	15.0	min	6.2610645	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	20.0	min	4.085094	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	30.0	min	2.0586617	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	40.0	min	1.7347885	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	50.0	min	1.4503894	nmol/ml
-Meijer1988	ICG2.0	4	2.0icg	concentration	plasma	indocyanine green	fig2_2.0icg_concentration	60.0	min	1.2963006	nmol/ml
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	2.0	min	NA	NA	NA	NA	NA	NA	NA	NA	11.018375	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	4.0	min	NA	NA	NA	NA	NA	NA	NA	NA	8.708609	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	6.0	min	NA	NA	NA	NA	NA	NA	NA	NA	6.763365	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	8.0	min	NA	NA	NA	NA	NA	NA	NA	NA	4.5071454	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	10.0	min	NA	NA	NA	NA	NA	NA	NA	NA	3.6690392	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	15.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.7284093	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	20.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.3429102	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	30.0	min	NA	NA	NA	NA	NA	NA	NA	NA	0.8202349	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	40.0	min	NA	NA	NA	NA	NA	NA	NA	NA	0.7007368	NA	NA	nmol/ml	NA
+Meijer1988	ICG0.5	NA	6	0.5icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_0.5icg_concentration	50.0	min	NA	NA	NA	NA	NA	NA	NA	NA	0.57449186	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	4.0	min	NA	NA	NA	NA	NA	NA	NA	NA	18.903242	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	6.0	min	NA	NA	NA	NA	NA	NA	NA	NA	11.85477	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	8.0	min	NA	NA	NA	NA	NA	NA	NA	NA	7.5812645	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	10.0	min	NA	NA	NA	NA	NA	NA	NA	NA	4.144458	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	15.0	min	NA	NA	NA	NA	NA	NA	NA	NA	2.5390909	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	20.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.784798	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	30.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.2506863	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	40.0	min	NA	NA	NA	NA	NA	NA	NA	NA	0.77903813	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	50.0	min	NA	NA	NA	NA	NA	NA	NA	NA	0.7356309	NA	NA	nmol/ml	NA
+Meijer1988	ICG1.0	NA	5	1.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_1.0icg_concentration	60.0	min	NA	NA	NA	NA	NA	NA	NA	NA	0.6396334	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	2.0	min	NA	NA	NA	NA	NA	NA	NA	NA	40.14793	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	4.0	min	NA	NA	NA	NA	NA	NA	NA	NA	29.338516	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	6.0	min	NA	NA	NA	NA	NA	NA	NA	NA	21.524218	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	8.0	min	NA	NA	NA	NA	NA	NA	NA	NA	12.825919	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	10.0	min	NA	NA	NA	NA	NA	NA	NA	NA	11.907784	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	15.0	min	NA	NA	NA	NA	NA	NA	NA	NA	6.2610645	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	20.0	min	NA	NA	NA	NA	NA	NA	NA	NA	4.085094	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	30.0	min	NA	NA	NA	NA	NA	NA	NA	NA	2.0586617	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	40.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.7347885	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	50.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.4503894	NA	NA	nmol/ml	NA
+Meijer1988	ICG2.0	NA	4	2.0icg	concentration	geometric mean	NA	indocyanine green	plasma	NA	fig2_2.0icg_concentration	60.0	min	NA	NA	NA	NA	NA	NA	NA	NA	1.2963006	NA	NA	nmol/ml	NA

@@ -1,21 +1,21 @@
-study	name	group_count	parent	measurement	choice	mean	2sd	sd	unit	count
-Pind2016	all	325	NA	sex	M	NA	NA	NA	NA	225
-Pind2016	all	325	NA	sex	F	NA	NA	NA	NA	100
-Pind2016	all	325	NA	species	homo sapiens	NA	NA	NA	NA	325
-Pind2016	all	325	NA	healthy	N	NA	NA	NA	NA	325
-Pind2016	all	325	NA	disease	liver cirrhosis	NA	NA	NA	NA	325
-Pind2016	ctpa	83	all	height	NA	172.0	9.0	4.5	cm	83
-Pind2016	ctpa	83	all	weight	NA	73.3	16.0	8.0	kg	83
-Pind2016	ctpa	83	all	sex	M	NA	NA	NA	NA	56
-Pind2016	ctpa	83	all	sex	F	NA	NA	NA	NA	27
-Pind2016	ctpa	83	all	age	NA	54.7	11.8	5.9	yr	83
-Pind2016	ctpb	140	all	height	NA	170.0	8.0	4.0	cm	140
-Pind2016	ctpb	140	all	weight	NA	69.8	15.3	7.65	kg	140
-Pind2016	ctpb	140	all	sex	M	NA	NA	NA	NA	90
-Pind2016	ctpb	140	all	sex	F	NA	NA	NA	NA	50
-Pind2016	ctpb	140	all	age	NA	55.8	9.1	4.55	yr	140
-Pind2016	ctpc	102	all	height	NA	172.0	8.0	4.0	cm	102
-Pind2016	ctpc	102	all	weight	NA	73.1	14.2	7.1	kg	102
-Pind2016	ctpc	102	all	sex	M	NA	NA	NA	NA	79
-Pind2016	ctpc	102	all	sex	F	NA	NA	NA	NA	23
-Pind2016	ctpc	102	all	age	NA	54.4	9.4	4.7	yr	102
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Pind2016	all	325	NA	disease	325	NA	liver cirrhosis	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	all	325	NA	healthy	325	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	all	325	NA	sex	100	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	all	325	NA	sex	225	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	all	325	NA	species	325	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpa	83	all	age	83	NA	NA	54.7	NA	5.9	NA	NA	NA	yr	2 SD 11.8
+Pind2016	ctpa	83	all	height	83	NA	NA	172.0	NA	4.5	NA	NA	NA	cm	2 SD 9
+Pind2016	ctpa	83	all	sex	27	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpa	83	all	sex	56	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpa	83	all	weight	83	NA	NA	73.3	NA	8.0	NA	NA	NA	kg	2 SD 16.0
+Pind2016	ctpb	140	all	age	140	NA	NA	55.8	NA	4.55	NA	NA	NA	yr	2 SD 9.1
+Pind2016	ctpb	140	all	height	140	NA	NA	170.0	NA	4.0	NA	NA	NA	cm	2 SD 8
+Pind2016	ctpb	140	all	sex	50	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpb	140	all	sex	90	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpb	140	all	weight	140	NA	NA	69.8	NA	7.65	NA	NA	NA	kg	2 SD 15.3
+Pind2016	ctpc	102	all	age	102	NA	NA	54.4	NA	4.7	NA	NA	NA	yr	2 SD 9.4
+Pind2016	ctpc	102	all	height	102	NA	NA	172.0	NA	4.0	NA	NA	NA	cm	2 SD 8
+Pind2016	ctpc	102	all	sex	23	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpc	102	all	sex	79	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Pind2016	ctpc	102	all	weight	102	NA	NA	73.1	NA	7.1	NA	NA	NA	kg	2 SD 14.2

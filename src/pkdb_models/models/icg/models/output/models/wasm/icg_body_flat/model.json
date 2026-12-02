@@ -1,0 +1,1443 @@
+{
+ "contract": "model/2",
+ "compiler": "sbmlsim-compiler 0.64.0",
+ "id": "icg_body",
+ "states": [
+  {
+   "id": "IVDOSE_icg",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cre_plasma_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vre_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cgi_plasma_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vgi_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cli_plasma_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vli_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Clu_plasma_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vlu_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cve_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vve",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Car_icg",
+   "kind": {
+    "species": {
+     "compartment": "Var",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cpo_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vpo",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Chv_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vhv",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Afeces_icg",
+   "kind": {
+    "species": {
+     "compartment": "Vfeces",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "LI__icg",
+   "kind": {
+    "species": {
+     "compartment": "Vli_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "LI__icg_bi",
+   "kind": {
+    "species": {
+     "compartment": "Vbi",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  }
+ ],
+ "parameters": [
+  {
+   "id": "Vbi",
+   "kind": "compartment",
+   "initial": 0.05325,
+   "settable": false
+  },
+  {
+   "id": "Vre",
+   "kind": "compartment",
+   "initial": 64.64175,
+   "settable": false
+  },
+  {
+   "id": "Vgi",
+   "kind": "compartment",
+   "initial": 2.2275,
+   "settable": false
+  },
+  {
+   "id": "Vli",
+   "kind": "compartment",
+   "initial": 1.5750000000000002,
+   "settable": false
+  },
+  {
+   "id": "Vlu",
+   "kind": "compartment",
+   "initial": 0.57,
+   "settable": false
+  },
+  {
+   "id": "Vve",
+   "kind": "compartment",
+   "initial": 1.8575711472819219,
+   "settable": false
+  },
+  {
+   "id": "Var",
+   "kind": "compartment",
+   "initial": 0.5822710240202276,
+   "settable": false
+  },
+  {
+   "id": "Vpo",
+   "kind": "compartment",
+   "initial": 0.031645164348925406,
+   "settable": false
+  },
+  {
+   "id": "Vhv",
+   "kind": "compartment",
+   "initial": 0.031645164348925406,
+   "settable": false
+  },
+  {
+   "id": "Vfeces",
+   "kind": "compartment",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "Vre_tissue",
+   "kind": "compartment",
+   "initial": 63.348915,
+   "settable": false
+  },
+  {
+   "id": "Vre_plasma",
+   "kind": "compartment",
+   "initial": 0.71105925,
+   "settable": false
+  },
+  {
+   "id": "Vgi_tissue",
+   "kind": "compartment",
+   "initial": 2.18295,
+   "settable": false
+  },
+  {
+   "id": "Vgi_plasma",
+   "kind": "compartment",
+   "initial": 0.0245025,
+   "settable": false
+  },
+  {
+   "id": "Vli_tissue",
+   "kind": "compartment",
+   "initial": 1.5435,
+   "settable": false
+  },
+  {
+   "id": "Vli_plasma",
+   "kind": "compartment",
+   "initial": 0.017325000000000007,
+   "settable": false
+  },
+  {
+   "id": "Vlu_tissue",
+   "kind": "compartment",
+   "initial": 0.5586,
+   "settable": false
+  },
+  {
+   "id": "Vlu_plasma",
+   "kind": "compartment",
+   "initial": 0.0062699999999999995,
+   "settable": false
+  },
+  {
+   "id": "LI__Vbil",
+   "kind": "compartment",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "LI__bil_ext",
+   "kind": {
+    "species": {
+     "compartment": "LI__Vbil",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.01,
+   "settable": true
+  },
+  {
+   "id": "BW",
+   "kind": "parameter",
+   "initial": 75.0,
+   "settable": true
+  },
+  {
+   "id": "HEIGHT",
+   "kind": "parameter",
+   "initial": 170.0,
+   "settable": true
+  },
+  {
+   "id": "BSA",
+   "kind": "parameter",
+   "initial": 1.8946901421391666,
+   "settable": false
+  },
+  {
+   "id": "COBW",
+   "kind": "parameter",
+   "initial": 1.25,
+   "settable": true
+  },
+  {
+   "id": "CO",
+   "kind": "parameter",
+   "initial": 93.75,
+   "settable": false
+  },
+  {
+   "id": "QC",
+   "kind": "parameter",
+   "initial": 5.625,
+   "settable": false
+  },
+  {
+   "id": "Fblood",
+   "kind": "parameter",
+   "initial": 0.02,
+   "settable": true
+  },
+  {
+   "id": "HCT",
+   "kind": "parameter",
+   "initial": 0.45,
+   "settable": true
+  },
+  {
+   "id": "FVgi",
+   "kind": "parameter",
+   "initial": 0.0297,
+   "settable": true
+  },
+  {
+   "id": "FVbi",
+   "kind": "parameter",
+   "initial": 0.00071,
+   "settable": true
+  },
+  {
+   "id": "FVli",
+   "kind": "parameter",
+   "initial": 0.021,
+   "settable": true
+  },
+  {
+   "id": "FVlu",
+   "kind": "parameter",
+   "initial": 0.0076,
+   "settable": true
+  },
+  {
+   "id": "FVve",
+   "kind": "parameter",
+   "initial": 0.0587,
+   "settable": true
+  },
+  {
+   "id": "FVar",
+   "kind": "parameter",
+   "initial": 0.0184,
+   "settable": true
+  },
+  {
+   "id": "FVpo",
+   "kind": "parameter",
+   "initial": 0.001,
+   "settable": true
+  },
+  {
+   "id": "FVhv",
+   "kind": "parameter",
+   "initial": 0.001,
+   "settable": true
+  },
+  {
+   "id": "FVre",
+   "kind": "parameter",
+   "initial": 0.86189,
+   "settable": false
+  },
+  {
+   "id": "FQgi",
+   "kind": "parameter",
+   "initial": 0.19,
+   "settable": true
+  },
+  {
+   "id": "FQh",
+   "kind": "parameter",
+   "initial": 0.255,
+   "settable": true
+  },
+  {
+   "id": "FQlu",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "FQre",
+   "kind": "parameter",
+   "initial": 0.745,
+   "settable": false
+  },
+  {
+   "id": "f_shunts",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "f_tissue_loss",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "f_bloodflow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_cardiac_output",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "resection_rate",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Mr_icg",
+   "kind": "parameter",
+   "initial": 774.96493,
+   "settable": true
+  },
+  {
+   "id": "ti_icg",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": true
+  },
+  {
+   "id": "Ki_icg",
+   "kind": "parameter",
+   "initial": 8.316,
+   "settable": false
+  },
+  {
+   "id": "Ri_icg",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Qlu",
+   "kind": "parameter",
+   "initial": 5.625,
+   "settable": false
+  },
+  {
+   "id": "Qre",
+   "kind": "parameter",
+   "initial": 4.190625,
+   "settable": false
+  },
+  {
+   "id": "Qh",
+   "kind": "parameter",
+   "initial": 1.434375,
+   "settable": false
+  },
+  {
+   "id": "Qgi",
+   "kind": "parameter",
+   "initial": 1.06875,
+   "settable": false
+  },
+  {
+   "id": "Qpo",
+   "kind": "parameter",
+   "initial": 1.06875,
+   "settable": false
+  },
+  {
+   "id": "Qha",
+   "kind": "parameter",
+   "initial": 0.36562499999999987,
+   "settable": false
+  },
+  {
+   "id": "Qlu_plasma",
+   "kind": "parameter",
+   "initial": 3.0937500000000004,
+   "settable": false
+  },
+  {
+   "id": "Qre_plasma",
+   "kind": "parameter",
+   "initial": 2.3048437500000003,
+   "settable": false
+  },
+  {
+   "id": "Qgi_plasma",
+   "kind": "parameter",
+   "initial": 0.5878125000000001,
+   "settable": false
+  },
+  {
+   "id": "Qh_plasma",
+   "kind": "parameter",
+   "initial": 0.78890625,
+   "settable": false
+  },
+  {
+   "id": "Qha_plasma",
+   "kind": "parameter",
+   "initial": 0.20109374999999993,
+   "settable": false
+  },
+  {
+   "id": "Qpo_plasma",
+   "kind": "parameter",
+   "initial": 0.5878125000000001,
+   "settable": false
+  },
+  {
+   "id": "ER_icg",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "CLinfusion_icg",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "LI__ICGIM_Vmax",
+   "kind": "parameter",
+   "initial": 0.0981895740883823,
+   "settable": true
+  },
+  {
+   "id": "LI__ICGIM_Km",
+   "kind": "parameter",
+   "initial": 0.025,
+   "settable": true
+  },
+  {
+   "id": "LI__ICGIM_ki_bil",
+   "kind": "parameter",
+   "initial": 0.02,
+   "settable": true
+  },
+  {
+   "id": "LI__f_oatp1b3",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "LI__ICGEX_k",
+   "kind": "parameter",
+   "initial": 0.0375437305083155,
+   "settable": true
+  },
+  {
+   "id": "LI__ICGLI2CA_Vmax",
+   "kind": "parameter",
+   "initial": 0.000649489174364763,
+   "settable": true
+  },
+  {
+   "id": "LI__ICGLI2CA_Km",
+   "kind": "parameter",
+   "initial": 0.00638720325187036,
+   "settable": true
+  },
+  {
+   "id": "LI__ICGLI2BI_k",
+   "kind": "parameter",
+   "initial": 0.00578221865569546,
+   "settable": true
+  }
+ ],
+ "selections": [
+  {
+   "id": "Vbi",
+   "index": 0
+  },
+  {
+   "id": "Vre",
+   "index": 1
+  },
+  {
+   "id": "Vgi",
+   "index": 2
+  },
+  {
+   "id": "Vli",
+   "index": 3
+  },
+  {
+   "id": "Vlu",
+   "index": 4
+  },
+  {
+   "id": "Vve",
+   "index": 5
+  },
+  {
+   "id": "Var",
+   "index": 6
+  },
+  {
+   "id": "Vpo",
+   "index": 7
+  },
+  {
+   "id": "Vhv",
+   "index": 8
+  },
+  {
+   "id": "Vfeces",
+   "index": 9
+  },
+  {
+   "id": "Vre_tissue",
+   "index": 10
+  },
+  {
+   "id": "Vre_plasma",
+   "index": 11
+  },
+  {
+   "id": "Vgi_tissue",
+   "index": 12
+  },
+  {
+   "id": "Vgi_plasma",
+   "index": 13
+  },
+  {
+   "id": "Vli_tissue",
+   "index": 14
+  },
+  {
+   "id": "Vli_plasma",
+   "index": 15
+  },
+  {
+   "id": "Vlu_tissue",
+   "index": 16
+  },
+  {
+   "id": "Vlu_plasma",
+   "index": 17
+  },
+  {
+   "id": "LI__Vbil",
+   "index": 18
+  },
+  {
+   "id": "Cre_plasma_icg",
+   "index": 19
+  },
+  {
+   "id": "Cgi_plasma_icg",
+   "index": 20
+  },
+  {
+   "id": "Cli_plasma_icg",
+   "index": 21
+  },
+  {
+   "id": "Clu_plasma_icg",
+   "index": 22
+  },
+  {
+   "id": "Cve_icg",
+   "index": 23
+  },
+  {
+   "id": "Car_icg",
+   "index": 24
+  },
+  {
+   "id": "Cpo_icg",
+   "index": 25
+  },
+  {
+   "id": "Chv_icg",
+   "index": 26
+  },
+  {
+   "id": "Afeces_icg",
+   "index": 27
+  },
+  {
+   "id": "LI__icg",
+   "index": 28
+  },
+  {
+   "id": "LI__icg_bi",
+   "index": 29
+  },
+  {
+   "id": "LI__bil_ext",
+   "index": 30
+  },
+  {
+   "id": "[Cre_plasma_icg]",
+   "index": 31
+  },
+  {
+   "id": "[Cgi_plasma_icg]",
+   "index": 32
+  },
+  {
+   "id": "[Cli_plasma_icg]",
+   "index": 33
+  },
+  {
+   "id": "[Clu_plasma_icg]",
+   "index": 34
+  },
+  {
+   "id": "[Cve_icg]",
+   "index": 35
+  },
+  {
+   "id": "[Car_icg]",
+   "index": 36
+  },
+  {
+   "id": "[Cpo_icg]",
+   "index": 37
+  },
+  {
+   "id": "[Chv_icg]",
+   "index": 38
+  },
+  {
+   "id": "[Afeces_icg]",
+   "index": 39
+  },
+  {
+   "id": "[LI__icg]",
+   "index": 40
+  },
+  {
+   "id": "[LI__icg_bi]",
+   "index": 41
+  },
+  {
+   "id": "[LI__bil_ext]",
+   "index": 42
+  },
+  {
+   "id": "BW",
+   "index": 43
+  },
+  {
+   "id": "HEIGHT",
+   "index": 44
+  },
+  {
+   "id": "BSA",
+   "index": 45
+  },
+  {
+   "id": "COBW",
+   "index": 46
+  },
+  {
+   "id": "CO",
+   "index": 47
+  },
+  {
+   "id": "QC",
+   "index": 48
+  },
+  {
+   "id": "Fblood",
+   "index": 49
+  },
+  {
+   "id": "HCT",
+   "index": 50
+  },
+  {
+   "id": "FVgi",
+   "index": 51
+  },
+  {
+   "id": "FVbi",
+   "index": 52
+  },
+  {
+   "id": "FVli",
+   "index": 53
+  },
+  {
+   "id": "FVlu",
+   "index": 54
+  },
+  {
+   "id": "FVve",
+   "index": 55
+  },
+  {
+   "id": "FVar",
+   "index": 56
+  },
+  {
+   "id": "FVpo",
+   "index": 57
+  },
+  {
+   "id": "FVhv",
+   "index": 58
+  },
+  {
+   "id": "FVre",
+   "index": 59
+  },
+  {
+   "id": "FQgi",
+   "index": 60
+  },
+  {
+   "id": "FQh",
+   "index": 61
+  },
+  {
+   "id": "FQlu",
+   "index": 62
+  },
+  {
+   "id": "FQre",
+   "index": 63
+  },
+  {
+   "id": "f_shunts",
+   "index": 64
+  },
+  {
+   "id": "f_tissue_loss",
+   "index": 65
+  },
+  {
+   "id": "f_bloodflow",
+   "index": 66
+  },
+  {
+   "id": "f_cardiac_output",
+   "index": 67
+  },
+  {
+   "id": "resection_rate",
+   "index": 68
+  },
+  {
+   "id": "Mr_icg",
+   "index": 69
+  },
+  {
+   "id": "IVDOSE_icg",
+   "index": 70
+  },
+  {
+   "id": "ti_icg",
+   "index": 71
+  },
+  {
+   "id": "Ki_icg",
+   "index": 72
+  },
+  {
+   "id": "Ri_icg",
+   "index": 73
+  },
+  {
+   "id": "Qlu",
+   "index": 74
+  },
+  {
+   "id": "Qre",
+   "index": 75
+  },
+  {
+   "id": "Qh",
+   "index": 76
+  },
+  {
+   "id": "Qgi",
+   "index": 77
+  },
+  {
+   "id": "Qpo",
+   "index": 78
+  },
+  {
+   "id": "Qha",
+   "index": 79
+  },
+  {
+   "id": "Qlu_plasma",
+   "index": 80
+  },
+  {
+   "id": "Qre_plasma",
+   "index": 81
+  },
+  {
+   "id": "Qgi_plasma",
+   "index": 82
+  },
+  {
+   "id": "Qh_plasma",
+   "index": 83
+  },
+  {
+   "id": "Qha_plasma",
+   "index": 84
+  },
+  {
+   "id": "Qpo_plasma",
+   "index": 85
+  },
+  {
+   "id": "ER_icg",
+   "index": 86
+  },
+  {
+   "id": "CLinfusion_icg",
+   "index": 87
+  },
+  {
+   "id": "LI__ICGIM_Vmax",
+   "index": 88
+  },
+  {
+   "id": "LI__ICGIM_Km",
+   "index": 89
+  },
+  {
+   "id": "LI__ICGIM_ki_bil",
+   "index": 90
+  },
+  {
+   "id": "LI__f_oatp1b3",
+   "index": 91
+  },
+  {
+   "id": "LI__ICGEX_k",
+   "index": 92
+  },
+  {
+   "id": "LI__ICGLI2CA_Vmax",
+   "index": 93
+  },
+  {
+   "id": "LI__ICGLI2CA_Km",
+   "index": 94
+  },
+  {
+   "id": "LI__ICGLI2BI_k",
+   "index": 95
+  },
+  {
+   "id": "iv_icg",
+   "index": 96
+  },
+  {
+   "id": "Flow_ar_arre_icg",
+   "index": 97
+  },
+  {
+   "id": "Flow_re_ve_icg",
+   "index": 98
+  },
+  {
+   "id": "Flow_ar_argi_icg",
+   "index": 99
+  },
+  {
+   "id": "Flow_gi_po_icg",
+   "index": 100
+  },
+  {
+   "id": "Flow_arli_li_icg",
+   "index": 101
+  },
+  {
+   "id": "Flow_arli_hv_icg",
+   "index": 102
+  },
+  {
+   "id": "Flow_po_li_icg",
+   "index": 103
+  },
+  {
+   "id": "Flow_po_hv_icg",
+   "index": 104
+  },
+  {
+   "id": "Flow_li_hv_icg",
+   "index": 105
+  },
+  {
+   "id": "Flow_hv_ve_icg",
+   "index": 106
+  },
+  {
+   "id": "Flow_ve_lu_icg",
+   "index": 107
+  },
+  {
+   "id": "Flow_lu_ar_icg",
+   "index": 108
+  },
+  {
+   "id": "LI__ICGIM",
+   "index": 109
+  },
+  {
+   "id": "LI__ICGEX",
+   "index": 110
+  },
+  {
+   "id": "LI__ICGLI2CA",
+   "index": 111
+  },
+  {
+   "id": "LI__ICGLI2BI",
+   "index": 112
+  }
+ ],
+ "jacobian": {
+  "analytic": {
+   "n": 12,
+   "col_ptr": [
+    0,
+    2,
+    4,
+    6,
+    9,
+    11,
+    13,
+    18,
+    21,
+    23,
+    23,
+    26,
+    28
+   ],
+   "row_idx": [
+    0,
+    5,
+    1,
+    5,
+    2,
+    7,
+    3,
+    8,
+    10,
+    4,
+    6,
+    4,
+    5,
+    1,
+    2,
+    3,
+    6,
+    8,
+    3,
+    7,
+    8,
+    5,
+    8,
+    3,
+    10,
+    11,
+    9,
+    11
+   ]
+  }
+ },
+ "jacobian_p": {
+  "rows": 12,
+  "col_ptr": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   4,
+   15,
+   15,
+   15,
+   23,
+   23,
+   23,
+   33,
+   42,
+   46,
+   50,
+   56,
+   60,
+   68,
+   76,
+   84,
+   92,
+   92,
+   97,
+   102,
+   106,
+   106,
+   110,
+   113,
+   120,
+   128,
+   132,
+   134,
+   136,
+   136,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   137,
+   139,
+   141,
+   143,
+   145,
+   147,
+   149,
+   151,
+   153
+  ],
+  "row_idx": [
+   3,
+   10,
+   3,
+   10,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   1,
+   2,
+   5,
+   7,
+   1,
+   5,
+   9,
+   11,
+   1,
+   3,
+   5,
+   8,
+   10,
+   11,
+   1,
+   4,
+   5,
+   6,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   2,
+   3,
+   6,
+   7,
+   8,
+   1,
+   3,
+   5,
+   6,
+   8,
+   1,
+   4,
+   5,
+   6,
+   3,
+   6,
+   7,
+   8,
+   3,
+   10,
+   11,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   3,
+   8,
+   10,
+   11,
+   0,
+   5,
+   0,
+   5,
+   0,
+   3,
+   10,
+   3,
+   10,
+   3,
+   10,
+   3,
+   10,
+   3,
+   10,
+   10,
+   11,
+   10,
+   11,
+   9,
+   11
+  ]
+ },
+ "events": [],
+ "n_roots": 0,
+ "n_discontinuity_roots": 0,
+ "n_constants": 252,
+ "units": {
+  "Afeces_icg": "mmol",
+  "BSA": "m^2",
+  "BW": "kg",
+  "CLinfusion_icg": "l/min",
+  "CO": "ml/s",
+  "COBW": "ml/(kg * s)",
+  "Car_icg": "mmol",
+  "Cgi_plasma_icg": "mmol",
+  "Chv_icg": "mmol",
+  "Cli_plasma_icg": "mmol",
+  "Clu_plasma_icg": "mmol",
+  "Cpo_icg": "mmol",
+  "Cre_plasma_icg": "mmol",
+  "Cve_icg": "mmol",
+  "ER_icg": "dimensionless",
+  "FQgi": "dimensionless",
+  "FQh": "dimensionless",
+  "FQlu": "dimensionless",
+  "FQre": "dimensionless",
+  "FVar": "l/kg",
+  "FVbi": "l/kg",
+  "FVgi": "l/kg",
+  "FVhv": "l/kg",
+  "FVli": "l/kg",
+  "FVlu": "l/kg",
+  "FVpo": "l/kg",
+  "FVre": "l/kg",
+  "FVve": "l/kg",
+  "Fblood": "dimensionless",
+  "Flow_ar_argi_icg": "mmol/min",
+  "Flow_ar_arre_icg": "mmol/min",
+  "Flow_arli_hv_icg": "mmol/min",
+  "Flow_arli_li_icg": "mmol/min",
+  "Flow_gi_po_icg": "mmol/min",
+  "Flow_hv_ve_icg": "mmol/min",
+  "Flow_li_hv_icg": "mmol/min",
+  "Flow_lu_ar_icg": "mmol/min",
+  "Flow_po_hv_icg": "mmol/min",
+  "Flow_po_li_icg": "mmol/min",
+  "Flow_re_ve_icg": "mmol/min",
+  "Flow_ve_lu_icg": "mmol/min",
+  "HCT": "dimensionless",
+  "HEIGHT": "cm",
+  "IVDOSE_icg": "mg",
+  "Ki_icg": "1/min",
+  "LI__ICGEX": "mmol/min",
+  "LI__ICGEX_k": "1/min",
+  "LI__ICGIM": "mmol/min",
+  "LI__ICGIM_Km": "mmol/l",
+  "LI__ICGIM_Vmax": "mmol/(l * min)",
+  "LI__ICGIM_ki_bil": "mmol/l",
+  "LI__ICGLI2BI": "mmol/min",
+  "LI__ICGLI2BI_k": "1/min",
+  "LI__ICGLI2CA": "mmol/min",
+  "LI__ICGLI2CA_Km": "mmol/l",
+  "LI__ICGLI2CA_Vmax": "mmol/(l * min)",
+  "LI__Vbil": "litre",
+  "LI__bil_ext": "mmol",
+  "LI__f_oatp1b3": "dimensionless",
+  "LI__icg": "mmol",
+  "LI__icg_bi": "mmol",
+  "Mr_icg": "g/mol",
+  "QC": "l/min",
+  "Qgi": "l/min",
+  "Qgi_plasma": "l/min",
+  "Qh": "l/min",
+  "Qh_plasma": "l/min",
+  "Qha": "l/min",
+  "Qha_plasma": "l/min",
+  "Qlu": "l/min",
+  "Qlu_plasma": "l/min",
+  "Qpo": "l/min",
+  "Qpo_plasma": "l/min",
+  "Qre": "l/min",
+  "Qre_plasma": "l/min",
+  "Ri_icg": "mg/min",
+  "Var": "litre",
+  "Vbi": "litre",
+  "Vfeces": "litre",
+  "Vgi": "litre",
+  "Vgi_plasma": "litre",
+  "Vgi_tissue": "litre",
+  "Vhv": "litre",
+  "Vli": "litre",
+  "Vli_plasma": "litre",
+  "Vli_tissue": "litre",
+  "Vlu": "litre",
+  "Vlu_plasma": "litre",
+  "Vlu_tissue": "litre",
+  "Vpo": "litre",
+  "Vre": "litre",
+  "Vre_plasma": "litre",
+  "Vre_tissue": "litre",
+  "Vve": "litre",
+  "[Afeces_icg]": "mmol/litre",
+  "[Car_icg]": "mmol/litre",
+  "[Cgi_plasma_icg]": "mmol/litre",
+  "[Chv_icg]": "mmol/litre",
+  "[Cli_plasma_icg]": "mmol/litre",
+  "[Clu_plasma_icg]": "mmol/litre",
+  "[Cpo_icg]": "mmol/litre",
+  "[Cre_plasma_icg]": "mmol/litre",
+  "[Cve_icg]": "mmol/litre",
+  "[LI__bil_ext]": "mmol/litre",
+  "[LI__icg]": "mmol/litre",
+  "[LI__icg_bi]": "mmol/litre",
+  "f_bloodflow": "dimensionless",
+  "f_cardiac_output": "dimensionless",
+  "f_shunts": "dimensionless",
+  "f_tissue_loss": "dimensionless",
+  "iv_icg": "mmol/min",
+  "resection_rate": "dimensionless",
+  "ti_icg": "s",
+  "time": "min"
+ },
+ "time_unit": "min"
+}

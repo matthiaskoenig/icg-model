@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,8 +236,8 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
-      <tr><td class="mono">Fig2A_indocyanine_green_ICG1</td><td><a href="datasets/Grundmann1992_Fig2A_indocyanine_green_ICG1.tsv">datasets/Grundmann1992_Fig2A_indocyanine_green_ICG1.tsv</a></td></tr>
-      <tr><td class="mono">Fig2A_indocyanine_green_ICG2</td><td><a href="datasets/Grundmann1992_Fig2A_indocyanine_green_ICG2.tsv">datasets/Grundmann1992_Fig2A_indocyanine_green_ICG2.tsv</a></td></tr>
+      <tr><td class="mono">Fig2_icg_ICG1</td><td><a href="datasets/Grundmann1992_Fig2_icg_ICG1.tsv">datasets/Grundmann1992_Fig2_icg_ICG1.tsv</a></td></tr>
+      <tr><td class="mono">Fig2_icg_ICG2</td><td><a href="datasets/Grundmann1992_Fig2_icg_ICG2.tsv">datasets/Grundmann1992_Fig2_icg_ICG2.tsv</a></td></tr>
       <tr><td class="mono">Tab1_thalf</td><td><a href="datasets/Grundmann1992_Tab1_thalf.tsv">datasets/Grundmann1992_Tab1_thalf.tsv</a></td></tr>
       <tr><td class="mono">Tab1_clearance</td><td><a href="datasets/Grundmann1992_Tab1_clearance.tsv">datasets/Grundmann1992_Tab1_clearance.tsv</a></td></tr>
       <tr><td class="mono">Tab1_hbf</td><td><a href="datasets/Grundmann1992_Tab1_hbf.tsv">datasets/Grundmann1992_Tab1_hbf.tsv</a></td></tr>
@@ -252,31 +252,28 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig1</span>
       <span class="exp">
-<a href="Grundmann1992_fig1.svg">svg</a>      </span>
+<a href="Grundmann1992_fig1.svg">svg</a><a href="Grundmann1992_fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Grundmann1992_fig1.svg" alt="fig1">
-    </figure>
+    <figure data-figure="fig1">
+  <img loading="lazy" src="Grundmann1992_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (venous plasma)","legend":"Sim: ICG (venous plasma)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0236016,0.0485351,0.075709,0.104574,0.135656,0.171646,0.190499,0.212635,0.234771,0.247069,0.259366,0.266745,0.276583,0.29626,0.341818,0.541378,0.600507,0.655941,0.718895,0.780111,0.846891,0.919236,1.01384,1.12283,1.24858,1.40787,1.62589,1.86489,2.12372,2.37039,2.65583,2.9734,3.28125,3.59099,3.87994,4.21846,4.55699,4.89552,5.23405,5.43717,5.64028,5.94725,6.15189,6.35653,6.66349,6.86814,7.07278,7.27742,7.48206,7.68671,7.89135,8.19831,8.6076,9.01688,9.42616,9.83545,10.2447,10.654,11.0633,11.4726,11.9842,12.4958,13.0074,13.519,14.0306,14.6445,15.2074,15.8218,16.4361,17.0504,17.6648,18.2791,19.0471,19.814977972348437,20.7365,21.658,22.5795,23.6546,24.7297,25.9584,27.1871,30.0],"y":[0.0,2.72964,4.97341,6.81828,8.23832,9.29008,10.049,10.2981,10.4901,10.59501812217299,10.6227,10.632048183903619,10.6299,10.6189,10.5733,10.3791,9.13555,8.81096,8.54422,8.2831,8.06661,7.8652,7.6792,7.47295,7.27021,7.06436,6.82748,6.52581,6.21312,5.8916,5.60083,5.28271,4.95074,4.64971,4.36615,4.118,3.84606,3.59307,3.35769,3.1387,3.01468,2.89591,2.72589,2.61856,2.51579,2.36979,2.27761,2.18935,2.10483,2.02391,1.94642,1.87222,1.76677,1.63641,1.51683,1.40713,1.30649,1.21412,1.12934,1.05151,0.980044,0.89884,0.825791,0.760048,0.700848,0.64751,0.590387,0.54386,0.498693,0.458681,0.423187,0.391653,0.36359,0.332747,0.305944,0.278259,0.254637,0.234358,0.214141,0.196917,0.180137,0.165791,0.139456]},{"id":"e1","kind":"curve","label":"Grundmann 1992 bolus 1","legend":"Grundmann 1992 bolus 1","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffffff","edge":"#000000","edge_width":1.0}},"x":[1.9553828,3.92946,5.91066,7.94072,9.91493,11.9264,13.947989],"y":[6.689062690875574,4.52966,3.08068,1.88368,1.32492,0.874224,0.7562828681808867]},{"id":"e2","kind":"curve","label":"Grundmann 1992 bolus 2","legend":"Grundmann 1992 bolus 2","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[1.9750153,3.913501,5.91066,7.88967,9.90215,11.9391,13.93521],"y":[5.807882170874495,4.94324,3.08068,1.91046,1.33387,0.874273,0.7652249502438776]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl</span>
       <span class="exp">
-<a href="Grundmann1992_fig_cl.svg">svg</a>      </span>
+<a href="Grundmann1992_fig_cl.svg">svg</a><a href="Grundmann1992_fig_cl.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Grundmann1992_fig_cl.svg" alt="fig_cl">
-    </figure>
+    <figure data-figure="fig_cl">
+  <img loading="lazy" src="Grundmann1992_fig_cl.svg" alt="fig_cl" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Hepatic blood flow [l/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","min":0.0,"max":1200.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Blood flow scan","legend":"Blood flow scan","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1434375,0.286875,0.430312,0.57375,0.717188,0.860625,1.00406,1.1475,1.29094,1.43437,1.57781,1.72125,1.86469,2.00812,2.15156,2.295,2.43844,2.58188,2.72531,2.86875],"y":[77.14199565219869,150.751,221.001,288.137,352.298,413.773,472.939,530.084,585.389,638.824,691.633,743.522,795.125,846.556,897.563,949.983,1004.73,1058.84,1114.05,1168.7949787179032]},{"id":"e1","kind":"curve","label":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","legend":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[1.3],"y":[762.0],"xerr":[0.3],"yerr":[178.0],"error_width":1.5}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_thalf</span>
       <span class="exp">
-<a href="Grundmann1992_fig_thalf.svg">svg</a>      </span>
+<a href="Grundmann1992_fig_thalf.svg">svg</a><a href="Grundmann1992_fig_thalf.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Grundmann1992_fig_thalf.svg" alt="fig_thalf">
-    </figure>
+    <figure data-figure="fig_thalf">
+  <img loading="lazy" src="Grundmann1992_fig_thalf.svg" alt="fig_thalf" width="432" height="432">  <script type="application/json" data-figure-spec="fig_thalf">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Hepatic blood flow [l/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Blood flow scan","legend":"Blood flow scan","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1434375,0.286875,0.430312,0.57375,0.717188,0.860625,1.00406,1.1475,1.29094,1.43437,1.57781,1.72125,1.86469,2.00812,2.15156,2.295,2.43844,2.58188,2.72531,2.86875],"y":[28.358242261788757,14.5193,9.92046,7.63124,6.26973,5.37265,4.7391,4.27286,3.91765,3.65687,3.4429,3.27287,3.1345030569987355,3.02947,2.93818,2.87003,2.80977,2.76252,2.72526,2.696374507136975]},{"id":"e1","kind":"curve","label":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","legend":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[1.3],"y":[3.3],"xerr":[0.3],"yerr":[0.5],"error_width":1.5}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -284,7 +281,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py">Grundmann1992.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py">Grundmann1992.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Grundmann1992.&#34;&#34;&#34;
 
 from typing import ClassVar, override
@@ -305,12 +302,12 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class Grundmann1992(ICGSimulationExperiment):
@@ -337,16 +334,17 @@ class Grundmann1992(ICGSimulationExperiment):
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
         dsets = {}
-        fig_id = &#34;Fig2A&#34;
-        for substance, df in self.load_dataframes_by_substance(fig_id).items():
-            dset = DataSet.from_df(df, self.ureg)
-            if substance == &#34;indocyanine green&#34;:
-                dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.icg)
-            for intervention in df.intervention.unique():
-                intervention_type = &#34;ICG1&#34; if &#34;ICG1&#34; in intervention else &#34;ICG2&#34;
-                dsets[self.to_sid(f&#34;{fig_id}_{substance} {intervention_type}&#34;)] = dset[
-                    dset.intervention == intervention
-                ]
+        # Fig 2: the plasma concentration of the two boli (the cardiac output
+        # of the figure is not used)
+        fig_id = &#34;Fig2&#34;
+        df = self.load_dataframe(fig_id)
+        df = df[df.substance == &#34;indocyanine green&#34;]
+        dset = DataSet.from_df(df, self.ureg)
+        dset.unit_conversion(&#34;mean&#34;, 1 / self.Mr.icg)
+        for intervention in [&#34;ICG1&#34;, &#34;ICG2&#34;]:
+            dsets[f&#34;{fig_id}_icg_{intervention}&#34;] = dset[
+                dset.intervention == intervention
+            ]
 
         tab_id = &#34;Tab1&#34;
         df = self.load_dataframe(tab_id)
@@ -382,7 +380,7 @@ class Grundmann1992(ICGSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=self.to_sid(f&#34;Fig2A_indocyanine green ICG{k}&#34;),
+                    dataset=f&#34;Fig2_icg_ICG{k}&#34;,
                     xid=&#34;time&#34;,
                     yid=&#34;mean&#34;,
                 ),
@@ -410,7 +408,7 @@ class Grundmann1992(ICGSimulationExperiment):
         return {&#34;fig1&#34;: self._figure_icg()}
 
     @override
-    def figures_mpl(self) -&gt; dict[str, FigureMPL]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(
             scans=[&#34;scan_bloodflow&#34;], window=self.window
         )
@@ -435,7 +433,7 @@ class Grundmann1992(ICGSimulationExperiment):
         # (open squares, filled squares as in the figure of the study)
         for k, fill in [(1, &#34;white&#34;), (2, &#34;black&#34;)]:
             plots[0].add_data(
-                dataset=self.to_sid(f&#34;Fig2A_indocyanine green ICG{k}&#34;),
+                dataset=f&#34;Fig2_icg_ICG{k}&#34;,
                 xid=&#34;time&#34;,
                 yid=&#34;mean&#34;,
                 color=&#34;black&#34;,
@@ -445,7 +443,7 @@ class Grundmann1992(ICGSimulationExperiment):
             )
         return fig
 
-    def _figures_pk_vs_bloodflow(self) -&gt; dict[str, FigureMPL]:
+    def _figures_pk_vs_bloodflow(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Figures of the clearance and the half-life against the blood flow.
 
         The model is the scan of the hepatic blood flow `Qh`; the data is at the
@@ -456,37 +454,38 @@ class Grundmann1992(ICGSimulationExperiment):
         df = self.pk_dfs[&#34;scan_bloodflow&#34;]
         x = self.scan_values(xres, &#34;Qh&#34;, self.unit_bloodflow)
 
-        figures: dict[str, FigureMPL] = {}
+        figures: dict[str, Chart] = {}
         for fig_key, pk_key, data_key in [
             (&#34;fig_cl&#34;, &#34;cl_kel&#34;, &#34;clearance&#34;),
             (&#34;fig_thalf&#34;, &#34;thalf_kel&#34;, &#34;thalf&#34;),
         ]:
-            f, ax = base_figure()
             unit = self.pk_units[pk_key]
+            chart, plot = base_chart(
+                x=ChartAxis(label=f&#34;Hepatic blood flow [{self.unit_bloodflow}]&#34;),
+                y=ChartAxis(
+                    label=f&#34;{self.pk_labels[pk_key]} [{unit}]&#34;,
+                    min=0,
+                    max=1200 if pk_key == &#34;cl_kel&#34; else None,
+                ),
+            )
             self.plot_pk(
-                ax, x, df, pk_key, unit, color=&#34;black&#34;, label=&#34;Blood flow scan&#34;
+                plot, x, df, pk_key, unit, color=&#34;black&#34;, label=&#34;Blood flow scan&#34;
             )
-            ax.set_xlabel(
-                f&#34;Hepatic blood flow [{self.unit_bloodflow}]&#34;, fontdict=self.font
-            )
-            ax.set_ylabel(f&#34;{self.pk_labels[pk_key]} [{unit}]&#34;, fontdict=self.font)
 
             # data
             xdset = self._datasets[&#34;Tab1_hbf&#34;]
             ydset = self._datasets[self.to_sid(f&#34;Tab1_{data_key}&#34;)]
-            ax.errorbar(
+            errorbar(
+                plot,
                 xdset.get_quantity(&#34;mean&#34;).magnitude,
                 ydset.get_quantity(&#34;mean&#34;).to(unit).magnitude,
                 yerr=Q(ydset[&#34;mean_sd&#34;].values, ydset.uinfo[&#34;mean&#34;]).to(unit).magnitude,
                 xerr=Q(xdset[&#34;mean_sd&#34;].values, xdset.uinfo[&#34;mean&#34;]).magnitude,
-                marker=&#34;s&#34;,
-                linestyle=&#34;&#34;,
+                marker=&#34;square&#34;,
                 color=&#34;black&#34;,
                 label=&#34;Grundmann 1992 (n=40)\nat CL/(1 - Hct)&#34;,
             )
-            ax.set_ylim(bottom=0, top=1200 if pk_key == &#34;cl_kel&#34; else None)
-            ax.legend(fontsize=self.legend_font_size)
-            figures[fig_key] = f
+            figures[fig_key] = chart
         return figures
 
 
@@ -499,11 +498,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py">Grundmann1992.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Grundmann1992.py">Grundmann1992.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -617,14 +615,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

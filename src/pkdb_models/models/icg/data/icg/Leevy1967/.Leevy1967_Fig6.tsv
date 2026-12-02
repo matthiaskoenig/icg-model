@@ -1,46 +1,46 @@
-study	individual	measurement	substance	tissue	x_intervention	y_intervention	x	y	x_unit	y_unit	group
-Leevy1967	Fig6_Control1	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	19.965408	28.660439	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control2	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	20.700293	25.09918	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control3	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	21.127758	30.09739	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control4	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	21.849491	30.799953	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control5	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	22.502604	30.061092	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control6	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	23.514826	25.578463	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control7	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	24.323797	24.746939	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control8	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	25.48172	32.502876	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control9	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	26.117386	27.65369	percent/min	percent/min	Controls
-Leevy1967	Fig6_Control10	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	26.497196	28.787096	percent/min	percent/min	Controls
-Leevy1967	Fig6_Cirrhosis1	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	2.809847	14.098822	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis2	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	2.9132307	9.006416	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis3	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	3.6382182	10.475831	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis4	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	4.4481	9.859027	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis5	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	4.662419	16.177116	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis6	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	6.2689013	11.8147545	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis7	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	6.8670683	12.855244	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis8	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.0309978	22.026278	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis9	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.535416	15.705248	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis10	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.8963475	12.390915	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis11	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	8.127072	15.212034	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis12	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	9.482517	10.605302	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Cirrhosis13	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	10.392788	18.914394	percent/min	percent/min	Cirrhosis
-Leevy1967	Fig6_Hep_ac1	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.026725	13.811093	percent/min	percent/min	Hepatitis_ac
-Leevy1967	Fig6_Hep_ac2	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	6.3432393	16.234295	percent/min	percent/min	Hepatitis_ac
-Leevy1967	Fig6_Hep_ac3	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.6411757	16.53854	percent/min	percent/min	Hepatitis_ac
-Leevy1967	Fig6_Hep_ac4	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	8.214253	19.43026	percent/min	percent/min	Hepatitis_ac
-Leevy1967	Fig6_Hep_ac5	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	9.323615	19.632421	percent/min	percent/min	Hepatitis_ac
-Leevy1967	Fig6_Hep_rec1	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	9.988134	25.253017	percent/min	percent/min	Hepatitis_rec
-Leevy1967	Fig6_Hep_rec2	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	14.186937	23.066435	percent/min	percent/min	Hepatitis_rec
-Leevy1967	Fig6_Hep_rec3	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	14.75377	23.762556	percent/min	percent/min	Hepatitis_rec
-Leevy1967	Fig6_Hep_rec4	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	15.798387	23.267223	percent/min	percent/min	Hepatitis_rec
-Leevy1967	Fig6_Hep_rec5	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	14.633792	25.712261	percent/min	percent/min	Hepatitis_rec
-Leevy1967	Fig6_Hep_rec6	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	9.838395	31.450396	percent/min	percent/min	Hepatitis_rec
-Leevy1967	Fig6_Fat1	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	8.659267	16.520155	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat2	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	9.574756	18.079893	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat3	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	5.2676616	19.942406	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat4	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	8.0227375	20.357767	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat5	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.056918	21.098902	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat6	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	8.431031	20.66243	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat7	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	12.976147	16.498085	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat8	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	11.566871	22.088116	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat9	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	7.047491	25.209381	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat10	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	12.007131	28.404886	percent/min	percent/min	Fatty_liver
-Leevy1967	Fig6_Fat11	pdr	indocyanine green	plasma	ICG5.0	ICG0.5	19.234028	28.521313	percent/min	percent/min	Fatty_liver
+study	individual	group	count	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Leevy1967	Fig6_Control1	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	28.660439	28.660439	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	19.965408	19.965408	percent/min	NA
+Leevy1967	Fig6_Control2	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	25.09918	25.09918	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	20.700293	20.700293	percent/min	NA
+Leevy1967	Fig6_Control3	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	30.09739	30.09739	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	21.127758	21.127758	percent/min	NA
+Leevy1967	Fig6_Control4	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	30.799953	30.799953	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	21.849491	21.849491	percent/min	NA
+Leevy1967	Fig6_Control5	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	30.061092	30.061092	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	22.502604	22.502604	percent/min	NA
+Leevy1967	Fig6_Control6	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	25.578463	25.578463	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	23.514826	23.514826	percent/min	NA
+Leevy1967	Fig6_Control7	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	24.746939	24.746939	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	24.323797	24.323797	percent/min	NA
+Leevy1967	Fig6_Control8	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	32.502876	32.502876	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	25.48172	25.48172	percent/min	NA
+Leevy1967	Fig6_Control9	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	27.65369	27.65369	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	26.117386	26.117386	percent/min	NA
+Leevy1967	Fig6_Control10	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	28.787096	28.787096	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	26.497196	26.497196	percent/min	NA
+Leevy1967	Fig6_Cirrhosis1	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	14.098822	14.098822	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	2.809847	2.809847	percent/min	NA
+Leevy1967	Fig6_Cirrhosis2	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	9.006416	9.006416	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	2.9132307	2.9132307	percent/min	NA
+Leevy1967	Fig6_Cirrhosis3	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	10.475831	10.475831	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	3.6382182	3.6382182	percent/min	NA
+Leevy1967	Fig6_Cirrhosis4	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	9.859027	9.859027	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	4.4481	4.4481	percent/min	NA
+Leevy1967	Fig6_Cirrhosis5	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	16.177116	16.177116	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	4.662419	4.662419	percent/min	NA
+Leevy1967	Fig6_Cirrhosis6	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	11.8147545	11.8147545	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	6.2689013	6.2689013	percent/min	NA
+Leevy1967	Fig6_Cirrhosis7	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	12.855244	12.855244	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	6.8670683	6.8670683	percent/min	NA
+Leevy1967	Fig6_Cirrhosis8	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	22.026278	22.026278	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.0309978	7.0309978	percent/min	NA
+Leevy1967	Fig6_Cirrhosis9	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	15.705248	15.705248	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.535416	7.535416	percent/min	NA
+Leevy1967	Fig6_Cirrhosis10	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	12.390915	12.390915	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.8963475	7.8963475	percent/min	NA
+Leevy1967	Fig6_Cirrhosis11	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	15.212034	15.212034	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	8.127072	8.127072	percent/min	NA
+Leevy1967	Fig6_Cirrhosis12	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	10.605302	10.605302	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	9.482517	9.482517	percent/min	NA
+Leevy1967	Fig6_Cirrhosis13	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	18.914394	18.914394	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	10.392788	10.392788	percent/min	NA
+Leevy1967	Fig6_Fat1	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	16.520155	16.520155	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	8.659267	8.659267	percent/min	NA
+Leevy1967	Fig6_Fat2	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	18.079893	18.079893	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	9.574756	9.574756	percent/min	NA
+Leevy1967	Fig6_Fat3	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	19.942406	19.942406	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	5.2676616	5.2676616	percent/min	NA
+Leevy1967	Fig6_Fat4	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	20.357767	20.357767	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	8.0227375	8.0227375	percent/min	NA
+Leevy1967	Fig6_Fat5	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	21.098902	21.098902	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.056918	7.056918	percent/min	NA
+Leevy1967	Fig6_Fat6	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	20.66243	20.66243	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	8.431031	8.431031	percent/min	NA
+Leevy1967	Fig6_Fat7	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	16.498085	16.498085	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	12.976147	12.976147	percent/min	NA
+Leevy1967	Fig6_Fat8	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	22.088116	22.088116	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	11.566871	11.566871	percent/min	NA
+Leevy1967	Fig6_Fat9	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	25.209381	25.209381	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.047491	7.047491	percent/min	NA
+Leevy1967	Fig6_Fat10	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	28.404886	28.404886	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	12.007131	12.007131	percent/min	NA
+Leevy1967	Fig6_Fat11	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	28.521313	28.521313	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	19.234028	19.234028	percent/min	NA
+Leevy1967	Fig6_Hep_ac1	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	13.811093	13.811093	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.026725	7.026725	percent/min	NA
+Leevy1967	Fig6_Hep_ac2	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	16.234295	16.234295	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	6.3432393	6.3432393	percent/min	NA
+Leevy1967	Fig6_Hep_ac3	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	16.53854	16.53854	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	7.6411757	7.6411757	percent/min	NA
+Leevy1967	Fig6_Hep_ac4	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	19.43026	19.43026	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	8.214253	8.214253	percent/min	NA
+Leevy1967	Fig6_Hep_ac5	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	19.632421	19.632421	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	9.323615	9.323615	percent/min	NA
+Leevy1967	Fig6_Hep_rec1	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	25.253017	25.253017	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	9.988134	9.988134	percent/min	NA
+Leevy1967	Fig6_Hep_rec2	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	23.066435	23.066435	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	14.186937	14.186937	percent/min	NA
+Leevy1967	Fig6_Hep_rec3	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	23.762556	23.762556	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	14.75377	14.75377	percent/min	NA
+Leevy1967	Fig6_Hep_rec4	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	23.267223	23.267223	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	15.798387	15.798387	percent/min	NA
+Leevy1967	Fig6_Hep_rec5	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	25.712261	25.712261	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	14.633792	14.633792	percent/min	NA
+Leevy1967	Fig6_Hep_rec6	NA	1	ICG0.5,ICG5.0	pdr_correlation	NA	NA	pdr	indocyanine green	plasma	NA	pdr_correlation_x	31.450396	31.450396	percent/min	pdr	indocyanine green	plasma	NA	pdr_correlation_y	9.838395	9.838395	percent/min	NA

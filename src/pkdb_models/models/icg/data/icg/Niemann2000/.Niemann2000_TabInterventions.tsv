@@ -1,0 +1,5 @@
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Niemann2000	APY	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	antipyrine	50.0	mg	antipyrine (INN, phenazone; 50 mg in 1 mL diluent)
+Niemann2000	FEN	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	fentanyl	250.0	microg	fentanyl (250 μg in 5 mL diluent or 350 μg in 7 mL diluent)
+Niemann2000	ICG	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	10.0	mg	Indocyanine green (Cardio-Green; Hynson, Westcott, and Dunning; Baltimore, Md; 10 mg in 2 mL diluent)
+Niemann2000	PROP	-20.0	NA	min	NA	NA	iv	clamp infusion	qualitative dosing	solution	propanolol	NA	NA	designed to attain a therapeutic target plasma concentration of 20 ng/mL.

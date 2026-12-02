@@ -1,14 +1,14 @@
-study	individual	intervention	measurement	tissue	substance	value	label	group	value_unit
-Anzai2020	W1	ICG	kel	plasma	indocyanine green	0.1484192	Fig1_kel	wildtype	1/min
-Anzai2020	W2	ICG	kel	plasma	indocyanine green	0.15462975	Fig1_kel	wildtype	1/min
-Anzai2020	W3	ICG	kel	plasma	indocyanine green	0.16231982	Fig1_kel	wildtype	1/min
-Anzai2020	W4	ICG	kel	plasma	indocyanine green	0.16333511	Fig1_kel	wildtype	1/min
-Anzai2020	W5	ICG	kel	plasma	indocyanine green	0.17607255	Fig1_kel	wildtype	1/min
-Anzai2020	W6	ICG	kel	plasma	indocyanine green	0.17926635	Fig1_kel	wildtype	1/min
-Anzai2020	W7	ICG	kel	plasma	indocyanine green	0.18427514	Fig1_kel	wildtype	1/min
-Anzai2020	W8	ICG	kel	plasma	indocyanine green	0.18931277	Fig1_kel	wildtype	1/min
-Anzai2020	W9	ICG	kel	plasma	indocyanine green	0.21125837	Fig1_kel	wildtype	1/min
-Anzai2020	W10	ICG	kel	plasma	indocyanine green	0.21111019	Fig1_kel	wildtype	1/min
-Anzai2020	W11	ICG	kel	plasma	indocyanine green	0.217134	Fig1_kel	wildtype	1/min
-Anzai2020	W12	ICG	kel	plasma	indocyanine green	0.238084	Fig1_kel	wildtype	1/min
-Anzai2020	W13	ICG	kel	plasma	indocyanine green	0.23941451	Fig1_kel	wildtype	1/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Anzai2020	wildtype	W1	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W1			0.1484192	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W2	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W2			0.15462975	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W3	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W3			0.16231982	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W4	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W4			0.16333511	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W5	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W5			0.17607255	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W6	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W6			0.17926635	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W7	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W7			0.18427514	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W8	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W8			0.18931277	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W9	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W9			0.21125837	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W10	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W10			0.21111019	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W11	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W11			0.217134	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W12	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W12			0.238084	1/min				1/min		1/min					1/min		dimensionless		
+Anzai2020	wildtype	W13	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_W13			0.23941451	1/min				1/min		1/min					1/min		dimensionless		

@@ -30,11 +30,11 @@ A data point is weighted with the inverse of its coefficient of variation, $w^{p
 
 The optimizer searched the parameters in log10 space within their bounds; bounds, values and intervals are given in the units of the fit parameters, the units of the table of the parameters.
 
-The objective was minimized in 3 runs with differential evolution \cite{Storn1997} of SciPy \cite{Virtanen2020} within the bounds of the parameters, with the strategy \texttt{best1bin}, a population of 15 times the number of parameters, at most 1000 generations, the relative tolerance 0.01 of convergence, the recombination constant 0.7 and a mutation dithered between 0.5 and 1. The initial population of a run was drawn by latin hypercube sampling \cite{McKay1979}, with a seed of every run derived from the seed 1234 of the fit. The best member of the final population was polished with the L-BFGS-B method of SciPy.
+The objective was minimized in 3 runs with differential evolution \cite{Storn1997} of SciPy \cite{Virtanen2020}, within the bounds of the parameters, with the strategy \texttt{best1bin}, a population of 15 times the number of parameters, at most 1000 generations, the relative tolerance 0.01 of convergence, the recombination constant 0.7 and a mutation dithered between 0.5 and 1. The best member of the population was updated after every trial vector. The initial population of a run was drawn by latin hypercube sampling \cite{McKay1979}, with a seed of every run derived from the seed 1234 of the fit. The best member of the final population was polished with the L-BFGS-B method of SciPy.
 
 The convergence of the runs was assessed from the traces of their cost and the waterfall plot of their final costs, and the parameter set with the lowest cost was used.
 
-The models were simulated with libRoadRunner \cite{Welsh2023} and its integrator CVODE \cite{Hindmarsh2005} with the relative tolerance $10^{-7}$ and the absolute tolerances $10^{-12}$ of an amount, $10^{-12}$ of a concentration and $10^{-6}$ of the other states, which for a species in a concentration is multiplied by the initial volume of its compartment. It ran with the variable step size of libRoadRunner, i.e. with an output at every step of the integrator. A data point at the time of a change after the start of a simulation, e.g. a dose or the reset of a collection, was compared with the state before the change, except the first data point of a curve with data at later times, which starts a collection and was compared with the state after the change.
+The models were simulated with sbmlsim-core and its integrator CVODE \cite{Hindmarsh2005} with the relative tolerance $10^{-7}$ and the absolute tolerances $10^{-12}$ of an amount, $10^{-12}$ of a concentration and $10^{-6}$ of the other states, which for a species in a concentration is multiplied by the initial volume of its compartment. A data point at the time of a change after the start of a simulation, e.g. a dose or the reset of a collection, was compared with the state before the change, except the first data point of a curve with data at later times, which starts a collection and was compared with the state after the change.
 
 \subsection{Goodness of fit}
 
@@ -72,7 +72,7 @@ The identifiability of the parameters was analysed with the profile likelihood \
 \mathrm{PL}(p_j) = \min_{p_{l \neq j}} F(\vec{p})
 \end{equation}
 
-At every point of a scan the other parameters were re-optimized from the previous point with the least squares optimizer of SciPy with the relative step 0.05. A scan ran from the optimum in both directions in the space of the optimizer, with steps in decades of the parameter, starting at 0.1. A step which raised the objective by more than 0.2 of the distance between the objective at the optimum and the threshold was reduced by the factor 2 and repeated, down to 0.01, and the step after one which raised it by less than that divided by the factor was enlarged by the factor, up to 1. A scan stopped at the threshold, at the bound of the parameter, at a point which failed or after 50 points.
+At every point of a scan the other parameters were re-optimized from the previous point with the least squares optimizer of SciPy, which sbmlsim-core runs with the relative step 0.05. A scan ran from the optimum in both directions in the space of the optimizer, with steps in decades of the parameter, starting at the scale of its parameter, $\sqrt{2 \Delta F_{\max}}\, \mathrm{SE}_j$ with the standard error of the Fisher information at the optimum and the largest rise of a step $\Delta F_{\max}$, or at 0.1 without a standard error. A step which raised the objective by more than 0.2 of the distance between the objective at the optimum and the threshold, $\Delta F_{\max}$, was reduced by the curvature its rise $\Delta F$ gives, to $h \sqrt{\Delta F_{\max} / (2 \Delta F)}$, and repeated, down to 0.01, and the step after one which raised it by less than that divided by the factor 2 was enlarged by the factor, up to 1. A scan stopped at the threshold, at the bound of the parameter, at a point which failed or after 50 points.
 
 The confidence intervals are the values at which the profile crosses the threshold of the likelihood ratio test
 
@@ -92,7 +92,7 @@ with the number $n$ of data points of the training data and the number $n_p$ of 
 
 \subsection{Provenance}
 
-The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sbmlsim 0.10.0 \cite{Koenig2026_sbmlsim}, libRoadRunner 2.10.0 \cite{Welsh2023}, SciPy 1.18.1 \cite{Virtanen2020}, NumPy 2.5.3 \cite{Harris2020} and Python 3.14.4 (seed 1234). The models and data were those of commit \texttt{4dd2aa394d4f4f06a355551073bdbe13a71be564} of \texttt{/home/mkoenig/git/pkdb\_models-icg}; their SHA-256 checksums are listed in Table~\ref{tab:checksums:PK_20261020_010006__506c2}.
+The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sbmlsim 0.10.0 \cite{Koenig2026_sbmlsim}, sbmlsim-core not recorded, libRoadRunner 2.10.0 \cite{Welsh2023}, SciPy 1.18.1 \cite{Virtanen2020}, NumPy 2.5.3 \cite{Harris2020} and Python 3.14.4 (seed 1234). The models and data were those of commit \texttt{4dd2aa394d4f4f06a355551073bdbe13a71be564} of \texttt{/home/mkoenig/git/pkdb\_models-icg}; their SHA-256 checksums are listed in Table~\ref{tab:checksums:PK_20261020_010006__506c2}.
 
 \begin{longtable}{ll}
 \caption{SHA-256 checksums of the models and data of the fit PK\_20261020\_010006\_\_506c2, their first 12 characters; the full checksums are in the provenance of the result (optimization\_result.json).}\label{tab:checksums:PK_20261020_010006__506c2} \\
@@ -484,9 +484,9 @@ Kind & n & cost & MSE & RMSE & NRMSE & RMSE\_w & R\ensuremath{^{2}} & 2-fold [\%
 \endhead
 \bottomrule
 \endlastfoot
-training & 93 & 14.1 & 0.000174 & 0.0132 & 0.352 & 0.551 & 0.995 & 82.8 & -795.2 & -782.5 \\
-validation & 48 & - & 0.00124 & 0.0352 & 0.584 & 1.04 & 0.981 & 82.6 & -311.2 & -301.8 \\
-outlier & 32 & - & 2.76e-07 & 0.000525 & 0.347 & 0.919 & 0.221 & 96.9 & -473.3 & -466.0 \\
+training & 93 & 14.1 & 0.000175 & 0.0132 & 0.352 & 0.551 & 0.995 & 82.8 & -794.3 & -781.7 \\
+validation & 48 & - & 0.00122 & 0.0349 & 0.584 & 1.03 & 0.981 & 82.6 & -312.2 & -302.8 \\
+outlier & 32 & - & 9.27e-07 & 0.000963 & 11.3 & 4.09 & -1.12 & 0.0 & -434.5 & -427.2 \\
 \end{longtable}
 
 \subsection{Figures}
@@ -508,7 +508,7 @@ outlier & 32 & - & 2.76e-07 & 0.000525 & 0.347 & 0.919 & 0.221 & 96.9 & -473.3 &
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{plots/goodness_of_fit.png}
-\caption{Prediction against the measured data points, per kind of fit mapping, with the agreement of the training data, the lines of twofold and the metrics of the panel, fit PK\_20261020\_010006\_\_506c2. Within twofold of the data are 77 of the 93 training data points (82.8\%), 38 of the 46 validation data points (82.6\%) and 31 of the 32 outlier data points (96.9\%); only the data points with a positive value and prediction are counted. Prediction against measurement, one point per data point, with a panel per kind of fit mapping. The points scatter around the diagonal when the model describes the data; a systematic deviation from it is a systematic error of the model. The band is the agreement of the training data, i.e. the same band the Bland-Altman plot draws, here as lines parallel to the diagonal. The dark red dotted lines are twofold, prediction = 2 x measurement and prediction = measurement / 2; the caption states the points between them of every kind. A point which is zero or negative is not drawn on the logarithmic axes and not counted, the title of a panel then states the points drawn of all. The validation panel shows how the fit describes data it was not fitted on, the outlier panel the data the fit dropped. The box of a panel carries its R\ensuremath{^{2}}, its normalized RMSE, the RMSE of the residuals of the cost, its fold errors GMFE and AFE and the percentages of its points within twofold and within two standard deviations of the data.}
+\caption{Prediction against the measured data points, per kind of fit mapping, with the agreement of the training data, the lines of twofold and the metrics of the panel, fit PK\_20261020\_010006\_\_506c2. Within twofold of the data are 77 of the 93 training data points (82.8\%), 38 of the 46 validation data points (82.6\%) and 0 of the 32 outlier data points (0.0\%); only the data points with a positive value and prediction are counted. Prediction against measurement, one point per data point, with a panel per kind of fit mapping. The points scatter around the diagonal when the model describes the data; a systematic deviation from it is a systematic error of the model. The band is the agreement of the training data, i.e. the same band the Bland-Altman plot draws, here as lines parallel to the diagonal. The dark red dotted lines are twofold, prediction = 2 x measurement and prediction = measurement / 2; the caption states the points between them of every kind. A point which is zero or negative is not drawn on the logarithmic axes and not counted, the title of a panel then states the points drawn of all. The validation panel shows how the fit describes data it was not fitted on, the outlier panel the data the fit dropped. The box of a panel carries its R\ensuremath{^{2}}, its normalized RMSE, the RMSE of the residuals of the cost, its fold errors GMFE and AFE and the percentages of its points within twofold and within two standard deviations of the data.}
 \label{fig:goodness_of_fit:PK_20261020_010006__506c2}
 \end{figure}
 

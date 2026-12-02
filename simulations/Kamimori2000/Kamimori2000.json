@@ -1,8 +1,9 @@
 {
   "experiment_id": "Kamimori2000",
-  "base_path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg",
+  "engine": "core",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -11,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.2.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -633,7 +634,7 @@
             },
             "yaxis": {
               "sid": "Fig2A__plot0_yaxis",
-              "name": "ICG [\u00b5mol/l]",
+              "name": "ICG [\u03bcmol/l]",
               "label": "ICG",
               "unit": "\u00b5mol/l",
               "scale": "LINEAR",
@@ -678,15 +679,17 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2A__plot0_curve1",
-                "name": "Kamimori 2000 follicular\u00b1SD",
-                "x": "Fig2A_indocyanine_green_Follicular__time",
-                "y": "Fig2A_indocyanine_green_Follicular__mean",
+                "name": "Kamimori 2000 follicular \u00b1 SD",
+                "x": "Fig2_icg_Follicular__time",
+                "y": "Fig2_icg_Follicular__mean",
                 "xerr": null,
-                "yerr": "Fig2A_indocyanine_green_Follicular__mean_sd",
+                "yerr": "Fig2_icg_Follicular__mean_sd",
                 "over": [],
                 "yaxis_position": null,
                 "style": {
@@ -710,15 +713,17 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2A__plot0_curve2",
-                "name": "Kamimori 2000 ovulatory\u00b1SD",
-                "x": "Fig2A_indocyanine_green_Ovulatory__time",
-                "y": "Fig2A_indocyanine_green_Ovulatory__mean",
+                "name": "Kamimori 2000 ovulatory \u00b1 SD",
+                "x": "Fig2_icg_Ovulatory__time",
+                "y": "Fig2_icg_Ovulatory__mean",
                 "xerr": null,
-                "yerr": "Fig2A_indocyanine_green_Ovulatory__mean_sd",
+                "yerr": "Fig2_icg_Ovulatory__mean_sd",
                 "over": [],
                 "yaxis_position": null,
                 "style": {
@@ -742,15 +747,17 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2A__plot0_curve3",
-                "name": "Kamimori 2000 luteal\u00b1SD",
-                "x": "Fig2A_indocyanine_green_Luteal__time",
-                "y": "Fig2A_indocyanine_green_Luteal__mean",
+                "name": "Kamimori 2000 luteal \u00b1 SD",
+                "x": "Fig2_icg_Luteal__time",
+                "y": "Fig2_icg_Luteal__mean",
                 "xerr": null,
-                "yerr": "Fig2A_indocyanine_green_Luteal__mean_sd",
+                "yerr": "Fig2_icg_Luteal__mean_sd",
                 "over": [],
                 "yaxis_position": null,
                 "style": {
@@ -774,18 +781,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

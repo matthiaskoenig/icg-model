@@ -1,107 +1,115 @@
-study	subject	intervention	tissue	substance	measurement	value	unit
-Huet1983	C1	ICG	blood	indocyanine green	clearance	2.586277	ml/min/kg
-Huet1983	C2	ICG	blood	indocyanine green	clearance	4.67155	ml/min/kg
-Huet1983	C3	ICG	blood	indocyanine green	clearance	3.9424472	ml/min/kg
-Huet1983	C4	ICG	blood	indocyanine green	clearance	3.2212381	ml/min/kg
-Huet1983	C5	ICG	blood	indocyanine green	clearance	8.167706	ml/min/kg
-Huet1983	C6	ICG	blood	indocyanine green	clearance	6.986082	ml/min/kg
-Huet1983	C7	ICG	blood	indocyanine green	clearance	8.508828	ml/min/kg
-Huet1983	C8	ICG	blood	indocyanine green	clearance	3.844475	ml/min/kg
-Huet1983	C9	ICG	blood	indocyanine green	clearance	10.0297165	ml/min/kg
-Huet1983	C10	ICG	blood	indocyanine green	clearance	6.6294823	ml/min/kg
-Huet1983	C11	ICG	blood	indocyanine green	clearance	5.2331095	ml/min/kg
-Huet1983	C12	ICG	blood	indocyanine green	clearance	3.3584068	ml/min/kg
-Huet1983	C13	ICG	blood	indocyanine green	clearance	9.672188	ml/min/kg
-Huet1983	C14	ICG	blood	indocyanine green	clearance	9.234642	ml/min/kg
-Huet1983	C15	ICG	blood	indocyanine green	clearance	5.398408	ml/min/kg
-Huet1983	C16	ICG	blood	indocyanine green	clearance	3.828069	ml/min/kg
-Huet1983	C17	ICG	blood	indocyanine green	clearance	3.3052418	ml/min/kg
-Huet1983	C18	ICG	blood	indocyanine green	clearance	3.0413518	ml/min/kg
-Huet1983	C19	ICG	blood	indocyanine green	clearance	3.4727075	ml/min/kg
-Huet1983	C20	ICG	blood	indocyanine green	clearance	6.135056	ml/min/kg
-Huet1983	C21	ICG	blood	indocyanine green	clearance	7.964332	ml/min/kg
-Huet1983	C22	ICG	blood	indocyanine green	clearance	9.877651	ml/min/kg
-Huet1983	C23	ICG	blood	indocyanine green	clearance	11.923843	ml/min/kg
-Huet1983	C24	ICG	blood	indocyanine green	clearance	5.3826213	ml/min/kg
-Huet1983	C25	ICG	blood	indocyanine green	clearance	4.335109	ml/min/kg
-Huet1983	C26	ICG	blood	indocyanine green	clearance	2.8537655	ml/min/kg
-Huet1983	C27	ICG	blood	indocyanine green	clearance	9.737039	ml/min/kg
-Huet1983	C28	ICG	blood	indocyanine green	clearance	7.7294626	ml/min/kg
-Huet1983	C29	ICG	blood	indocyanine green	clearance	8.074919	ml/min/kg
-Huet1983	C30	ICG	blood	indocyanine green	clearance	10.515398	ml/min/kg
-Huet1983	C31	ICG	blood	indocyanine green	clearance	2.5821366	ml/min/kg
-Huet1983	C32	ICG	blood	indocyanine green	clearance	6.545053	ml/min/kg
-Huet1983	C33	ICG	blood	indocyanine green	clearance	10.42176	ml/min/kg
-Huet1983	C34	ICG	blood	indocyanine green	clearance	4.1867585	ml/min/kg
-Huet1983	C35	ICG	blood	indocyanine green	clearance	3.2733583	ml/min/kg
-Huet1983	C36	ICG	blood	indocyanine green	clearance	2.661536	ml/min/kg
-Huet1983	C37	ICG	blood	indocyanine green	clearance	4.3125124	ml/min/kg
-Huet1983	C38	ICG	blood	indocyanine green	clearance	2.0463085	ml/min/kg
-Huet1983	C39	ICG	blood	indocyanine green	clearance	6.1402407	ml/min/kg
-Huet1983	C40	ICG	blood	indocyanine green	clearance	4.479359	ml/min/kg
-Huet1983	C41	ICG	blood	indocyanine green	clearance	3.0008008	ml/min/kg
-Huet1983	C42	ICG	blood	indocyanine green	clearance	18.598171	ml/min/kg
-Huet1983	C43	ICG	blood	indocyanine green	clearance	3.6435008	ml/min/kg
-Huet1983	C44	ICG	blood	indocyanine green	clearance	6.64821	ml/min/kg
-Huet1983	C45	ICG	blood	indocyanine green	clearance	4.5074506	ml/min/kg
-Huet1983	C46	ICG	blood	indocyanine green	clearance	9.85962	ml/min/kg
-Huet1983	C47	ICG	blood	indocyanine green	clearance	4.13785	ml/min/kg
-Huet1983	C48	ICG	blood	indocyanine green	clearance	6.311034	ml/min/kg
-Huet1983	C49	ICG	blood	indocyanine green	clearance	6.9126415	ml/min/kg
-Huet1983	C50	ICG	blood	indocyanine green	clearance	2.3898299	ml/min/kg
-Huet1983	C51	ICG	blood	indocyanine green	clearance	3.0856173	ml/min/kg
-Huet1983	C52	ICG	blood	indocyanine green	clearance	3.4746423	ml/min/kg
-Huet1983	C53	ICG	blood	indocyanine green	clearance	8.446067	ml/min/kg
-Huet1983	C1	ICG	plasma	indocyanine green	hbf	8.030349	ml/min/kg
-Huet1983	C2	ICG	plasma	indocyanine green	hbf	9.79234	ml/min/kg
-Huet1983	C3	ICG	plasma	indocyanine green	hbf	12.71251	ml/min/kg
-Huet1983	C4	ICG	plasma	indocyanine green	hbf	13.36814	ml/min/kg
-Huet1983	C5	ICG	plasma	indocyanine green	hbf	13.040128	ml/min/kg
-Huet1983	C6	ICG	plasma	indocyanine green	hbf	14.532785	ml/min/kg
-Huet1983	C7	ICG	plasma	indocyanine green	hbf	15.176507	ml/min/kg
-Huet1983	C8	ICG	plasma	indocyanine green	hbf	15.819439	ml/min/kg
-Huet1983	C9	ICG	plasma	indocyanine green	hbf	16.353062	ml/min/kg
-Huet1983	C10	ICG	plasma	indocyanine green	hbf	16.83668	ml/min/kg
-Huet1983	C11	ICG	plasma	indocyanine green	hbf	17.438128	ml/min/kg
-Huet1983	C12	ICG	plasma	indocyanine green	hbf	17.76622	ml/min/kg
-Huet1983	C13	ICG	plasma	indocyanine green	hbf	18.923372	ml/min/kg
-Huet1983	C14	ICG	plasma	indocyanine green	hbf	19.449896	ml/min/kg
-Huet1983	C15	ICG	plasma	indocyanine green	hbf	20.01601	ml/min/kg
-Huet1983	C16	ICG	plasma	indocyanine green	hbf	20.526129	ml/min/kg
-Huet1983	C17	ICG	plasma	indocyanine green	hbf	20.518559	ml/min/kg
-Huet1983	C18	ICG	plasma	indocyanine green	hbf	21.225216	ml/min/kg
-Huet1983	C19	ICG	plasma	indocyanine green	hbf	22.474802	ml/min/kg
-Huet1983	C20	ICG	plasma	indocyanine green	hbf	21.181208	ml/min/kg
-Huet1983	C21	ICG	plasma	indocyanine green	hbf	21.385319	ml/min/kg
-Huet1983	C22	ICG	plasma	indocyanine green	hbf	22.478745	ml/min/kg
-Huet1983	C23	ICG	plasma	indocyanine green	hbf	22.952427	ml/min/kg
-Huet1983	C24	ICG	plasma	indocyanine green	hbf	24.54509	ml/min/kg
-Huet1983	C25	ICG	plasma	indocyanine green	hbf	25.062778	ml/min/kg
-Huet1983	C26	ICG	plasma	indocyanine green	hbf	25.041327	ml/min/kg
-Huet1983	C27	ICG	plasma	indocyanine green	hbf	25.318626	ml/min/kg
-Huet1983	C28	ICG	plasma	indocyanine green	hbf	26.266464	ml/min/kg
-Huet1983	C29	ICG	plasma	indocyanine green	hbf	27.159565	ml/min/kg
-Huet1983	C30	ICG	plasma	indocyanine green	hbf	27.017288	ml/min/kg
-Huet1983	C31	ICG	plasma	indocyanine green	hbf	27.96812	ml/min/kg
-Huet1983	C32	ICG	plasma	indocyanine green	hbf	28.55837	ml/min/kg
-Huet1983	C33	ICG	plasma	indocyanine green	hbf	28.880941	ml/min/kg
-Huet1983	C34	ICG	plasma	indocyanine green	hbf	30.122797	ml/min/kg
-Huet1983	C35	ICG	plasma	indocyanine green	hbf	29.66552	ml/min/kg
-Huet1983	C36	ICG	plasma	indocyanine green	hbf	30.18952	ml/min/kg
-Huet1983	C37	ICG	plasma	indocyanine green	hbf	31.545578	ml/min/kg
-Huet1983	C38	ICG	plasma	indocyanine green	hbf	31.69038	ml/min/kg
-Huet1983	C39	ICG	plasma	indocyanine green	hbf	32.193714	ml/min/kg
-Huet1983	C40	ICG	plasma	indocyanine green	hbf	33.679432	ml/min/kg
-Huet1983	C41	ICG	plasma	indocyanine green	hbf	32.85873	ml/min/kg
-Huet1983	C42	ICG	plasma	indocyanine green	hbf	33.173416	ml/min/kg
-Huet1983	C43	ICG	plasma	indocyanine green	hbf	35.976387	ml/min/kg
-Huet1983	C44	ICG	plasma	indocyanine green	hbf	36.46395	ml/min/kg
-Huet1983	C45	ICG	plasma	indocyanine green	hbf	38.12034	ml/min/kg
-Huet1983	C46	ICG	plasma	indocyanine green	hbf	40.151665	ml/min/kg
-Huet1983	C47	ICG	plasma	indocyanine green	hbf	44.15406	ml/min/kg
-Huet1983	C48	ICG	plasma	indocyanine green	hbf	45.6953	ml/min/kg
-Huet1983	C49	ICG	plasma	indocyanine green	hbf	48.101883	ml/min/kg
-Huet1983	C50	ICG	plasma	indocyanine green	hbf	45.638515	ml/min/kg
-Huet1983	C51	ICG	plasma	indocyanine green	hbf	58.526035	ml/min/kg
-Huet1983	C52	ICG	plasma	indocyanine green	hbf	59.41977	ml/min/kg
-Huet1983	C53	ICG	plasma	indocyanine green	hbf	70.681816	ml/min/kg
+study	individual	group	count	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	1.6373808	1.6373808	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	1.889536	1.889536	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	1.9858071	1.9858071	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	2.5751727	2.5751727	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	10.102137	10.102137	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	6.553901	6.553901	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	10.394969	10.394969	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	7.665638	7.665638	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	11.002637	11.002637	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	8.120435	8.120435	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	11.797568	11.797568	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	8.115575	8.115575	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	12.320149	12.320149	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	7.8176227	7.8176227	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	12.770049	12.770049	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	9.910923	9.910923	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	12.96293	12.96293	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	7.0276737	7.0276737	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	15.215352	15.215352	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	9.6667185	9.6667185	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	16.094553	16.094553	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	10.381861	10.381861	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	16.152603	16.152603	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	10.053998	10.053998	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	16.758633	16.758633	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	10.443302	10.443302	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	17.137257	17.137257	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	9.687719	9.687719	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	17.85775	17.85775	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	9.355806	9.355806	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	18.29934	18.29934	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	8.468836	8.468836	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	18.793364	18.793364	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	9.677595	9.677595	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	2.773365	2.773365	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	2.2756007	2.2756007	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	20.47557	20.47557	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	8.062522	8.062522	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	23.952341	23.952341	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	11.971362	11.971362	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	26.28552	26.28552	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	9.893798	9.893798	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	3.2591953	3.2591953	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	3.156902	3.156902	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	3.8693216	3.8693216	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	3.7099357	3.7099357	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	4.0418377	4.0418377	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	2.6608555	2.6608555	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	4.3510556	4.3510556	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	4.427508	4.427508	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	4.390264	4.390264	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	3.346492	3.346492	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	41.47384	41.47384	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	18.479904	18.479904	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	5.139433	5.139433	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	4.1606817	4.1606817	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	6.4929934	6.4929934	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	5.2986846	5.2986846	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	7.0262246	7.0262246	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	5.426428	5.426428	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	7.3836627	7.3836627	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	6.472268	6.472268	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	7.6617484	7.6617484	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	6.9945807	6.9945807	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	7.9642954	7.9642954	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	5.8464537	5.8464537	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	8.110711	8.110711	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	6.402322	6.402322	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	8.198959	8.198959	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	4.6332393	4.6332393	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	8.634111	8.634111	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	6.137116	6.137116	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3A_cirrhosis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_cirrhosis_x	9.157629	9.157629	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_cirrhosis_y	8.524723	8.524723	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	19.625698	19.625698	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	10.566885	10.566885	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	21.4963	21.4963	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	11.012987	11.012987	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	23.22097	23.22097	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	10.809757	10.809757	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	29.112616	29.112616	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	16.176895	16.176895	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	31.09314	31.09314	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	18.800062	18.800062	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	32.025257	32.025257	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	12.197847	12.197847	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	35.751842	35.751842	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	15.6902275	15.6902275	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	36.309643	36.309643	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	16.987621	16.987621	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	36.818165	36.818165	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	15.81515	15.81515	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	51.684376	51.684376	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	21.107004	21.107004	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	57.12107	57.12107	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	20.333559	20.333559	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3A_hepatitis	NA	NA	clearance_intrinsic	indocyanine green	blood	NA	Fig3A_hepatitis_x	68.811005	68.811005	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3A_hepatitis_y	26.388084	26.388084	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	12.71251	12.71251	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.9424472	3.9424472	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	13.040128	13.040128	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	8.167706	8.167706	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	13.36814	13.36814	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.2212381	3.2212381	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	14.532785	14.532785	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.986082	6.986082	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	15.176507	15.176507	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	8.508828	8.508828	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	15.819439	15.819439	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.844475	3.844475	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	16.353062	16.353062	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	10.0297165	10.0297165	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	16.83668	16.83668	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.6294823	6.6294823	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	17.438128	17.438128	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	5.2331095	5.2331095	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	17.76622	17.76622	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.3584068	3.3584068	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	18.923372	18.923372	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	9.672188	9.672188	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	19.449896	19.449896	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	9.234642	9.234642	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	20.01601	20.01601	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	5.398408	5.398408	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	20.518559	20.518559	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.3052418	3.3052418	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	20.526129	20.526129	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.828069	3.828069	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	21.181208	21.181208	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.135056	6.135056	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	21.225216	21.225216	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.0413518	3.0413518	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	21.385319	21.385319	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	7.964332	7.964332	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	22.474802	22.474802	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.4727075	3.4727075	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	22.478745	22.478745	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	9.877651	9.877651	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	22.952427	22.952427	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	11.923843	11.923843	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	24.54509	24.54509	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	5.3826213	5.3826213	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	25.041327	25.041327	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	2.8537655	2.8537655	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	25.062778	25.062778	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.335109	4.335109	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	25.318626	25.318626	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	9.737039	9.737039	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	26.266464	26.266464	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	7.7294626	7.7294626	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	27.017288	27.017288	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	10.515398	10.515398	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	27.159565	27.159565	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	8.074919	8.074919	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	27.96812	27.96812	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	2.5821366	2.5821366	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	28.55837	28.55837	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.545053	6.545053	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	28.880941	28.880941	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	10.42176	10.42176	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	29.66552	29.66552	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.2733583	3.2733583	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	30.122797	30.122797	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.1867585	4.1867585	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	30.18952	30.18952	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	2.661536	2.661536	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	31.545578	31.545578	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.3125124	4.3125124	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	31.69038	31.69038	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	2.0463085	2.0463085	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	32.193714	32.193714	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.1402407	6.1402407	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	32.85873	32.85873	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.0008008	3.0008008	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	33.173416	33.173416	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	18.598171	18.598171	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	33.679432	33.679432	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.479359	4.479359	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	35.976387	35.976387	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.6435008	3.6435008	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	36.46395	36.46395	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.64821	6.64821	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	38.12034	38.12034	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.5074506	4.5074506	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	40.151665	40.151665	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	9.85962	9.85962	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	44.15406	44.15406	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.13785	4.13785	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	45.638515	45.638515	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	2.3898299	2.3898299	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	45.6953	45.6953	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.311034	6.311034	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	48.101883	48.101883	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	6.9126415	6.9126415	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	58.526035	58.526035	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.0856173	3.0856173	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	59.41977	59.41977	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	3.4746423	3.4746423	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	70.681816	70.681816	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	8.446067	8.446067	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	8.030349	8.030349	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	2.586277	2.586277	ml/min/kg	NA
+Huet1983	NA	cirrhosis	1	ICG	Fig3B_cirrhosis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_cirrhosis_x	9.79234	9.79234	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_cirrhosis_y	4.67155	4.67155	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	19.534063	19.534063	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	12.208329	12.208329	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	20.240602	20.240602	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	10.900933	10.900933	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	23.156616	23.156616	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	10.659998	10.659998	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	23.298748	23.298748	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	11.18111	11.18111	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	27.833399	27.833399	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	16.05261	16.05261	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	28.425999	28.425999	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	15.78917	15.78917	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	31.63332	31.63332	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	16.981726	16.981726	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	32.2964	32.2964	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	20.63095	20.63095	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	35.62647	35.62647	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	21.268635	21.268635	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	37.129406	37.129406	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	16.27306	16.27306	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	42.89213	42.89213	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	26.6826	26.6826	ml/min/kg	NA
+Huet1983	NA	hepatitis	1	ICG	Fig3B_hepatitis	NA	NA	hbf	indocyanine green	liver	NA	Fig3B_hepatitis_x	48.19675	48.19675	ml/min/kg	clearance	indocyanine green	blood	NA	Fig3B_hepatitis_y	19.02924	19.02924	ml/min/kg	NA

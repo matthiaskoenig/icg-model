@@ -2,13 +2,13 @@
 
 from typing import override
 
-import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import INCH
 
 
 class ICGPKcorrelation(ICGSimulationExperiment):
@@ -53,11 +53,11 @@ class ICGPKcorrelation(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_pk()
 
-    def fig_icgpk_vs_pk(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_pk(self) -> dict[str, Chart]:
         """Plot the parameters of the liver function test against each other.
 
         In a run over the draws of the fitted parameters the medians of the
@@ -76,29 +76,38 @@ class ICGPKcorrelation(ICGSimulationExperiment):
 
         for pk_key, corr_keys in plotmap.items():
             for corr_key in corr_keys:
-                f, ax = plt.subplots()
-                f.subplots_adjust(wspace=0.3, hspace=0.3)
+                # the default size and fonts of matplotlib but the bold labels
+                chart = Chart(
+                    6.4 * INCH,
+                    4.8 * INCH,
+                    fonts={
+                        "label": self.font["size"],
+                        "label_weight": self.font["weight"],
+                        "tick": 10,
+                        "legend": 10,
+                    },
+                )
+                plot = chart.plot(
+                    x=ChartAxis(
+                        label=f"{self.pk_labels[corr_key]} [{self.pk_units[corr_key]}]"
+                    ),
+                    y=ChartAxis(
+                        label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]"
+                    ),
+                )
 
-                for sim_key, df in self.pk_dfs.items():
+                for k, (sim_key, df) in enumerate(self.pk_dfs.items()):
                     x, _, _ = self.pk_band(df, corr_key, self.pk_units[corr_key])
                     y, _, _ = self.pk_band(df, pk_key, self.pk_units[pk_key])
                     label_token = "Dose" if sim_key == "scan_dose" else "Bodyweight"
-                    ax.plot(
+                    plot.curve(
                         x,
                         y,
                         label=f"Scan: {label_token}",
-                        marker="s",
-                        linestyle="-",
+                        marker="square",
+                        width=1.5,
+                        color=f"C{k}",
                     )
-                ax.set_xlabel(
-                    f"{self.pk_labels[corr_key]} [{self.pk_units[corr_key]}]",
-                    fontdict=self.font,
-                )
-                ax.set_ylabel(
-                    f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                    fontdict=self.font,
-                )
-                ax.legend()
 
-                figures[f"fig_{pk_key}_vs_{corr_key}"] = f
+                figures[f"fig_{pk_key}_vs_{corr_key}"] = chart
         return figures

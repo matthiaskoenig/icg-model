@@ -1,3 +1,5 @@
-study	name	substance	measurement_type	choice	time	time_unit	route	form	value	unit	application
-Thomas2015	ICG	indocyanine green	dosing	NA	0	min	iv	solution	0.25	mg/kg	single dose
-Thomas2015	hepatectomy	NA	liver operation	hepatectomy	0	min	NR	NR	NA	NA	NR
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Thomas2015	hepatectomy	NA	NA	min	NA	NA	NR	NR	liver operation	NR	NA	NA	NA	anatomic liver resection (two or more segments) without Pringle manoeuvre, between the ICG measurements t1 and t2
+Thomas2015	ICG_t0	NA	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.25	mg/kg	0.25 mg/kg injected for each intraoperative measurement; measurement t0, after the induction of general anaesthesia (baseline, before trial clamping and resection)
+Thomas2015	ICG_t1	NA	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.25	mg/kg	0.25 mg/kg injected for each intraoperative measurement; measurement t1, under trial clamping of the arterial and portovenous inflow of the segments to be resected (before resection)
+Thomas2015	ICG_t2	NA	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.25	mg/kg	0.25 mg/kg injected for each intraoperative measurement; measurement t2, after the completion of resection prior to the closure of the abdominal incision

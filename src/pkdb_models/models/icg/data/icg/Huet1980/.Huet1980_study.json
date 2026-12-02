@@ -1,0 +1,22 @@
+{
+  "study": "Huet1980",
+  "collected": "2020-11-17",
+  "dating": "git",
+  "dating_commit": "e0a7d255a6a00f9e3ecdfe9cd64e55f61889a1ee",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00398",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Huet1980_Fig1.tsv": "a14da93bf3eb864225b0e42bebdf4dc00778a35d0fc98499eef9603a28b08613",
+    ".Huet1980_Tab1.tsv": "ed7dab12c6dc5e0c15aab96a7e33e0689a29d37ebe08fcf11b826844f9a2831a",
+    ".Huet1980_Tab2.tsv": "dd1b049cb1fc0f60fe264a70ab34e96b669e15a3cc735666656f4141d31e7213",
+    ".Huet1980_Tab3.tsv": "03a0b8374a3b3d5a40381edd3646bf3079df312dc60319290c3d1f30689cc9fe",
+    ".Huet1980_TabGroups.tsv": "f874b8e2a7a63f52afe1c336e8c38bb084cc667d1eb9b7134ef3136699dbfd43",
+    ".Huet1980_TabIndividuals.tsv": "22898974c69e47f1838fca764028326b014c54cce8fe77970e1d42eef45a1d50",
+    ".Huet1980_TabInterventions.tsv": "243aa77bcec4fb11f65daf0c40f92c4b2b3048abf2c4e62c7b0a04b2bab72e39"
+  },
+  "versions": {}
+}

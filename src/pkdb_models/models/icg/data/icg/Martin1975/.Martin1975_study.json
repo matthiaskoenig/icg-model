@@ -1,0 +1,21 @@
+{
+  "study": "Martin1975",
+  "collected": "2020-11-02",
+  "dating": "git",
+  "dating_commit": "d8a37a2978164346f8f74fde366bb427854a08ed",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00406",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Martin1975_Fig1.tsv": "84daf8bec47b6d9d924ffe3af9f4bb7164b4e9e7675954c61d21d8a9b7d580f8",
+    ".Martin1975_Fig2.tsv": "edb55d67259a6f3e8701d7d33aa9f63b6f2b607ca4c45eb802799b343a3318cb",
+    ".Martin1975_Tab1.tsv": "6a10a44d666ed5ff114c1252351d3a3806f761542187f3825499c23c24f5f500",
+    ".Martin1975_TabGroups.tsv": "3f1cc63b7bbc7da6d92a1b1189604629620e0490feccd1071338fe4c2b6fc835",
+    ".Martin1975_TabIndividuals.tsv": "9ac853aa03db8113aaed31bc0196924e3e3b640b307069a37c1f47859c5b9ebd",
+    ".Martin1975_TabInterventions.tsv": "5955fa0f2fb23166396cfdab141802f042d8ad7fd6e6bb7eb36373b6de12e251"
+  },
+  "versions": {}
+}

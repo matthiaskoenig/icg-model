@@ -1,10 +1,10 @@
-study	count	group	intervention	measurement	tissue	substance	mean	min	max	se	sd	unit	time	time_unit
-Gadano1997	59	Controls	MEP, Fib/Con Inf1, Fib/Con Inf2	hbf	liver	NA	1.35	0.51	3.5	0.07	0.537680202350803	l/min	25	min
-Gadano1997	59	Controls	MEP, Fib/Con Inf1, Fib/Con Inf2	clearance	plasma	indocyanine green	421.0	148.0	751.0	25.0	192.028643696715	ml/min	25	min
-Gadano1997	59	Controls	MEP, Fib/Con Inf1, Fib/Con Inf2	extraction_ratio	plasma	indocyanine green	56.0	27.0	81.0	2.0	15.3622914957372	percent	25	min
-Gadano1997	36	Hepatic Fibrosis	MEP, Fib/Con Inf1, Fib/Con Inf2	hbf	liver	NA	1.04	0.39	1.81	0.06	0.36	l/min	25	min
-Gadano1997	36	Hepatic Fibrosis	MEP, Fib/Con Inf1, Fib/Con Inf2	clearance	plasma	indocyanine green	276.0	90.0	558.0	22.0	132.0	ml/min	25	min
-Gadano1997	36	Hepatic Fibrosis	MEP, Fib/Con Inf1, Fib/Con Inf2	extraction_ratio	plasma	indocyanine green	42.0	12.0	69.0	3.0	18.0	percent	25	min
-Gadano1997	356	Cirrhosis	MEP, Cir Inf1, Cir Inf2	hbf	liver	NA	1.26	0.37	3.3	0.03	0.566038867923396	l/min	25	min
-Gadano1997	356	Cirrhosis	MEP, Cir Inf1, Cir Inf2	clearance	plasma	indocyanine green	182.0	62.0	852.0	5.0	94.339811320566	ml/min	25	min
-Gadano1997	356	Cirrhosis	MEP, Cir Inf1, Cir Inf2	extraction_ratio	plasma	indocyanine green	26.0	10.0	83.0	1.0	18.8679622641132	percent	25	min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Gadano1997	Cirrhosis	NA	356	Cir Inf1,Cir Inf2,MEP	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Cir_Inf1_Cir_Inf2_MEP_Cirrhosis	21.5	min	NA	182.0	NA	94.33981132056603	5.0	0.5183506116514617	62.0	852.0	NA	NA	NA	ml/min	NA
+Gadano1997	Cirrhosis	NA	356	Cir Inf1,Cir Inf2,MEP	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_Cir_Inf1_Cir_Inf2_MEP_Cirrhosis	21.5	min	NA	26.0	NA	18.867962264113206	1.0	0.7256908563120464	10.0	83.0	NA	NA	NA	percent	NA
+Gadano1997	Cirrhosis	NA	356	Cir Inf1,Cir Inf2,MEP	hbf	sample mean	NA	NA	liver	NA	hbf_liver_Cir_Inf1_Cir_Inf2_MEP_Cirrhosis	21.5	min	NA	1.26	NA	0.5660388679233962	0.03	0.44923719676460017	0.37	3.3	NA	NA	NA	l/min	NA
+Gadano1997	Controls	NA	59	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Controls	21.5	min	NA	421.0	NA	192.0286436967152	25.0	0.45612504441024987	148.0	751.0	NA	NA	NA	ml/min	NA
+Gadano1997	Controls	NA	59	Fib/Con Inf1,Fib/Con Inf2,MEP	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Controls	21.5	min	NA	56.0	NA	15.362291495737216	2.0	0.27432663385245026	27.0	81.0	NA	NA	NA	percent	NA
+Gadano1997	Controls	NA	59	Fib/Con Inf1,Fib/Con Inf2,MEP	hbf	sample mean	NA	NA	liver	NA	hbf_liver_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Controls	21.5	min	NA	1.35	NA	0.5376802023508026	0.07	0.39828163137096484	0.51	3.5	NA	NA	NA	l/min	NA
+Gadano1997	Hepatic Fibrosis	NA	36	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Hepatic_Fibrosis	21.5	min	NA	276.0	NA	132.0	22.0	0.4782608695652174	90.0	558.0	NA	NA	NA	ml/min	NA
+Gadano1997	Hepatic Fibrosis	NA	36	Fib/Con Inf1,Fib/Con Inf2,MEP	extraction_ratio	sample mean	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Hepatic_Fibrosis	21.5	min	NA	42.0	NA	18.0	3.0	0.42857142857142855	12.0	69.0	NA	NA	NA	percent	NA
+Gadano1997	Hepatic Fibrosis	NA	36	Fib/Con Inf1,Fib/Con Inf2,MEP	hbf	sample mean	NA	NA	liver	NA	hbf_liver_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Hepatic_Fibrosis	21.5	min	NA	1.04	NA	0.36	0.06	0.34615384615384615	0.39	1.81	NA	NA	NA	l/min	NA

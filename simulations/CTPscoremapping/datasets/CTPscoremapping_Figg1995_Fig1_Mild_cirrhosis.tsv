@@ -1,5 +1,5 @@
-study	individual	intervention	x_measurement	y_measurement	x_tissue	y_tissue	x_label	y_label	substance	x	y	x_unit	y_unit	group
-Figg1995	Mild1	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	6	7.2389374	dimensionless	ml/kg/min	Mild_cirrhosis
-Figg1995	Mild2	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	6	5.988657	dimensionless	ml/kg/min	Mild_cirrhosis
-Figg1995	Mild3	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	6	4.2464676	dimensionless	ml/kg/min	Mild_cirrhosis
-Figg1995	Mild4	ICG	child-pugh score numeric	clearance	liver	plasma	Child-Score	ICG-clearance	indocyanine green	6	2.8077157	dimensionless	ml/kg/min	Mild_cirrhosis
+study	individual	group	count	count_unit	intervention	label	time	time_unit	x_measurement_type	x_substance	x_tissue	x_method	x_label	x_value	x	x_unit	y_measurement_type	y_substance	y_tissue	y_method	y_label	y_value	y	y_unit	comments
+Figg1995	Mild1	Mild_cirrhosis	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	7.2389374	7.2389374	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	6.0	6.0	dimensionless	
+Figg1995	Mild2	Mild_cirrhosis	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	5.988657	5.988657	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	6.0	6.0	dimensionless	
+Figg1995	Mild3	Mild_cirrhosis	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	4.2464676	4.2464676	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	6.0	6.0	dimensionless	
+Figg1995	Mild4	Mild_cirrhosis	1	dimensionless	ICG	clearance_vs_child			clearance	indocyanine green	plasma		clearance_vs_child_x	2.8077157	2.8077157	ml/kg/min	child-pugh score numeric	indocyanine green	liver		clearance_vs_child_y	6.0	6.0	dimensionless	

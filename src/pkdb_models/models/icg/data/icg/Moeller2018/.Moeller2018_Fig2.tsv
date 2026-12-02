@@ -1,55 +1,55 @@
-study	individual	intervention	measurement	tissue	substance	value	unit	time	time_unit
-Moeller2018	A1	ICG	retention ratio	plasma	indocyanine green	3.2851534	percent	15	min
-Moeller2018	A2	ICG	retention ratio	plasma	indocyanine green	4.254459	percent	15	min
-Moeller2018	A3	ICG	retention ratio	plasma	indocyanine green	5.546652	percent	15	min
-Moeller2018	A4	ICG	retention ratio	plasma	indocyanine green	7.9699154	percent	15	min
-Moeller2018	A5	ICG	retention ratio	plasma	indocyanine green	10.070077	percent	15	min
-Moeller2018	A6	ICG	retention ratio	plasma	indocyanine green	11.846923	percent	15	min
-Moeller2018	A7	ICG	retention ratio	plasma	indocyanine green	14.2704	percent	15	min
-Moeller2018	A8	ICG	retention ratio	plasma	indocyanine green	16.209011	percent	15	min
-Moeller2018	A9	ICG	retention ratio	plasma	indocyanine green	23.4788	percent	15	min
-Moeller2018	A10	ICG	retention ratio	plasma	indocyanine green	27.67891	percent	15	min
-Moeller2018	A11	ICG	retention ratio	plasma	indocyanine green	29.778856	percent	15	min
-Moeller2018	A12	ICG	retention ratio	plasma	indocyanine green	46.90368	percent	15	min
-Moeller2018	B1	ICG	retention ratio	plasma	indocyanine green	11.09309	percent	15	min
-Moeller2018	B2	ICG	retention ratio	plasma	indocyanine green	13.193252	percent	15	min
-Moeller2018	B3	ICG	retention ratio	plasma	indocyanine green	16.262505	percent	15	min
-Moeller2018	B4	ICG	retention ratio	plasma	indocyanine green	17.555553	percent	15	min
-Moeller2018	B5	ICG	retention ratio	plasma	indocyanine green	21.109459	percent	15	min
-Moeller2018	B6	ICG	retention ratio	plasma	indocyanine green	22.563202	percent	15	min
-Moeller2018	B7	ICG	retention ratio	plasma	indocyanine green	26.763311	percent	15	min
-Moeller2018	B8	ICG	retention ratio	plasma	indocyanine green	28.70235	percent	15	min
-Moeller2018	B9	ICG	retention ratio	plasma	indocyanine green	30.963848	percent	15	min
-Moeller2018	B10	ICG	retention ratio	plasma	indocyanine green	34.033318	percent	15	min
-Moeller2018	B11	ICG	retention ratio	plasma	indocyanine green	36.133476	percent	15	min
-Moeller2018	B12	ICG	retention ratio	plasma	indocyanine green	38.39519	percent	15	min
-Moeller2018	B13	ICG	retention ratio	plasma	indocyanine green	39.041393	percent	15	min
-Moeller2018	B14	ICG	retention ratio	plasma	indocyanine green	40.49535	percent	15	min
-Moeller2018	B15	ICG	retention ratio	plasma	indocyanine green	41.46487	percent	15	min
-Moeller2018	B16	ICG	retention ratio	plasma	indocyanine green	44.372574	percent	15	min
-Moeller2018	B17	ICG	retention ratio	plasma	indocyanine green	45.01899	percent	15	min
-Moeller2018	B18	ICG	retention ratio	plasma	indocyanine green	50.026855	percent	15	min
-Moeller2018	B19	ICG	retention ratio	plasma	indocyanine green	52.611454	percent	15	min
-Moeller2018	B20	ICG	retention ratio	plasma	indocyanine green	53.742523	percent	15	min
-Moeller2018	B21	ICG	retention ratio	plasma	indocyanine green	54.065624	percent	15	min
-Moeller2018	B22	ICG	retention ratio	plasma	indocyanine green	56.00424	percent	15	min
-Moeller2018	B23	ICG	retention ratio	plasma	indocyanine green	57.94285	percent	15	min
-Moeller2018	B24	ICG	retention ratio	plasma	indocyanine green	61.17408	percent	15	min
-Moeller2018	B25	ICG	retention ratio	plasma	indocyanine green	63.27381	percent	15	min
-Moeller2018	B26	ICG	retention ratio	plasma	indocyanine green	72.96708	percent	15	min
-Moeller2018	B27	ICG	retention ratio	plasma	indocyanine green	75.06724	percent	15	min
-Moeller2018	B28	ICG	retention ratio	plasma	indocyanine green	77.65227	percent	15	min
-Moeller2018	B29	ICG	retention ratio	plasma	indocyanine green	78.78313	percent	15	min
-Moeller2018	C1	ICG	retention ratio	plasma	indocyanine green	25.040602	percent	15	min
-Moeller2018	C2	ICG	retention ratio	plasma	indocyanine green	36.026062	percent	15	min
-Moeller2018	C3	ICG	retention ratio	plasma	indocyanine green	43.941628	percent	15	min
-Moeller2018	C4	ICG	retention ratio	plasma	indocyanine green	45.718903	percent	15	min
-Moeller2018	C5	ICG	retention ratio	plasma	indocyanine green	52.665802	percent	15	min
-Moeller2018	C6	ICG	retention ratio	plasma	indocyanine green	53.63511	percent	15	min
-Moeller2018	C7	ICG	retention ratio	plasma	indocyanine green	59.773613	percent	15	min
-Moeller2018	C8	ICG	retention ratio	plasma	indocyanine green	61.389122	percent	15	min
-Moeller2018	C9	ICG	retention ratio	plasma	indocyanine green	67.528275	percent	15	min
-Moeller2018	C10	ICG	retention ratio	plasma	indocyanine green	76.73667	percent	15	min
-Moeller2018	C11	ICG	retention ratio	plasma	indocyanine green	78.02951	percent	15	min
-Moeller2018	C12	ICG	retention ratio	plasma	indocyanine green	82.06785	percent	15	min
-Moeller2018	C13	ICG	retention ratio	plasma	indocyanine green	82.875175	percent	15	min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Moeller2018	Child_A	A1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A1	15.0	min	3.2851534	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A2	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A2	15.0	min	4.254459	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A3	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A3	15.0	min	5.546652	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A4	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A4	15.0	min	7.9699154	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A5	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A5	15.0	min	10.070077	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A6	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A6	15.0	min	11.846923	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A7	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A7	15.0	min	14.2704	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A8	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A8	15.0	min	16.209011	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A9	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A9	15.0	min	23.4788	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A10	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A10	15.0	min	27.67891	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A11	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A11	15.0	min	29.778856	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_A	A12	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_A12	15.0	min	46.90368	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B1	15.0	min	11.09309	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B2	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B2	15.0	min	13.193252	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B3	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B3	15.0	min	16.262505	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B4	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B4	15.0	min	17.555553	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B5	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B5	15.0	min	21.109459	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B6	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B6	15.0	min	22.563202	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B7	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B7	15.0	min	26.763311	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B8	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B8	15.0	min	28.70235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B9	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B9	15.0	min	30.963848	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B10	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B10	15.0	min	34.033318	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B11	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B11	15.0	min	36.133476	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B12	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B12	15.0	min	38.39519	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B13	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B13	15.0	min	39.041393	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B14	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B14	15.0	min	40.49535	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B15	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B15	15.0	min	41.46487	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B16	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B16	15.0	min	44.372574	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B17	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B17	15.0	min	45.01899	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B18	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B18	15.0	min	50.026855	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B19	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B19	15.0	min	52.611454	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B20	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B20	15.0	min	53.742523	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B21	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B21	15.0	min	54.065624	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B22	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B22	15.0	min	56.00424	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B23	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B23	15.0	min	57.94285	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B24	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B24	15.0	min	61.17408	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B25	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B25	15.0	min	63.27381	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B26	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B26	15.0	min	72.96708	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B27	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B27	15.0	min	75.06724	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B28	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B28	15.0	min	77.65227	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_B	B29	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_B29	15.0	min	78.78313	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C1	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C1	15.0	min	25.040602	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C2	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C2	15.0	min	36.026062	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C3	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C3	15.0	min	43.941628	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C4	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C4	15.0	min	45.718903	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C5	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C5	15.0	min	52.665802	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C6	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C6	15.0	min	53.63511	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C7	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C7	15.0	min	59.773613	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C8	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C8	15.0	min	61.389122	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C9	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C9	15.0	min	67.528275	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C10	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C10	15.0	min	76.73667	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C11	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C11	15.0	min	78.02951	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C12	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C12	15.0	min	82.06785	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Moeller2018	Child_C	C13	1	ICG	retention ratio	NA	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_C13	15.0	min	82.875175	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

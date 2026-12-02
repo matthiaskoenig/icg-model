@@ -89,7 +89,8 @@
     "reoptimize": true,
     "optimizer_kwargs": {
       "diff_step": 0.05
-    }
+    },
+    "timeout": null
   },
   "fit_settings": {
     "residual": "NORMALIZED",
@@ -100,16 +101,19 @@
       "POINTS"
     ],
     "weighting_points": "ERROR_WEIGHTING",
-    "variable_step_size": true,
     "relative_tolerance": 1e-07,
     "absolute_tolerance": {
       "amount": 1e-12,
       "concentration": 1e-12,
       "other": 1e-06,
-      "ids": {}
+      "ids": {},
+      "relative": null,
+      "scales": {}
     },
     "initial_time_step": 0.0,
-    "data_at_change": "before"
+    "data_at_change": "before",
+    "objective": "least_squares",
+    "count_weighting": "smallest"
   },
   "cost": 14.096577100700584,
   "profiles": {
@@ -1079,5 +1083,7 @@
       "identifiability": "identifiable"
     }
   },
-  "duration": 20.926705598831177
+  "duration": 20.926705598831177,
+  "incomplete": {},
+  "profiles_of": "python"
 }

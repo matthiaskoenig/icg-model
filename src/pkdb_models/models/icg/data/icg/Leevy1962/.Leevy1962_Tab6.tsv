@@ -1,9 +1,17 @@
-study	individual	count	intervention	measurement	substance	tissue	value	unit	time	time_unit	comments
-Leevy1962	S25	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.3	mg/dl	20	min	NA
-Leevy1962	S25	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.54	mg/dl	60	min	NA
-Leevy1962	S26	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.63	mg/dl	20	min	NA
-Leevy1962	S26	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.7	mg/dl	60	min	NA
-Leevy1962	S27	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.02	mg/dl	20	min	NA
-Leevy1962	S27	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.14	mg/dl	60	min	NA
-Leevy1962	S28	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.14	mg/dl	25	min	NA
-Leevy1962	S28	1	ICG_Inf_1.5	concentration_ss	indocyanine green	arterial plasma	1.47	mg/dl	60	min	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leevy1962	controls	S25	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S25_Tab6	20.0	min	1.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S25	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S25_Tab6	60.0	min	1.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S25	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S25_Tab6	20.0	min	87.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S25	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S25_Tab6	60.0	min	79.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S26	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S26_Tab6	20.0	min	1.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S26	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S26_Tab6	60.0	min	1.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S26	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S26_Tab6	20.0	min	91.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S26	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S26_Tab6	60.0	min	85.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S27	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S27_Tab6	20.0	min	1.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S27	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S27_Tab6	60.0	min	1.14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S27	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S27_Tab6	20.0	min	80.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S27	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S27_Tab6	60.0	min	61.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S28	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S28_Tab6	25.0	min	1.14	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S28	1	ICG_Inf_1.5,ICG_load	concentration_ss	NA	NA	indocyanine green	arterial plasma	NA	concentration_ss_indocyanine_green_arterial_plasma_ICG_Inf_1_5_ICG_load_S28_Tab6	60.0	min	1.47	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	controls	S28	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S28_Tab6	25.0	min	81.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	controls	S28	1	ICG_Inf_1.5,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_1_5_ICG_load_S28_Tab6	60.0	min	70.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

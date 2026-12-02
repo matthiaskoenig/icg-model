@@ -1,6 +1,7 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Leevy1962	ICG_Inf_0.3	indocyanine green	dosing	0	min	iv	solution	0.3	mg/min/m^2	constant infusion
-Leevy1962	ICG_Inf_1.5	indocyanine green	dosing	0	min	iv	solution	1.5	mg/min/m^2	constant infusion
-Leevy1962	ICG0.15	indocyanine green	dosing	0	min	iv	solution	0.15	mg/kg	single dose
-Leevy1962	ICG0.25	indocyanine green	dosing	0	min	iv	solution	0.25	mg/kg	single dose
-Leevy1962	ICG0.5	indocyanine green	dosing	0	min	iv	solution	0.5	mg/kg	single dose
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Leevy1962	ICG0.5	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.5	mg/kg	NA
+Leevy1962	ICG0.15	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.15	mg/kg	NA
+Leevy1962	ICG0.25	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.25	mg/kg	NA
+Leevy1962	ICG_Inf_0.3	0.0	NA	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	0.3	mg/min/m^2	0.3 mg/m^2/min after a loading dose of 10 mg (Methods, Table I).
+Leevy1962	ICG_Inf_1.5	0.0	NA	min	NA	NA	iv	constant infusion	dosing	solution	indocyanine green	1.5	mg/min/m^2	Equimolar protocol: 1.5 mg/m^2/min of indocyanine green with 1.6 mg/m^2/min of bromsulphalein simultaneously, after loading doses of 10 mg indocyanine green and 150 mg bromsulphalein (Table IV, Methods).
+Leevy1962	ICG_load	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	10.0	mg	Initial loading dose before the constant infusions of 0.3 and 1.5 mg/m^2/min (Methods).

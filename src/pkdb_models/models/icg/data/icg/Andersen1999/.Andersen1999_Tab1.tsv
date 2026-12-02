@@ -1,7 +1,7 @@
-study	group	intervention	measurement	tissue	substance	mean	sd	min	max	unit	dose	dose_unit
-Andersen1999	pancreatitis	OXA, ANT, ICG	clearance	plasma	antipyrine	27.2	NA	19.4	35.0	ml/min	NA	NA
-Andersen1999	pancreatitis	OXA, ANT, ICG	clearance	plasma	oxazepam	181.0	NA	145.0	217.0	ml/min	NA	NA
-Andersen1999	pancreatitis	OXA, ANT, ICG	clearance	plasma	indocyanine green	501.0	NA	401.0	601.0	ml/min	NA	NA
-Andersen1999	controls	OXA, ANT, ICG	clearance	plasma	antipyrine	46.2	NA	34.7	58.7	ml/min	NA	NA
-Andersen1999	controls	OXA, ANT, ICG	clearance	plasma	oxazepam	178.0	NA	152.0	204.0	ml/min	NA	NA
-Andersen1999	controls	OXA, ANT, ICG	clearance	plasma	indocyanine green	771.0	NA	677.0	865.0	ml/min	NA	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Andersen1999	controls	NA	7	ANT,ICG,OXA	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_ANT_ICG_OXA_controls	NA	NA	NA	46.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	mean (95% CI 34.7-58.7)
+Andersen1999	controls	NA	7	ANT,ICG,OXA	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ANT_ICG_OXA_controls	NA	NA	NA	771.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	mean (95% CI 677-865)
+Andersen1999	controls	NA	7	ANT,ICG,OXA	clearance	sample mean	NA	oxazepam	plasma	NA	clearance_oxazepam_plasma_ANT_ICG_OXA_controls	NA	NA	NA	178.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	mean (95% CI 152-204)
+Andersen1999	pancreatitis	NA	8	ANT,ICG,OXA	clearance	sample mean	NA	antipyrine	plasma	NA	clearance_antipyrine_plasma_ANT_ICG_OXA_pancreatitis	NA	NA	NA	27.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	mean (95% CI 19.4-35)
+Andersen1999	pancreatitis	NA	8	ANT,ICG,OXA	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ANT_ICG_OXA_pancreatitis	NA	NA	NA	501.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	mean (95% CI 401-601)
+Andersen1999	pancreatitis	NA	8	ANT,ICG,OXA	clearance	sample mean	NA	oxazepam	plasma	NA	clearance_oxazepam_plasma_ANT_ICG_OXA_pancreatitis	NA	NA	NA	181.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	mean (95% CI 145-217)

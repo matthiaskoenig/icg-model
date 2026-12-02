@@ -1,20 +1,20 @@
-study	individual	measurement	substance	tissue	intervention	value	unit
-Leevy1967	Fig2_Control1	pdr	indocyanine green	plasma	ICG0.5	31.893936	percent/min
-Leevy1967	Fig2_Control1	pdr	indocyanine green	plasma	ICG1.0	31.171345	percent/min
-Leevy1967	Fig2_Control1	pdr	indocyanine green	plasma	ICG3.5	30.055685	percent/min
-Leevy1967	Fig2_Control1	pdr	indocyanine green	plasma	ICG5.0	25.32117	percent/min
-Leevy1967	Fig2_Control1	pdr	indocyanine green	plasma	ICG6.0	23.832748	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG0.5	27.23165	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG1.0	27.265614	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG1.5	28.222805	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG2.0	28.36887	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG3.5	26.22318	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG5.0	17.258621	percent/min
-Leevy1967	Fig2_Hep1	pdr	indocyanine green	plasma	ICG6.0	14.833901	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG0.5	25.065699	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG1.0	23.62195	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG1.5	24.192354	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG2.0	19.72738	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG3.5	21.44283	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG5.0	18.481825	percent/min
-Leevy1967	Fig2_Cir1	pdr	indocyanine green	plasma	ICG6.0	14.417758	percent/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leevy1967	controls	Fig2_Control1	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_Fig2_Control1	NA	NA	31.893936	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	controls	Fig2_Control1	1	ICG1.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG1_0_Fig2_Control1	NA	NA	31.171345	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	controls	Fig2_Control1	1	ICG3.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG3_5_Fig2_Control1	NA	NA	30.055685	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	controls	Fig2_Control1	1	ICG5.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG5_0_Fig2_Control1	NA	NA	25.32117	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	controls	Fig2_Control1	1	ICG6.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG6_0_Fig2_Control1	NA	NA	23.832748	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_Fig2_Cir1	NA	NA	25.065699	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG1.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG1_0_Fig2_Cir1	NA	NA	23.62195	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG1.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG1_5_Fig2_Cir1	NA	NA	24.192354	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG2.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG2_0_Fig2_Cir1	NA	NA	19.72738	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG3.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG3_5_Fig2_Cir1	NA	NA	21.44283	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG5.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG5_0_Fig2_Cir1	NA	NA	18.481825	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Cir1	1	ICG6.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG6_0_Fig2_Cir1	NA	NA	14.417758	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG0.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG0_5_Fig2_Hep1	NA	NA	27.23165	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG1.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG1_0_Fig2_Hep1	NA	NA	27.265614	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG1.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG1_5_Fig2_Hep1	NA	NA	28.222805	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG2.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG2_0_Fig2_Hep1	NA	NA	28.36887	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG3.5	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG3_5_Fig2_Hep1	NA	NA	26.22318	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG5.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG5_0_Fig2_Hep1	NA	NA	17.258621	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA
+Leevy1967	disease	Fig2_Hep1	1	ICG6.0	pdr	NA	NA	indocyanine green	plasma	NA	pdr_indocyanine_green_plasma_ICG6_0_Fig2_Hep1	NA	NA	14.833901	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent/min	NA

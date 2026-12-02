@@ -2,7 +2,6 @@
 
 from typing import ClassVar, override
 
-import matplotlib.pyplot as plt
 import numpy as np
 from pkpdsim.metadata import (
     ApplicationForm,
@@ -20,11 +19,12 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Simulation
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH, errorbar
 
 
 class Klockowski1990(ICGSimulationExperiment):
@@ -65,8 +65,8 @@ class Klockowski1990(ICGSimulationExperiment):
     #: the interventions of the curation of the arms
     interventions: ClassVar[dict[str, str]] = {
         "control": "ICG",
-        "isradipine": "ICG, I -48, I -36, I -24, I -12, I +0",
-        "diltiazem": "ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0",
+        "isradipine": "I +0,I -12,I -24,I -36,I -48,ICG",
+        "diltiazem": "D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG",
     }
     #: the coadministration of the arms (isradipine is not a member of the
     #: vocabulary of pkpdsim)
@@ -185,7 +185,7 @@ class Klockowski1990(ICGSimulationExperiment):
         return {"fig3": fig}
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(window=self.window)
         return {**self._figure_pk()}
 
@@ -212,7 +212,7 @@ class Klockowski1990(ICGSimulationExperiment):
             "thalf": (np.log(2) / kel).to("min"),
         }
 
-    def _figure_pk(self) -> dict[str, FigureMPL]:
+    def _figure_pk(self) -> dict[str, Chart]:
         """Pharmacokinetic parameters of the arms, simulation and Table II."""
         # dataset, label and unit of the parameters of the study
         parameters = {
@@ -220,19 +220,22 @@ class Klockowski1990(ICGSimulationExperiment):
             "cl": ("clearance", "CL", "ml/min"),
             "thalf": ("thalf", "t1/2", "min"),
         }
-        f, axes = plt.subplots(
-            nrows=1, ncols=len(parameters), figsize=(15, 5), layout="constrained"
-        )
+        chart = Chart(15 * INCH, 5 * INCH, columns=len(parameters), fonts=FONTS)
         x = np.arange(len(self.arms))
         study = {arm: self._study_parameters(arm) for arm in self.arms}
-        for ax, (key, (measurement, label, unit)) in zip(
-            axes, parameters.items(), strict=True
-        ):
+        for column, (key, (measurement, label, unit)) in enumerate(parameters.items()):
+            plot = chart.plot(
+                0,
+                column,
+                x=ChartAxis(ticks=x.tolist(), tick_labels=list(self.arms)),
+                y=ChartAxis(label=f"ICG-{label} [{unit}]", min=0),
+                legend=column == 0,
+            )
             for k, (arm, (_, color)) in enumerate(self.arms.items()):
                 values = study[arm][key].to(unit).magnitude
+                yerr = None
                 if self.uncertainty is None:
                     median = values[0]
-                    yerr = None
                 else:
                     lower, median, upper = np.quantile(
                         values,
@@ -242,34 +245,30 @@ class Klockowski1990(ICGSimulationExperiment):
                             self.uncertainty.quantiles[1],
                         ],
                     )
-                    yerr = [[median - lower], [upper - median]]
-                ax.errorbar(
+                    # the interval of the draws, an asymmetric error bar
+                    yerr = (median - lower, upper - median)
+                errorbar(
+                    plot,
                     x[k] - 0.1,
                     median,
                     yerr=yerr,
-                    marker="o",
-                    linestyle="",
+                    marker="circle",
                     color=color,
-                    ms=10,
+                    size=10,
                     label="Simulation" if k == 0 else None,
                 )
                 dset = self._datasets[self.to_sid(f"Tab2_{measurement}_{arm}")]
                 # the standard deviation has the unit of the mean
                 mean = dset.get_quantity("mean").to(unit).magnitude
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x[k] + 0.1,
                     mean,
                     yerr=mean * dset["mean_sd"].to_numpy() / dset["mean"].to_numpy(),
-                    marker="s",
-                    linestyle="",
+                    marker="square",
                     color=color,
-                    mfc="white",
-                    ms=10,
+                    marker_fill="white",
+                    size=10,
                     label="Klockowski 1990 (n=18)" if k == 0 else None,
                 )
-            ax.set_xticks(x, list(self.arms))
-            ax.set_ylabel(f"ICG-{label} [{unit}]", fontdict=self.font)
-            ax.set_ylim(bottom=0)
-            ax.tick_params(labelsize=self.tick_font_size)
-        axes[0].legend(fontsize=self.legend_font_size)
-        return {"fig_pk": f}
+        return {"fig_pk": chart}

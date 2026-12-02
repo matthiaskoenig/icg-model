@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -249,11 +249,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig1</span>
       <span class="exp">
-<a href="Grainger1983_fig1.svg">svg</a>      </span>
+<a href="Grainger1983_fig1.svg">svg</a><a href="Grainger1983_fig1.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Grainger1983_fig1.svg" alt="fig1">
-    </figure>
+    <figure data-figure="fig1">
+  <img loading="lazy" src="Grainger1983_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","min":0.0,"max":1.05,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","label":"Sim: ICG extraction ratio (5-95 %)","legend":"Sim: ICG extraction ratio (5-95 %)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,0.0012736,0.0149602,0.0347559,0.0940276,0.232149,0.297751,0.365482,0.440682,0.483871,0.523172,0.575631,0.620709,0.666053,0.722406,0.778857,0.812746,0.846761,0.90402,0.938146,0.989306,1.04043,1.12558,1.28073,1.40955,1.56238,1.7302,1.92255,2.19252,2.55815,3.00351,3.08768,3.3871,3.49945,3.62903,3.76646,3.90243,4.31172,4.83871,4.98094,5.32258,5.58721,5.79165,6.04839,6.29032,6.40616,6.53226,6.77419,7.01613,7.03215,7.24332,7.47068,7.71105,7.98387,8.19917,8.4556,8.71565,8.97634,9.23587,9.43548,9.50178,9.67742,9.76708,9.91935,10.0396,10.1613,10.3238,10.4032,10.6452,10.8871,11.129,11.371,11.4915,11.6129,11.7883,11.8548,12.0968,12.1089,12.3387,12.4036,12.5806,12.8226,13.0235,13.0645,13.3065,13.3263,13.5484,13.6341,13.9432,14.0323,14.2742,14.5161,14.5595,14.7581,15.0,15.1785,15.2419,15.4839,15.7258,15.8015,15.9677,16.1121,16.2097,16.4516,16.6935,16.9355,17.0473,17.1774,17.4194,17.6635,17.9032,17.977,18.1452,18.2891,18.3871,18.6019,18.629,18.871,19.1129,19.2295,19.3548,19.5968,19.8595,20.0806,20.1804,20.4932,20.5645,20.8065,21.0484,21.147,21.2903,21.5323,21.7742,21.7989,22.0161,22.2581,22.5304,22.7419,22.9839,23.2258,23.4677,23.7097,24.1935,24.4355,24.6774,24.9194,25.1802,25.4032,25.6177,25.8871,26.129,26.371,26.5495,26.6129,26.8548,26.9906,27.4493,27.5806,27.8226,27.9204,28.0645,28.3065,28.3644,28.5484,29.0323,29.2742,29.7481,30.0],"low":[0.0,0.999964192992448,0.996935,0.987629,0.950144,0.838619,0.788233,0.744021,0.705404,0.687995,0.674878,0.660959,0.651816,0.644821,0.638624,0.63458,0.632955,0.631798,0.630679,0.630379,0.630287,0.63048,0.63112,0.632418,0.633159,0.633542,0.633494,0.633077,0.632188,0.630759,0.628847,0.628468,0.627071,0.626529,0.62589,0.625197,0.624496,0.622293,0.619249,0.618387,0.616245,0.614517,0.61314,0.611361,0.609631,0.608784,0.6078498330158588,0.606017,0.604134,0.604007,0.602318,0.600456,0.598436,0.596083,0.59418,0.59186,0.589449,0.586973,0.5844497885341673,0.582697,0.5822,0.579971,0.579021,0.577389,0.576087,0.574756,0.573003,0.572156,0.569542,0.567645,0.566079,0.564473,0.563659,0.562829,0.558231,0.555476,0.549766,0.549252,0.547287,0.546926,0.54579,0.542651,0.540012,0.53947,0.536252,0.535986,0.532996,0.531836,0.527749,0.526474,0.515663,0.507283,0.505398,0.496789,0.486526,0.481566,0.480206,0.475304,0.470478,0.469058,0.467089,0.461535,0.457445,0.447338,0.436871,0.426394,0.421613,0.416104,0.406017,0.394977,0.383969,0.38061,0.373118,0.36676,0.362454,0.353124,0.351954,0.341623,0.33198,0.328344,0.324494,0.317227,0.309589,0.303357,0.300605,0.292238,0.290375,0.28422,0.278283,0.275924,0.272562,0.267054,0.261757,0.26123,0.254727,0.24721,0.239118,0.23307,0.226393,0.219979,0.212457,0.20515039535330476,0.191264,0.184679,0.178365,0.172317,0.166071,0.162697,0.160886,0.158742,0.156918,0.155142,0.153019,0.152549,0.149624,0.147541,0.140854,0.139059,0.135884,0.134668,0.132902,0.130066,0.129406,0.127672,0.12243,0.120004,0.115614,0.113513],"high":[0.0,0.9999665864348914,0.99862,0.99611,0.987927,0.965255,0.955412,0.946886,0.939438,0.936037,0.93343,0.930584,0.928633,0.927055,0.925532,0.924389,0.923846,0.923388,0.922769,0.922469,0.922088,0.921763,0.921288,0.92046,0.919708,0.918706,0.917484,0.915964,0.91367,0.91032,0.905978,0.905237,0.902495,0.901213,0.899215,0.8973,0.895962,0.890399,0.884832,0.883222,0.879166,0.875785,0.871552,0.865831,0.860227,0.857978,0.856143,0.85241,0.848488,0.848223,0.842513,0.835776,0.829079,0.825277,0.822141,0.818248,0.814086,0.80969,0.802218,0.796206,0.79417,0.788686,0.785836,0.78181,0.77996,0.77708,0.774067,0.772571,0.767827,0.761708,0.753919,0.745847,0.741729,0.737514,0.731307,0.728923,0.72179,0.721631,0.717931,0.715796,0.709885,0.701647,0.694657,0.693221,0.685045,0.684686,0.680625,0.679042,0.673197,0.671466,0.66671,0.661522,0.660951,0.656059,0.647126,0.640344,0.637902,0.631707,0.625718,0.623235,0.617307,0.613677,0.611587,0.60734,0.602548,0.598706,0.597194,0.595765,0.593066,0.590077,0.585397,0.582956,0.579793,0.577669,0.576437,0.575616,0.575511,0.571832,0.566742,0.564332,0.562631,0.5594,0.555972,0.553154,0.551903,0.548059,0.547202,0.544227,0.540935,0.538621,0.535238,0.529462,0.527162,0.527144,0.526991,0.526789,0.523324,0.520937,0.521185,0.520471,0.518696,0.517006,0.513895,0.512464,0.511057,0.509711,0.508343,0.507754,0.508106,0.508714,0.509428,0.51027,0.51093,0.511185,0.51224,0.512902,0.515433,0.516256,0.517853,0.51854,0.51942,0.518258,0.517983,0.517132,0.514993,0.513978,0.512093,0.511055],"median":[0.0,0.9999648981850677,0.997685,0.992215,0.973202,0.91952,0.895904,0.875382,0.857513,0.84943,0.843301,0.836722,0.832325,0.828879,0.825712,0.823511,0.822552,0.821807,0.820935,0.820587,0.820235,0.82002,0.819825,0.819886,0.819795,0.819453,0.818842,0.817951,0.816517,0.814397,0.811618,0.81093,0.807271,0.805876,0.804426,0.803535,0.802598,0.798484,0.792796,0.791466,0.78884,0.786694,0.783918,0.779395,0.776513,0.774959,0.772514,0.769271,0.765664,0.765366,0.76136,0.756911,0.753036,0.748976,0.745201,0.739946,0.733817,0.728271,0.723284,0.71914,0.7180497623346884,0.712638,0.709708,0.706249,0.703502,0.701865,0.698318,0.69702,0.691038,0.684531,0.678094,0.673088,0.669574,0.665394,0.659725,0.657638,0.650791,0.650347,0.642602,0.640955,0.637309,0.631952,0.626589,0.625713,0.618473,0.617841,0.612947,0.610118,0.603242,0.600427,0.595546,0.588532,0.587672,0.583452,0.578598,0.573936,0.571747,0.563509,0.555581,0.553843,0.548139,0.541991,0.538725,0.533108,0.52582,0.518567,0.515904,0.512009,0.503863,0.498483,0.493758,0.491887,0.48682,0.482007,0.479637,0.474391,0.47331,0.464091,0.457855,0.45419,0.450708,0.444856,0.435526,0.430291,0.428307,0.419772,0.418089,0.413737,0.40896,0.406908,0.402551,0.394581,0.387714,0.387186,0.382363,0.37577,0.370211,0.36419,0.357294,0.350094,0.342216,0.33532,0.3226501424529936,0.316497,0.310482,0.304654,0.300036,0.296338,0.292869,0.287729,0.283858,0.281722,0.280232,0.279725,0.27647,0.274885,0.270098,0.268282,0.263788,0.26144983010331735,0.259242,0.255065,0.25381,0.250928,0.243911,0.240014,0.232463,0.228285],"median_z":0.0},{"id":"e1","kind":"curve","label":"Grainger 1983 individuals","legend":"Grainger 1983 individuals","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"circle","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[6.0,7.0,7.0,9.0,10.0],"y":[0.73,0.73,0.82,0.69,0.79]},{"id":"e2","kind":"curve","label":"Grainger 1983 \u00b1 SD (n=5)","legend":"Grainger 1983 \u00b1 SD (n=5)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[8.0],"y":[0.752],"yerr":[0.0521536192416212],"error_cap":3.0}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -261,7 +260,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py">Grainger1983.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py">Grainger1983.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Grainger1983.&#34;&#34;&#34;
 
 from typing import override
@@ -301,9 +300,12 @@ class Grainger1983(ICGSimulationExperiment):
 
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
+        # Table 1: the subjects (by the time of their maximal liver content)
+        # and their mean
+        df = self.load_dataframe(&#34;Tab1&#34;).sort_values(&#34;time&#34;, kind=&#34;stable&#34;)
         return {
-            f&#34;{fig_id}_er&#34;: DataSet.from_df(self.load_dataframe(fig_id), self.ureg)
-            for fig_id in [&#34;Tab1&#34;, &#34;Tab1Mean&#34;]
+            &#34;Tab1_er&#34;: DataSet.from_df(df[df.individual.notna()], self.ureg),
+            &#34;Tab1Mean_er&#34;: DataSet.from_df(df[df.individual.isna()], self.ureg),
         }
 
     @override
@@ -383,11 +385,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py">Grainger1983.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Grainger1983.py">Grainger1983.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -501,14 +502,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

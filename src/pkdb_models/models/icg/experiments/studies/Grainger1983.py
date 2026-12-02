@@ -37,9 +37,12 @@ class Grainger1983(ICGSimulationExperiment):
 
     @override
     def datasets(self) -> dict[str, DataSet]:
+        # Table 1: the subjects (by the time of their maximal liver content)
+        # and their mean
+        df = self.load_dataframe("Tab1").sort_values("time", kind="stable")
         return {
-            f"{fig_id}_er": DataSet.from_df(self.load_dataframe(fig_id), self.ureg)
-            for fig_id in ["Tab1", "Tab1Mean"]
+            "Tab1_er": DataSet.from_df(df[df.individual.notna()], self.ureg),
+            "Tab1Mean_er": DataSet.from_df(df[df.individual.isna()], self.ureg),
         }
 
     @override

@@ -1,0 +1,19 @@
+{
+  "study": "Anzai2020",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "9fa171ddd181c59c2ec2357f60bb7c7b79bcac06",
+  "updated": "2026-10-25",
+  "released": "2021-08-11",
+  "pkdb_id": "PKDB00501",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Anzai2020_Fig1.tsv": "d27b5ce6e987e80f8aed9672da9f851d0755a8a45bb54736dcadd910f0a8c14d",
+    ".Anzai2020_TabGroups.tsv": "15fd065615371c4dd592d8b736f01e1fead077cd013f06dccd793a3083d9e353",
+    ".Anzai2020_TabIndividuals.tsv": "c7b9dc1fe575e4831276ef2171431af563b0749797bf0f5bc0b7583845b9b0f0",
+    ".Anzai2020_TabInterventions.tsv": "89591d6ae9fc2ef5a698aa75ae2bfc2934fec46889844861085f5d7b39c88a4d"
+  },
+  "versions": {}
+}

@@ -2,7 +2,6 @@
 
 from typing import ClassVar, override
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from pkpdsim.metadata import (
@@ -16,16 +15,21 @@ from pkpdsim.metadata import (
     Route,
     Tissue,
 )
-from pkpdsim.scan import end_values
 from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
+from sbmlsim.result.scan import end_values
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import scan_color
+from pkdb_models.models.icg.experiments.fig_templates import (
+    FONTS,
+    INCH,
+    scan_colors,
+    scatter,
+)
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -42,8 +46,9 @@ class Burns1991(ICGSimulationExperiment):
     data of the first hour are the plasma disappearance, the tail after 60 min
     (0.01 - 0.05 µg/ml, close to the limit of quantification) is the slow
     secondary phase, a limitation of the model. The patient with cirrhosis is
-    simulated with a degree of cirrhosis of 0.7 (tissue loss and shunts); body
-    weight and fasting are not reported, the model's 75 kg are used.
+    simulated at the moderate class (CTP B) of `cirrhosis_map` (tissue loss and
+    shunts), the study does not report the class; body weight and fasting are
+    not reported, the model's 75 kg are used.
 
     Experiment 1: in 6 other patients with biopsy-proven cirrhosis an infusion
     of 0.25 mg/min after a bolus of 5 mg to steady state (paired peripheral and
@@ -57,8 +62,8 @@ class Burns1991(ICGSimulationExperiment):
     the arterial plasma at steady state (`ER_icg`).
     """
 
-    #: the degree of cirrhosis of the representative patient
-    f_cirrhosis: ClassVar[float] = 0.7
+    #: the class of cirrhosis of the representative patient (`cirrhosis_map`)
+    cirrhosis_class: ClassVar[str] = "Moderate cirrhosis"
     #: the end of the plasma disappearance in the timecourse of Fig 2 [min]
     tail_start: ClassVar[float] = 60.0
     #: the infusion of experiment 1: the bolus [mg], the rate [mg/min] and the
@@ -125,8 +130,12 @@ class Burns1991(ICGSimulationExperiment):
                 preinit_changes={
                     **self.default_changes(),
                     "IVDOSE_icg": Q(37.5, "mg"),
-                    "f_tissue_loss": Q(self.f_cirrhosis, "dimensionless"),
-                    "f_shunts": Q(self.f_cirrhosis, "dimensionless"),
+                    "f_tissue_loss": Q(
+                        self.cirrhosis_map[self.cirrhosis_class], "dimensionless"
+                    ),
+                    "f_shunts": Q(
+                        self.cirrhosis_map[self.cirrhosis_class], "dimensionless"
+                    ),
                 },
             ),
         }
@@ -197,7 +206,7 @@ class Burns1991(ICGSimulationExperiment):
         return {"fig_timecourse": self._figure_timecourse()}
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(scans=["scan_cirrhosis_bolus"])
         return {"fig_infusion_vs_bolus": self._figure_infusion_vs_bolus()}
 
@@ -221,7 +230,7 @@ class Burns1991(ICGSimulationExperiment):
             # simulation
             for key, label, color in [
                 ("healthy", "control", "black"),
-                ("cirrhotic", f"cirrhosis {self.f_cirrhosis}", "purple"),
+                ("cirrhotic", "cirrhosis (CTP B)", "purple"),
             ]:
                 plot.add_data(
                     task=f"task_icg_iv_{key}",
@@ -253,7 +262,7 @@ class Burns1991(ICGSimulationExperiment):
             return values
         return np.nanmedian(values, axis=dims.index(self.uncertainty.id))
 
-    def _figure_infusion_vs_bolus(self) -> FigureMPL:
+    def _figure_infusion_vs_bolus(self) -> Chart:
         """Figure of the clearance of the bolus and the extraction ratio vs infusion."""
         unit_cl = self.unit_clearance
 
@@ -279,51 +288,53 @@ class Burns1991(ICGSimulationExperiment):
         cl_infusion = cl_infusion.to(unit_cl).magnitude
         er_infusion = steady["ER_icg"]
 
-        f, axes = plt.subplots(1, 2, figsize=(14, 6))
-        f.subplots_adjust(wspace=0.3)
-        colors = np.linspace(0, 1, len(cl_infusion))
+        chart = Chart(14 * INCH, 6 * INCH, columns=2, fonts=FONTS)
+        colors = scan_colors(np.linspace(0, 1, len(cl_infusion)))
         dset = self._datasets["Fig1_Tab1_patients"]
         x_data = dset.get_quantity("cl_infusion").to(unit_cl).magnitude
-        for ax, y, y_data, ylabel in [
+        for column, y, y_data, ylabel, top in [
             (
-                axes[0],
+                0,
                 cl_bolus,
                 dset.get_quantity("cl_bolus").to(unit_cl).magnitude,
                 f"ICG-clearance bolus [{unit_cl}]",
+                None,
             ),
             (
-                axes[1],
+                1,
                 er_infusion,
                 dset.get_quantity("er").to(self.unit_er).magnitude,
                 "ICG extraction ratio infusion [-]",
+                1.0,
             ),
         ]:
-            ax.tick_params(axis="both", labelsize=self.tick_font_size)
-            ax.scatter(
+            plot = chart.plot(
+                0,
+                column,
+                x=ChartAxis(label=f"ICG-clearance infusion [{unit_cl}]", min=0),
+                y=ChartAxis(label=ylabel, min=0, max=top),
+            )
+            plot.curve(cl_infusion, y, color="grey", width=1.5)
+            scatter(
+                plot,
                 cl_infusion,
                 y,
-                marker="o",
-                c=colors,
-                cmap=scan_color(9),
-                s=16,
+                colors,
                 label="Scan: cirrhosis 0 - 0.95",
+                size=4,
             )
-            ax.plot(cl_infusion, y, linestyle="-", color="grey", zorder=0)
-            ax.plot(
+            plot.curve(
                 x_data,
                 y_data,
-                marker="s",
-                linestyle="",
+                marker="square",
+                line="none",
                 color="purple",
                 label="Burns 1991 cirrhosis",
             )
-            ax.set_xlabel(f"ICG-clearance infusion [{unit_cl}]", fontdict=self.font)
-            ax.set_ylabel(ylabel, fontdict=self.font)
-            ax.set_xlim(left=0)
-            ax.set_ylim(bottom=0)
-            ax.legend(fontsize=self.legend_font_size)
-        # the identity of the clearances
-        limit = float(np.nanmax(cl_infusion))
-        axes[0].plot([0, limit], [0, limit], linestyle="--", color="darkgrey")
-        axes[1].set_ylim(top=1)
-        return f
+            if column == 0:
+                # the identity of the clearances
+                limit = float(np.nanmax(cl_infusion))
+                plot.curve(
+                    [0, limit], [0, limit], line="dashed", width=1.5, color="darkgrey"
+                )
+        return chart

@@ -1,2 +1,2 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Seyama2009	ICG	indocyanine green	qualitative dosing	0	min	iv	solution	NA	NA	single dose
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Seyama2009	ICG	0.0	NA	min	NA	NA	iv	single dose	qualitative dosing	solution	indocyanine green	NA	NA	NA

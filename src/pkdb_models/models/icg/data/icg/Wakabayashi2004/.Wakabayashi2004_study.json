@@ -1,0 +1,19 @@
+{
+  "study": "Wakabayashi2004",
+  "collected": "2021-01-19",
+  "dating": "git",
+  "dating_commit": "9f4caba0fba115ec940e9df1f3d320cf0f202a03",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00420",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Wakabayashi2004_Fig5.tsv": "f01eaea49624cc38f07a3e466f6c309ac39fa4a4c805a8adc8903e373269282f",
+    ".Wakabayashi2004_TabGroups.tsv": "e8fa9c4bdbd608c00751be3312f78164d6fadb7c2a8137362de91aa0905711e6",
+    ".Wakabayashi2004_TabIndividuals.tsv": "27d9383d27d7127987180ceb065953b508a8bf4b1e40968c9f011befafadb42b",
+    ".Wakabayashi2004_TabInterventions.tsv": "a24a1db6548a0ecd01b8e82702007cc659c1c33b580dd0276fa2e26434aefdb4"
+  },
+  "versions": {}
+}

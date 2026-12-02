@@ -159,7 +159,25 @@ def cov_liver_volume_bloodflow() -> dict[str, LiverVolumeBloodflow]:
     Returns:
         The distribution of every age group by its name.
     """
-    data = load_pkdb_dataframe("Wynne1989_TabA", data_path=DATA_PATH_GALACTOSE)
+    # the liver volume and the hepatic blood flow per body weight and the age
+    # of every subject
+    df = load_pkdb_dataframe("Wynne1989_TabA", data_path=DATA_PATH_GALACTOSE)
+    columns = {
+        "livvolumekg": ("liver volume", "ml/kg"),
+        "livbloodflowkg": ("hbf", "ml/min/kg"),
+    }
+    frames = [
+        df[(df.measurement_type == measurement) & (df.unit == unit)]
+        .set_index("individual")["value"]
+        .rename(key)
+        for key, (measurement, unit) in columns.items()
+    ]
+    df_individuals = load_pkdb_dataframe(
+        "Wynne1989_TabIndividuals", data_path=DATA_PATH_GALACTOSE
+    )
+    ages = df_individuals[df_individuals.measurement_type == "age"]
+    frames.append(ages.set_index("name")["value"].rename("age"))
+    data = pd.concat(frames, axis=1, join="inner")
 
     agegroups = {
         "18-40": data[data.age <= 40],

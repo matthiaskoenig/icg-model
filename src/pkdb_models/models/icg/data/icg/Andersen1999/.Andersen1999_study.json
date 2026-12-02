@@ -1,0 +1,20 @@
+{
+  "study": "Andersen1999",
+  "collected": "2020-05-05",
+  "dating": "git",
+  "dating_commit": "6666bd6b1b324ab18db21d09fe249fe4dcda1cf7",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00386",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Andersen1999_Fig1.tsv": "50553a7ebe291c5e51d6c667389f3aea359a79c7103e3cbbfc1014e714ffdc4d",
+    ".Andersen1999_Tab1.tsv": "72a114cf53ccf989134d49ad92bd45fe6646880b6575f9b77bf9f38ad6d2cde5",
+    ".Andersen1999_TabGroups.tsv": "c5d7be1ddc610e8755fb9665c2a1e276133b67909d35b0b28391370954aaddcd",
+    ".Andersen1999_TabIndividuals.tsv": "ae292ddb647084368c47c5fb1c1f128ee023e3329a2f50e6aa1edaa8cb3f738c",
+    ".Andersen1999_TabInterventions.tsv": "f793074b77e0642265f4ce867d5b4722d1f575670875024535087b2496ae4bb3"
+  },
+  "versions": {}
+}

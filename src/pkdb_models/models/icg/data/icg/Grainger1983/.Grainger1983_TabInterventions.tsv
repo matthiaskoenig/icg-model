@@ -1,2 +1,2 @@
-study	name	substance	measurement	time	time_unit	route	form	value	unit	application
-Grainger1983	ICG	indocyanine green	dosing	0	min	iv	solution	0.25	mg/kg	single dose
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Grainger1983	ICG	0.0	NA	min	NA	NA	iv	single dose	dosing	solution	indocyanine green	0.25	mg/kg	NA

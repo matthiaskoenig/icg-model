@@ -1,2 +1,2 @@
-study	count	group	intervention	measurement	tissue	substance	mean	min	max	mean_se	mean_sd	time	time_unit	mean_unit	count_unit
-Gadano1997	36	Hepatic Fibrosis	MEP, Fib/Con Inf1, Fib/Con Inf2	clearance	plasma	indocyanine green	276.0	90.0	558.0	22.0	132.0	25	min	ml/min	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Gadano1997	Hepatic Fibrosis		36	dimensionless	Fib/Con Inf1,Fib/Con Inf2,MEP	clearance	sample mean		indocyanine green	plasma		clearance_indocyanine_green_plasma_Fib_Con_Inf1_Fib_Con_Inf2_MEP_Hepatic_Fibrosis	21.5	min		ml/min	276.0	132.0	22.0	ml/min		ml/min	0.4782608695652174	90.0	558.0		ml/min		dimensionless		

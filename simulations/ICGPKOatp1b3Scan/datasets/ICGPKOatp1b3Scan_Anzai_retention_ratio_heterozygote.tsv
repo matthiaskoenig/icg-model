@@ -1,6 +1,6 @@
-study	individual	intervention	measurement	tissue	substance	value	label	group	value_unit
-Anzai2020	Het1	ICG	retention ratio	plasma	indocyanine green	3.8340023	Fig1_r15	heterozygote	percent
-Anzai2020	Het2	ICG	retention ratio	plasma	indocyanine green	4.44327	Fig1_r15	heterozygote	percent
-Anzai2020	Het3	ICG	retention ratio	plasma	indocyanine green	5.671422	Fig1_r15	heterozygote	percent
-Anzai2020	Het4	ICG	retention ratio	plasma	indocyanine green	14.413269	Fig1_r15	heterozygote	percent
-Anzai2020	Het5	ICG	retention ratio	plasma	indocyanine green	16.361864	Fig1_r15	heterozygote	percent
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Anzai2020	heterozygote	Het1	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Het1			3.8340023	percent				percent		percent					percent		dimensionless		
+Anzai2020	heterozygote	Het2	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Het2			4.44327	percent				percent		percent					percent		dimensionless		
+Anzai2020	heterozygote	Het3	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Het3			5.671422	percent				percent		percent					percent		dimensionless		
+Anzai2020	heterozygote	Het4	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Het4			14.413269	percent				percent		percent					percent		dimensionless		
+Anzai2020	heterozygote	Het5	1	dimensionless	ICG	retention ratio			indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_ICG_Het5			16.361864	percent				percent		percent					percent		dimensionless		

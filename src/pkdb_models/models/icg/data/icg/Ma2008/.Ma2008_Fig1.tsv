@@ -1,27 +1,29 @@
-study	individual	measurement_type	substance	tissue	intervention	value	unit
-Ma2008	Sup1	clearance	indocyanine green	plasma	ICG	843.82874	ml/min
-Ma2008	Sit1	clearance	indocyanine green	plasma	ICG	609.5718	ml/min
-Ma2008	Sup2	clearance	indocyanine green	plasma	ICG	725.4408	ml/min
-Ma2008	Sit2	clearance	indocyanine green	plasma	ICG	801.00757	ml/min
-Ma2008	Sup3	clearance	indocyanine green	plasma	ICG	720.403	ml/min
-Ma2008	Sit3	clearance	indocyanine green	plasma	ICG	586.90173	ml/min
-Ma2008	Sup4	clearance	indocyanine green	plasma	ICG	717.88416	ml/min
-Ma2008	Sit4	clearance	indocyanine green	plasma	ICG	415.61713	ml/min
-Ma2008	Sup5	clearance	indocyanine green	plasma	ICG	673.8035	ml/min
-Ma2008	Sit5	clearance	indocyanine green	plasma	ICG	706.54913	ml/min
-Ma2008	Sup6	clearance	indocyanine green	plasma	ICG	633.5013	ml/min
-Ma2008	Sit6	clearance	indocyanine green	plasma	ICG	595.7179	ml/min
-Ma2008	Sup7	clearance	indocyanine green	plasma	ICG	607.0529	ml/min
-Ma2008	Sit7	clearance	indocyanine green	plasma	ICG	934.5088	ml/min
-Ma2008	Sup8	clearance	indocyanine green	plasma	ICG	583.1234	ml/min
-Ma2008	Sit8	clearance	indocyanine green	plasma	ICG	649.8741	ml/min
-Ma2008	Sup9	clearance	indocyanine green	plasma	ICG	565.4912	ml/min
-Ma2008	Sit9	clearance	indocyanine green	plasma	ICG	682.6196	ml/min
-Ma2008	Sup10	clearance	indocyanine green	plasma	ICG	564.23175	ml/min
-Ma2008	Sit10	clearance	indocyanine green	plasma	ICG	642.3174	ml/min
-Ma2008	Sup11	clearance	indocyanine green	plasma	ICG	549.1184	ml/min
-Ma2008	Sit11	clearance	indocyanine green	plasma	ICG	478.58942	ml/min
-Ma2008	Sup12	clearance	indocyanine green	plasma	ICG	530.2267	ml/min
-Ma2008	Sit12	clearance	indocyanine green	plasma	ICG	526.44836	ml/min
-Ma2008	Sup13	clearance	indocyanine green	plasma	ICG	458.4383	ml/min
-Ma2008	Sit13	clearance	indocyanine green	plasma	ICG	476.07053	ml/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Ma2008	allsitting	NA	13	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_allsitting	NA	NA	NA	622.95856	NA	135.68034	37.6309556109529	0.21779994483100126	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit1	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit1	NA	NA	609.5718	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit2	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit2	NA	NA	801.00757	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit3	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit3	NA	NA	586.90173	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit4	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit4	NA	NA	415.61713	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit5	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit5	NA	NA	706.54913	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit6	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit6	NA	NA	595.7179	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit7	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit7	NA	NA	934.5088	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit8	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit8	NA	NA	649.8741	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit9	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit9	NA	NA	682.6196	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit10	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit10	NA	NA	642.3174	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit11	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit11	NA	NA	478.58942	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit12	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit12	NA	NA	526.44836	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsitting	Sit13	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sit13	NA	NA	476.07053	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	NA	13	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_allsupine	NA	NA	NA	627.0412	NA	100.5035	27.87465558566116	0.1602821313814786	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup1	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup1	NA	NA	843.82874	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup2	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup2	NA	NA	725.4408	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup3	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup3	NA	NA	720.403	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup4	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup4	NA	NA	717.88416	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup5	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup5	NA	NA	673.8035	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup6	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup6	NA	NA	633.5013	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup7	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup7	NA	NA	607.0529	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup8	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup8	NA	NA	583.1234	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup9	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup9	NA	NA	565.4912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup10	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup10	NA	NA	564.23175	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup11	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup11	NA	NA	549.1184	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup12	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup12	NA	NA	530.2267	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Ma2008	allsupine	Sup13	1	ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Sup13	NA	NA	458.4383	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA

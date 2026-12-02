@@ -18,12 +18,12 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart, errorbar
 
 
 class Grundmann1992(ICGSimulationExperiment):
@@ -50,16 +50,17 @@ class Grundmann1992(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        fig_id = "Fig2A"
-        for substance, df in self.load_dataframes_by_substance(fig_id).items():
-            dset = DataSet.from_df(df, self.ureg)
-            if substance == "indocyanine green":
-                dset.unit_conversion("mean", 1 / self.Mr.icg)
-            for intervention in df.intervention.unique():
-                intervention_type = "ICG1" if "ICG1" in intervention else "ICG2"
-                dsets[self.to_sid(f"{fig_id}_{substance} {intervention_type}")] = dset[
-                    dset.intervention == intervention
-                ]
+        # Fig 2: the plasma concentration of the two boli (the cardiac output
+        # of the figure is not used)
+        fig_id = "Fig2"
+        df = self.load_dataframe(fig_id)
+        df = df[df.substance == "indocyanine green"]
+        dset = DataSet.from_df(df, self.ureg)
+        dset.unit_conversion("mean", 1 / self.Mr.icg)
+        for intervention in ["ICG1", "ICG2"]:
+            dsets[f"{fig_id}_icg_{intervention}"] = dset[
+                dset.intervention == intervention
+            ]
 
         tab_id = "Tab1"
         df = self.load_dataframe(tab_id)
@@ -95,7 +96,7 @@ class Grundmann1992(ICGSimulationExperiment):
                 self,
                 reference=FitData(
                     self,
-                    dataset=self.to_sid(f"Fig2A_indocyanine green ICG{k}"),
+                    dataset=f"Fig2_icg_ICG{k}",
                     xid="time",
                     yid="mean",
                 ),
@@ -123,7 +124,7 @@ class Grundmann1992(ICGSimulationExperiment):
         return {"fig1": self._figure_icg()}
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(
             scans=["scan_bloodflow"], window=self.window
         )
@@ -148,7 +149,7 @@ class Grundmann1992(ICGSimulationExperiment):
         # (open squares, filled squares as in the figure of the study)
         for k, fill in [(1, "white"), (2, "black")]:
             plots[0].add_data(
-                dataset=self.to_sid(f"Fig2A_indocyanine green ICG{k}"),
+                dataset=f"Fig2_icg_ICG{k}",
                 xid="time",
                 yid="mean",
                 color="black",
@@ -158,7 +159,7 @@ class Grundmann1992(ICGSimulationExperiment):
             )
         return fig
 
-    def _figures_pk_vs_bloodflow(self) -> dict[str, FigureMPL]:
+    def _figures_pk_vs_bloodflow(self) -> dict[str, Chart]:
         """Figures of the clearance and the half-life against the blood flow.
 
         The model is the scan of the hepatic blood flow `Qh`; the data is at the
@@ -169,37 +170,38 @@ class Grundmann1992(ICGSimulationExperiment):
         df = self.pk_dfs["scan_bloodflow"]
         x = self.scan_values(xres, "Qh", self.unit_bloodflow)
 
-        figures: dict[str, FigureMPL] = {}
+        figures: dict[str, Chart] = {}
         for fig_key, pk_key, data_key in [
             ("fig_cl", "cl_kel", "clearance"),
             ("fig_thalf", "thalf_kel", "thalf"),
         ]:
-            f, ax = base_figure()
             unit = self.pk_units[pk_key]
+            chart, plot = base_chart(
+                x=ChartAxis(label=f"Hepatic blood flow [{self.unit_bloodflow}]"),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{unit}]",
+                    min=0,
+                    max=1200 if pk_key == "cl_kel" else None,
+                ),
+            )
             self.plot_pk(
-                ax, x, df, pk_key, unit, color="black", label="Blood flow scan"
+                plot, x, df, pk_key, unit, color="black", label="Blood flow scan"
             )
-            ax.set_xlabel(
-                f"Hepatic blood flow [{self.unit_bloodflow}]", fontdict=self.font
-            )
-            ax.set_ylabel(f"{self.pk_labels[pk_key]} [{unit}]", fontdict=self.font)
 
             # data
             xdset = self._datasets["Tab1_hbf"]
             ydset = self._datasets[self.to_sid(f"Tab1_{data_key}")]
-            ax.errorbar(
+            errorbar(
+                plot,
                 xdset.get_quantity("mean").magnitude,
                 ydset.get_quantity("mean").to(unit).magnitude,
                 yerr=Q(ydset["mean_sd"].values, ydset.uinfo["mean"]).to(unit).magnitude,
                 xerr=Q(xdset["mean_sd"].values, xdset.uinfo["mean"]).magnitude,
-                marker="s",
-                linestyle="",
+                marker="square",
                 color="black",
                 label="Grundmann 1992 (n=40)\nat CL/(1 - Hct)",
             )
-            ax.set_ylim(bottom=0, top=1200 if pk_key == "cl_kel" else None)
-            ax.legend(fontsize=self.legend_font_size)
-            figures[fig_key] = f
+            figures[fig_key] = chart
         return figures
 
 

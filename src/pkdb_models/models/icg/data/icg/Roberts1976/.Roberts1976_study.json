@@ -1,0 +1,22 @@
+{
+  "study": "Roberts1976",
+  "collected": "2026-10-09",
+  "dating": "git",
+  "dating_commit": "9fa171ddd181c59c2ec2357f60bb7c7b79bcac06",
+  "updated": "2026-10-25",
+  "released": "2021-03-31",
+  "pkdb_id": "PKDB00425",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Roberts1976_Fig1.tsv": "29c6ced73406d6095a1f2942794c4a4e9c4cb12228b581753780b35c8d704a78",
+    ".Roberts1976_Fig2.tsv": "76a1b69939b6e3164d78803b89d3cbb99bf5940508256057587f9fe9d7b01aa3",
+    ".Roberts1976_Tab1.tsv": "a0f9e59f0b9e56598b716cc2f7c642585bd8bfd84b1f640504317b8f37443bd2",
+    ".Roberts1976_Tab2.tsv": "9561d93753d1ca42cff168436600de764c341f71ec1e7e47fc6c83499b2b1685",
+    ".Roberts1976_TabGroups.tsv": "7ab5af8a5be92780bca801a1bd3bfb5869b0ef25aa4866a12e952e9d0aa6985e",
+    ".Roberts1976_TabIndividuals.tsv": "51a9e7f04663de875840d824ac73968d5505d65c95e821a9a4cfd46df36118f8",
+    ".Roberts1976_TabInterventions.tsv": "5d154b472e61bb2d5f77a7a932851747ab047cfc6be2321779e9a7299fce8b42"
+  },
+  "versions": {}
+}

@@ -1,21 +1,21 @@
-study	individual	intervention	measurement	substance	tissue	value	unit
-Leevy1962	S15	ICG_Inf_0.3	concentration_ss	bilirubin	plasma	0.5	mg/dl
-Leevy1962	S16	ICG_Inf_0.3	concentration_ss	bilirubin	plasma	0.3	mg/dl
-Leevy1962	S17	ICG_Inf_0.3	concentration_ss	bilirubin	plasma	1.4	mg/dl
-Leevy1962	S18	ICG_Inf_0.3	concentration_ss	bilirubin	plasma	6.3	mg/dl
-Leevy1962	S19	ICG_Inf_0.3	concentration_ss	bilirubin	plasma	3.8	mg/dl
-Leevy1962	S15	ICG_Inf_0.3	concentration_ss	albumin	plasma	2.8	g/dl
-Leevy1962	S16	ICG_Inf_0.3	concentration_ss	albumin	plasma	3.1	g/dl
-Leevy1962	S17	ICG_Inf_0.3	concentration_ss	albumin	plasma	3.1	g/dl
-Leevy1962	S18	ICG_Inf_0.3	concentration_ss	albumin	plasma	2.3	g/dl
-Leevy1962	S19	ICG_Inf_0.3	concentration_ss	albumin	plasma	2.6	g/dl
-Leevy1962	S15	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	29.0	percent
-Leevy1962	S16	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	40.0	percent
-Leevy1962	S17	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	43.0	percent
-Leevy1962	S18	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	26.0	percent
-Leevy1962	S19	ICG_Inf_0.3	extraction_ratio	indocyanine green	plasma	15.0	percent
-Leevy1962	S15	ICG_Inf_0.3	hbf	indocyanine green	plasma	400.0	ml/min/m^2
-Leevy1962	S16	ICG_Inf_0.3	hbf	indocyanine green	plasma	320.0	ml/min/m^2
-Leevy1962	S17	ICG_Inf_0.3	hbf	indocyanine green	plasma	430.0	ml/min/m^2
-Leevy1962	S18	ICG_Inf_0.3	hbf	indocyanine green	plasma	340.0	ml/min/m^2
-Leevy1962	S19	ICG_Inf_0.3	hbf	indocyanine green	plasma	400.0	ml/min/m^2
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Leevy1962	patients	S15	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_Inf_0_3_ICG_load_S15	NA	NA	2.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/dl	NA
+Leevy1962	patients	S15	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_Inf_0_3_ICG_load_S15	NA	NA	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	patients	S15	1	ICG_Inf_0.3,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S15	NA	NA	29.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S15	1	ICG_Inf_0.3,ICG_load	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S15	NA	NA	400.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Leevy1962	patients	S16	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_Inf_0_3_ICG_load_S16	NA	NA	3.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/dl	NA
+Leevy1962	patients	S16	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_Inf_0_3_ICG_load_S16	NA	NA	0.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	patients	S16	1	ICG_Inf_0.3,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S16	NA	NA	40.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S16	1	ICG_Inf_0.3,ICG_load	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S16	NA	NA	320.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Leevy1962	patients	S17	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_Inf_0_3_ICG_load_S17	NA	NA	3.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/dl	NA
+Leevy1962	patients	S17	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_Inf_0_3_ICG_load_S17	NA	NA	1.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	patients	S17	1	ICG_Inf_0.3,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S17	NA	NA	43.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S17	1	ICG_Inf_0.3,ICG_load	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S17	NA	NA	430.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Leevy1962	patients	S18	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_Inf_0_3_ICG_load_S18	NA	NA	2.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/dl	NA
+Leevy1962	patients	S18	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_Inf_0_3_ICG_load_S18	NA	NA	6.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	patients	S18	1	ICG_Inf_0.3,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S18	NA	NA	26.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S18	1	ICG_Inf_0.3,ICG_load	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S18	NA	NA	340.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA
+Leevy1962	patients	S19	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	albumin	plasma	NA	concentration_ss_albumin_plasma_ICG_Inf_0_3_ICG_load_S19	NA	NA	2.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	g/dl	NA
+Leevy1962	patients	S19	1	ICG_Inf_0.3,ICG_load	concentration_ss	NA	NA	bilirubin	plasma	NA	concentration_ss_bilirubin_plasma_ICG_Inf_0_3_ICG_load_S19	NA	NA	3.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	mg/dl	NA
+Leevy1962	patients	S19	1	ICG_Inf_0.3,ICG_load	extraction_ratio	NA	NA	indocyanine green	plasma	NA	extraction_ratio_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S19	NA	NA	15.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Leevy1962	patients	S19	1	ICG_Inf_0.3,ICG_load	hbf	NA	NA	indocyanine green	plasma	NA	hbf_indocyanine_green_plasma_ICG_Inf_0_3_ICG_load_S19	NA	NA	400.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min/m^2	NA

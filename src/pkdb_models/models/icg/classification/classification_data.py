@@ -12,16 +12,15 @@ from typing import ClassVar, override
 
 import numpy as np
 import pandas as pd
-from matplotlib import pyplot as plt
-from matplotlib.colors import ListedColormap
-from matplotlib.figure import Figure
 from sbmlsim import Q
 from sbmlsim.data import Data, DataSet
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 from scipy.optimize import curve_fit
 
 from pkdb_models.models.icg import RESULTS_PATH_CLASSIFICATION
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 from pkdb_models.models.icg.icg_pk import PK_SELECTIONS
 from pkdb_models.models.icg.models.fits import FITS
 
@@ -99,6 +98,27 @@ class ClassificationData(ICGSimulationExperiment):
         for sid in ["Seyama2009_Fig3", "Wakabayashi2004_Fig5"]:
             study, fig_id = sid.split("_", 1)
             df = self.load_dataframe(fig_id, study=study)
+            # the outcome of a patient from its group (the survivors and the
+            # nonsurvivors); the noncirrhotic nonsurvivor of Seyama2009 has no
+            # group of its own (the group of all), its outcome is in its name
+            df_individuals = self.load_dataframe("TabIndividuals", study=study)
+            groups = df_individuals.drop_duplicates("name").set_index("name").group
+            outcome = df.individual.map(groups).where(
+                lambda group: group != "all", df.individual
+            )
+            df["nonsurvival"] = outcome.str.lower().str.contains("nonsurv").astype(int)
+            # the pre-operative ICG-R15 and the resection rate, whichever axis
+            # of the scatter they are on
+            for axis in ["x", "y"]:
+                values = df[axis].astype(float)
+                values = values.where(df[f"{axis}_unit"] != "percent", values / 100)
+                measurement = df[f"{axis}_measurement_type"]
+                df.loc[measurement == "retention ratio", "preop_r15"] = values
+                df.loc[measurement == "liver resection rate", "resection_rate"] = values
+                df.loc[
+                    measurement == "fractional liver remnant volume", "resection_rate"
+                ] = 1 - values
+            df = df[["study", "nonsurvival", "preop_r15", "resection_rate"]]
             dsets[sid] = DataSet.from_df(df, self.ureg)
         return dsets
 
@@ -238,15 +258,9 @@ class ClassificationData(ICGSimulationExperiment):
             "f_cirrhosis": [],
         }
 
-        for key, dset in self._datasets.items():
-            df_dict["nonsurvival"].extend(dset["nonsurvival"])
-            df_dict["study"].extend(dset["study"])
-            if key == "Wakabayashi2004_Fig5":
-                df_dict["preop_r15"].extend(dset["y"] / 100)
-                df_dict["resection_rate"].extend(1 - dset["x"])
-            else:
-                df_dict["preop_r15"].extend(dset["x"] / 100)
-                df_dict["resection_rate"].extend(dset["y"] / 100)
+        for dset in self._datasets.values():
+            for key in ["study", "nonsurvival", "preop_r15", "resection_rate"]:
+                df_dict[key].extend(dset[key])
 
         df_dict["f_cirrhosis"].extend(f_prediction(np.array(df_dict["preop_r15"])))
 
@@ -282,40 +296,40 @@ class ClassificationData(ICGSimulationExperiment):
         return df
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         self.classification_data()
         return self.fig_resection_vs_f_cirrhosis()
 
-    def fig_resection_vs_f_cirrhosis(self) -> dict[str, Figure]:
+    def fig_resection_vs_f_cirrhosis(self) -> dict[str, Chart]:
         """Plot the heatmap of the post-operative ICG-R15 with the survival.
 
         The post-operative ICG-R15 of the model over the degree of cirrhosis
-        and the resection rate, with the survivors and non-survivors of the
-        data.
+        and the resection rate in ten colours of 10 % each, its contour lines
+        with their labels, and the survivors and non-survivors of the data.
 
         Returns:
             The figures by id, `fig_icgr15`.
         """
         pk_key = "icgr15"
-        cmap = ListedColormap(
-            [
-                "#fff7fb",
-                "#ece7f2",
-                "#d0d1e6",
-                "#a6bddb",
-                "#74a9cf",
-                "#3690c0",
-                "#0570b0",
-                "#045a8d",
-                "#023858",
-                "#011d2e",
-            ]
-        )
-
-        f, ax = plt.subplots(nrows=1, ncols=1, figsize=(7.2, 7.2))
-        ax.tick_params(axis="x", labelsize=self.tick_font_size)
-        ax.tick_params(axis="y", labelsize=self.tick_font_size)
+        colors = [
+            "#fff7fb",
+            "#ece7f2",
+            "#d0d1e6",
+            "#a6bddb",
+            "#74a9cf",
+            "#3690c0",
+            "#0570b0",
+            "#045a8d",
+            "#023858",
+            "#011d2e",
+        ]
+        # a colour of a tenth of the scale each (matplotlib's ListedColormap)
+        scale = [
+            (position / len(colors), color)
+            for k, color in enumerate(colors)
+            for position in (k, k + 1)
+        ]
 
         # simulation heatmap, the resection rate in the rows and the degree of
         # cirrhosis in the columns
@@ -325,73 +339,86 @@ class ClassificationData(ICGSimulationExperiment):
                 for k in range(len(self.resection_rates))
             ]
         )
-        heatmap = ax.imshow(
+        chart = Chart(7.2 * INCH, 7.2 * INCH, fonts={**FONTS, "colorbar_label": 10})
+        plot = chart.plot(
+            x=ChartAxis(label="f_cirrhosis [-]", min=0.0, max=0.9),
+            y=ChartAxis(label="Resection rate [-]", min=0.0, max=0.9),
+        )
+        # the cells span the extent (0, 0.9) of both axes
+        plot.heatmap(
+            None,
+            None,
             matrix,
-            cmap=cmap,
-            extent=(0.0, 0.9, 0, 0.9),
-            origin="lower",
-            vmin=0,
-            vmax=100,
+            x_edges=np.linspace(0.0, 0.9, matrix.shape[1] + 1),
+            y_edges=np.linspace(0.0, 0.9, matrix.shape[0] + 1),
+            scale=scale,
+            low=0,
+            high=100,
         )
-
-        # contours
-        f_cirrhosis = np.linspace(0, 0.9, self.n_samples)
-        contours = ax.contour(
-            f_cirrhosis,
-            self.resection_rates,
-            matrix,
-            colors="black",
-            levels=8,
-            linewidths=0.5,
+        plot.colorbar(
+            scale,
+            0,
+            100,
+            label=f"Postoperative {self.pk_labels[pk_key]} (predicted) [%]",
+            ticks=[0, 20, 40, 60, 80, 100],
         )
-
-        # colorbar
-        cbar = f.colorbar(heatmap, fraction=0.038)
-        # the gradient as vector cells: matplotlib rasterizes it into an
-        # embedded image, which some SVG viewers do not show; the edges of
-        # the cells in their color close the seams between them
-        if cbar.solids is not None:
-            cbar.solids.set_rasterized(False)
-            cbar.solids.set_edgecolor("face")
-        cbar.set_label(
-            f"Postoperative {self.pk_labels[pk_key]} (predicted) [%]",
-            fontdict={"weight": "bold", "size": 10},
-        )
-
-        ax.set_xlabel("f_cirrhosis [-]", fontdict=self.font)
-        ax.set_ylabel("Resection rate [-]", fontdict=self.font)
 
         # survival data from data frame
         grouped = self.survival_data().groupby("nonsurvival")
-        survivor_df = grouped.get_group(0)
-        non_survivor_df = grouped.get_group(1)
+        for outcome, label, fill in [
+            (0, "Survivors", "white"),
+            (1, "Non-survivors", "black"),
+        ]:
+            df = grouped.get_group(outcome)
+            plot.curve(
+                df["f_cirrhosis"].to_numpy(),
+                df["resection_rate"].to_numpy(),
+                line="none",
+                marker="square",
+                color="black",
+                marker_fill=fill,
+                label=label,
+            )
 
-        ax.plot(
-            survivor_df["f_cirrhosis"],
-            survivor_df["resection_rate"],
-            marker="s",
-            color="white",
-            linestyle="",
-            label="Survivors",
-            markeredgecolor="black",
-        )
-        ax.plot(
-            non_survivor_df["f_cirrhosis"],
-            non_survivor_df["resection_rate"],
-            marker="s",
+        # contours, the levels of matplotlib's `levels=8`, over the data so
+        # that their labels are on top as matplotlib's `clabel`
+        levels = nice_levels(float(np.nanmin(matrix)), float(np.nanmax(matrix)), 9)
+        plot.contour(
+            np.linspace(0, 0.9, self.n_samples),
+            self.resection_rates,
+            matrix,
+            levels,
+            labels=[f"{int(level)}%" for level in levels],
+            label_size=14,
             color="black",
-            linestyle="",
-            label="Non-survivors",
-            markeredgecolor="black",
+            width=0.5,
         )
 
-        ax.set_ylim(bottom=0, top=0.9)
-        ax.set_xlim(left=0, right=0.9)
-        ax.legend(fontsize=self.legend_font_size)
-        ax.clabel(
-            contours,
-            fmt={level: f"{int(level)}%" for level in contours.levels},
-            fontsize=14,
-        )
+        return {f"fig_{pk_key}": chart}
 
-        return {f"fig_{pk_key}": f}
+
+def nice_levels(low: float, high: float, bins: int) -> list[float]:
+    """Get the levels of contours of values from low to high, matplotlib's `MaxNLocator`.
+
+    The levels are the multiples of the smallest step of 1, 1.5, 2, 2.5, 3,
+    4, 5, 6, 8 or 10 times a power of ten which divides the range into at most `bins` bins,
+    from the one at or below `low` to the one at or above `high`.
+
+    Args:
+        low: the smallest value.
+        high: the largest value.
+        bins: the largest number of bins.
+
+    Returns:
+        The levels.
+    """
+    raw = (high - low) / bins
+    magnitude = 10 ** np.floor(np.log10(raw))
+    step = next(
+        float(factor * magnitude)
+        for factor in (1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10)
+        if factor * magnitude >= raw
+    )
+    first = np.floor(low / step) * step
+    count = int(np.ceil((high - first) / step - 1e-9))
+    return [round(float(first + k * step), 12) for k in range(count + 1)]

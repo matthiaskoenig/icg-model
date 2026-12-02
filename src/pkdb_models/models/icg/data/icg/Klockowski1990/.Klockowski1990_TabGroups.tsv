@@ -1,6 +1,6 @@
-study	name	group_count	parent	measurement_type	choice	count	min	max	unit
-Klockowski1990	all	18	na	species	homo sapiens	18	na	na	na
-Klockowski1990	all	18	na	sex	NR	18	na	na	na
-Klockowski1990	all	18	na	age	na	18	65	80	yr
-Klockowski1990	all	18	na	healthy	Y	18	na	na	na
-Klockowski1990	all	18	na	medication	N	18	na	na	na
+study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
+Klockowski1990	all	18	NA	age	18	NA	NA	NA	NA	NA	NA	65.0	80.0	yr	NA
+Klockowski1990	all	18	NA	healthy	18	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Klockowski1990	all	18	NA	medication	18	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Klockowski1990	all	18	NA	sex	18	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Klockowski1990	all	18	NA	species	18	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA

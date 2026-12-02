@@ -1,2 +1,2 @@
-study	individual	intervention	measurement	tissue	substance	value	label	group	value_unit
-Anzai2020	Homo1	ICG	kel	plasma	indocyanine green	0.018555071	Fig1_kel	homozygote	1/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Anzai2020	all	Homo1	1	dimensionless	ICG	kel			indocyanine green	plasma		kel_indocyanine_green_plasma_ICG_Homo1			0.018555071	1/min				1/min		1/min					1/min		dimensionless		

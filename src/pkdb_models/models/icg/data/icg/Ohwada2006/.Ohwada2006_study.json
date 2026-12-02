@@ -1,0 +1,20 @@
+{
+  "study": "Ohwada2006",
+  "collected": "2021-01-19",
+  "dating": "git",
+  "dating_commit": "9f4caba0fba115ec940e9df1f3d320cf0f202a03",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00412",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Ohwada2006_Fig1.tsv": "b8ce9faf0e9023915836a37a85079b047a22fe9e4fce8fe3f696e7630e268e29",
+    ".Ohwada2006_Tab3.tsv": "63022bedc498d981f78df825c2911a8f00f3476d01a7518d9089d76efd15f777",
+    ".Ohwada2006_TabGroups.tsv": "1cbbfafcd327c823b4776fcf9901d43d02de40595da70a60e8d807cab231470d",
+    ".Ohwada2006_TabIndividuals.tsv": "b714a8cd9ad35d0ef9bf422b4273040641a09169a24a81571882924dc6c2ee13",
+    ".Ohwada2006_TabInterventions.tsv": "ac1efeb8943615454f51d4879e255df5b68686a2b424835333650a1966b46432"
+  },
+  "versions": {}
+}

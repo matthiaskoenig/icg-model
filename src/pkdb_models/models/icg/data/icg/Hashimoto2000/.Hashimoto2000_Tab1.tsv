@@ -1,7 +1,7 @@
-study	group	interventions	measurement	tissue	substance	mean	sd	unit	label
-Hashimoto2000	controls	NA	liver volume	liver	NA	1354.0	381.0	ml	Tab1pk
-Hashimoto2000	controls	ICG	kel	plasma	indocyanine green	0.189	0.024	1/min	Tab1pk
-Hashimoto2000	controls	ICG	retention ratio	plasma	indocyanine green	6.0	3.0	percent	Tab1pk
-Hashimoto2000	cirrhosis	NA	liver volume	liver	NA	1046.0	191.0	ml	Tab1pk
-Hashimoto2000	cirrhosis	ICG	kel	plasma	indocyanine green	0.119	0.044	1/min	Tab1pk
-Hashimoto2000	cirrhosis	ICG	retention ratio	plasma	indocyanine green	24.0	19.0	percent	Tab1pk
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Hashimoto2000	cirrhosis	NA	9	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_cirrhosis	NA	NA	NA	1046.0	NA	191.0	63.666666666666664	0.1826003824091778	NA	NA	NA	NA	NA	ml	NA
+Hashimoto2000	cirrhosis	NA	9	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_cirrhosis	NA	NA	NA	0.119	NA	0.044	0.014666666666666666	0.3697478991596639	NA	NA	NA	NA	NA	1/min	NA
+Hashimoto2000	cirrhosis	NA	9	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_cirrhosis	NA	NA	NA	24.0	NA	19.0	6.333333333333333	0.7916666666666666	NA	NA	NA	NA	NA	percent	NA
+Hashimoto2000	controls	NA	7	NA	liver volume	sample mean	NA	NA	liver	NA	liver_volume_liver_controls	NA	NA	NA	1354.0	NA	381.0	144.00446421651557	0.2813884785819793	NA	NA	NA	NA	NA	ml	NA
+Hashimoto2000	controls	NA	7	ICG	kel	sample mean	NA	indocyanine green	plasma	NA	kel_indocyanine_green_plasma_ICG_controls	NA	NA	NA	0.189	NA	0.024	0.009071147352221453	0.12698412698412698	NA	NA	NA	NA	NA	1/min	NA
+Hashimoto2000	controls	NA	7	ICG	retention ratio	sample mean	NA	indocyanine green	plasma	NA	retention_ratio_indocyanine_green_plasma_ICG_controls	NA	NA	NA	6.0	NA	3.0	1.1338934190276817	0.5	NA	NA	NA	NA	NA	percent	NA

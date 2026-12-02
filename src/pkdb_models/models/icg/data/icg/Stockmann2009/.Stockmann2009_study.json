@@ -1,0 +1,20 @@
+{
+  "study": "Stockmann2009",
+  "collected": "2021-01-28",
+  "dating": "git",
+  "dating_commit": "8d13caf8f18cf79af3dacb2cccf30f1a2b64bddb",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00417",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Stockmann2009_Fig3.tsv": "d4a889b7da712b3878db16e6364a05b8a47c7d4a0eb327e0b1d7257363a2797f",
+    ".Stockmann2009_Tab1.tsv": "d4de512f090684b8f370dba5839bbbfb6dfed7f94055f9dcc3c8c4067c4d11fb",
+    ".Stockmann2009_TabGroups.tsv": "7aa317c83cb1ece3de582524111357cad6a97d4b78e370336d61cc062d4c8abc",
+    ".Stockmann2009_TabIndividuals.tsv": "49834a31f2f246d48545239fd720b3741a9c32b5a89f9f803bc4ddd7da9fa391",
+    ".Stockmann2009_TabInterventions.tsv": "89c9339c142300a1da277b65862156509937cc0e1131baa7dd223cc594f9d0e6"
+  },
+  "versions": {}
+}

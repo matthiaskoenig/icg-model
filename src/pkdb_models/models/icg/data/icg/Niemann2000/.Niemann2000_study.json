@@ -1,0 +1,20 @@
+{
+  "study": "Niemann2000",
+  "collected": "2020-07-15",
+  "dating": "git",
+  "dating_commit": "15615d5f13ca1b92ba2734de32543a78551bb5de",
+  "updated": "2026-10-25",
+  "released": "2021-03-11",
+  "pkdb_id": "PKDB00414",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Niemann2000_Fig2.tsv": "13eb40e0418aca7a7bf2c3e7993affb4642dcef408233a17ba805ba7e375fa4c",
+    ".Niemann2000_Tab1.tsv": "d6dbe41186e8dd7a027468f33352468d6ee32bf96d954f94f7f22400dd55bc6f",
+    ".Niemann2000_TabGroups.tsv": "4815cb405ab89e989fc3122c2089c9c7e68b817f3d71be20feb072ed865fd644",
+    ".Niemann2000_TabIndividuals.tsv": "5a07dc2a33ab49d30f32ac31a42ec12866ec9968e52a249d579103eed90a49d7",
+    ".Niemann2000_TabInterventions.tsv": "ffcf2efec0197a36bbf2ea92eb1e11677f450386f4fdb1c1188e5d88a587c57c"
+  },
+  "versions": {}
+}

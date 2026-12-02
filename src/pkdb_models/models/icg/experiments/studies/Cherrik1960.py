@@ -3,15 +3,19 @@
 from typing import ClassVar, override
 
 import numpy as np
-from matplotlib.ticker import FormatStrFormatter, NullFormatter
+import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure, scan_color
+from pkdb_models.models.icg.experiments.fig_templates import (
+    base_chart,
+    scan_colors,
+    scatter,
+)
 from pkdb_models.models.icg.icg_pk import summarize
 
 
@@ -34,6 +38,15 @@ class Cherrik1960(ICGSimulationExperiment):
     #: the window of the log-linear regression [min]
     window: ClassVar[tuple[float, float]] = (3.0, 20.0)
 
+    #: the groups of the figure and their groups in the study
+    groups: ClassVar[dict[str, str]] = {
+        "Controls": "controls",
+        "Cirrhosis": "disease",
+    }
+    #: the patients with viral hepatitis (RB, EG with three determinations
+    #: during the acute illness and the convalescence), not cirrhosis
+    excluded: ClassVar[set[str]] = {"RB", "EG"}
+
     colors: ClassVar[dict[str, str]] = {
         "Controls": "black",
         "Cirrhosis": "purple",
@@ -42,23 +55,27 @@ class Cherrik1960(ICGSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         tab_id = "Tab7"
-        dsets = {}
-        for df in self.load_dataframes_by_substance(tab_id).values():
-            # the half-life and the retention ratio, each in its unit: a data
-            # set holds the rows of one measurement (sbmlsim reads a column in
-            # one unit)
-            measurements = {
-                measurement: DataSet.from_df(
-                    df[df.measurement == measurement], self.ureg
-                )
-                for measurement in ["thalf", "retention ratio"]
-            }
-            for group in df.group.unique():
-                for measurement, dset in measurements.items():
-                    dsets[self.to_sid(f"{tab_id}_ICG{measurement}_{group}")] = dset[
-                        dset.group == group
-                    ]
-        return dsets
+        df = self.load_dataframe(tab_id)
+        df = df[~df.individual.isin(self.excluded)]
+        # the half-life and the retention ratio of every subject in one row
+        frames = [
+            df[df.measurement_type == measurement][
+                ["individual", "group", "value", "unit"]
+            ]
+            .rename(columns={"value": key, "unit": f"{key}_unit"})
+            .set_index(["individual", "group"])
+            for key, measurement in {
+                "thalf": "thalf",
+                "r20": "retention ratio",
+            }.items()
+        ]
+        df_subjects = pd.concat(frames, axis=1, join="inner").reset_index()
+        return {
+            f"{tab_id}_{group}": DataSet.from_df(
+                df_subjects[df_subjects.group == pkdb_group], self.ureg
+            )
+            for group, pkdb_group in self.groups.items()
+        }
 
     @override
     def simulations(self) -> dict[str, Scan]:
@@ -91,7 +108,7 @@ class Cherrik1960(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(window=self.window)
         return {"fig_thalf_vs_r20": self._figure_thalf_vs_r20()}
 
@@ -102,80 +119,69 @@ class Cherrik1960(ICGSimulationExperiment):
             return df[key].to_numpy(dtype=float)
         return summarize(df, key, self.uncertainty.quantiles)["median"].to_numpy()
 
-    def _figure_thalf_vs_r20(self) -> FigureMPL:
-        """Figure of the retention after 20 min against the half-life."""
-        # colormap of the scan
-        cmap = scan_color(length=9)
+    def _figure_thalf_vs_r20(self) -> Chart:
+        """Figure of the retention after 20 min against the half-life.
+
+        The legend lists the scan, the stages of cirrhosis and the data.
+        """
         x = self._median("scan_cirrhosis", "thalf_kel")
         y = self._median("scan_cirrhosis", "icgr20")
         x_stars = self._median("four_cirrhosis_scan", "thalf_kel")
         y_stars = self._median("four_cirrhosis_scan", "icgr20")
 
-        f, ax = base_figure()
-        ax.scatter(
+        ticks = [2, 5, 10, 20, 50, 100]
+        tick_labels = [f"{t:g}" for t in ticks]
+        chart, plot = base_chart(
+            x=ChartAxis(
+                label=f"{self.pk_labels['thalf_kel']} [min]",
+                scale="log",
+                # the ticks are inside the axis as in matplotlib, which widens
+                # the limits to its ticks
+                min=2,
+                ticks=ticks,
+                tick_labels=tick_labels,
+            ),
+            y=ChartAxis(
+                label=f"{self.pk_labels['icgr20']} [%]",
+                scale="log",
+                max=100,
+                ticks=ticks,
+                tick_labels=tick_labels,
+            ),
+        )
+        plot.curve(x, y, color="grey", width=1.5)
+        scatter(
+            plot,
             x,
             y,
-            marker="o",
-            c=np.linspace(0, 1, len(x)),
+            scan_colors(np.linspace(0, 1, len(x))),
             label="Scan: cirrhosis",
-            cmap=cmap,
-            s=16,
+            size=4,
         )
-        ax.plot(x, y, linestyle="-", color="grey", zorder=0)
         for k, (key, color) in enumerate(self.cirrhosis_colors.items()):
-            ax.plot(
-                x_stars[k],
-                y_stars[k],
-                marker="*",
-                linestyle="",
+            plot.curve(
+                [x_stars[k]],
+                [y_stars[k]],
+                marker="star",
+                line="none",
                 color=color,
                 label=key,
-                ms=20,
+                size=20,
             )
-
-        ax.set_xlabel(f"{self.pk_labels['thalf_kel']} [min]", fontdict=self.font)
-        ax.set_ylabel(f"{self.pk_labels['icgr20']} [%]", fontdict=self.font)
 
         # data
         for group in ["Controls", "Cirrhosis"]:
-            x = self._datasets[self.to_sid(f"Tab7_ICGthalf_{group}")].get_quantity(
-                "value"
-            )
-            y = self._datasets[
-                self.to_sid(f"Tab7_ICGretention ratio_{group}")
-            ].get_quantity("value")
-            ax.plot(
-                x.magnitude,
-                y.magnitude,
-                marker="s",
-                linestyle="",
+            x_data = self._datasets[f"Tab7_{group}"].get_quantity("thalf")
+            y_data = self._datasets[f"Tab7_{group}"].get_quantity("r20")
+            plot.curve(
+                x_data.magnitude,
+                y_data.magnitude,
+                marker="square",
+                line="none",
                 color=self.colors[group],
                 label=f"Cherrick 1960 {group.lower()}",
             )
-
-        # the legend in the order: scan, stages of cirrhosis, data
-        handles, labels = ax.get_legend_handles_labels()
-        order = [
-            "Scan: cirrhosis",
-            *self.cirrhosis_colors,
-            "Cherrick 1960 controls",
-            "Cherrick 1960 cirrhosis",
-        ]
-        by_label = dict(zip(labels, handles, strict=True))
-        ax.legend(
-            [by_label[label] for label in order],
-            order,
-            fontsize=self.legend_font_size,
-        )
-        ax.set_xscale("log")
-        ax.set_yscale("log")
-        ticks = [2, 5, 10, 20, 50, 100]
-        ax.set_xticks(ticks)
-        ax.set_yticks(ticks)
-        for axis in [ax.xaxis, ax.yaxis]:
-            axis.set_major_formatter(FormatStrFormatter("%g"))
-            axis.set_minor_formatter(NullFormatter())
-        return f
+        return chart
 
 
 if __name__ == "__main__":

@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -201,15 +202,14 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <span class="sub">simulation experiment</span>
     <div class="badges">
 <span class="badge">models <b>1</b></span>
-<span class="badge">datasets <b>6</b></span>
+<span class="badge">datasets <b>3</b></span>
 <span class="badge">figures <b>1</b></span>
     </div>
   </div>
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -236,12 +236,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">dataset</th><th data-sort="text">file</th></tr></thead>
       <tbody>
-      <tr><td class="mono">Fig3B_cirrhosis_cl</td><td><a href="datasets/Huet1983_Fig3B_cirrhosis_cl.tsv">datasets/Huet1983_Fig3B_cirrhosis_cl.tsv</a></td></tr>
-      <tr><td class="mono">Fig3B_cirrhosis_hbf</td><td><a href="datasets/Huet1983_Fig3B_cirrhosis_hbf.tsv">datasets/Huet1983_Fig3B_cirrhosis_hbf.tsv</a></td></tr>
-      <tr><td class="mono">Fig3B_hepatitis_cl</td><td><a href="datasets/Huet1983_Fig3B_hepatitis_cl.tsv">datasets/Huet1983_Fig3B_hepatitis_cl.tsv</a></td></tr>
-      <tr><td class="mono">Fig3B_hepatitis_hbf</td><td><a href="datasets/Huet1983_Fig3B_hepatitis_hbf.tsv">datasets/Huet1983_Fig3B_hepatitis_hbf.tsv</a></td></tr>
-      <tr><td class="mono">Huet1980_Tab2_Q_controls</td><td><a href="datasets/Huet1983_Huet1980_Tab2_Q_controls.tsv">datasets/Huet1983_Huet1980_Tab2_Q_controls.tsv</a></td></tr>
-      <tr><td class="mono">Huet1980_Tab2_ICGclearance_controls</td><td><a href="datasets/Huet1983_Huet1980_Tab2_ICGclearance_controls.tsv">datasets/Huet1983_Huet1980_Tab2_ICGclearance_controls.tsv</a></td></tr>
+      <tr><td class="mono">Fig3B_cirrhosis</td><td><a href="datasets/Huet1983_Fig3B_cirrhosis.tsv">datasets/Huet1983_Fig3B_cirrhosis.tsv</a></td></tr>
+      <tr><td class="mono">Fig3B_hepatitis</td><td><a href="datasets/Huet1983_Fig3B_hepatitis.tsv">datasets/Huet1983_Fig3B_hepatitis.tsv</a></td></tr>
+      <tr><td class="mono">Huet1980_Tab2_controls</td><td><a href="datasets/Huet1983_Huet1980_Tab2_controls.tsv">datasets/Huet1983_Huet1980_Tab2_controls.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -253,11 +250,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_cl</span>
       <span class="exp">
-<a href="Huet1983_fig_cl.svg">svg</a>      </span>
+<a href="Huet1983_fig_cl.svg">svg</a><a href="Huet1983_fig_cl.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Huet1983_fig_cl.svg" alt="fig_cl">
-    </figure>
+    <figure data-figure="fig_cl">
+  <img loading="lazy" src="Huet1983_fig_cl.svg" alt="fig_cl" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":11.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"outside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Hepatic blood flow [ml/min/kg]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-blood clearance [ml/min/kg]","scale":"linear","min":0.0,"max":35.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_loc":"upper_left","elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":19.125},{"id":"e1","kind":"curve","label":"Control (chronic hepatitis)","legend":"Control (chronic hepatitis)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[1.9125000000000003,5.33487,8.75724,12.1796,15.602,19.0243,22.4467,25.8691,29.2914,32.7138,36.1362,39.5586,42.9809,46.4033,49.8257,53.248,56.6704,60.0928,63.5151,66.9375],"y":[1.8692290024543503,4.99808,7.86858,10.5106,12.9764,15.3262,17.5806,19.7936,21.9997,24.2447,26.7187,29.1875,31.6686,34.148,36.8287,39.6399,42.7012,46.7891,50.7439,55.43443233501709]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[1.9124999999999999,5.33487,8.75724,12.1796,15.602,19.0243,22.4467,25.8691,29.2914,32.7138,36.1362,39.5586,42.9809,46.4033,49.8257,53.248,56.6704,60.0928,63.5151,66.9375],"y":[1.1250079173792764,3.00028,4.72076,6.30305,7.75297,9.09008,10.3324,11.5021,12.6047,13.6399,14.6255,15.5709,16.5106,17.4466,18.3926,19.3792,20.4373,21.6335,22.8264,24.363856368487586]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[1.9124999999999999,5.33487,8.75724,12.1796,15.602,19.0243,22.4467,25.8691,29.2914,32.7138,36.1362,39.5586,42.9809,46.4033,49.8257,53.248,56.6704,60.0928,63.5151,66.9375],"y":[0.568886570303249,1.50865,2.37278,3.16581,3.89433,4.56186,5.18214,5.75492,6.28394,6.77537,7.24237,7.6703,8.07534,8.44132,8.81926,9.17835,9.55241,9.92481,10.318,10.700725159906371]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[1.9124999999999999,5.33487,8.75724,12.1796,15.602,19.0243,22.4467,25.8691,29.2914,32.7138,36.1362,39.5586,42.9809,46.4033,49.8257,53.248,56.6704,60.0928,63.5151,66.9375],"y":[0.3548675263730944,0.935173,1.47051,1.96159,2.41195,2.82565,3.20592,3.55916,3.88159,4.18524,4.46371,4.73046,4.97486,5.21022,5.43752,5.65096,5.86895,6.10599,6.316,6.6056779300223925]},{"id":"e5","kind":"curve","label":"Huet 1983 cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"fill":"#800080","edge_width":1.0}},"x":[12.7125,13.0401,13.3681,14.5328,15.1765,15.8194,16.3531,16.8367,17.4381,17.7662,18.9234,19.4499,20.016,20.5186,20.5261,21.1812,21.2252,21.3853,22.4748,22.4787,22.9524,24.5451,25.0413,25.0628,25.3186,26.2665,27.0173,27.1596,27.9681,28.5584,28.8809,29.6655,30.1228,30.1895,31.5456,31.6904,32.1937,32.8587,33.1734,33.6794,35.9764,36.4639,38.1203,40.1517,44.1541,45.6385,45.6953,48.1019,58.526,59.4198,70.681816,8.030349,9.79234],"y":[3.94245,8.16771,3.22124,6.98608,8.50883,3.84448,10.0297,6.62948,5.23311,3.35841,9.67219,9.23464,5.39841,3.30524,3.82807,6.13506,3.04135,7.96433,3.47271,9.87765,11.9238,5.38262,2.85377,4.33511,9.73704,7.72946,10.5154,8.07492,2.58214,6.54505,10.4218,3.27336,4.18676,2.66154,4.31251,2.0463085,6.14024,3.0008,18.598171,4.47936,3.6435008,6.64821,4.50745,9.85962,4.13785,2.38983,6.31103,6.91264,3.08562,3.47464,8.44607,2.58628,4.67155]},{"id":"e6","kind":"curve","label":"Huet 1983 hepatitis","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"fill":"#ffffff","edge_width":1.0}},"x":[19.534063,20.2406,23.1566,23.2987,27.8334,28.426,31.6333,32.2964,35.6265,37.1294,42.8921,48.19675],"y":[12.2083,10.9009,10.659998,11.1811,16.0526,15.7892,16.9817,20.631,21.2686,16.2731,26.6826,19.0292]},{"id":"e7","kind":"curve","label":"Huet 1980 normals\n(Q of lidocaine)","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"triangle","size":6.0,"edge_width":1.0}},"x":[25.99,28.93,25.1,17.68,23.21,13.78,22.74,16.06],"y":[7.56,11.59,8.37,6.8,7.99,9.48,10.06,10.86]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -265,19 +261,20 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py">Huet1983.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py">Huet1983.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Huet1983.&#34;&#34;&#34;
 
 from typing import ClassVar, override
 
+import pandas as pd
 from sbmlsim import Q
 from sbmlsim.data import DataSet
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan, Simulation
 
 from pkdb_models.models.icg import MODEL
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH
 
 
 class Huet1983(ICGSimulationExperiment):
@@ -308,23 +305,29 @@ class Huet1983(ICGSimulationExperiment):
     @override
     def datasets(self) -&gt; dict[str, DataSet]:
         dsets = {}
-        df = self.load_dataframe(&#34;Fig3B&#34;)
-        for label in df.label.unique():
-            # Fig3B_&lt;group&gt;_&lt;measurement&gt;
-            dsets[self.to_sid(label)] = DataSet.from_df(
-                df[df.label == label], self.ureg
-            )
+        # Fig 3B: the blood clearance (y) against the hepatic blood flow (x)
+        df = self.load_dataframe(&#34;Fig3&#34;)
+        for group in [&#34;cirrhosis&#34;, &#34;hepatitis&#34;]:
+            label = f&#34;Fig3B_{group}&#34;
+            dsets[label] = DataSet.from_df(df[df.label == label], self.ureg)
 
-        # the normal volunteers of Huet1980, at the apparent hepatic blood flow
-        # of lidocaine
-        frames = self.load_dataframes_by_substance(&#34;Tab2&#34;, study=&#34;Huet1980&#34;)
-        for substance, measurement, key in [
-            (&#34;lidocaine&#34;, &#34;hbf&#34;, &#34;Q&#34;),
-            (&#34;indocyanine green&#34;, &#34;clearance&#34;, &#34;ICGclearance&#34;),
-        ]:
-            df = frames[substance]
-            dset = DataSet.from_df(df[df.measurement_type == measurement], self.ureg)
-            dsets[f&#34;Huet1980_Tab2_{key}_controls&#34;] = dset[dset.group == &#34;controls&#34;]
+        # the normal volunteers of Huet1980 with indocyanine green, the
+        # clearance at the apparent hepatic blood flow of lidocaine (Table 2)
+        df = self.load_dataframe(&#34;Tab2&#34;, study=&#34;Huet1980&#34;)
+        df = df[df.individual.notna() &amp; (df.group == &#34;controls&#34;)]
+        frames = [
+            df[mask][[&#34;individual&#34;, &#34;value&#34;, &#34;unit&#34;]]
+            .rename(columns={&#34;value&#34;: key, &#34;unit&#34;: f&#34;{key}_unit&#34;})
+            .set_index(&#34;individual&#34;)
+            for key, mask in {
+                &#34;Q&#34;: df.measurement_type == &#34;hbf&#34;,
+                &#34;cl&#34;: (df.substance == &#34;indocyanine green&#34;)
+                &amp; (df.measurement_type == &#34;clearance&#34;),
+            }.items()
+        ]
+        dsets[&#34;Huet1980_Tab2_controls&#34;] = DataSet.from_df(
+            pd.concat(frames, axis=1, join=&#34;inner&#34;).reset_index(), self.ureg
+        )
         return dsets
 
     @override
@@ -353,23 +356,34 @@ class Huet1983(ICGSimulationExperiment):
         return scans
 
     @override
-    def figures_mpl(self) -&gt; dict[str, FigureMPL]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return {&#34;fig_cl&#34;: self._figure_clearance_vs_bloodflow()}
 
-    def _figure_clearance_vs_bloodflow(self) -&gt; FigureMPL:
+    def _figure_clearance_vs_bloodflow(self) -&gt; Chart:
         &#34;&#34;&#34;Figure of the blood clearance against the hepatic blood flow per body weight.
 
         The dashed line is the hepatic blood flow of the model per body weight.
+        The legend is right of the panel.
         &#34;&#34;&#34;
-        f, ax = base_figure()
         unit = &#34;ml/min/kg&#34;
-        ax.set_xlabel(f&#34;Hepatic blood flow [{unit}]&#34;, fontdict=self.font)
-        ax.set_ylabel(f&#34;{self.pk_labels[&#39;cl_blood&#39;]} [{unit}]&#34;, fontdict=self.font)
-        ax.axvline(
-            x=(self.hepatic_bloodflow() / Q(75, &#34;kg&#34;)).to(unit).magnitude,
+        chart = Chart(
+            6 * INCH,
+            6 * INCH,
+            fonts={**FONTS, &#34;legend&#34;: self.legend_font_size - 2},
+            legend_position=&#34;outside&#34;,
+        )
+        plot = chart.plot(
+            x=ChartAxis(label=f&#34;Hepatic blood flow [{unit}]&#34;, min=0),
+            y=ChartAxis(label=f&#34;{self.pk_labels[&#39;cl_blood&#39;]} [{unit}]&#34;, min=0, max=35),
+            legend_loc=&#34;upper left&#34;,
+        )
+        plot.rule(
+            (self.hepatic_bloodflow() / Q(75, &#34;kg&#34;)).to(unit).magnitude,
+            orientation=&#34;vertical&#34;,
             color=&#34;grey&#34;,
-            linestyle=&#34;--&#34;,
+            line=&#34;dashed&#34;,
+            width=1.5,
         )
 
         for key in self.cirrhosis_map:
@@ -383,7 +397,7 @@ class Huet1983(ICGSimulationExperiment):
             x = self.scan_values(xres, &#34;Qh&#34;, &#34;ml/min&#34;) / bodyweight.magnitude
             values, lower, upper = self.pk_band(df, &#34;cl_kel&#34;, &#34;ml/min&#34;)
             self.plot_band(
-                ax,
+                plot,
                 x,
                 values * factor,
                 None if lower is None else lower * factor,
@@ -397,34 +411,24 @@ class Huet1983(ICGSimulationExperiment):
             (&#34;cirrhosis&#34;, &#34;purple&#34;, &#34;purple&#34;),
             (&#34;hepatitis&#34;, &#34;black&#34;, &#34;white&#34;),
         ]:
-            ax.plot(
-                self._datasets[f&#34;Fig3B_{group}_hbf&#34;].get_quantity(&#34;value&#34;).magnitude,
-                self._datasets[f&#34;Fig3B_{group}_cl&#34;].get_quantity(&#34;value&#34;).magnitude,
-                marker=&#34;s&#34;,
-                linestyle=&#34;&#34;,
+            plot.curve(
+                self._datasets[f&#34;Fig3B_{group}&#34;].get_quantity(&#34;x&#34;).magnitude,
+                self._datasets[f&#34;Fig3B_{group}&#34;].get_quantity(&#34;y&#34;).magnitude,
+                marker=&#34;square&#34;,
+                line=&#34;none&#34;,
                 color=color,
-                markerfacecolor=fill,
+                marker_fill=fill,
                 label=f&#34;Huet 1983 {group}&#34;,
             )
-        ax.plot(
-            self._datasets[&#34;Huet1980_Tab2_Q_controls&#34;].get_quantity(&#34;value&#34;).magnitude,
-            self._datasets[&#34;Huet1980_Tab2_ICGclearance_controls&#34;]
-            .get_quantity(&#34;value&#34;)
-            .magnitude,
-            marker=&#34;^&#34;,
-            linestyle=&#34;&#34;,
+        plot.curve(
+            self._datasets[&#34;Huet1980_Tab2_controls&#34;].get_quantity(&#34;Q&#34;).magnitude,
+            self._datasets[&#34;Huet1980_Tab2_controls&#34;].get_quantity(&#34;cl&#34;).magnitude,
+            marker=&#34;triangle&#34;,
+            line=&#34;none&#34;,
             color=&#34;grey&#34;,
             label=&#34;Huet 1980 normals\n(Q of lidocaine)&#34;,
         )
-
-        ax.set_xlim(left=0)
-        ax.set_ylim(bottom=0, top=35)
-        ax.legend(
-            fontsize=self.legend_font_size - 2,
-            loc=&#34;upper left&#34;,
-            bbox_to_anchor=(1.02, 1.0),
-        )
-        return f
+        return chart
 
 
 if __name__ == &#34;__main__&#34;:
@@ -436,11 +440,10 @@ if __name__ == &#34;__main__&#34;:
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py">Huet1983.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Huet1983.py">Huet1983.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -554,14 +557,31 @@ if __name__ == &#34;__main__&#34;:
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

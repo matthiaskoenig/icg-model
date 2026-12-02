@@ -1,19 +1,19 @@
-study	individual	intervention	measurement_type	tissue	substance	label	time	time_unit	value	unit
-Burns1991	Patient 1	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 1_clearance	20	min	236	ml/min
-Burns1991	Patient 2	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 2_clearance	20	min	138	ml/min
-Burns1991	Patient 3	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 3_clearance	20	min	136	ml/min
-Burns1991	Patient 4	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 4_clearance	20	min	336	ml/min
-Burns1991	Patient 5	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 5_clearance	20	min	180	ml/min
-Burns1991	Patient 6	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 6_clearance	20	min	356	ml/min
-Burns1991	Patient 1	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 1_clearance	60	min	186	ml/min
-Burns1991	Patient 2	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 2_clearance	60	min	121	ml/min
-Burns1991	Patient 3	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 3_clearance	60	min	150	ml/min
-Burns1991	Patient 4	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 4_clearance	60	min	288	ml/min
-Burns1991	Patient 5	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 5_clearance	60	min	171	ml/min
-Burns1991	Patient 6	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 6_clearance	60	min	310	ml/min
-Burns1991	Patient 1	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 1_clearance	2880	min	101	ml/min
-Burns1991	Patient 2	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 2_clearance	1440	min	93	ml/min
-Burns1991	Patient 3	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 3_clearance	1440	min	107	ml/min
-Burns1991	Patient 4	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 4_clearance	2880	min	94	ml/min
-Burns1991	Patient 5	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 5_clearance	360	min	157	ml/min
-Burns1991	Patient 6	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	Patient 6_clearance	1680	min	213	ml/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Burns1991	Exp 2 Patients	Patient 1	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 1_clearance	20.0	min	236.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 1	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 1_clearance	60.0	min	186.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 1	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 1_clearance	2880.0	min	101.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 2	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 2_clearance	20.0	min	138.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 2	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 2_clearance	60.0	min	121.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 2	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 2_clearance	1440.0	min	93.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 3	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 3_clearance	20.0	min	136.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 3	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 3_clearance	60.0	min	150.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 3	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 3_clearance	1440.0	min	107.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 4	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 4_clearance	20.0	min	336.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 4	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 4_clearance	60.0	min	288.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 4	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 4_clearance	2880.0	min	94.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 5	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 5_clearance	20.0	min	180.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 5	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 5_clearance	60.0	min	171.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 5	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 5_clearance	360.0	min	157.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 6	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 6_clearance	20.0	min	356.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 6	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 6_clearance	60.0	min	310.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Patients	Patient 6	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	Patient 6_clearance	1680.0	min	213.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA

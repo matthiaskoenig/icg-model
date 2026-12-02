@@ -1,4 +1,4 @@
-study	group	intervention	measurement	tissue	substance	mean	2sd	mean_sd	label	mean_unit
-Pind2016	ctpa	icg_priming, icg_iv	retention ratio	plasma	indocyanine green	0.2	0.1	0.05	tab2	dimensionless
-Pind2016	ctpb	icg_priming, icg_iv	retention ratio	plasma	indocyanine green	0.4	0.1	0.05	tab2	dimensionless
-Pind2016	ctpc	icg_priming, icg_iv	retention ratio	plasma	indocyanine green	0.6	0.1	0.05	tab2	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Pind2016	ctpa		83	dimensionless	icg_iv,icg_priming	retention ratio	sample mean		indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_icg_iv_icg_priming_ctpa				dimensionless	0.2	0.05	0.005488212999484518	dimensionless		dimensionless	0.25				dimensionless		dimensionless		2 SD 0.1
+Pind2016	ctpb		140	dimensionless	icg_iv,icg_priming	retention ratio	sample mean		indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_icg_iv_icg_priming_ctpb				dimensionless	0.4	0.05	0.004225771273642583	dimensionless		dimensionless	0.125				dimensionless		dimensionless		2 SD 0.1
+Pind2016	ctpc		102	dimensionless	icg_iv,icg_priming	retention ratio	sample mean		indocyanine green	plasma		retention_ratio_indocyanine_green_plasma_icg_iv_icg_priming_ctpc				dimensionless	0.6	0.05	0.004950737714883372	dimensionless		dimensionless	0.08333333333333334				dimensionless		dimensionless		2 SD 0.1

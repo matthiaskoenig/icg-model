@@ -1,19 +1,19 @@
-study	group	intervention	measurement_type	substance	tissue	mean	sd	unit
-Grundmann1992	1MacIso	ICG1	cardiac output	na	blood	7.0	1.7	l/min
-Grundmann1992	1MacIso	ICG1	blood pressure systolic	na	blood	127.0	12.4	mmHg
-Grundmann1992	1MacIso	ICG1	blood pressure diastolic	na	blood	73.0	11.0	mmHg
-Grundmann1992	1MacIso	ICG1	MAP	na	blood	100.0	10.0	mmHg
-Grundmann1992	1MacIso	ICG1	heart rate	na	blood	67.0	11.0	1/min
-Grundmann1992	1MacIso	ICG1	vd	indocyanine green	plasma	2.58	0.61	l
-Grundmann1992	1MacIso	ICG1	thalf	indocyanine green	plasma	3.17	0.41	min
-Grundmann1992	1MacIso	ICG1	clearance	indocyanine green	plasma	735.0	192.0	ml/min
-Grundmann1992	1MacIso	ICG1	hbf	na	liver	1.28	0.33	l/min
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	cardiac output	na	blood	5.0	1.0	l/min
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	blood pressure systolic	na	blood	101.0	12.0	mmHg
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	blood pressure diastolic	na	blood	55.0	7.0	mmHg
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	MAP	na	blood	80.0	10.0	mmHg
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	heart rate	na	blood	59.0	13.0	1/min
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	vd	indocyanine green	plasma	3.01	0.65	l
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	thalf	indocyanine green	plasma	4.12	1.21	min
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	clearance	indocyanine green	plasma	628.0	163.0	ml/min
-Grundmann1992	1MacIso	VEC, ETO, FEN, SUX, 1ISO, ICG2	hbf	na	liver	1.09	0.29	l/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	blood pressure diastolic	sample mean	NA	NA	blood	NA	blood_pressure_diastolic_blood_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	55.0	NA	7.0	2.2135943621178655	0.12727272727272726	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	blood pressure systolic	sample mean	NA	NA	blood	NA	blood_pressure_systolic_blood_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	101.0	NA	12.0	3.794733192202055	0.1188118811881188	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	5.0	NA	1.0	0.31622776601683794	0.2	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	628.0	NA	163.0	51.54512586074458	0.25955414012738853	NA	NA	NA	NA	NA	ml/min	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	hbf	sample mean	NA	NA	liver	NA	hbf_liver_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	1.09	NA	0.29	0.09170605214488299	0.2660550458715596	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	heart rate	sample mean	NA	NA	blood	NA	heart_rate_blood_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	59.0	NA	13.0	4.110960958218893	0.22033898305084745	NA	NA	NA	NA	NA	1/min	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	MAP	sample mean	NA	NA	blood	NA	MAP_blood_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	80.0	NA	10.0	3.162277660168379	0.125	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	4.12	NA	1.21	0.38263559688037385	0.2936893203883495	NA	NA	NA	NA	NA	min	NA
+Grundmann1992	1MacIso	NA	10	1ISO,ETO,FEN,ICG2,SUX,VEC	vd	sample mean	NA	indocyanine green	plasma	NA	vd_indocyanine_green_plasma_1ISO_ETO_FEN_ICG2_SUX_VEC_1MacIso	NA	NA	NA	3.01	NA	0.65	0.20554804791094466	0.21594684385382062	NA	NA	NA	NA	NA	l	NA
+Grundmann1992	1MacIso	NA	10	ICG1	blood pressure diastolic	sample mean	NA	NA	blood	NA	blood_pressure_diastolic_blood_ICG1_1MacIso	NA	NA	NA	73.0	NA	11.0	3.478505426185217	0.1506849315068493	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacIso	NA	10	ICG1	blood pressure systolic	sample mean	NA	NA	blood	NA	blood_pressure_systolic_blood_ICG1_1MacIso	NA	NA	NA	127.0	NA	12.4	3.92122429860879	0.09763779527559055	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacIso	NA	10	ICG1	cardiac output	sample mean	NA	NA	blood	NA	cardiac_output_blood_ICG1_1MacIso	NA	NA	NA	7.0	NA	1.7	0.5375872022286244	0.24285714285714285	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacIso	NA	10	ICG1	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG1_1MacIso	NA	NA	NA	735.0	NA	192.0	60.71573107523288	0.2612244897959184	NA	NA	NA	NA	NA	ml/min	NA
+Grundmann1992	1MacIso	NA	10	ICG1	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG1_1MacIso	NA	NA	NA	1.28	NA	0.33	0.10435516278555651	0.2578125	NA	NA	NA	NA	NA	l/min	NA
+Grundmann1992	1MacIso	NA	10	ICG1	heart rate	sample mean	NA	NA	blood	NA	heart_rate_blood_ICG1_1MacIso	NA	NA	NA	67.0	NA	11.0	3.478505426185217	0.16417910447761194	NA	NA	NA	NA	NA	1/min	NA
+Grundmann1992	1MacIso	NA	10	ICG1	MAP	sample mean	NA	NA	blood	NA	MAP_blood_ICG1_1MacIso	NA	NA	NA	100.0	NA	10.0	3.162277660168379	0.1	NA	NA	NA	NA	NA	mmHg	NA
+Grundmann1992	1MacIso	NA	10	ICG1	thalf	sample mean	NA	indocyanine green	plasma	NA	thalf_indocyanine_green_plasma_ICG1_1MacIso	NA	NA	NA	3.17	NA	0.41	0.12965338406690355	0.12933753943217666	NA	NA	NA	NA	NA	min	NA
+Grundmann1992	1MacIso	NA	10	ICG1	vd	sample mean	NA	indocyanine green	plasma	NA	vd_indocyanine_green_plasma_ICG1_1MacIso	NA	NA	NA	2.58	NA	0.61	0.19289893727027113	0.23643410852713176	NA	NA	NA	NA	NA	l	NA

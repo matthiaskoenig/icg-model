@@ -1,6 +1,6 @@
-study	individual	measurement	substance	tissue	intervention	value	group	label	value_unit
-Skak1987	H1	clearance	indocyanine green	plasma	ICG	0.53	healthy	Tab3_hbf_cl	l/min
-Skak1987	H2	clearance	indocyanine green	plasma	ICG	0.43	healthy	Tab3_hbf_cl	l/min
-Skak1987	H3	clearance	indocyanine green	plasma	ICG	0.56	healthy	Tab3_hbf_cl	l/min
-Skak1987	H4	clearance	indocyanine green	plasma	ICG	0.42	healthy	Tab3_hbf_cl	l/min
-Skak1987	H5	clearance	indocyanine green	plasma	ICG	0.24	healthy	Tab3_hbf_cl	l/min
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Skak1987	healthy	H1	1	dimensionless	ICG	clearance			indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_H1			0.53	l/min				l/min		l/min					l/min		dimensionless		
+Skak1987	healthy	H2	1	dimensionless	ICG	clearance			indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_H2			0.43	l/min				l/min		l/min					l/min		dimensionless		
+Skak1987	healthy	H3	1	dimensionless	ICG	clearance			indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_H3			0.56	l/min				l/min		l/min					l/min		dimensionless		
+Skak1987	healthy	H4	1	dimensionless	ICG	clearance			indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_H4			0.42	l/min				l/min		l/min					l/min		dimensionless		
+Skak1987	healthy	H5	1	dimensionless	ICG	clearance			indocyanine green	plasma		clearance_indocyanine_green_plasma_ICG_H5			0.24	l/min				l/min		l/min					l/min		dimensionless		

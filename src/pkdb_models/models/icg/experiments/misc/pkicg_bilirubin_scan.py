@@ -2,11 +2,11 @@
 
 from typing import override
 
-from matplotlib.figure import Figure
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure
+from pkdb_models.models.icg.experiments.fig_templates import base_chart
 
 
 class ICGPKBilirubinScan(ICGSimulationExperiment):
@@ -32,11 +32,11 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -> dict[str, Figure]:
+    def charts(self) -> dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_bil()
 
-    def fig_icgpk_vs_bil(self) -> dict[str, Figure]:
+    def fig_icgpk_vs_bil(self) -> dict[str, Chart]:
         """Plot the pharmacokinetic parameters against the plasma bilirubin.
 
         Returns:
@@ -45,9 +45,18 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
         figures = {}
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
-
-            ax.axvline(x=0.02, color="grey", linestyle="--")
+            chart, plot = base_chart(
+                x=ChartAxis(
+                    label=f"Plasma bilirubin [{self.unit_bilirubin}]", scale="log"
+                ),
+                y=ChartAxis(
+                    label=f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
+                    max=self.pk_limits[pk_key],
+                ),
+            )
+            plot.rule(
+                0.02, orientation="vertical", color="grey", line="dashed", width=1.5
+            )
             for key in self.cirrhosis_map:
                 sim_key = f"scan_bilirubin_{key}"
                 xres = self.results[self.to_sid(f"task_{sim_key}")]
@@ -55,7 +64,7 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
 
                 x = self.scan_values(xres, "[LI__bil_ext]", self.unit_bilirubin)
                 self.plot_pk(
-                    ax,
+                    plot,
                     x,
                     df,
                     pk_key,
@@ -64,17 +73,5 @@ class ICGPKBilirubinScan(ICGSimulationExperiment):
                     label=key,
                 )
 
-            ax.set_xlabel(
-                f"Plasma bilirubin [{self.unit_bilirubin}]", fontdict=self.font
-            )
-            ax.set_ylabel(
-                f"{self.pk_labels[pk_key]} [{self.pk_units[pk_key]}]",
-                fontdict=self.font,
-            )
-
-            ax.set_xscale("log")
-            ax.set_ylim(top=self.pk_limits[pk_key])
-            ax.legend(fontsize=self.legend_font_size)
-
-            figures[f"fig_bil_cir{pk_key}"] = f
+            figures[f"fig_bil_cir{pk_key}"] = chart
         return figures

@@ -1,19 +1,19 @@
-study	individual	intervention	measurement_type	tissue	substance	time	time_unit	value	unit
-Burns1991	Control 1	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	20	min	716	ml/min
-Burns1991	Control 2	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	20	min	1639	ml/min
-Burns1991	Control 3	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	20	min	392	ml/min
-Burns1991	Control 4	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	20	min	526	ml/min
-Burns1991	Control 5	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	20	min	748	ml/min
-Burns1991	Control 6	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	20	min	724	ml/min
-Burns1991	Control 1	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	60	min	718	ml/min
-Burns1991	Control 2	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	60	min	1555	ml/min
-Burns1991	Control 3	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	60	min	378	ml/min
-Burns1991	Control 4	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	60	min	513	ml/min
-Burns1991	Control 5	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	60	min	722	ml/min
-Burns1991	Control 6	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	60	min	677	ml/min
-Burns1991	Control 1	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	180	min	707	ml/min
-Burns1991	Control 2	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	498	min	1315	ml/min
-Burns1991	Control 3	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	600	min	350	ml/min
-Burns1991	Control 4	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	300	min	487	ml/min
-Burns1991	Control 5	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	240	min	695	ml/min
-Burns1991	Control 6	Exp2 Bolus1 ICG	clearance	plasma	indocyanine green	186	min	655	ml/min
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Burns1991	Exp 2 Controls	Control 1	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_1	20.0	min	716.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 1	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_1	60.0	min	718.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 1	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_1	180.0	min	707.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 2	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_2	20.0	min	1639.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 2	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_2	60.0	min	1555.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 2	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_2	498.0	min	1315.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 3	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_3	20.0	min	392.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 3	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_3	60.0	min	378.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 3	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_3	600.0	min	350.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 4	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_4	20.0	min	526.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 4	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_4	60.0	min	513.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 4	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_4	300.0	min	487.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 5	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_5	20.0	min	748.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 5	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_5	60.0	min	722.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 5	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_5	240.0	min	695.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 6	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_6	20.0	min	724.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 6	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_6	60.0	min	677.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA
+Burns1991	Exp 2 Controls	Control 6	1	Exp2 Bolus1 ICG	clearance	NA	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_Exp2_Bolus1_ICG_Control_6	186.0	min	655.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	ml/min	NA

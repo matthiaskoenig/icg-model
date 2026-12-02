@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -243,41 +243,37 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig_thalf_kel</span>
       <span class="exp">
-<a href="ICGPKCirrhosisScan_fig_thalf_kel.svg">svg</a>      </span>
+<a href="ICGPKCirrhosisScan_fig_thalf_kel.svg">svg</a><a href="ICGPKCirrhosisScan_fig_thalf_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKCirrhosisScan_fig_thalf_kel.svg" alt="fig_thalf_kel">
-    </figure>
+    <figure data-figure="fig_thalf_kel">
+  <img loading="lazy" src="ICGPKCirrhosisScan_fig_thalf_kel.svg" alt="fig_thalf_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_thalf_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Degree of cirrhosis [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_order":["Scan: cirrhosis","Control","Mild cirrhosis","Moderate cirrhosis","Severe cirrhosis","Scan: shunts","Scan: tissue loss"],"elements":[{"id":"e0","kind":"curve","label":"Scan: cirrhosis","legend":"Scan: cirrhosis","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"none","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[3.72040507284731,3.89741,4.08221,4.29622,4.53424,4.8003,5.1022,5.45245,5.83669,6.3123,6.87027,7.5447,8.36478,9.38961,10.7004,12.4514,14.8851,18.5124,24.4546,36.05449133540228]},{"id":"e1","kind":"curve","label":"Scan: shunts","legend":"Scan: shunts","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[3.72040507284731,3.85076,3.98677,4.14312,4.31866,4.52136,4.75086,5.01778,5.32664,5.68215,6.11269,6.63653,7.27581,8.08044,9.11104,10.484,12.3993,15.2523,19.946,29.098212200803385]},{"id":"e2","kind":"curve","label":"Scan: tissue loss","legend":"Scan: tissue loss","axis":"y","style":{"color":"#ffa500","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[3.72040507284731,3.76855,3.8199,3.87888,3.94962,4.01947,4.09927,4.18713,4.29577,4.41941,4.56327,4.73077,4.94168,5.18846,5.52063,5.95407,6.53204,7.41961,8.9617,11.87677384349163]},{"id":"e3","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0],"y":[3.72040507284731]},{"id":"e4","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.04736842105263158],"y":[3.8974071493701072]},{"id":"e5","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.09473684210526316],"y":[4.082205389780494]},{"id":"e6","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.14210526315789473],"y":[4.296220447024163]},{"id":"e7","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.18947368421052632],"y":[4.53423586087092]},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.2368421052631579],"y":[4.800302215732521]},{"id":"e9","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.28421052631578947],"y":[5.102196212083737]},{"id":"e10","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.3315789473684211],"y":[5.452445695131958]},{"id":"e11","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.37894736842105264],"y":[5.836692112995058]},{"id":"e12","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4263157894736842],"y":[6.312299622356992]},{"id":"e13","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4736842105263158],"y":[6.870272332139065]},{"id":"e14","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5210526315789474],"y":[7.54469766962149]},{"id":"e15","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5684210526315789],"y":[8.3647814719084]},{"id":"e16","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6157894736842106],"y":[9.389609114368133]},{"id":"e17","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6631578947368422],"y":[10.700434218318362]},{"id":"e18","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7105263157894737],"y":[12.45141772919433]},{"id":"e19","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7578947368421053],"y":[14.885145485085252]},{"id":"e20","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8052631578947369],"y":[18.5124212936418]},{"id":"e21","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8526315789473684],"y":[24.454645654174175]},{"id":"e22","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.9],"y":[36.05449133540228]},{"id":"e23","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.0],"y":[3.72040507284731]},{"id":"e24","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.3994897959183674],"y":[6.042950471646918]},{"id":"e25","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.6979591836734694],"y":[11.986871083451728]},{"id":"e26","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.8127551020408164],"y":[19.452262901685184]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl_kel</span>
       <span class="exp">
-<a href="ICGPKCirrhosisScan_fig_cl_kel.svg">svg</a>      </span>
+<a href="ICGPKCirrhosisScan_fig_cl_kel.svg">svg</a><a href="ICGPKCirrhosisScan_fig_cl_kel.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKCirrhosisScan_fig_cl_kel.svg" alt="fig_cl_kel">
-    </figure>
+    <figure data-figure="fig_cl_kel">
+  <img loading="lazy" src="ICGPKCirrhosisScan_fig_cl_kel.svg" alt="fig_cl_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Degree of cirrhosis [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_order":["Scan: cirrhosis","Control","Mild cirrhosis","Moderate cirrhosis","Severe cirrhosis","Scan: shunts","Scan: tissue loss"],"elements":[{"id":"e0","kind":"curve","label":"Scan: cirrhosis","legend":"Scan: cirrhosis","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"none","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[635.0191866085324,602.679,571.551,540.625,509.957,479.634,449.482,419.322,389.949876457691,359.867,329.981,300.047,270.255,240.467,210.784,181.019,151.327,121.626,92.0331,62.40937754243956]},{"id":"e1","kind":"curve","label":"Scan: shunts","legend":"Scan: shunts","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[635.0191866085324,609.241,583.92,558.221,532.396,506.088,479.423,452.225,424.555,396.591,367.79,338.242,308.115,277.242,245.752,213.533,180.576,146.861,112.377,77.10123279017164]},{"id":"e2","kind":"curve","label":"Scan: tissue loss","legend":"Scan: tissue loss","axis":"y","style":{"color":"#ffa500","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[635.0191866085324,627.823,620.085,611.858,601.903,591.9,581.113,569.042,555.621,540.599,523.915,505.178,483.723,459.783,431.546,399.109,361.555,316.37,260.601,194.6363125773854]},{"id":"e3","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0],"y":[635.0191866085324]},{"id":"e4","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.04736842105263158],"y":[602.678724904905]},{"id":"e5","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.09473684210526316],"y":[571.5513658208944]},{"id":"e6","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.14210526315789473],"y":[540.625201363358]},{"id":"e7","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.18947368421052632],"y":[509.9573626159553]},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.2368421052631579],"y":[479.63436952552956]},{"id":"e9","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.28421052631578947],"y":[449.48225405781307]},{"id":"e10","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.3315789473684211],"y":[419.322122157256]},{"id":"e11","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.37894736842105264],"y":[389.949876457691]},{"id":"e12","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4263157894736842],"y":[359.86749435347355]},{"id":"e13","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4736842105263158],"y":[329.9812504093215]},{"id":"e14","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5210526315789474],"y":[300.0469577706692]},{"id":"e15","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5684210526315789],"y":[270.2547714527872]},{"id":"e16","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6157894736842106],"y":[240.46682745283582]},{"id":"e17","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6631578947368422],"y":[210.78350027528174]},{"id":"e18","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7105263157894737],"y":[181.01917863961694]},{"id":"e19","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7578947368421053],"y":[151.32716987532183]},{"id":"e20","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8052631578947369],"y":[121.62595133765497]},{"id":"e21","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8526315789473684],"y":[92.03308464974437]},{"id":"e22","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.9],"y":[62.40937754243956]},{"id":"e23","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.0],"y":[635.0191866085324]},{"id":"e24","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.3994897959183674],"y":[376.90394544310686]},{"id":"e25","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.6979591836734694],"y":[188.9158354000994]},{"id":"e26","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.8127551020408164],"y":[116.94544691252626]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr</span>
       <span class="exp">
-<a href="ICGPKCirrhosisScan_fig_icgpdr.svg">svg</a>      </span>
+<a href="ICGPKCirrhosisScan_fig_icgpdr.svg">svg</a><a href="ICGPKCirrhosisScan_fig_icgpdr.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKCirrhosisScan_fig_icgpdr.svg" alt="fig_icgpdr">
-    </figure>
+    <figure data-figure="fig_icgpdr">
+  <img loading="lazy" src="ICGPKCirrhosisScan_fig_icgpdr.svg" alt="fig_icgpdr" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgpdr">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Degree of cirrhosis [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_order":["Scan: cirrhosis","Control","Mild cirrhosis","Moderate cirrhosis","Severe cirrhosis","Scan: shunts","Scan: tissue loss"],"elements":[{"id":"e0","kind":"curve","label":"Scan: cirrhosis","legend":"Scan: cirrhosis","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"none","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[18.630959989242896,17.7848,16.9797,16.1339,15.287,14.4397,13.5853,12.7126,11.8757,10.9809,10.0891,9.18721,8.28649,7.38207,6.47775,5.56681,4.65664,3.74423,2.83442,1.922498847957222]},{"id":"e1","kind":"curve","label":"Scan: shunts","legend":"Scan: shunts","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[18.630959989242896,18.0003,17.3862,16.7301,16.0501,15.3305,14.5899,13.8138,13.0129,12.1987,11.3395,10.4444,9.52673,8.57809,7.60777,6.61146,5.59021,4.54454,3.47512,2.382095421452758]},{"id":"e2","kind":"curve","label":"Scan: tissue loss","legend":"Scan: tissue loss","axis":"y","style":{"color":"#ffa500","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[18.630959989242896,18.393,18.1457,17.8698,17.5497,17.2447,16.909,16.5542,16.1356,15.6842,15.1897,14.6519,14.0265,13.3594,12.5556,11.6416,10.6115,9.3421,7.73455,5.836157105406061]},{"id":"e3","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0],"y":[18.630959989242896]},{"id":"e4","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.04736842105263158],"y":[17.78482857948189]},{"id":"e5","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.09473684210526316],"y":[16.979723320516626]},{"id":"e6","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.14210526315789473],"y":[16.13388300500416]},{"id":"e7","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.18947368421052632],"y":[15.286967899962928]},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.2368421052631579],"y":[14.439657117591956]},{"id":"e9","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.28421052631578947],"y":[13.58527096465512]},{"id":"e10","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.3315789473684211],"y":[12.71259209750222]},{"id":"e11","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.37894736842105264],"y":[11.87568518505016]},{"id":"e12","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4263157894736842],"y":[10.980897961575632]},{"id":"e13","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4736842105263158],"y":[10.089078671851329]},{"id":"e14","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5210526315789474],"y":[9.187209493508039]},{"id":"e15","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5684210526315789],"y":[8.28649478635819]},{"id":"e16","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6157894736842106],"y":[7.382066411042396]},{"id":"e17","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6631578947368422],"y":[6.477748158792733]},{"id":"e18","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7105263157894737],"y":[5.566813319054837]},{"id":"e19","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7578947368421053],"y":[4.656636922054077]},{"id":"e20","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8052631578947369],"y":[3.744227562485361]},{"id":"e21","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8526315789473684],"y":[2.834419236173359]},{"id":"e22","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.9],"y":[1.922498847957222]},{"id":"e23","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.0],"y":[18.630959989242896]},{"id":"e24","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.3994897959183674],"y":[11.487639705482124]},{"id":"e25","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.6979591836734694],"y":[5.80848990918938]},{"id":"e26","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.8127551020408164],"y":[3.600329306793157]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgr15</span>
       <span class="exp">
-<a href="ICGPKCirrhosisScan_fig_icgr15.svg">svg</a>      </span>
+<a href="ICGPKCirrhosisScan_fig_icgr15.svg">svg</a><a href="ICGPKCirrhosisScan_fig_icgr15.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="ICGPKCirrhosisScan_fig_icgr15.svg" alt="fig_icgr15">
-    </figure>
+    <figure data-figure="fig_icgr15">
+  <img loading="lazy" src="ICGPKCirrhosisScan_fig_icgr15.svg" alt="fig_icgr15" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgr15">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Degree of cirrhosis [-]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_order":["Scan: cirrhosis","Control","Mild cirrhosis","Moderate cirrhosis","Severe cirrhosis","Scan: shunts","Scan: tissue loss"],"elements":[{"id":"e0","kind":"curve","label":"Scan: cirrhosis","legend":"Scan: cirrhosis","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"none","size":6.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[6.840967286528348,7.63412,8.47787,9.46283,10.7342,11.9901,13.6408,15.4029,17.3784,19.6925,22.6178,25.5967,29.2817,33.7842,38.0702,44.051,50.3487,57.3693,65.8255,75.3275477467146]},{"id":"e1","kind":"curve","label":"Scan: shunts","legend":"Scan: shunts","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[6.840967286528348,7.36916,7.88843,8.74464,9.44964,10.5707,11.5542,13.0924,14.5063,16.4422,18.4823,21.3754,24.1098,27.8779,32.2859,37.4148,43.4955,50.8104,59.5988,70.04718519415975]},{"id":"e2","kind":"curve","label":"Scan: tissue loss","legend":"Scan: tissue loss","axis":"y","style":{"color":"#ffa500","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.0,0.0473684,0.0947368,0.142105,0.189474,0.236842,0.284211,0.331579,0.378947,0.426316,0.473684,0.521053,0.568421,0.615789,0.663158,0.710526,0.757895,0.805263,0.852632,0.9],"y":[6.840967286528348,7.00798,7.31131,7.64599,8.02717,8.31448,8.73018,9.28311,9.83353,10.6198,11.4004,12.2189,13.4937,14.8307,16.7338,18.8609,22.102,26.4108,33.1093,43.572354175702884]},{"id":"e3","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.0],"y":[6.840967286528348]},{"id":"e4","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.04736842105263158],"y":[7.634119175846614]},{"id":"e5","kind":"curve","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.09473684210526316],"y":[8.477869693894286]},{"id":"e6","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.14210526315789473],"y":[9.462829936193689]},{"id":"e7","kind":"curve","axis":"y","style":{"color":"#2000df","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.18947368421052632],"y":[10.73420285790551]},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.2368421052631579],"y":[11.990114125438625]},{"id":"e9","kind":"curve","axis":"y","style":{"color":"#4000bf","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.28421052631578947],"y":[13.640762796009298]},{"id":"e10","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.3315789473684211],"y":[15.402933040564532]},{"id":"e11","kind":"curve","axis":"y","style":{"color":"#60009f","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.37894736842105264],"y":[17.37840197118975]},{"id":"e12","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4263157894736842],"y":[19.69251926752899]},{"id":"e13","kind":"curve","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.4736842105263158],"y":[22.617770763271512]},{"id":"e14","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5210526315789474],"y":[25.596690346613055]},{"id":"e15","kind":"curve","axis":"y","style":{"color":"#9f0060","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5684210526315789],"y":[29.281707016111923]},{"id":"e16","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6157894736842106],"y":[33.7841817509196]},{"id":"e17","kind":"curve","axis":"y","style":{"color":"#bf0040","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.6631578947368422],"y":[38.070198446281765]},{"id":"e18","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7105263157894737],"y":[44.05103531209558]},{"id":"e19","kind":"curve","axis":"y","style":{"color":"#df0020","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.7578947368421053],"y":[50.348726374571726]},{"id":"e20","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8052631578947369],"y":[57.36929163049156]},{"id":"e21","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.8526315789473684],"y":[65.82552634800511]},{"id":"e22","kind":"curve","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.9],"y":[75.3275477467146]},{"id":"e23","kind":"curve","label":"Control","legend":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.0],"y":[6.840967286528348]},{"id":"e24","kind":"curve","label":"Mild cirrhosis","legend":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.3994897959183674],"y":[18.381973247663403]},{"id":"e25","kind":"curve","label":"Moderate cirrhosis","legend":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.6979591836734694],"y":[42.46428267422661]},{"id":"e26","kind":"curve","label":"Severe cirrhosis","legend":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"star","size":20.0,"edge_width":1.0}},"x":[0.8127551020408164],"y":[58.70675732560849]}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -285,18 +281,22 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py">pkicg_cirrhosis_scan.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py">pkicg_cirrhosis_scan.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Dependency of the pharmacokinetic parameters of indocyanine green on cirrhosis.&#34;&#34;&#34;
 
 from typing import ClassVar, override
 
 import numpy as np
-from matplotlib.figure import Figure
 from sbmlsim import Q
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Dimension, Scan
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
-from pkdb_models.models.icg.experiments.fig_templates import base_figure, scan_color
+from pkdb_models.models.icg.experiments.fig_templates import (
+    base_chart,
+    scan_colors,
+    scatter,
+)
 
 
 class ICGPKCirrhosisScan(ICGSimulationExperiment):
@@ -347,72 +347,88 @@ class ICGPKCirrhosisScan(ICGSimulationExperiment):
         }
 
     @override
-    def figures_mpl(self) -&gt; dict[str, Figure]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk()
         return self.fig_icgpk_vs_cirrhosis()
 
-    def fig_icgpk_vs_cirrhosis(self) -&gt; dict[str, Figure]:
+    def fig_icgpk_vs_cirrhosis(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Plot the parameters of the liver function test against the degree of cirrhosis.
+
+        The points of the scan of cirrhosis and the stages of cirrhosis are drawn
+        above the scans of the shunts and the tissue loss, the legend lists the
+        scans in their order with the stages after the scan of cirrhosis.
 
         Returns:
             The figures by id, `fig_&lt;parameter&gt;`.
         &#34;&#34;&#34;
-        cmap = scan_color(9)
         figures = {}
         x = self.sampling
+        colors = scan_colors(x)
+        labels = {
+            sim_key: f&#34;Scan: {&#39; &#39;.join(sim_key.split(&#39;_&#39;)[1:])}&#34;
+            for sim_key in self.pk_dfs
+        }
+        order = [
+            entry
+            for sim_key, label in labels.items()
+            for entry in (
+                [label, *self.cirrhosis_colors]
+                if sim_key == &#34;scan_cirrhosis&#34;
+                else [label]
+            )
+        ]
 
         for pk_key in self.pk_scan_parameters:
-            f, ax = base_figure()
             unit = self.pk_units[pk_key]
+            chart, plot = base_chart(
+                x=ChartAxis(label=&#34;Degree of cirrhosis [-]&#34;),
+                y=ChartAxis(label=f&#34;{self.pk_labels[pk_key]} [{unit}]&#34;),
+                legend_order=order,
+            )
 
+            y_cirrhosis = None
             for sim_key, df in self.pk_dfs.items():
-                label_token = &#34; &#34;.join(sim_key.split(&#34;_&#34;)[1:])
                 if sim_key == &#34;scan_cirrhosis&#34;:
-                    y = self.plot_pk(
-                        ax,
+                    y_cirrhosis = self.plot_pk(
+                        plot,
                         x,
                         df,
                         pk_key,
                         unit,
                         color=&#34;black&#34;,
-                        label=f&#34;Scan: {label_token}&#34;,
-                        markersize=0,
+                        label=labels[sim_key],
+                        marker=&#34;none&#34;,
                     )
-                    ax.scatter(x, y, c=x, cmap=cmap, zorder=50)
-                    x_stars = list(self.cirrhosis_map.values())
-                    y_stars = np.interp(x_stars, x, y)
-                    for k, (key, color) in enumerate(self.cirrhosis_colors.items()):
-                        ax.plot(
-                            x_stars[k],
-                            y_stars[k],
-                            marker=&#34;*&#34;,
-                            linestyle=&#34;&#34;,
-                            color=color,
-                            label=key,
-                            zorder=100,
-                            ms=20,
-                        )
                 else:
                     self.plot_pk(
-                        ax,
+                        plot,
                         x,
                         df,
                         pk_key,
                         unit,
                         color=self.colors[sim_key],
-                        label=f&#34;Scan: {label_token}&#34;,
-                        linestyle=&#34;--&#34;,
-                        linewidth=1,
-                        markersize=4,
+                        label=labels[sim_key],
+                        line=&#34;dashed&#34;,
+                        width=1,
+                        size=4,
                     )
-            ax.set_xlabel(&#34;Degree of cirrhosis [-]&#34;, fontdict=self.font)
-            ax.set_ylabel(
-                f&#34;{self.pk_labels[pk_key]} [{unit}]&#34;,
-                fontdict=self.font,
-            )
-            ax.legend(fontsize=self.legend_font_size)
+            if y_cirrhosis is not None:
+                scatter(plot, x, y_cirrhosis, colors)
+                x_stars = list(self.cirrhosis_map.values())
+                y_stars = np.interp(x_stars, x, y_cirrhosis)
+                for k, (key, color) in enumerate(self.cirrhosis_colors.items()):
+                    plot.curve(
+                        [x_stars[k]],
+                        [y_stars[k]],
+                        marker=&#34;star&#34;,
+                        line=&#34;none&#34;,
+                        color=color,
+                        label=key,
+                        legend=key,
+                        size=20,
+                    )
 
-            figures[f&#34;fig_{pk_key}&#34;] = f
+            figures[f&#34;fig_{pk_key}&#34;] = chart
         return figures
 </code></pre>
   </div>
@@ -421,11 +437,10 @@ class ICGPKCirrhosisScan(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py" title="../../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py">pkicg_cirrhosis_scan.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py" title="../../../src/pkdb_models/models/icg/experiments/misc/pkicg_cirrhosis_scan.py">pkicg_cirrhosis_scan.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -539,14 +554,31 @@ class ICGPKCirrhosisScan(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

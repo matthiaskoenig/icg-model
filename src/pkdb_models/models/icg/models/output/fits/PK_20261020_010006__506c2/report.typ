@@ -37,11 +37,11 @@ A data point is weighted with the inverse of its coefficient of variation, $w^p_
 
 The optimizer searched the parameters in log10 space within their bounds; bounds, values and intervals are given in the units of the fit parameters, the units of the table of the parameters.
 
-The objective was minimized in 3 runs with differential evolution #cite(<Storn1997>) of SciPy #cite(<Virtanen2020>) within the bounds of the parameters, with the strategy #raw("best1bin"), a population of 15 times the number of parameters, at most 1000 generations, the relative tolerance 0.01 of convergence, the recombination constant 0.7 and a mutation dithered between 0.5 and 1. The initial population of a run was drawn by latin hypercube sampling #cite(<McKay1979>), with a seed of every run derived from the seed 1234 of the fit. The best member of the final population was polished with the L-BFGS-B method of SciPy.
+The objective was minimized in 3 runs with differential evolution #cite(<Storn1997>) of SciPy #cite(<Virtanen2020>) within the bounds of the parameters, with the strategy #raw("best1bin"), a population of 15 times the number of parameters, at most 1000 generations, the relative tolerance 0.01 of convergence, the recombination constant 0.7 and a mutation dithered between 0.5 and 1. The best member of the population was updated after every trial vector. The initial population of a run was drawn by latin hypercube sampling #cite(<McKay1979>), with a seed of every run derived from the seed 1234 of the fit. The best member of the final population was polished with the L-BFGS-B method of SciPy.
 
 The convergence of the runs was assessed from the traces of their cost and the waterfall plot of their final costs, and the parameter set with the lowest cost was used.
 
-The models were simulated with libRoadRunner #cite(<Welsh2023>) and its integrator CVODE #cite(<Hindmarsh2005>) with the relative tolerance $10^(-7)$ and the absolute tolerances $10^(-12)$ of an amount, $10^(-12)$ of a concentration and $10^(-6)$ of the other states, which for a species in a concentration is multiplied by the initial volume of its compartment. It ran with the variable step size of libRoadRunner, i.e. with an output at every step of the integrator. A data point at the time of a change after the start of a simulation, e.g. a dose or the reset of a collection, was compared with the state before the change, except the first data point of a curve with data at later times, which starts a collection and was compared with the state after the change.
+The models were simulated with sbmlsim-core and its integrator CVODE #cite(<Hindmarsh2005>) with the relative tolerance $10^(-7)$ and the absolute tolerances $10^(-12)$ of an amount, $10^(-12)$ of a concentration and $10^(-6)$ of the other states, which for a species in a concentration is multiplied by the initial volume of its compartment. A data point at the time of a change after the start of a simulation, e.g. a dose or the reset of a collection, was compared with the state before the change, except the first data point of a curve with data at later times, which starts a collection and was compared with the state after the change.
 
 == Goodness of fit
 
@@ -840,36 +840,36 @@ The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sb
   [training],
   [93],
   [14.1],
-  [0.000174],
+  [0.000175],
   [0.0132],
   [0.352],
   [0.551],
   [0.995],
   [82.8],
-  [-795.2],
-  [-782.5],
+  [-794.3],
+  [-781.7],
   [validation],
   [48],
   [-],
-  [0.00124],
-  [0.0352],
+  [0.00122],
+  [0.0349],
   [0.584],
-  [1.04],
+  [1.03],
   [0.981],
   [82.6],
-  [-311.2],
-  [-301.8],
+  [-312.2],
+  [-302.8],
   [outlier],
   [32],
   [-],
-  [2.76e-07],
-  [0.000525],
-  [0.347],
-  [0.919],
-  [0.221],
-  [96.9],
-  [-473.3],
-  [-466.0],
+  [9.27e-07],
+  [0.000963],
+  [11.3],
+  [4.09],
+  [-1.12],
+  [0.0],
+  [-434.5],
+  [-427.2],
   ),
   caption: [Goodness of fit of the fit PK\_20261020\_010006\_\_506c2 per kind of data, the parameter set PK\_20261020\_010006\_\_506c2\_0. The cost is defined on the training data only, 2-fold is the percentage of the data points with a positive value and prediction whose prediction is within twofold of the data.],
 ) <tab:metrics:PK_20261020_010006__506c2>
@@ -888,7 +888,7 @@ The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sb
 
 #figure(
   image("plots/goodness_of_fit.svg", width: 100%),
-  caption: [Prediction against the measured data points, per kind of fit mapping, with the agreement of the training data, the lines of twofold and the metrics of the panel, fit PK\_20261020\_010006\_\_506c2. Within twofold of the data are 77 of the 93 training data points (82.8%), 38 of the 46 validation data points (82.6%) and 31 of the 32 outlier data points (96.9%); only the data points with a positive value and prediction are counted. Prediction against measurement, one point per data point, with a panel per kind of fit mapping. The points scatter around the diagonal when the model describes the data; a systematic deviation from it is a systematic error of the model. The band is the agreement of the training data, i.e. the same band the Bland-Altman plot draws, here as lines parallel to the diagonal. The dark red dotted lines are twofold, prediction \= 2 x measurement and prediction \= measurement \/ 2; the caption states the points between them of every kind. A point which is zero or negative is not drawn on the logarithmic axes and not counted, the title of a panel then states the points drawn of all. The validation panel shows how the fit describes data it was not fitted on, the outlier panel the data the fit dropped. The box of a panel carries its R², its normalized RMSE, the RMSE of the residuals of the cost and the percentage of its points within twofold.],
+  caption: [Prediction against the measured data points, per kind of fit mapping, with the agreement of the training data, the lines of twofold and the metrics of the panel, fit PK\_20261020\_010006\_\_506c2. Within twofold of the data are 77 of the 93 training data points (82.8%), 38 of the 46 validation data points (82.6%) and 0 of the 32 outlier data points (0.0%); only the data points with a positive value and prediction are counted. Prediction against measurement, one point per data point, with a panel per kind of fit mapping. The points scatter around the diagonal when the model describes the data; a systematic deviation from it is a systematic error of the model. The band is the agreement of the training data, i.e. the same band the Bland-Altman plot draws, here as lines parallel to the diagonal. The dark red dotted lines are twofold, prediction \= 2 x measurement and prediction \= measurement \/ 2; the caption states the points between them of every kind. A point which is zero or negative is not drawn on the logarithmic axes and not counted, the title of a panel then states the points drawn of all. The validation panel shows how the fit describes data it was not fitted on, the outlier panel the data the fit dropped. The box of a panel carries its R², its normalized RMSE, the RMSE of the residuals of the cost, its fold errors GMFE and AFE and the percentages of its points within twofold and within two standard deviations of the data.],
 ) <fig:goodness_of_fit:PK_20261020_010006__506c2>
 
 #figure(

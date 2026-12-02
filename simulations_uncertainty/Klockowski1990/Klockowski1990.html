@@ -154,10 +154,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,15 +184,13 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* an interactive figure is a page of its own, shown in place of the image */
-  figure iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-card); }
   /* a figure of one panel is not stretched to the width of the page, a figure
      of many panels still uses it */
-  #figures figure img { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
+  #figures figure img, #figures figure svg { width: auto; max-width: 100%; max-height: 70vh; display: block; margin: 0 auto; }
   .mapping header .exp a + a::before { content: "·"; color: var(--fg-soft); margin: 0 6px; }
 </style>
 </head>
@@ -208,8 +209,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
   <nav class="sections">
 <a href="#overview">Overview</a>
 <a href="#figures">Figures</a>
-<a href="#code">Code</a>
-  </nav>
+<a href="#code">Code</a>  </nav>
   <div class="search">
     <input id="search" type="search" placeholder="Search figures, models, datasets …" autocomplete="off">
     <span id="hits"></span>
@@ -226,7 +226,7 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <table data-filter="row">
       <thead><tr><th data-sort="text">model</th><th data-sort="text">source</th></tr></thead>
       <tbody>
-      <tr><td class="mono">model</td><td><a href="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
+      <tr><td class="mono">model</td><td><a href="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml" title="../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml">icg_body_flat.xml</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -241,19 +241,19 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <tr><td class="mono">Fig3_ICG_diltiazem</td><td><a href="datasets/Klockowski1990_Fig3_ICG_diltiazem.tsv">datasets/Klockowski1990_Fig3_ICG_diltiazem.tsv</a></td></tr>
       <tr><td class="mono">Tab2_auc_inf_control</td><td><a href="datasets/Klockowski1990_Tab2_auc_inf_control.tsv">datasets/Klockowski1990_Tab2_auc_inf_control.tsv</a></td></tr>
       <tr><td class="mono">Tab2_clearance_control</td><td><a href="datasets/Klockowski1990_Tab2_clearance_control.tsv">datasets/Klockowski1990_Tab2_clearance_control.tsv</a></td></tr>
+      <tr><td class="mono">Tab2_mrt_control</td><td><a href="datasets/Klockowski1990_Tab2_mrt_control.tsv">datasets/Klockowski1990_Tab2_mrt_control.tsv</a></td></tr>
       <tr><td class="mono">Tab2_thalf_control</td><td><a href="datasets/Klockowski1990_Tab2_thalf_control.tsv">datasets/Klockowski1990_Tab2_thalf_control.tsv</a></td></tr>
       <tr><td class="mono">Tab2_vd_ss_control</td><td><a href="datasets/Klockowski1990_Tab2_vd_ss_control.tsv">datasets/Klockowski1990_Tab2_vd_ss_control.tsv</a></td></tr>
-      <tr><td class="mono">Tab2_mrt_control</td><td><a href="datasets/Klockowski1990_Tab2_mrt_control.tsv">datasets/Klockowski1990_Tab2_mrt_control.tsv</a></td></tr>
       <tr><td class="mono">Tab2_auc_inf_isradipine</td><td><a href="datasets/Klockowski1990_Tab2_auc_inf_isradipine.tsv">datasets/Klockowski1990_Tab2_auc_inf_isradipine.tsv</a></td></tr>
       <tr><td class="mono">Tab2_clearance_isradipine</td><td><a href="datasets/Klockowski1990_Tab2_clearance_isradipine.tsv">datasets/Klockowski1990_Tab2_clearance_isradipine.tsv</a></td></tr>
+      <tr><td class="mono">Tab2_mrt_isradipine</td><td><a href="datasets/Klockowski1990_Tab2_mrt_isradipine.tsv">datasets/Klockowski1990_Tab2_mrt_isradipine.tsv</a></td></tr>
       <tr><td class="mono">Tab2_thalf_isradipine</td><td><a href="datasets/Klockowski1990_Tab2_thalf_isradipine.tsv">datasets/Klockowski1990_Tab2_thalf_isradipine.tsv</a></td></tr>
       <tr><td class="mono">Tab2_vd_ss_isradipine</td><td><a href="datasets/Klockowski1990_Tab2_vd_ss_isradipine.tsv">datasets/Klockowski1990_Tab2_vd_ss_isradipine.tsv</a></td></tr>
-      <tr><td class="mono">Tab2_mrt_isradipine</td><td><a href="datasets/Klockowski1990_Tab2_mrt_isradipine.tsv">datasets/Klockowski1990_Tab2_mrt_isradipine.tsv</a></td></tr>
       <tr><td class="mono">Tab2_auc_inf_diltiazem</td><td><a href="datasets/Klockowski1990_Tab2_auc_inf_diltiazem.tsv">datasets/Klockowski1990_Tab2_auc_inf_diltiazem.tsv</a></td></tr>
       <tr><td class="mono">Tab2_clearance_diltiazem</td><td><a href="datasets/Klockowski1990_Tab2_clearance_diltiazem.tsv">datasets/Klockowski1990_Tab2_clearance_diltiazem.tsv</a></td></tr>
+      <tr><td class="mono">Tab2_mrt_diltiazem</td><td><a href="datasets/Klockowski1990_Tab2_mrt_diltiazem.tsv">datasets/Klockowski1990_Tab2_mrt_diltiazem.tsv</a></td></tr>
       <tr><td class="mono">Tab2_thalf_diltiazem</td><td><a href="datasets/Klockowski1990_Tab2_thalf_diltiazem.tsv">datasets/Klockowski1990_Tab2_thalf_diltiazem.tsv</a></td></tr>
       <tr><td class="mono">Tab2_vd_ss_diltiazem</td><td><a href="datasets/Klockowski1990_Tab2_vd_ss_diltiazem.tsv">datasets/Klockowski1990_Tab2_vd_ss_diltiazem.tsv</a></td></tr>
-      <tr><td class="mono">Tab2_mrt_diltiazem</td><td><a href="datasets/Klockowski1990_Tab2_mrt_diltiazem.tsv">datasets/Klockowski1990_Tab2_mrt_diltiazem.tsv</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -265,21 +265,19 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
     <header>
       <span class="name mono">fig3</span>
       <span class="exp">
-<a href="Klockowski1990_fig3.svg">svg</a>      </span>
+<a href="Klockowski1990_fig3.svg">svg</a><a href="Klockowski1990_fig3.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Klockowski1990_fig3.svg" alt="fig3">
-    </figure>
+    <figure data-figure="fig3">
+  <img loading="lazy" src="Klockowski1990_fig3.svg" alt="fig3" width="432" height="432">  <script type="application/json" data-figure-spec="fig3">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","min":0.0,"max":20.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"band","label":"Sim: control (5-95 %)","legend":"Sim: control (5-95 %)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,4.44134e-09,0.000957439,0.00498832,0.0142179,0.0245053,0.0380061,0.0571362,0.0816005,0.0955649,0.112197,0.129584,0.149295,0.173949,0.198531,0.226514,0.257348,0.263651,0.282188,0.306569,0.355914,0.404965,0.518376,0.59231,0.67496,0.767312,0.866102,0.977519,1.10151,1.27508,2.32088,3.66905,5.03933,5.93837,6.77419,8.06452,8.87097,9.35484,9.83871,10.1613,10.6452,11.3201,11.6129,12.0968,12.6457,13.1852,13.3871,13.5484,14.3548,14.6774,15.3242,15.8627,16.129,16.4073,16.672,16.7742,16.9355,17.0968,17.5806,17.7419,18.2258,18.7097,18.871,19.3548,19.6774,20.0],"low":[0.0,9.621258234053796e-07,0.206421,1.0541,2.87011,4.70272,6.82912,9.36403,11.9145,13.0773,14.2275,15.194,16.0434,16.8025,17.2913,17.5968,17.702355759583185,17.7008,17.659,17.5356,17.1262,16.6071,15.3476,14.6188,13.9316,13.3114,12.784971604792137,12.3107,11.8779,11.3647,8.92422,6.56617,4.83542,3.96886,3.31827,2.53091,2.14259,1.94452,1.77722,1.67611,1.53853,1.35603,1.28525,1.17854,1.07129,0.987947,0.957929,0.931542,0.812742,0.772793,0.706661,0.660378,0.639597,0.615962,0.596658,0.589556,0.577091,0.563649,0.526154,0.515775,0.488815,0.464873,0.457443,0.436632,0.423925,0.412067],"high":[0.0,9.621258234053796e-07,0.206421,1.0541,2.87011,4.70272,6.82921,9.36422,11.915049273351487,13.0785,14.2296,15.198,16.0501,16.8145,17.3107,17.6275,17.7496,17.751841036905947,17.7225,17.6175,17.2525,16.7854,15.6641,15.0298,14.4453,13.9323,13.5098,13.1405,12.8115,12.4274,10.5503,8.5603,6.93529,6.04937,5.33412,4.40468,3.91563,3.65191,3.40798,3.25572,3.04182,2.77022,2.66134,2.49237,2.31606,2.15724,2.10135,2.05794,1.85695,1.78354,1.6493,1.55128,1.50113,1.45101,1.40552,1.38922,1.36404,1.33949,1.26903,1.24655,1.18237,1.12275,1.10383,1.04975,1.01582,0.980008],"median":[0.0,9.621258234053796e-07,0.206421,1.0541,2.87011,4.70272,6.82913,9.36406,11.9147,13.0778,14.2283,15.1956,16.046,16.8071,17.2986,17.6079,17.719725343160242,17.7193,17.6819,17.565016654880736,17.1712,16.6702,15.458,14.7613,14.1087,13.5244,13.0326,12.5932,12.1944,11.7233,9.45712,7.19223,5.46538,4.58486,3.90837,3.06539,2.63281,2.4062,2.20248,2.08546,1.92404,1.71628,1.64057,1.51691,1.40102,1.29183,1.25074,1.22044,1.09038,1.04405,0.952749,0.887103,0.859089,0.835146,0.811313,0.800242,0.782423,0.767476,0.730485,0.717192,0.680072,0.652181,0.641874,0.61114,0.589871,0.570202],"median_z":0.0},{"id":"e1","kind":"curve","label":"Klockowski 1990 control (n=1)","legend":"Klockowski 1990 control (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[2.0,4.0,6.0,8.0,10.0,12.0,14.0],"y":[13.939518527631957,9.3531,5.74662,3.62087,2.897498342279824,1.75805,1.6358373791185625]},{"id":"e2","kind":"band","label":"Sim: isradipine (5-95 %)","legend":"Sim: isradipine (5-95 %)","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,4.44134e-09,0.00101846,0.00517167,0.0144249,0.0254735,0.039462,0.0591635,0.0837486,0.0977686,0.116497,0.13251,0.153622,0.17457,0.199387,0.228112,0.259006,0.265436,0.284159,0.309099,0.365223,0.416441,0.573799,0.639337,0.695405,0.760929,0.832162,0.902278,0.986461,1.1505024180947847,1.38291,2.58065,4.07959,4.83871,5.48387,6.29032,7.58065,8.42261,9.1237,9.67742,10.3226,10.6452,11.0748,11.2903,11.859,12.382,12.9032,13.1607,13.3871,13.688,14.2039,14.4702,14.7248,15.1613,15.4839,15.8065,16.4516,16.9355,17.2581,17.7419,18.1713,19.0323,19.6774,20.0],"low":[0.0,9.621258234053796e-07,0.219511,1.09185,2.90893,4.86539,7.04084,9.60297,12.1055,13.2426,14.4855,15.3326,16.1939,16.8098,17.2919,17.5886,17.67473422326136,17.669,17.61495073511255,17.4723,16.9594,16.37500859756793,14.5783,13.9496,13.4789,13.0007,12.556,12.1799,11.7906,11.1622,10.431,7.55296,5.08622,4.18187,3.54841,2.90625,2.12885,1.7474,1.51078,1.35175,1.18084,1.10561,1.01548,0.974056,0.888853,0.804236,0.729416,0.697553,0.673941,0.645334,0.602709,0.582942,0.561094,0.531304,0.504825,0.480601,0.446384,0.42453,0.411372,0.393524,0.379398,0.353816,0.339645,0.333069],"high":[0.0,9.621258234053796e-07,0.219511,1.09185,2.90893,4.8654,7.04096,9.60315,12.1065,13.2445,14.4896,15.3391,16.2057,16.8289,17.3228,17.6372,17.7483,17.748591855518935,17.7131,17.5983,17.1591,16.6524,15.1195,14.5989,14.2163,13.8346,13.4868,13.1983,12.9048,12.4402,11.9046,9.67893,7.48992,6.58541,5.90804,5.16506,4.18015,3.65114,3.26823,2.99847,2.7164973035057467,2.58739,2.4267,2.35068,2.16376,2.00789,1.86632,1.80121,1.74624,1.67666,1.56555,1.51435,1.47014,1.38706,1.33105,1.27997,1.18562,1.12083,1.08051,1.02399,0.9775501990527066,0.882869,0.820156,0.791183],"median":[0.0,9.621258234053796e-07,0.219511,1.09185,2.90893,4.8654,7.04086,9.60304,12.1059,13.2434,14.4872,15.3352,16.1986,16.8173,17.3037,17.607,17.70227224119082,17.6988,17.6515,17.5189,17.0326,16.4759,14.7722,14.1812,13.7411,13.2961,12.8846,12.5384,12.1814,11.6076,10.9403,8.25487,5.83273,4.90501,4.24906,3.56565,2.7075009216356003,2.26386,1.95713,1.76642,1.56296,1.48016,1.37032,1.32438,1.21124,1.10945,1.02557,0.987751,0.955808,0.911374,0.841827,0.813474,0.793006,0.753994,0.717817,0.694093,0.643432,0.616675,0.596387,0.569566,0.547772,0.507912,0.480483,0.469101],"median_z":0.0},{"id":"e3","kind":"curve","label":"Klockowski 1990 isradipine (n=1)","legend":"Klockowski 1990 isradipine (n=1)","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[2.0,4.0,6.0,8.0,10.0],"y":[12.137775060350151,6.33247,3.7466,2.24481,1.2629058323968287]},{"id":"e4","kind":"band","label":"Sim: diltiazem (5-95 %)","legend":"Sim: diltiazem (5-95 %)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"solid","width":2.0},"fill":{"opacity":0.2}},"z":-0.5,"x":[0.0,4.44134e-09,0.000896418,0.00489664,0.0142179,0.0235362,0.0381427,0.05876499397671194,0.0832662,0.0970622,0.114511,0.131817,0.151775,0.172802,0.197566,0.225588,0.256179,0.262796,0.281341,0.306013,0.362058,0.412706,0.55798,0.669777,0.772238,0.890346,1.03113,1.21397,1.46743,1.9558,3.54839,4.83871,5.64516,6.29032,7.41935,8.23851,8.70968,9.35484,9.96468,10.4839,10.7401,11.2903,11.6129,11.9355,12.2581,12.5806,12.7419,13.3871,13.5484,14.0323,14.6311,14.8387,15.0,15.1552,15.3226,15.4839,15.6452,15.8065,16.2903,16.6129,16.9355,17.4194,18.0645,18.5484,19.1935,19.5173,20.0],"low":[0.0,9.621258234053796e-07,0.193324,1.0352,2.87011,4.53825,6.84913,9.55643,12.063,13.19,14.3678,15.3002,16.1302,16.7679,17.2675,17.5764,17.681976927350398,17.6797,17.6355,17.5053,17.0118,16.4457,14.7958,13.7616,13.0196,12.3548,11.7402,11.104980016511327,10.3665,9.13212,6.07382,4.39885,3.60936,3.09379,2.37651,1.96862,1.77357,1.55759,1.38295,1.24347,1.18132,1.06138,0.998733,0.948097,0.9015,0.848109,0.822937,0.732019,0.713414,0.664652,0.614488,0.598845,0.586273,0.572299,0.560555,0.54969,0.5376,0.524257,0.488054,0.47014,0.453716,0.431588,0.405888,0.389066,0.369315,0.359662,0.348414],"high":[0.0,9.621258234053796e-07,0.193324,1.0352,2.87011,4.53825,6.84919,9.55661,12.064,13.1919,14.3712,15.3063,16.1402,16.7843,17.2942,17.6186,17.7458,17.749195000690573,17.7214,17.6159,17.1891,16.6932,15.269,14.4063,13.8074,13.2881,12.823,12.3532,11.8091,10.8758,8.33089,6.7263,5.892497645159319,5.30559,4.4264,3.88957,3.61437,3.27274,2.98369,2.76093,2.65852,2.453,2.34154,2.23622,2.13668,2.0426,1.99751,1.82929,1.7901,1.67889,1.55493,1.51809,1.48946,1.45936,1.4278,1.39822,1.36945,1.34305,1.2681,1.22126,1.17648,1.11365,1.03731,0.985016,0.913464,0.880266,0.833829],"median":[0.0,9.621258234053796e-07,0.193324,1.0352,2.87011,4.53825,6.84919,9.55651,12.0634,13.1907,14.3691,15.3027,16.134,16.7742,17.2776,17.5925,17.70564168042988,17.7056,17.6673,17.546,17.0763,16.5351,14.9641,13.9891,13.2962,12.6808,12.1164,11.5358,10.8603,9.71943,6.78929,5.10003,4.28636,3.74251,2.96269,2.49972,2.27014,1.9958,1.78718,1.62391,1.55487,1.41354,1.34403,1.28028,1.21513,1.15101,1.12296,1.02144,0.998295,0.927881,0.848993,0.827198,0.813708,0.801439,0.786748,0.7716499020759899,0.753858,0.735464,0.698422,0.671693,0.647946,0.621345,0.582438,0.556811,0.525564,0.508812,0.490917],"median_z":0.0},{"id":"e5","kind":"curve","label":"Klockowski 1990 diltiazem (n=1)","legend":"Klockowski 1990 diltiazem (n=1)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d62728","edge":"#000000","edge_width":1.0}},"x":[2.0,4.0,6.0,8.0,10.0],"y":[12.925912660331614,7.74469,4.879498224519657,2.85095,1.9371421104178226]}]}]}</script></figure>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_pk</span>
       <span class="exp">
-<a href="Klockowski1990_fig_pk.svg">svg</a>      </span>
+<a href="Klockowski1990_fig_pk.svg">svg</a><a href="Klockowski1990_fig_pk.json">spec</a>      </span>
     </header>
-    <figure>
-      <img loading="lazy" src="Klockowski1990_fig_pk.svg" alt="fig_pk">
-    </figure>
+    <figure data-figure="fig_pk">
+  <img loading="lazy" src="Klockowski1990_fig_pk.svg" alt="fig_pk" width="1080" height="360">  <script type="application/json" data-figure-spec="fig_pk">{"contract":"figure/1","width":1080.0,"height":360.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":3,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0,"ticks":[0.0,1.0,2.0],"tick_labels":["control","isradipine","diltiazem"]},"y":{"label":"ICG-AUC [\u00b5g*min/ml]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Simulation","legend":"Simulation","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[-0.1],"y":[62.21443021810281],"yerr":{"low":[6.289530241978717],"high":[17.908787885127715]},"error_width":1.5},{"id":"e1","kind":"curve","label":"Klockowski 1990 (n=18)","legend":"Klockowski 1990 (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[0.1],"y":[63.9],"yerr":[11.6],"error_width":1.5},{"id":"e2","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[0.9],"y":[54.84059726884837],"yerr":{"low":[6.35878582404856],"high":[18.04375303090346]},"error_width":1.5},{"id":"e3","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[1.1],"y":[54.3],"yerr":[12.1],"error_width":1.5},{"id":"e4","kind":"curve","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[1.9],"y":[56.5836027231947],"yerr":{"low":[6.333546156458212],"high":[18.01193889436972]},"error_width":1.5},{"id":"e5","kind":"curve","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[2.1],"y":[55.6],"yerr":[7.5],"error_width":1.5}]},{"id":"p1","row":0,"column":1,"row_span":1,"column_span":1,"x":{"scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0,"ticks":[0.0,1.0,2.0],"tick_labels":["control","isradipine","diltiazem"]},"y":{"label":"ICG-CL [ml/min]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":false,"elements":[{"id":"e6","kind":"curve","label":"Simulation","legend":"Simulation","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[-0.1],"y":[558.5541626945644],"yerr":{"low":[124.84420479094541],"high":[62.815922845052114]},"error_width":1.5},{"id":"e7","kind":"curve","label":"Klockowski 1990 (n=18)","legend":"Klockowski 1990 (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[0.1],"y":[560.0],"yerr":[102.0],"error_width":1.5},{"id":"e8","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[0.9],"y":[633.6572063182681],"yerr":{"low":[156.87074795763363],"high":[83.10789859796887]},"error_width":1.5},{"id":"e9","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[1.1],"y":[667.0],"yerr":[140.0],"error_width":1.5},{"id":"e10","kind":"curve","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[1.9],"y":[614.1382107866227],"yerr":{"low":[148.28911373433846],"high":[77.40463990639262]},"error_width":1.5},{"id":"e11","kind":"curve","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[2.1],"y":[638.0],"yerr":[97.0],"error_width":1.5}]},{"id":"p2","row":0,"column":2,"row_span":1,"column_span":1,"x":{"scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0,"ticks":[0.0,1.0,2.0],"tick_labels":["control","isradipine","diltiazem"]},"y":{"label":"ICG-t1/2 [min]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":false,"elements":[{"id":"e12","kind":"curve","label":"Simulation","legend":"Simulation","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[-0.1],"y":[4.131263715685009],"yerr":{"low":[0.4080746585636619],"high":[0.8499819801213793]},"error_width":1.5},{"id":"e13","kind":"curve","label":"Klockowski 1990 (n=18)","legend":"Klockowski 1990 (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[0.1],"y":[3.61],"yerr":[0.73],"error_width":1.5},{"id":"e14","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[0.9],"y":[3.887258446373966],"yerr":{"low":[0.3940992628574609],"high":[0.71939808600114]},"error_width":1.5},{"id":"e15","kind":"curve","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[1.1],"y":[2.95],"yerr":[0.56],"error_width":1.5},{"id":"e16","kind":"curve","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"circle","size":10.0,"edge_width":1.0}},"x":[1.9],"y":[3.926708387704613],"yerr":{"low":[0.38374884645845553],"high":[0.7715509405934231]},"error_width":1.5},{"id":"e17","kind":"curve","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":10.0,"fill":"#ffffff","edge_width":1.0}},"x":[2.1],"y":[2.95],"yerr":[0.77],"error_width":1.5}]}]}</script></figure>
   </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
@@ -287,12 +285,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 <section id="code">
   <h2>Code</h2>
   <div class="card">
-    <p><a href="../../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py">Klockowski1990.py</a></p>
+    <p><a href="../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py">Klockowski1990.py</a></p>
     <pre class="code"><code>&#34;&#34;&#34;Simulation experiment of the study Klockowski1990.&#34;&#34;&#34;
 
 from typing import ClassVar, override
 
-import matplotlib.pyplot as plt
 import numpy as np
 from pkpdsim.metadata import (
     ApplicationForm,
@@ -310,11 +307,12 @@ from sbmlsim import Q
 from sbmlsim.data import DataSet
 from sbmlsim.fit import FitData, FitMapping
 from sbmlsim.plot import Axis, Figure
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.simulation import Simulation
 from sbmlsim.units import Quantity
 
 from pkdb_models.models.icg.experiments.base_experiment import ICGSimulationExperiment
+from pkdb_models.models.icg.experiments.fig_templates import FONTS, INCH, errorbar
 
 
 class Klockowski1990(ICGSimulationExperiment):
@@ -355,8 +353,8 @@ class Klockowski1990(ICGSimulationExperiment):
     #: the interventions of the curation of the arms
     interventions: ClassVar[dict[str, str]] = {
         &#34;control&#34;: &#34;ICG&#34;,
-        &#34;isradipine&#34;: &#34;ICG, I -48, I -36, I -24, I -12, I +0&#34;,
-        &#34;diltiazem&#34;: &#34;ICG, D -48, D -40, D -32, D -24, D -16, D -8, D +0&#34;,
+        &#34;isradipine&#34;: &#34;I +0,I -12,I -24,I -36,I -48,ICG&#34;,
+        &#34;diltiazem&#34;: &#34;D +0,D -8,D -16,D -24,D -32,D -40,D -48,ICG&#34;,
     }
     #: the coadministration of the arms (isradipine is not a member of the
     #: vocabulary of pkpdsim)
@@ -475,7 +473,7 @@ class Klockowski1990(ICGSimulationExperiment):
         return {&#34;fig3&#34;: fig}
 
     @override
-    def figures_mpl(self) -&gt; dict[str, FigureMPL]:
+    def charts(self) -&gt; dict[str, Chart]:
         self.pk_dfs = self.calculate_icg_pk(window=self.window)
         return {**self._figure_pk()}
 
@@ -502,7 +500,7 @@ class Klockowski1990(ICGSimulationExperiment):
             &#34;thalf&#34;: (np.log(2) / kel).to(&#34;min&#34;),
         }
 
-    def _figure_pk(self) -&gt; dict[str, FigureMPL]:
+    def _figure_pk(self) -&gt; dict[str, Chart]:
         &#34;&#34;&#34;Pharmacokinetic parameters of the arms, simulation and Table II.&#34;&#34;&#34;
         # dataset, label and unit of the parameters of the study
         parameters = {
@@ -510,19 +508,22 @@ class Klockowski1990(ICGSimulationExperiment):
             &#34;cl&#34;: (&#34;clearance&#34;, &#34;CL&#34;, &#34;ml/min&#34;),
             &#34;thalf&#34;: (&#34;thalf&#34;, &#34;t1/2&#34;, &#34;min&#34;),
         }
-        f, axes = plt.subplots(
-            nrows=1, ncols=len(parameters), figsize=(15, 5), layout=&#34;constrained&#34;
-        )
+        chart = Chart(15 * INCH, 5 * INCH, columns=len(parameters), fonts=FONTS)
         x = np.arange(len(self.arms))
         study = {arm: self._study_parameters(arm) for arm in self.arms}
-        for ax, (key, (measurement, label, unit)) in zip(
-            axes, parameters.items(), strict=True
-        ):
+        for column, (key, (measurement, label, unit)) in enumerate(parameters.items()):
+            plot = chart.plot(
+                0,
+                column,
+                x=ChartAxis(ticks=x.tolist(), tick_labels=list(self.arms)),
+                y=ChartAxis(label=f&#34;ICG-{label} [{unit}]&#34;, min=0),
+                legend=column == 0,
+            )
             for k, (arm, (_, color)) in enumerate(self.arms.items()):
                 values = study[arm][key].to(unit).magnitude
+                yerr = None
                 if self.uncertainty is None:
                     median = values[0]
-                    yerr = None
                 else:
                     lower, median, upper = np.quantile(
                         values,
@@ -532,37 +533,33 @@ class Klockowski1990(ICGSimulationExperiment):
                             self.uncertainty.quantiles[1],
                         ],
                     )
-                    yerr = [[median - lower], [upper - median]]
-                ax.errorbar(
+                    # the interval of the draws, an asymmetric error bar
+                    yerr = (median - lower, upper - median)
+                errorbar(
+                    plot,
                     x[k] - 0.1,
                     median,
                     yerr=yerr,
-                    marker=&#34;o&#34;,
-                    linestyle=&#34;&#34;,
+                    marker=&#34;circle&#34;,
                     color=color,
-                    ms=10,
+                    size=10,
                     label=&#34;Simulation&#34; if k == 0 else None,
                 )
                 dset = self._datasets[self.to_sid(f&#34;Tab2_{measurement}_{arm}&#34;)]
                 # the standard deviation has the unit of the mean
                 mean = dset.get_quantity(&#34;mean&#34;).to(unit).magnitude
-                ax.errorbar(
+                errorbar(
+                    plot,
                     x[k] + 0.1,
                     mean,
                     yerr=mean * dset[&#34;mean_sd&#34;].to_numpy() / dset[&#34;mean&#34;].to_numpy(),
-                    marker=&#34;s&#34;,
-                    linestyle=&#34;&#34;,
+                    marker=&#34;square&#34;,
                     color=color,
-                    mfc=&#34;white&#34;,
-                    ms=10,
+                    marker_fill=&#34;white&#34;,
+                    size=10,
                     label=&#34;Klockowski 1990 (n=18)&#34; if k == 0 else None,
                 )
-            ax.set_xticks(x, list(self.arms))
-            ax.set_ylabel(f&#34;ICG-{label} [{unit}]&#34;, fontdict=self.font)
-            ax.set_ylim(bottom=0)
-            ax.tick_params(labelsize=self.tick_font_size)
-        axes[0].legend(fontsize=self.legend_font_size)
-        return {&#34;fig_pk&#34;: f}
+        return {&#34;fig_pk&#34;: chart}
 </code></pre>
   </div>
 </section>
@@ -570,11 +567,10 @@ class Klockowski1990(ICGSimulationExperiment):
 </main>
 
 <footer>
-<a href="../index.html">all experiments</a> · <a href="../../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py" title="../../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py">Klockowski1990.py</a>
-</footer>
+<a href="../index.html">all experiments</a> · <a href="../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py" title="../../../src/pkdb_models/models/icg/experiments/studies/Klockowski1990.py">Klockowski1990.py</a></footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="../figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -688,14 +684,31 @@ class Klockowski1990(ICGSimulationExperiment):
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

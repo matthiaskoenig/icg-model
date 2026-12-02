@@ -1,7 +1,7 @@
-study	group	intervention	measurement	tissue	substance	mean	sd	min	max	unit	ctp	count
-Moeller1998	Child_A	ICG	clearance	plasma	indocyanine green	0.3	0.1275	0.09	0.6	l/min	A	41
-Moeller1998	Child_B	ICG	clearance	plasma	indocyanine green	0.23	0.1375	0.05	0.6	l/min	B	57
-Moeller1998	Child_C	ICG	clearance	plasma	indocyanine green	0.16	0.1675	0.01	0.68	l/min	C	44
-Moeller1998	Child_A	ICG	hbf	liver	NA	1.13	0.4875	0.44	2.39	l/min	A	41
-Moeller1998	Child_B	ICG	hbf	liver	NA	1.3	0.635	0.33	2.87	l/min	B	57
-Moeller1998	Child_C	ICG	hbf	liver	NA	1.15	0.57	0.35	2.63	l/min	C	44
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Moeller1998	Child_A	NA	41	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Child_A	NA	NA	NA	0.3	NA	0.1275	0.019912154640797274	0.42500000000000004	0.09	0.6	NA	NA	NA	l/min	NA
+Moeller1998	Child_A	NA	41	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_Child_A	NA	NA	NA	1.13	NA	0.4875	0.07613470892069546	0.4314159292035398	0.44	2.39	NA	NA	NA	l/min	NA
+Moeller1998	Child_B	NA	57	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Child_B	NA	NA	NA	0.23	NA	0.1375	0.018212319909644354	0.5978260869565217	0.05	0.6	NA	NA	NA	l/min	NA
+Moeller1998	Child_B	NA	57	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_Child_B	NA	NA	NA	1.3	NA	0.635	0.08410780467363028	0.48846153846153845	0.33	2.87	NA	NA	NA	l/min	NA
+Moeller1998	Child_C	NA	44	ICG	clearance	sample mean	NA	indocyanine green	plasma	NA	clearance_indocyanine_green_plasma_ICG_Child_C	NA	NA	NA	0.16	NA	0.1675	0.025251575108387707	1.046875	0.01	0.68	NA	NA	NA	l/min	NA
+Moeller1998	Child_C	NA	44	ICG	hbf	sample mean	NA	NA	liver	NA	hbf_liver_ICG_Child_C	NA	NA	NA	1.15	NA	0.57	0.08593073320466263	0.49565217391304345	0.35	2.63	NA	NA	NA	l/min	NA

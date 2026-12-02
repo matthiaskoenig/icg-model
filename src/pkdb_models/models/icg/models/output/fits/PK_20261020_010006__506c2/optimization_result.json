@@ -10398,16 +10398,19 @@
       "POINTS"
     ],
     "weighting_points": "ERROR_WEIGHTING",
-    "variable_step_size": true,
     "relative_tolerance": 1e-07,
     "absolute_tolerance": {
       "amount": 1e-12,
       "concentration": 1e-12,
       "other": 1e-06,
-      "ids": {}
+      "ids": {},
+      "relative": null,
+      "scales": {}
     },
     "initial_time_step": 0.0,
-    "data_at_change": "before"
+    "data_at_change": "before",
+    "objective": "least_squares",
+    "count_weighting": "smallest"
   },
   "provenance": {
     "created": "2026-10-19T23:00:07+00:00",
@@ -10758,6 +10761,8 @@
       "LI__ICGLI2CA_Km": 0.015,
       "LI__ICGLI2BI_k": 0.025
     },
-    "fixed_values": {}
-  }
+    "fixed_values": {},
+    "sources": null
+  },
+  "optimizer_of": "python"
 }
