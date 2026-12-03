@@ -2,9 +2,11 @@
 
 The panels are declared as data, which the factory writes into the flat SBML of
 the model (`sbmlsim.panel_sbml.write_panels`, `models/factory.py`), and the
-service reads them from the SBML (`Project.panels_of`). The module imports only
-`sbmlsim.panel` and the classes of cirrhosis of `pkpdsim.impairment`, no model
-and no simulator, so the package imports it at once.
+service reads them from the SBML (`Project.panels_of`, `Project.populations_of`).
+The module imports only `sbmlsim.panel`, `sbmlsim.population`, numpy and the
+classes of cirrhosis of `pkpdsim.impairment` and reads the two json files of
+the distributions of the NHANES individuals (`nhanes/data`), no model and no
+simulator, so the package imports it at once.
 
 The page `test` answers one question: how do liver cirrhosis, a hepatectomy,
 the hepatic blood flow and the body weight change the indocyanine green (ICG)
@@ -93,22 +95,91 @@ The page scans the classes of cirrhosis, the resection and the blood flow, a
 curve per value (`SCANS`). The labels
 follow the style of the panels of the repository: the knobs in lower case, a
 number joined to its unit by a no-break space, no `x_label`.
+
+The page `risk` answers the question of the risk prediction of the ICG app of
+the published model (Köller 2021, its Streamlit app is retired): what is the
+risk of liver failure after a hepatectomy of a patient, by the resection rate?
+Its one panel (`RISK`, a population panel of sbmlsim) draws 256 virtual
+patients around the patient, simulates the bolus of 0.5 mg/kg in every one of
+them after a resection of 10, 20, ..., 90 % of the liver (the scan of the
+resection, the x of its box plots) and reads the post-operative ICG-R15 of
+every patient and the probability of survival of the classifier at that R15.
+The knobs are the patient:
+
+- `cirrhosis`, `bw`: the knobs of the page `test` (the degree of cirrhosis, 0
+  to 90 %, with the stops of the Child-Turcotte-Pugh classes, and the body
+  weight, 30 to 140 kg, which sets the bolus, `IVDOSE_icg` = 0.5 mg/kg);
+- `resection`, the knob of the page `test` as well, the knob of the scan, which
+  the page shows as the axis of the box plots and not as a control;
+- `age`, 18 to 84 years, the range of the NHANES individuals of the
+  distributions, which chooses the age class of the liver volume and the
+  hepatic blood flow (18-40, 41-65 and 66-84 years, the edges closed on the
+  right as in the ICG app of Köller 2021);
+- `liver_volume` (ml) and `liver_bloodflow` (ml/min), 500 to 3000, the range
+  of the ICG app of Köller 2021: a measured liver volume and hepatic blood flow
+  of the patient, which a reader may leave unknown (optional knobs).
+
+The draws of a patient:
+
+- `FOATP1B3`, the amount of the hepatic uptake transporter OATP1B3 relative to
+  its mean (`LI__f_oatp1b3`), lognormal, fitted to the OATP1B3 of human livers
+  of Peng2015 (`nhanes/data/oatp1b3_distribution.json`), independent of the
+  other draws;
+- `LIVVOLKG` and `LIVBFKG`, the liver volume [ml/kg] and the hepatic blood flow
+  [ml/min/kg] per body weight, the joint normal distribution of the NHANES
+  individuals of the age class (`nhanes/data/cov_liver_volume_bloodflow.json`),
+  which set `FVli` (`LIVVOLKG` / 1000 in l/kg) and `f_bloodflow` (`LIVBFKG` over
+  the hepatic blood flow of the model per body weight, `COBW` * 60 * `FQh`).
+  A measured value replaces the draw by the value per body weight with a
+  measurement error of 5 % (`Measured`), and the other one of the two is then
+  drawn from its normal distribution conditional on the measured one, so it
+  keeps its correlation with it (the ICG app of Köller 2021 drew it from its
+  marginal distribution).
+
+The patients are the same for every state of the knobs (a fixed seed), 256 of
+them, the most a population panel allows, whose 2304 simulations of the scan
+answer in about a second in the browser (`RISK_POPULATION`).
+
+The scalars of a patient are the R15 of `icg_pk.py`, the concentration in
+venous plasma at 15 min over the back extrapolation of the log-linear
+regression of 2 - 15 min (in %, the definition the classifier was trained on),
+the PDR (%/min, not drawn) and the probability of survival
+(`survival_probability`): the support vector classifier of the post-operative
+R15 with Platt scaling, fitted on the 141 patients of the classification data
+of the model (`classification/`, the survival after a hepatectomy of
+Seyama2009 and Wakabayashi2004 with the post-operative R15 the model simulates
+for them). The page is a research tool: the classifier is one of 141 patients
+of two studies, the population varies only the uptake, the liver volume and
+the blood flow, and the probability is no clinical decision.
 """
 
+import json
+import math
+from pathlib import Path
+from typing import Any
+
+import numpy as np
 from pkpdsim.impairment import CIRRHOSIS as CIRRHOSIS_CLASSES
 from sbmlsim.panel import (
     AppPage,
     Choice,
+    DrawHistogram,
     Knob,
     LinearConversion,
     PageScan,
     Panel,
     PanelCurve,
     PanelData,
+    PanelPopulation,
+    PanelScalar,
+    PanelScanAxis,
     PanelSimulation,
     PanelUncertainty,
+    PopulationPanel,
+    ScalarBoxPlot,
     Scenario,
 )
+from sbmlsim.population import LogNormal, Lookup, Measured, MultivariateNormal, MvnTable
 
 #: the id of the panel of the plasma concentration
 PLASMA = "plasma"
@@ -545,7 +616,239 @@ SCANS: tuple[PageScan, ...] = (
     PageScan(knob="bloodflow", values=(50.0, 100.0, 150.0, 200.0)),
 )
 
-#: the pages of the app of the model: the liver function test
+
+# ---------------------------------------------------------------------------
+# the page `risk`: the population panel of the risk prediction
+# ---------------------------------------------------------------------------
+
+#: the folder of the NHANES data of the sampling of individuals, which the
+#: draws of the risk page read (`nhanes/sampling.py` writes the json files)
+NHANES_DATA = Path(__file__).parent / "nhanes" / "data"
+
+
+def nhanes_json(name: str) -> dict[str, Any]:
+    """Read a json file of the NHANES data of the package.
+
+    Args:
+        name: the name of the file in `nhanes/data`.
+
+    Returns:
+        The content of the file.
+    """
+    return json.loads((NHANES_DATA / name).read_text(encoding="utf-8"))
+
+
+#: the lognormal distribution of the amount of OATP1B3 relative to its mean,
+#: fitted to the hepatic OATP1B3 of Peng2015 (`oatp1b3_distribution` of
+#: `nhanes/sampling.py`), scipy's `s` and `scale`
+OATP1B3 = nhanes_json("oatp1b3_distribution.json")
+
+#: the joint normal distribution of the liver volume per body weight [ml/kg]
+#: and the hepatic blood flow per body weight [ml/min/kg] of the NHANES
+#: individuals of the age classes 18-40, 41-65 and 66-84 years
+#: (`nhanes/sampling.py`), by the class
+LIVER_VOLUME_BLOODFLOW = nhanes_json("cov_liver_volume_bloodflow.json")
+
+#: the age classes of `LIVER_VOLUME_BLOODFLOW` in their order and the upper
+#: edges of the first two, closed on the right: 40 years is of the youngest
+#: class, 65 of the middle one, as the classes of the ICG app of Köller 2021
+AGE_CLASSES = ("18-40", "41-65", "66-84")
+AGE_EDGES = (40.0, 65.0)
+
+#: the table of the liver volume and the hepatic blood flow of every age class
+LIVER_TABLES = tuple(
+    MvnTable(
+        mean=(
+            LIVER_VOLUME_BLOODFLOW[group]["volbw_mean"],
+            LIVER_VOLUME_BLOODFLOW[group]["bfbw_mean"],
+        ),
+        covariance=tuple(tuple(row) for row in LIVER_VOLUME_BLOODFLOW[group]["cov"]),
+    )
+    for group in AGE_CLASSES
+)
+
+#: the coefficients of the survival classifier, the probability of survival of
+#: the post-operative ICG-R15 (a fraction): a support vector classifier of a
+#: polynomial kernel of degree 2 (scikit-learn `SVC(kernel="poly", degree=2,
+#: class_weight="balanced", random_state=42)`, `coef0` 0, so its decision
+#: function is `a * R15^2 + c`) with the sigmoid of Platt scaling
+#: (`CalibratedClassifierCV(method="sigmoid", cv=5, ensemble=False)`),
+#: `p = 1 / (1 + exp(A * (a * R15^2 + c) + B))`, fitted on the 141 patients of
+#: the classification dataset (`classification/classification_data.py`: the
+#: survival after a hepatectomy of Seyama2009 and Wakabayashi2004 and the
+#: post-operative ICG-R15 the model simulates for them), which the closed form
+#: reproduces to 5e-13
+SURVIVAL_A = -24.598681860905426
+SURVIVAL_C = 1.736028453025909
+SURVIVAL_PLATT_A = -0.6900440637259828
+SURVIVAL_PLATT_B = -1.315540286304538
+
+
+def survival_probability(r15: float) -> float:
+    """Get the probability of survival of the classifier at a post-operative R15.
+
+    Args:
+        r15: the post-operative ICG-R15, a fraction.
+
+    Returns:
+        The probability of survival, `SURVIVAL_A` and the others.
+    """
+    decision = SURVIVAL_A * r15**2 + SURVIVAL_C
+    return 1.0 / (1.0 + math.exp(SURVIVAL_PLATT_A * decision + SURVIVAL_PLATT_B))
+
+
+#: the knob of the age, which chooses the age class of the liver volume and the
+#: hepatic blood flow; over the range of the NHANES individuals of the classes,
+#: every 2 years
+AGE = Knob(
+    id="age",
+    label="age",
+    unit="yr",
+    kind="range",
+    min=18.0,
+    max=84.0,
+    steps=34,
+    default=55.0,
+)
+
+#: the knob of a measured liver volume, which a reader may leave unknown; the
+#: range of the ICG app of Köller 2021, every 50 ml
+LIVER_VOLUME = Knob(
+    id="liver_volume",
+    label="liver volume",
+    unit="ml",
+    kind="range",
+    min=500.0,
+    max=3000.0,
+    steps=51,
+    default=1500.0,
+    optional=True,
+)
+
+#: the knob of a measured hepatic blood flow, which a reader may leave unknown;
+#: the range of the ICG app of Köller 2021, every 50 ml/min
+LIVER_BLOODFLOW = Knob(
+    id="liver_bloodflow",
+    label="hepatic blood flow",
+    unit="ml/min",
+    kind="range",
+    min=500.0,
+    max=3000.0,
+    steps=51,
+    default=1500.0,
+    optional=True,
+)
+
+#: the knobs of the risk page, in the order they are shown
+RISK_KNOBS = (CIRRHOSIS, RESECTION, BODYWEIGHT_KNOB, AGE, LIVER_VOLUME, LIVER_BLOODFLOW)
+
+#: the output times of every patient [min]: every 0.5 s over the distribution
+#: of the bolus in the first 2 min and every 6 s over the window of the
+#: regression, 2 - 15 min, up to the R15
+RISK_TIMES = tuple(
+    float(t) for t in (*np.linspace(0, 2, 241), *np.linspace(2, 15, 131)[1:])
+)
+
+#: the virtual patients: 256 of them, the most a population panel allows (the
+#: ICG app of Köller 2021 drew 100), so the quartiles of a box are of many
+#: patients; the 2304 simulations of the scan answer in 0.5 to 1 s in plain
+#: headless Chrome on a desktop of 12 cores under a load of 10 to 14
+#: (sbmlsim-core 0.66.1, 2026-12-03), 900 of them (n = 100) in 0.2 to 0.4 s. A
+#: fixed seed, so every reader has the same patients
+RISK_POPULATION = PanelPopulation(
+    n=256,
+    seed=2021,
+    draws=(
+        LogNormal(name="FOATP1B3", s=OATP1B3["s"], scale=OATP1B3["scale"]),
+        MultivariateNormal(
+            names=("LIVVOLKG", "LIVBFKG"),
+            by=Lookup(knob="age", edges=AGE_EDGES, tables=LIVER_TABLES),
+        ),
+    ),
+    measured=(
+        Measured(name="LIVVOLKG", value="liver_volume / bw", cv=0.05),
+        Measured(name="LIVBFKG", value="liver_bloodflow / bw", cv=0.05),
+    ),
+    targets={
+        "LI__f_oatp1b3": "FOATP1B3",
+        "FVli": "LIVVOLKG / 1000",
+        "f_bloodflow": "LIVBFKG / (COBW * 60 * FQh)",
+        "IVDOSE_icg": f"{DOSE_PER_KG} * bw",
+        "f_tissue_loss": "cirrhosis / 100",
+        "f_shunts": "cirrhosis / 100",
+        "resection_rate": "resection / 100",
+    },
+)
+
+#: the retention after 15 min relative to the back extrapolation of the
+#: log-linear regression of 2 - 15 min, the R15 of `icg_pk.py` the classifier
+#: was trained on, in percent
+R15 = PanelScalar(
+    id="R15",
+    formula="at([Cve_icg], 15) / loglinear_intercept([Cve_icg], 2, 15)",
+    unit="%",
+    label="ICG-R15",
+)
+
+#: the plasma disappearance rate, the negative slope of the regression, in
+#: %/min as `icgpdr` of `icg_pk.py`
+PDR = PanelScalar(
+    id="PDR",
+    formula="-loglinear_slope([Cve_icg], 2, 15)",
+    unit="%/min",
+    label="ICG-PDR",
+)
+
+#: the probability of survival of the classifier, which reads the R15 as a
+#: fraction (an earlier scalar in its derived unit)
+P_SURVIVAL = PanelScalar(
+    id="p_survival",
+    formula=(
+        f"1 / (1 + exp({SURVIVAL_PLATT_A} * ({SURVIVAL_A} * R15^2 + {SURVIVAL_C})"
+        f" + {SURVIVAL_PLATT_B}))"
+    ),
+    label="survival",
+)
+
+#: the id of the population panel of the risk prediction
+RISK_ID = "risk"
+
+#: the risk prediction: the post-operative R15 and the probability of survival
+#: of the virtual patients around a patient over the resection rate
+RISK = PopulationPanel(
+    id=RISK_ID,
+    title="Survival after hepatectomy",
+    subtitle=(
+        "the post-operative ICG-R15 of 256 virtual patients like the patient "
+        "and their probability of survival, by the resection rate; a research "
+        "tool, the classifier of 141 patients, no clinical decision"
+    ),
+    knobs=RISK_KNOBS,
+    simulation=PanelSimulation(end=15.0, output="times", times=RISK_TIMES),
+    population=RISK_POPULATION,
+    scan=PanelScanAxis(
+        knob="resection", values=tuple(float(v) for v in range(10, 100, 10))
+    ),
+    scalars=(R15, PDR, P_SURVIVAL),
+    plots=(
+        ScalarBoxPlot(scalar="R15", y_label="post-operative ICG-R15", y_min=0.0),
+        ScalarBoxPlot(
+            scalar="p_survival",
+            y_label="probability of survival",
+            y_min=0.0,
+            y_max=1.0,
+        ),
+        DrawHistogram(draw="FOATP1B3", x_label="OATP1B3 [relative]"),
+        DrawHistogram(draw="LIVVOLKG", x_label="liver volume [ml/kg]"),
+        DrawHistogram(draw="LIVBFKG", x_label="hepatic blood flow [ml/min/kg]"),
+    ),
+)
+
+#: the population panels of the model, by their ids
+POPULATIONS: dict[str, PopulationPanel] = {RISK.id: RISK}
+
+#: the pages of the app of the model: the liver function test and the risk
+#: prediction
 PAGES: tuple[AppPage, ...] = (
     AppPage(
         id="test",
@@ -554,4 +857,5 @@ PAGES: tuple[AppPage, ...] = (
         scenarios=STUDY_CONDITIONS,
         scan=SCANS,
     ),
+    AppPage(id="risk", title="Risk after hepatectomy", panels=(RISK_ID,)),
 )

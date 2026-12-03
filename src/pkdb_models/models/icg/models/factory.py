@@ -2,8 +2,9 @@
 
 Creates the liver model and the whole-body model, the ODEs, the flat model which
 is simulated and the COMBINE archive. The interactive panels of the model
-(`panels.py`) are written into the flat model, so the model and its panels are
-rebuilt together.
+(`panels.py`), the panels of the liver function test and the population panel
+of the risk prediction, are written into the flat model, so the model and its
+panels are rebuilt together.
 """
 
 from pathlib import Path
@@ -23,7 +24,7 @@ from sbmlutils.factory import create_model
 from pkdb_models.models.icg import MODEL_BASE_PATH
 from pkdb_models.models.icg.models.model_body import model_body
 from pkdb_models.models.icg.models.model_liver import model_liver
-from pkdb_models.models.icg.panels import PANELS
+from pkdb_models.models.icg.panels import PANELS, POPULATIONS
 
 
 def create_icg_models(model_output_dir: Path) -> dict[str, dict[str, Any]]:
@@ -112,8 +113,13 @@ def create_icg_models(model_output_dir: Path) -> dict[str, dict[str, Any]]:
     sbml_path = results["icg_body"]["path"]
     sbml_path_flat = model_output_dir / f"{model_body.sid}_flat.xml"
     flatten_sbml(sbml_path, sbml_flat_path=sbml_path_flat)
-    # the interactive panels of the app, which the service reads from the model
-    write_panels(sbml_path_flat, sbml_path_flat, list(PANELS.values()))
+    # the interactive panels of the app and its population panel, which the
+    # service reads from the model
+    write_panels(
+        sbml_path_flat,
+        sbml_path_flat,
+        [*PANELS.values(), *POPULATIONS.values()],
+    )
 
     results["icg_body_flat"] = {
         "path": sbml_path_flat,

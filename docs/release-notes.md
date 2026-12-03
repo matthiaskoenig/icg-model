@@ -1,5 +1,68 @@
 # Release notes
 
+## Release notes for icg-model 1.3.0
+
+Made from pkdb_models 695586c9cf with pkpdsim 0.59.0.
+
+App: <https://matthiaskoenig.github.io/icg-model/icg_app.html>
+
+The changes since 1.2.0.
+
+### Core libraries
+
+pkpdsim 0.58.0 → 0.59.0:
+
+- **Requires sbmlsim 0.67.0 and sbmlsim-core 0.66.1.**
+- **The web app keeps every number of the SBML as its text** (sbmlsim 0.67.0 strips `distrib` with the DOM), so the compiled model and the app of a model package with the uncertainties of its fitted parameters change toward the numbers the service simulates.
+- The examples of the cardiovascular system and of the lobes of the liver are exported again with sbmlsim-core 0.66.1: the runtime is the one of 0.66.1, the models and the trajectories are unchanged and the provenance names the new releases.
+
+sbmlsim 0.66.1 → 0.67.0 (latest 5 of 15):
+
+- **The contracts `populationpanel/1`, `populationresult/1` and `panelbundle/5`.**
+- **Requires sbmlsim-core 0.66.1** (`sbmlsim-core>=0.66.1`): 0.65.0 the panel endpoint of `panelbundle/5` with the population panels and the summaries `boxStats` and `histogram`, 0.66.0 and 0.66.1 the room of the tick labels of an axis (`tick_label_room`).
+- **sbmlsim-web 0.12.0 is vendored**, which shows population panels and reads `panelbundle/5`.
+- **Run the factory again** of every model package and commit the web app (`<name>_app.html`) and the browser exports it writes again: an app of 0.66 embeds a host which refuses `panelbundle/5`.
+- **Population panels.**
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.58.0 | 0.59.0 |
+| `sbmlsim` | 0.66.1 | 0.67.0 |
+| `sbmlsim-core` | 0.64.0 | 0.66.1 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.58.0 | 0.59.0 |
+| `sbmlsim` | 0.66.1 | 0.67.0 |
+| `sbmlsim-core` | 0.64.0 | 0.66.1 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `icg_body.xml`: changed, with the same species, reactions and parameter values
+- `icg_body_flat.xml`: changed, with the same species, reactions and parameter values
+- `icg_liver.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for icg-model 1.2.0
 
 Made from pkdb_models 432233026f with pkpdsim 0.58.0.
