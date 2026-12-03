@@ -74,10 +74,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-03T07:30:18Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T11:53:11Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-03T07:30:18Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T11:53:11Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:occursIn>
             <rdf:Bag>
@@ -119,21 +119,25 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="resection_rate" formula="resection / 100"/>
             <derived target="f_bloodflow" formula="bloodflow / 100"/>
             <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+            <derived target="COBW" formula="piecewise(1.3804487179487182, sex == 1.0, 1.25)"/>
+            <derived target="FVli" formula="piecewise(0.01987222222222222, sex == 1.0, 0.021)"/>
+            <derived target="FQgi" formula="piecewise(0.21, sex == 1.0, 0.19)"/>
+            <derived target="FQh" formula="piecewise(0.275, sex == 1.0, 0.255)"/>
             <uncertainty draws="64" maxDraws="64" level="0.9" seed="0"/>
           </simulation>
-          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="liver">
             <option label="none" value="0.0"/>
             <option label="mild (CTP A)" value="39.94897959183674"/>
             <option label="moderate (CTP B)" value="69.79591836734694"/>
             <option label="severe (CTP C)" value="81.27551020408164"/>
           </knob>
-          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="scalpel">
             <option label="none" value="0.0"/>
             <option label="25 %" value="25.0"/>
             <option label="50 %" value="50.0"/>
             <option label="75 %" value="75.0"/>
           </knob>
-          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0" icon="blood-flow">
             <option label="50 %" value="50.0"/>
             <option label="propranolol (Niemann 2000)" value="69.0"/>
             <option label="normal" value="100.0"/>
@@ -142,49 +146,60 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="150 %" value="150.0"/>
             <option label="200 %" value="200.0"/>
           </knob>
-          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0" icon="body-weight"/>
+          <knob id="sex" label="sex" kind="choice" steps="5" default="0.0" icon="sex">
+            <option label="male" value="0.0"/>
+            <option label="female" value="1.0"/>
+          </knob>
           <curve id="[Cve_icg]" label="plasma" unit="µM" scale="linear"/>
           <data id="andersen1999" label="Andersen 1999" curve="[Cve_icg]" dataset="Andersen1999_Fig1" x="time" y="value" conversion="1/(774.96493 g/mole)">
             <select column="label" value="ICGControl"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="burns1991" label="Burns 1991" curve="[Cve_icg]" dataset="Burns1991_Fig2" x="time" y="value" conversion="1/(774.96493 g/mole)">
             <select column="label" value="healthy representative timecourse"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="kamimori2000" label="Kamimori 2000" curve="[Cve_icg]" dataset="Kamimori2000_Fig2" x="time" y="mean" yerr="mean_sd" conversion="1/(774.96493 g/mole)">
             <select column="label" value="Luteal_ICG"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="1.0"/>
           </data>
           <data id="klockowski1990" label="Klockowski 1990" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
             <select column="label" value="control"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="klockowski1990_diltiazem" label="Klockowski 1990, diltiazem" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
             <select column="label" value="diltiazem"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="113.929"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="klockowski1990_isradipine" label="Klockowski 1990, isradipine" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
             <select column="label" value="isradipine"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="119.107"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="burns1991_cirrhosis" label="Burns 1991, cirrhosis" curve="[Cve_icg]" dataset="Burns1991_Fig3" x="time" y="value" conversion="1/(774.96493 g/mole)">
             <select column="label" value="cirrhotic representative timecourse"/>
             <at knob="cirrhosis" value="69.79591836734694"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
         </panel>
         <panel id="retention" title="ICG retention (R15, PDR)" subtitle="plasma ICG relative to the bolus mixed into the plasma: its value at 15 min is the R15, its slope the PDR" xLabel="time" yLabel="retention">
@@ -194,21 +209,25 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="resection_rate" formula="resection / 100"/>
             <derived target="f_bloodflow" formula="bloodflow / 100"/>
             <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+            <derived target="COBW" formula="piecewise(1.3804487179487182, sex == 1.0, 1.25)"/>
+            <derived target="FVli" formula="piecewise(0.01987222222222222, sex == 1.0, 0.021)"/>
+            <derived target="FQgi" formula="piecewise(0.21, sex == 1.0, 0.19)"/>
+            <derived target="FQh" formula="piecewise(0.275, sex == 1.0, 0.255)"/>
             <uncertainty draws="64" maxDraws="64" level="0.9" seed="0"/>
           </simulation>
-          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="liver">
             <option label="none" value="0.0"/>
             <option label="mild (CTP A)" value="39.94897959183674"/>
             <option label="moderate (CTP B)" value="69.79591836734694"/>
             <option label="severe (CTP C)" value="81.27551020408164"/>
           </knob>
-          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="scalpel">
             <option label="none" value="0.0"/>
             <option label="25 %" value="25.0"/>
             <option label="50 %" value="50.0"/>
             <option label="75 %" value="75.0"/>
           </knob>
-          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0" icon="blood-flow">
             <option label="50 %" value="50.0"/>
             <option label="propranolol (Niemann 2000)" value="69.0"/>
             <option label="normal" value="100.0"/>
@@ -217,7 +236,11 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="150 %" value="150.0"/>
             <option label="200 %" value="200.0"/>
           </knob>
-          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0" icon="body-weight"/>
+          <knob id="sex" label="sex" kind="choice" steps="5" default="0.0" icon="sex">
+            <option label="male" value="0.0"/>
+            <option label="female" value="1.0"/>
+          </knob>
           <curve id="[Cve_icg]" label="retention" unit="%" scale="log">
             <conversion factor="6.741724533135576" offset="0.0" unit="µM"/>
           </curve>
@@ -226,42 +249,49 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="burns1991" label="Burns 1991" curve="[Cve_icg]" dataset="Burns1991_Fig2" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
             <select column="label" value="healthy representative timecourse"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="kamimori2000" label="Kamimori 2000" curve="[Cve_icg]" dataset="Kamimori2000_Fig2" x="time" y="mean" yerr="mean_sd" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
             <select column="label" value="Luteal_ICG"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="1.0"/>
           </data>
           <data id="klockowski1990" label="Klockowski 1990" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
             <select column="label" value="control"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="klockowski1990_diltiazem" label="Klockowski 1990, diltiazem" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
             <select column="label" value="diltiazem"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="113.929"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="klockowski1990_isradipine" label="Klockowski 1990, isradipine" curve="[Cve_icg]" dataset="Klockowski1990_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
             <select column="label" value="isradipine"/>
             <at knob="cirrhosis" value="0.0"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="119.107"/>
+            <at knob="sex" value="0.0"/>
           </data>
           <data id="burns1991_cirrhosis" label="Burns 1991, cirrhosis" curve="[Cve_icg]" dataset="Burns1991_Fig3" x="time" y="value" conversion="100 percent / (774.96493 g/mole) / (14.833 µmol/l)">
             <select column="label" value="cirrhotic representative timecourse"/>
             <at knob="cirrhosis" value="69.79591836734694"/>
             <at knob="resection" value="0.0"/>
             <at knob="bloodflow" value="100.0"/>
+            <at knob="sex" value="0.0"/>
           </data>
         </panel>
         <panel id="liver" title="Hepatic uptake and biliary excretion" subtitle="the amount of indocyanine green in the liver and the bile" xLabel="time" yLabel="amount">
@@ -271,20 +301,24 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="resection_rate" formula="resection / 100"/>
             <derived target="f_bloodflow" formula="bloodflow / 100"/>
             <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+            <derived target="COBW" formula="piecewise(1.3804487179487182, sex == 1.0, 1.25)"/>
+            <derived target="FVli" formula="piecewise(0.01987222222222222, sex == 1.0, 0.021)"/>
+            <derived target="FQgi" formula="piecewise(0.21, sex == 1.0, 0.19)"/>
+            <derived target="FQh" formula="piecewise(0.275, sex == 1.0, 0.255)"/>
           </simulation>
-          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="liver">
             <option label="none" value="0.0"/>
             <option label="mild (CTP A)" value="39.94897959183674"/>
             <option label="moderate (CTP B)" value="69.79591836734694"/>
             <option label="severe (CTP C)" value="81.27551020408164"/>
           </knob>
-          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="scalpel">
             <option label="none" value="0.0"/>
             <option label="25 %" value="25.0"/>
             <option label="50 %" value="50.0"/>
             <option label="75 %" value="75.0"/>
           </knob>
-          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0" icon="blood-flow">
             <option label="50 %" value="50.0"/>
             <option label="propranolol (Niemann 2000)" value="69.0"/>
             <option label="normal" value="100.0"/>
@@ -293,7 +327,11 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="150 %" value="150.0"/>
             <option label="200 %" value="200.0"/>
           </knob>
-          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0" icon="body-weight"/>
+          <knob id="sex" label="sex" kind="choice" steps="5" default="0.0" icon="sex">
+            <option label="male" value="0.0"/>
+            <option label="female" value="1.0"/>
+          </knob>
           <curve id="LI__icg" label="liver" unit="µmol" scale="linear"/>
           <curve id="LI__icg_bi" label="bile" unit="µmol" scale="linear"/>
           <curve id="Afeces_icg" label="excreted" unit="µmol" scale="linear"/>
@@ -305,20 +343,24 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <derived target="resection_rate" formula="resection / 100"/>
             <derived target="f_bloodflow" formula="bloodflow / 100"/>
             <derived target="IVDOSE_icg" formula="0.5 * bw"/>
+            <derived target="COBW" formula="piecewise(1.3804487179487182, sex == 1.0, 1.25)"/>
+            <derived target="FVli" formula="piecewise(0.01987222222222222, sex == 1.0, 0.021)"/>
+            <derived target="FQgi" formula="piecewise(0.21, sex == 1.0, 0.19)"/>
+            <derived target="FQh" formula="piecewise(0.275, sex == 1.0, 0.255)"/>
           </simulation>
-          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="liver">
             <option label="none" value="0.0"/>
             <option label="mild (CTP A)" value="39.94897959183674"/>
             <option label="moderate (CTP B)" value="69.79591836734694"/>
             <option label="severe (CTP C)" value="81.27551020408164"/>
           </knob>
-          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="scalpel">
             <option label="none" value="0.0"/>
             <option label="25 %" value="25.0"/>
             <option label="50 %" value="50.0"/>
             <option label="75 %" value="75.0"/>
           </knob>
-          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0">
+          <knob id="bloodflow" label="hepatic blood flow" unit="%" kind="range" min="25.0" max="200.0" steps="36" default="100.0" icon="blood-flow">
             <option label="50 %" value="50.0"/>
             <option label="propranolol (Niemann 2000)" value="69.0"/>
             <option label="normal" value="100.0"/>
@@ -327,28 +369,36 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <option label="150 %" value="150.0"/>
             <option label="200 %" value="200.0"/>
           </knob>
-          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0" icon="body-weight"/>
+          <knob id="sex" label="sex" kind="choice" steps="5" default="0.0" icon="sex">
+            <option label="male" value="0.0"/>
+            <option label="female" value="1.0"/>
+          </knob>
           <curve id="[Car_icg]" label="arterial plasma" unit="µM" scale="linear"/>
           <curve id="[Chv_icg]" label="hepatic vein plasma" unit="µM" scale="linear"/>
         </panel>
         <population id="risk" title="Survival after hepatectomy" subtitle="the post-operative ICG-R15 of 256 virtual patients like the patient and their probability of survival, by the resection rate; a research tool, the classifier of 141 patients, no clinical decision">
           <simulation end="15.0" points="200" output="times" times="0.0 0.008333333333333333 0.016666666666666666 0.025 0.03333333333333333 0.041666666666666664 0.05 0.058333333333333334 0.06666666666666667 0.075 0.08333333333333333 0.09166666666666666 0.1 0.10833333333333334 0.11666666666666667 0.125 0.13333333333333333 0.14166666666666666 0.15 0.15833333333333333 0.16666666666666666 0.175 0.18333333333333332 0.19166666666666665 0.2 0.20833333333333334 0.21666666666666667 0.225 0.23333333333333334 0.24166666666666667 0.25 0.2583333333333333 0.26666666666666666 0.275 0.2833333333333333 0.2916666666666667 0.3 0.30833333333333335 0.31666666666666665 0.325 0.3333333333333333 0.3416666666666667 0.35 0.35833333333333334 0.36666666666666664 0.375 0.3833333333333333 0.39166666666666666 0.4 0.4083333333333333 0.4166666666666667 0.425 0.43333333333333335 0.44166666666666665 0.45 0.4583333333333333 0.4666666666666667 0.475 0.48333333333333334 0.49166666666666664 0.5 0.5083333333333333 0.5166666666666666 0.525 0.5333333333333333 0.5416666666666666 0.55 0.5583333333333333 0.5666666666666667 0.575 0.5833333333333334 0.5916666666666667 0.6 0.6083333333333333 0.6166666666666667 0.625 0.6333333333333333 0.6416666666666666 0.65 0.6583333333333333 0.6666666666666666 0.675 0.6833333333333333 0.6916666666666667 0.7 0.7083333333333334 0.7166666666666667 0.725 0.7333333333333333 0.7416666666666667 0.75 0.7583333333333333 0.7666666666666666 0.775 0.7833333333333333 0.7916666666666666 0.8 0.8083333333333333 0.8166666666666667 0.825 0.8333333333333334 0.8416666666666667 0.85 0.8583333333333333 0.8666666666666667 0.875 0.8833333333333333 0.8916666666666666 0.9 0.9083333333333333 0.9166666666666666 0.9249999999999999 0.9333333333333333 0.9416666666666667 0.95 0.9583333333333334 0.9666666666666667 0.975 0.9833333333333333 0.9916666666666667 1.0 1.0083333333333333 1.0166666666666666 1.025 1.0333333333333332 1.0416666666666667 1.05 1.0583333333333333 1.0666666666666667 1.075 1.0833333333333333 1.0916666666666666 1.1 1.1083333333333334 1.1166666666666667 1.125 1.1333333333333333 1.1416666666666666 1.15 1.1583333333333332 1.1666666666666667 1.175 1.1833333333333333 1.1916666666666667 1.2 1.2083333333333333 1.2166666666666666 1.225 1.2333333333333334 1.2416666666666667 1.25 1.2583333333333333 1.2666666666666666 1.275 1.2833333333333332 1.2916666666666667 1.3 1.3083333333333333 1.3166666666666667 1.325 1.3333333333333333 1.3416666666666666 1.35 1.3583333333333334 1.3666666666666667 1.375 1.3833333333333333 1.3916666666666666 1.4 1.4083333333333332 1.4166666666666667 1.425 1.4333333333333333 1.4416666666666667 1.45 1.4583333333333333 1.4666666666666666 1.475 1.4833333333333334 1.4916666666666667 1.5 1.5083333333333333 1.5166666666666666 1.525 1.5333333333333332 1.5416666666666667 1.55 1.5583333333333333 1.5666666666666667 1.575 1.5833333333333333 1.5916666666666666 1.6 1.6083333333333334 1.6166666666666667 1.625 1.6333333333333333 1.6416666666666666 1.65 1.6583333333333332 1.6666666666666667 1.675 1.6833333333333333 1.6916666666666667 1.7 1.7083333333333333 1.7166666666666666 1.7249999999999999 1.7333333333333334 1.7416666666666667 1.75 1.7583333333333333 1.7666666666666666 1.775 1.7833333333333332 1.7916666666666667 1.8 1.8083333333333333 1.8166666666666667 1.825 1.8333333333333333 1.8416666666666666 1.8499999999999999 1.8583333333333334 1.8666666666666667 1.875 1.8833333333333333 1.8916666666666666 1.9 1.9083333333333332 1.9166666666666667 1.925 1.9333333333333333 1.9416666666666667 1.95 1.9583333333333333 1.9666666666666666 1.9749999999999999 1.9833333333333334 1.9916666666666667 2.0 2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9 3.0 3.1 3.2 3.3 3.4000000000000004 3.5 3.6 3.7 3.8 3.9000000000000004 4.0 4.1 4.2 4.300000000000001 4.4 4.5 4.6 4.7 4.800000000000001 4.9 5.0 5.1 5.2 5.300000000000001 5.4 5.5 5.6 5.7 5.800000000000001 5.9 6.0 6.1000000000000005 6.2 6.3 6.4 6.5 6.6000000000000005 6.7 6.800000000000001 6.9 7.0 7.1000000000000005 7.2 7.300000000000001 7.4 7.5 7.6000000000000005 7.7 7.800000000000001 7.9 8.0 8.100000000000001 8.2 8.3 8.4 8.5 8.600000000000001 8.7 8.8 8.9 9.0 9.100000000000001 9.2 9.3 9.4 9.5 9.600000000000001 9.7 9.8 9.9 10.0 10.1 10.200000000000001 10.3 10.4 10.5 10.6 10.700000000000001 10.8 10.9 11.0 11.1 11.200000000000001 11.3 11.4 11.5 11.600000000000001 11.700000000000001 11.8 11.9 12.0 12.100000000000001 12.200000000000001 12.3 12.4 12.5 12.600000000000001 12.700000000000001 12.8 12.9 13.0 13.100000000000001 13.200000000000001 13.3 13.4 13.5 13.600000000000001 13.700000000000001 13.8 13.9 14.0 14.100000000000001 14.200000000000001 14.3 14.4 14.5 14.600000000000001 14.700000000000001 14.8 14.9 15.0"/>
-          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="cirrhosis" label="cirrhosis degree" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="liver">
             <option label="none" value="0.0"/>
             <option label="mild (CTP A)" value="39.94897959183674"/>
             <option label="moderate (CTP B)" value="69.79591836734694"/>
             <option label="severe (CTP C)" value="81.27551020408164"/>
           </knob>
-          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0">
+          <knob id="resection" label="liver resection" unit="%" kind="range" min="0.0" max="90.0" steps="19" default="0.0" icon="scalpel">
             <option label="none" value="0.0"/>
             <option label="25 %" value="25.0"/>
             <option label="50 %" value="50.0"/>
             <option label="75 %" value="75.0"/>
           </knob>
-          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0"/>
-          <knob id="age" label="age" unit="yr" kind="range" min="18.0" max="84.0" steps="34" default="55.0"/>
-          <knob id="liver_volume" label="liver volume" unit="ml" kind="range" min="500.0" max="3000.0" steps="51" default="1500.0" optional="true"/>
-          <knob id="liver_bloodflow" label="hepatic blood flow" unit="ml/min" kind="range" min="500.0" max="3000.0" steps="51" default="1500.0" optional="true"/>
+          <knob id="bw" label="body weight" target="BW" unit="kg" kind="range" min="30.0" max="140.0" steps="23" default="75.0" icon="body-weight"/>
+          <knob id="sex" label="sex" kind="choice" steps="5" default="0.0" icon="sex">
+            <option label="male" value="0.0"/>
+            <option label="female" value="1.0"/>
+          </knob>
+          <knob id="age" label="age" unit="yr" kind="range" min="18.0" max="84.0" steps="34" default="55.0" icon="age"/>
+          <knob id="liver_volume" label="liver volume" unit="ml" kind="range" min="500.0" max="3000.0" steps="51" default="1500.0" icon="liver" optional="true"/>
+          <knob id="liver_bloodflow" label="hepatic blood flow" unit="ml/min" kind="range" min="500.0" max="3000.0" steps="51" default="1500.0" icon="blood-flow" optional="true"/>
           <sample n="256" seed="2021">
             <lognormal name="FOATP1B3" s="0.5677538925680843" scale="0.85114545611249"/>
             <multivariateNormal names="LIVVOLKG LIVBFKG" knob="age" edges="40.0 65.0">
@@ -360,11 +410,14 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             <measured name="LIVBFKG" value="liver_bloodflow / bw" cv="0.05"/>
             <target target="LI__f_oatp1b3" formula="FOATP1B3"/>
             <target target="FVli" formula="LIVVOLKG / 1000"/>
-            <target target="f_bloodflow" formula="LIVBFKG / (COBW * 60 * FQh)"/>
+            <target target="f_bloodflow" formula="LIVBFKG / piecewise(22.777403846153852, sex == 1.0, 19.125)"/>
             <target target="IVDOSE_icg" formula="0.5 * bw"/>
             <target target="f_tissue_loss" formula="cirrhosis / 100"/>
             <target target="f_shunts" formula="cirrhosis / 100"/>
             <target target="resection_rate" formula="resection / 100"/>
+            <target target="COBW" formula="piecewise(1.3804487179487182, sex == 1.0, 1.25)"/>
+            <target target="FQgi" formula="piecewise(0.21, sex == 1.0, 0.19)"/>
+            <target target="FQh" formula="piecewise(0.275, sex == 1.0, 0.255)"/>
           </sample>
           <scan knob="resection" values="10.0 20.0 30.0 40.0 50.0 60.0 70.0 80.0 90.0"/>
           <scalar id="R15" formula="at([Cve_icg], 15) / loglinear_intercept([Cve_icg], 2, 15)" unit="%" label="ICG-R15"/>
@@ -1340,7 +1393,8 @@ flows, which are the convective flows of the model.</p>
       <parameter metaid="meta_FVli" sboTerm="SBO:0000002" id="FVli" name="fractional tissue volume liver" value="0.021" units="l_per_kg" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
-            <p>1.7-1.8 kg (male); 1.5 kg (female); 75kg; 1.7/75 = 0.0227</p>
+            <p>ICRP 89 (Valentin 2002) Table 2.8: 1.8 kg (male, 73 kg); 1.4 kg (female,
+60 kg); 1.7/75 = 0.0227</p>
           </body>
         </notes>
         <annotation>
@@ -1644,7 +1698,7 @@ output and the flow of the rest of the body is negative.</p>
       <parameter sboTerm="SBO:0000002" id="CLinfusion_icg" name="infusion clearance (steady state)" units="l_per_min" constant="false"/>
       <parameter sboTerm="SBO:0000186" id="LI__ICGIM_Vmax" name="Vmax for icg import" value="0.0981895740883823" units="LI__mmole_per_min_l" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGIM_Vmax</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -1664,9 +1718,9 @@ output and the flow of the rest of the body is negative.</p>
 | distribution of the draws | <code>lognormal(-2.320855239437576, 0.6058591615189385, 0.001, 10.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.0545126592160488" distrib:valueUpper="0.586021938419176"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0247511963020662" distrib:units="LI__mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="LI__mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.0545126592160488" distrib:valueUpper="0.586021938419176"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0247511963020662" distrib:units="LI__mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1710,7 +1764,7 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
       </parameter>
       <parameter sboTerm="SBO:0000153" id="LI__ICGEX_k" name="rate of the icg reflux into plasma" value="0.0375437305083155" units="LI__per_min" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGEX_k</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -1730,9 +1784,9 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
 | distribution of the draws | <code>lognormal(-3.282248878538489, 0.7606642746655308, 0.0001, 0.5)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__per_min" distrib:type="confidenceInterval" distrib:valueLower="0.011735322818742" distrib:valueUpper="0.231447369780626"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0132343831218051" distrib:units="LI__per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="LI__per_min" distrib:type="confidenceInterval" distrib:valueLower="0.011735322818742" distrib:valueUpper="0.231447369780626"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0132343831218051" distrib:units="LI__per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1751,7 +1805,7 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
       </parameter>
       <parameter sboTerm="SBO:0000186" id="LI__ICGLI2CA_Vmax" name="Vmax bile export icg" value="0.000649489174364763" units="LI__mmole_per_min_l" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGLI2CA_Vmax</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -1771,9 +1825,9 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
 | distribution of the draws | <code>lognormal(-7.339324389637234, 0.5936245666554367, 1e-05, 0.01)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.000234037428201246" distrib:valueUpper="0.00239813491173393"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00014401913581595" distrib:units="LI__mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="LI__mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.000234037428201246" distrib:valueUpper="0.00239813491173393"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00014401913581595" distrib:units="LI__mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1800,7 +1854,7 @@ phase of the plasma curve.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGLI2CA_Km</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -1820,9 +1874,9 @@ phase of the plasma curve.</p>
 | distribution of the draws | <code>lognormal(-5.0534587821643235, 1.2384052306417257, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__mM" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="0.0723507737196763"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00643403237484415" distrib:units="LI__mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="LI__mM" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="0.0723507737196763"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00643403237484415" distrib:units="LI__mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -1841,7 +1895,7 @@ phase of the plasma curve.</p>
       </parameter>
       <parameter sboTerm="SBO:0000153" id="LI__ICGLI2BI_k" name="rate of the icg bile transport" value="0.00578221865569546" units="LI__per_min" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGLI2BI_k</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -1861,9 +1915,9 @@ phase of the plasma curve.</p>
 | distribution of the draws | <code>lognormal(-5.152967819483252, 0.668291775601454, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="LI__per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00284272394912975" distrib:valueUpper="0.039033425852725"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00104331518527697" distrib:units="LI__per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="LI__per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00284272394912975" distrib:valueUpper="0.039033425852725"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00104331518527697" distrib:units="LI__per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>

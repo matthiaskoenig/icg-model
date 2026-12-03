@@ -1,5 +1,69 @@
 # Release notes
 
+## Release notes for icg-model 1.4.0
+
+Made from pkdb_models 83317ecf4f with pkpdsim 0.60.0.
+
+App: <https://matthiaskoenig.github.io/icg-model/icg_app.html>
+
+The changes since 1.3.0.
+
+### Core libraries
+
+pkpdsim 0.59.0 → 0.60.0:
+
+- **Icons on the knobs of the default app** (`pkpdsim.webapp.default_app`).
+- **Icons on the knobs of the setup drawing of a perfusion** (`pkpdsim.perfusion.drawing.setup_knobs`): the flow per g names `pump`, the temperature `temperature`, the inflow pO2 `oxygen` and the weight of a liver or a kidney `liver` or `kidney`.
+- **Requires sbmlsim 0.68.0 and python-libsbml 5.22.0.**
+- The examples of the cardiovascular system and of the lobes of the liver are exported again: the models change only in the spelling of the name of their uncertainties (libsbml 5.22.0, see above), so their sha256 moves; the trajectories are unchanged and the provenance names sbmlsim 0.68.0.
+
+sbmlsim 0.67.0 → 0.68.0 (latest 5 of 17):
+
+- **`Knob.icon`** ([#845](https://github.com/matthiaskoenig/sbmlsim/pull/845)).
+- **sbmlsim-web 0.13.0 is vendored**, which draws the icons, with its third-party notices (the sources and licenses of the icons) embedded in the licenses of the web app.
+- **The units of a model are a function of its SBML** ([#846](https://github.com/matthiaskoenig/sbmlsim/pull/846)).
+- **A unit definition with a factor is named `<id>_<8 hex>`**, the hash of its expression, unless pint knows the id as the same unit.
+- **The derived units do not depend on the unit ids read before** ([#849](https://github.com/matthiaskoenig/sbmlsim/pull/849)).
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.59.0 | 0.60.0 |
+| `python-libsbml` | 5.21.2 | 5.22.0 |
+| `sbmlsim` | 0.67.0 | 0.68.0 |
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `pkpdsim` | 0.59.0 | 0.60.0 |
+| `python-libsbml` | 5.21.2 | 5.22.0 |
+| `sbmlsim` | 0.67.0 | 0.68.0 |
+
+</details>
+
+### Data
+
+No changes.
+
+### Analysis
+
+#### Models
+
+- `icg_body.xml`: changed, with the same species, reactions and parameter values
+- `icg_body_flat.xml`: changed, with the same species, reactions and parameter values
+- `icg_liver.xml`: changed, with the same species, reactions and parameter values
+
+#### Experiments
+
+No changes.
+
+#### Fits
+
+No changes.
+
 ## Release notes for icg-model 1.3.0
 
 Made from pkdb_models 695586c9cf with pkpdsim 0.59.0.

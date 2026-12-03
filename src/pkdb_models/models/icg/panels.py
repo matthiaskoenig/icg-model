@@ -23,10 +23,11 @@ the half hour of the test. Its four panels share the knobs:
   variable of the retention: the curve is the concentration over the
   concentration of the bolus in the plasma volume of the model, the dose over
   the plasma volume (`MIXING_CONCENTRATION`, the same for every body weight
-  at a dose per body weight). The test of the clinic divides by the back
+  at a dose per body weight and for both sexes). The test of the clinic divides by the back
   extrapolation of its log-linear regression of 2 - 15 min (`icg_pk.py`); the
   two R15 agree within 0.6 percentage points in healthy subjects (6.5 against
-  7.0 %) and in the classes of cirrhosis and within about 2 points at the ends
+  7.0 %) and in the classes of cirrhosis, within 0.8 points in the reference
+  woman (5.2 against 6.0 %) and within about 2 points at the ends
   of the resection and of the blood flow (2.8 against 4.9 % at twice the
   flow), where the distribution after the bolus is no longer short against
   the disappearance (`tests/models/test_icg.py`);
@@ -71,20 +72,29 @@ The knobs are the four questions:
   scales with the body weight, so at a dose per body weight the concentrations
   and the retention are the same for every weight, which is why the test is
   dosed per kilogram, and the series of the study data are drawn whatever the
-  weight; the amounts in the liver and the bile scale with the weight.
+  weight; the amounts in the liver and the bile scale with the weight;
+- `sex`, male or female (`SEX`), the reference man of the model or the
+  reference woman, see "The sex" below.
 
 The study data is the plasma data of the fits of the model at 0.5 mg/kg, the
 training data of the healthy subjects (Andersen1999 control, Burns1991 healthy
-subject, the luteal phase of Kamimori2000), the placebo and the arms of
+subject, the luteal phase of the 13 women of Kamimori2000), the placebo and the arms of
 Klockowski1990 (control, training; diltiazem and
 isradipine, the validation of the interactions) and the patient with cirrhosis
 of Burns1991 (Fig 3), which no fit uses and its experiment compares with the
 model. The samples of Burns1991 after 30 min, and with them its tail after
 60 min (the limitation of the model), lie beyond the time axis. A series is drawn only while the knobs are at the
 condition it was measured under (`PanelData.at`), and the scenarios of the page
-(`STUDY_CONDITIONS`) set the knobs to every condition. The panel at the
-condition of a series agrees with the simulation of the series in its own
-experiment, which `tests/models/test_icg.py` checks.
+(`STUDY_CONDITIONS`) set the knobs to every condition. The sex of a condition is
+the sex of the study population where the study states it: female for the women
+of Kamimori2000, male for the mostly men of the controls of Andersen1999 (5 men
+and 2 women), and male, the reference man of the model, for Burns1991 (the sex of
+its experiment 2 is not reported) and Klockowski1990 (not reported). The panel
+at the condition of a series agrees with the simulation of the series in its own
+experiment, at the parameters of the sex of the condition, which
+`tests/models/test_icg.py` checks: the experiment of Kamimori2000 and the fit
+simulate its women with the reference man (`TODO.md`), so the panel draws its
+data at the reference woman, against which the fit did not see them.
 
 The band of every curve of the plasma is the uncertainty of the adopted fit:
 the draws of the fitted parameters, which the SBML carries as their
@@ -106,9 +116,11 @@ resection, the x of its box plots) and reads the post-operative ICG-R15 of
 every patient and the probability of survival of the classifier at that R15.
 The knobs are the patient:
 
-- `cirrhosis`, `bw`: the knobs of the page `test` (the degree of cirrhosis, 0
-  to 90 %, with the stops of the Child-Turcotte-Pugh classes, and the body
-  weight, 30 to 140 kg, which sets the bolus, `IVDOSE_icg` = 0.5 mg/kg);
+- `cirrhosis`, `bw`, `sex`: the knobs of the page `test` (the degree of
+  cirrhosis, 0 to 90 %, with the stops of the Child-Turcotte-Pugh classes, the
+  body weight, 30 to 140 kg, which sets the bolus, `IVDOSE_icg` = 0.5 mg/kg,
+  and the sex, which sets the cardiac output and the split of the hepatic blood
+  flow of the reference woman as on the page `test`, see "The sex");
 - `resection`, the knob of the page `test` as well, the knob of the scan, which
   the page shows as the axis of the box plots and not as a control;
 - `age`, 18 to 84 years, the range of the NHANES individuals of the
@@ -129,7 +141,10 @@ The draws of a patient:
   [ml/min/kg] per body weight, the joint normal distribution of the NHANES
   individuals of the age class (`nhanes/data/cov_liver_volume_bloodflow.json`),
   which set `FVli` (`LIVVOLKG` / 1000 in l/kg) and `f_bloodflow` (`LIVBFKG` over
-  the hepatic blood flow of the model per body weight, `COBW` * 60 * `FQh`).
+  the hepatic blood flow of the model per body weight of the sex, `COBW` * 60 *
+  `FQh`, so the hepatic blood flow of a patient is the drawn one at either sex).
+  The distributions are those of the women and the men of Wynne1989 together,
+  see "The sex".
   A measured value replaces the draw by the value per body weight with a
   measurement error of 5 % (`Measured`), and the other one of the two is then
   drawn from its normal distribution conditional on the measured one, so it
@@ -151,6 +166,56 @@ Seyama2009 and Wakabayashi2004 with the post-operative R15 the model simulates
 for them). The page is a research tool: the classifier is one of 141 patients
 of two studies, the population varies only the uptake, the liver volume and
 the blood flow, and the probability is no clinical decision.
+
+The sex. The model is of the reference man (75 kg); the knob `sex` (`SEX`)
+sets the parameters which differ between the sexes per body weight with a
+source, the reference individuals of ICRP 89 (Valentin 2002, `ICRP89`), which
+`models/model_body.py` cites for the cardiac output, the liver and the hepatic blood
+flow, read as the table of the reference physiology of pkpdsim has them
+(`physiology_human`, which `tests/models/test_icg.py` compares). The body
+weight is a knob of its own, so a woman of the panel differs from a man of the
+same weight by the values of the reference woman per kilogram (60 kg) over the
+ones of the reference man (73 kg), applied to the values of the model, which
+stay those of the man (`SEX_TARGETS`):
+
+- `COBW`, the cardiac output per body weight, times (5.9 l/min / 60 kg) /
+  (6.5 l/min / 73 kg) = 1.104 (Table 2.39), 82.8 instead of 75 ml/min/kg;
+- `FVli`, the liver volume per body weight, times (1.4 kg / 60 kg) / (1.8 kg
+  / 73 kg) = 0.946 (Table 2.8), 19.9 instead of 21.0 ml/kg;
+- `FQgi` and `FQh`, the flows of the portal organs (stomach, small and large
+  intestine, spleen and pancreas) and of the liver as fractions of the cardiac
+  output, 0.21 and 0.275 instead of 0.19 and 0.255 (Table 2.40, the hepatic
+  artery 0.065 for both). Table 2.40 states a total of 27.0 % for the liver
+  of the woman, which its rows do not add up to (6.5 + 21 %); the PBPK library
+  of pkpdsim, which the female builds of the repository use, takes the rows,
+  and so does the panel. The hepatic blood flow per body weight of the woman is
+  1.19 times the one of the man (22.8 against 19.1 ml/min/kg).
+
+The hematocrit stays 0.45: ICRP 89 gives a lower hematocrit of the woman (0.38
+against 0.43, Section 7.3) and a smaller blood volume per body weight (3.9 l /
+60 kg against 5.3 l / 73 kg, Section 7.4), which cancel in the plasma volume
+per body weight (40 against 41 ml/kg), the volume indocyanine green is
+confined to. The hematocrit alone would raise the plasma volume of the woman
+by 9 %, and the curve of the retention, the concentration over the mixing
+concentration of the plasma volume of the model (`MIXING_CONCENTRATION`), would
+no longer be the retention; the cost is a plasma fraction of the flows of the
+woman 9 % below ICRP 89.
+
+On the page `risk` the liver volume and the hepatic blood flow per body weight
+of a patient are drawn, so the knob sets only the cardiac output and the split
+of the hepatic blood flow there, which change the R15 little: the patients of
+both sexes are drawn from the distributions of the age classes of the 65
+subjects of Wynne1989, women and men together. Wynne1989 reports the sex of
+every subject, 9 to 13 per sex and age class, but its women and men do not
+differ per body weight (the liver volume 19.4 against 18.0 ml/kg, p = 0.13,
+the hepatic blood flow 19.4 against 20.5 ml/min/kg, p = 0.38, t-tests of the
+32 women and 33 men), and the lookup of a multivariate normal of sbmlsim
+chooses its table by the class of one knob, so the draws by sex and age class
+would need a lookup by two knobs. Wynne1989 and ICRP 89 disagree on the
+direction of the differences per body weight (the liver of the women of
+Wynne1989 is larger per kilogram, its hepatic blood flow smaller), which
+`TODO.md` keeps. The classifier was trained on patients of both sexes and is
+the same for both.
 """
 
 import json
@@ -244,6 +309,7 @@ ISRADIPINE = 119.107
 CIRRHOSIS = Knob(
     id="cirrhosis",
     label="cirrhosis degree",
+    icon="liver",
     unit="%",
     kind="range",
     min=0.0,
@@ -264,6 +330,7 @@ CIRRHOSIS = Knob(
 RESECTION = Knob(
     id="resection",
     label="liver resection",
+    icon="scalpel",
     unit="%",
     kind="range",
     min=0.0,
@@ -286,6 +353,7 @@ RESECTION = Knob(
 BLOODFLOW = Knob(
     id="bloodflow",
     label="hepatic blood flow",
+    icon="blood-flow",
     unit="%",
     kind="range",
     min=25.0,
@@ -309,6 +377,7 @@ BLOODFLOW = Knob(
 BODYWEIGHT_KNOB = Knob(
     id="bw",
     label="body weight",
+    icon="body-weight",
     target="BW",
     unit="kg",
     kind="range",
@@ -318,8 +387,95 @@ BODYWEIGHT_KNOB = Knob(
     default=BODYWEIGHT,
 )
 
+#: the values of the knob of the sex: the reference man of the model and the
+#: reference woman
+MALE = 0.0
+FEMALE = 1.0
+
+#: the knob of the sex, the reference man of the model or the reference woman,
+#: which sets the parameters of `SEX_TARGETS`
+SEX = Knob(
+    id="sex",
+    label="sex",
+    icon="sex",
+    kind="choice",
+    choices=(Choice(label="male", value=MALE), Choice(label="female", value=FEMALE)),
+    default=MALE,
+)
+
+#: the reference individuals of ICRP 89 (Valentin 2002) by the sex, as the table
+#: of the reference physiology of pkpdsim has them (`physiology_human`): the body
+#: weight [kg] (Table 2.9), the cardiac output [l/min] (Table 2.39), the mass of
+#: the liver [kg] (Table 2.8) and the blood flow of the portal organs (stomach,
+#: small and large intestine, spleen, pancreas) as fraction of the cardiac output
+#: (Table 2.40)
+ICRP89: dict[str, dict[str, float]] = {
+    "male": {"bodyweight": 73.0, "cardiac_output": 6.5, "liver": 1.8, "portal": 0.19},
+    "female": {
+        "bodyweight": 60.0,
+        "cardiac_output": 5.9,
+        "liver": 1.4,
+        "portal": 0.21,
+    },
+}
+#: the blood flow of the hepatic artery as fraction of the cardiac output, the
+#: same for both sexes (ICRP 89 Table 2.40)
+ICRP89_HEPATIC_ARTERY = 0.065
+
+
+def per_kg_ratio(quantity: str) -> float:
+    """Get the ratio of a quantity per body weight of the reference woman and man.
+
+    Args:
+        quantity: the key of the quantity in `ICRP89`.
+
+    Returns:
+        The quantity per body weight of the reference woman over the one of the
+        reference man.
+    """
+    female, male = ICRP89["female"], ICRP89["male"]
+    return (female[quantity] / female["bodyweight"]) / (
+        male[quantity] / male["bodyweight"]
+    )
+
+
+#: the parameters of the model which differ by the sex, by their id: the value
+#: of the model, which is the one of the reference man (`models/model_body.py`),
+#: and the one of the reference woman. The cardiac output (Simone1997, 75
+#: ml/min/kg) and the liver volume per body weight of the model times the ratio
+#: of the reference individuals per body weight, the flow fractions of the
+#: portal organs and of the liver those of ICRP 89, which the model has for the man
+SEX_TARGETS: dict[str, tuple[float, float]] = {
+    "COBW": (75 / 60, 75 / 60 * per_kg_ratio("cardiac_output")),
+    "FVli": (0.0210, 0.0210 * per_kg_ratio("liver")),
+    "FQgi": (ICRP89["male"]["portal"], ICRP89["female"]["portal"]),
+    "FQh": (
+        ICRP89_HEPATIC_ARTERY + ICRP89["male"]["portal"],
+        ICRP89_HEPATIC_ARTERY + ICRP89["female"]["portal"],
+    ),
+}
+
+
+def by_sex(male: float, female: float) -> str:
+    """Get the formula of a value of the man and of the woman over the knob `sex`.
+
+    Args:
+        male: the value of the reference man.
+        female: the value of the reference woman.
+
+    Returns:
+        A formula of the math of PEtab over the knob `sex`.
+    """
+    return f"piecewise({female!r}, sex == {FEMALE!r}, {male!r})"
+
+
+#: the formulas of the parameters of the sex, by their id
+SEX_FORMULAS: dict[str, str] = {
+    pid: by_sex(male, female) for pid, (male, female) in SEX_TARGETS.items()
+}
+
 #: the knobs of every panel, in the order they are shown
-KNOBS = (CIRRHOSIS, RESECTION, BLOODFLOW, BODYWEIGHT_KNOB)
+KNOBS = (CIRRHOSIS, RESECTION, BLOODFLOW, BODYWEIGHT_KNOB, SEX)
 
 #: the concentration of indocyanine green in venous plasma, the observable of
 #: the plasma data of the fits
@@ -357,7 +513,10 @@ HEALTHY: dict[str, float] = {
     "cirrhosis": 0.0,
     "resection": 0.0,
     "bloodflow": NORMAL_FLOW,
+    "sex": MALE,
 }
+#: the condition of the women of Kamimori2000, healthy
+KAMIMORI2000 = {**HEALTHY, "sex": FEMALE}
 
 #: the series of the study data: the id, the label, the dataset, the columns of
 #: the values and their error, the rows and the condition; every one is a mass
@@ -393,7 +552,7 @@ SERIES: tuple[
         "mean",
         "mean_sd",
         {"label": "Luteal_ICG"},
-        HEALTHY,
+        KAMIMORI2000,
     ),
     (
         "klockowski1990",
@@ -487,10 +646,10 @@ def simulation(uncertainty: PanelUncertainty | None) -> PanelSimulation:
     """Get the simulation of the panels, with or without the band of the fit.
 
     The half hour of the test in minutes, every 5 s, with the bolus of the body
-    weight given at the start and the factors of the model derived from the
-    knobs in percent. The bolus is a derived target as well: `IVDOSE_icg` is the
-    variable of a rate rule (the injection), whose initial value is the start
-    of its integration.
+    weight given at the start, the factors of the model derived from the knobs
+    in percent and the parameters of the sex. The bolus is a derived target as
+    well: `IVDOSE_icg` is the variable of a rate rule (the injection), whose
+    initial value is the start of its integration.
 
     Args:
         uncertainty: the band of every curve, `None` for the curves alone.
@@ -508,6 +667,7 @@ def simulation(uncertainty: PanelUncertainty | None) -> PanelSimulation:
             "resection_rate": "resection / 100",
             "f_bloodflow": "bloodflow / 100",
             "IVDOSE_icg": f"{DOSE_PER_KG} * bw",
+            **SEX_FORMULAS,
         },
         uncertainty=uncertainty,
     )
@@ -587,10 +747,12 @@ PANELS: dict[str, Panel] = {
 }
 
 #: the study conditions of the page, so that a reader reaches every series in
-#: one click: the healthy subjects, where the knobs start, the patient with
-#: cirrhosis of Burns1991 and the two arms of Klockowski1990
+#: one click: the healthy subjects, where the knobs start, the women of
+#: Kamimori2000, the patient with cirrhosis of Burns1991 and the two arms of
+#: Klockowski1990
 STUDY_CONDITIONS: tuple[Scenario, ...] = (
     Scenario(id="healthy", label="Healthy subjects", values=HEALTHY),
+    Scenario(id="kamimori2000", label="Kamimori 2000, women", values=KAMIMORI2000),
     Scenario(
         id="burns1991_cirrhosis",
         label="Burns 1991, cirrhosis",
@@ -703,6 +865,7 @@ def survival_probability(r15: float) -> float:
 AGE = Knob(
     id="age",
     label="age",
+    icon="age",
     unit="yr",
     kind="range",
     min=18.0,
@@ -716,6 +879,7 @@ AGE = Knob(
 LIVER_VOLUME = Knob(
     id="liver_volume",
     label="liver volume",
+    icon="liver",
     unit="ml",
     kind="range",
     min=500.0,
@@ -730,6 +894,7 @@ LIVER_VOLUME = Knob(
 LIVER_BLOODFLOW = Knob(
     id="liver_bloodflow",
     label="hepatic blood flow",
+    icon="blood-flow",
     unit="ml/min",
     kind="range",
     min=500.0,
@@ -740,7 +905,22 @@ LIVER_BLOODFLOW = Knob(
 )
 
 #: the knobs of the risk page, in the order they are shown
-RISK_KNOBS = (CIRRHOSIS, RESECTION, BODYWEIGHT_KNOB, AGE, LIVER_VOLUME, LIVER_BLOODFLOW)
+RISK_KNOBS = (
+    CIRRHOSIS,
+    RESECTION,
+    BODYWEIGHT_KNOB,
+    SEX,
+    AGE,
+    LIVER_VOLUME,
+    LIVER_BLOODFLOW,
+)
+
+#: the hepatic blood flow per body weight of the model of the sex [ml/min/kg],
+#: `COBW` * 60 * `FQh`, over which a drawn hepatic blood flow is `f_bloodflow`
+HEPATIC_BLOODFLOW_PER_KG = by_sex(
+    60 * SEX_TARGETS["COBW"][0] * SEX_TARGETS["FQh"][0],
+    60 * SEX_TARGETS["COBW"][1] * SEX_TARGETS["FQh"][1],
+)
 
 #: the output times of every patient [min]: every 0.5 s over the distribution
 #: of the bolus in the first 2 min and every 6 s over the window of the
@@ -772,11 +952,12 @@ RISK_POPULATION = PanelPopulation(
     targets={
         "LI__f_oatp1b3": "FOATP1B3",
         "FVli": "LIVVOLKG / 1000",
-        "f_bloodflow": "LIVBFKG / (COBW * 60 * FQh)",
+        "f_bloodflow": f"LIVBFKG / {HEPATIC_BLOODFLOW_PER_KG}",
         "IVDOSE_icg": f"{DOSE_PER_KG} * bw",
         "f_tissue_loss": "cirrhosis / 100",
         "f_shunts": "cirrhosis / 100",
         "resection_rate": "resection / 100",
+        **{pid: SEX_FORMULAS[pid] for pid in ("COBW", "FQgi", "FQh")},
     },
 )
 

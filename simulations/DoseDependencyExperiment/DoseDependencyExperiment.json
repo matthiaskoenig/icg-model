@@ -1,9 +1,9 @@
 {
   "experiment_id": "DoseDependencyExperiment",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/icg-model-release-1.3.0/repository/src/pkdb_models/models/icg",
+  "base_path": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model-release-1.3.0/repository/src/pkdb_models/models/icg/data/icg"
+    "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model-release-1.3.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model-release-1.3.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,

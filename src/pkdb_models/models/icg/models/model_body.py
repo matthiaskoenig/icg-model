@@ -578,7 +578,8 @@ _m.parameters = [
         name="fractional tissue volume liver",
         sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         notes="""
-        1.7-1.8 kg (male); 1.5 kg (female); 75kg; 1.7/75 = 0.0227
+        ICRP 89 (Valentin 2002) Table 2.8: 1.8 kg (male, 73 kg); 1.4 kg (female,
+        60 kg); 1.7/75 = 0.0227
         """,
         annotations=[
             (BQB.IS_VERSION_OF, item[1]) for item in annotations.compartments["li"]
@@ -661,7 +662,7 @@ _m.parameters = [
     # FQgi = FQgu + FQpa + FQsp = 0.146 + 0.017 + 0.017 = 0.18
     # 20 % arteriell; 80 % portal vein (gi) => 0.172
     # FQgi < FQh
-    # IRCP2001 reference value arterial: 0.065 (male/female);
+    # ICRP 89 Table 2.40 hepatic artery: 0.065 (male/female);
     # FQgi = FQpo = FQh - FQha = 0.255 - 0.065 = 0.190
     Parameter(
         "FQgi",
@@ -674,7 +675,8 @@ _m.parameters = [
             (BQB.IS_VERSION_OF, item[1]) for item in annotations.compartments["gi"]
         ],
     ),
-    # IRCP2001 reference value total liver: 0.255 (male); 0.270 (female)
+    # ICRP 89 Table 2.40 total liver: 0.255 (male); 0.270 (female), whose rows
+    # add up to 0.275 for the female (hepatic artery 0.065 + portal organs 0.21)
     Parameter(
         "FQh",
         0.255,

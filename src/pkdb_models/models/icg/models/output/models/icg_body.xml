@@ -74,10 +74,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-03T07:30:18Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T11:53:11Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-03T07:30:18Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T11:53:11Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:occursIn>
             <rdf:Bag>
@@ -1001,7 +1001,8 @@ flows, which are the convective flows of the model.</p>
       <parameter metaid="meta_FVli" sboTerm="SBO:0000002" id="FVli" name="fractional tissue volume liver" value="0.021" units="l_per_kg" constant="true">
         <notes>
           <body xmlns="http://www.w3.org/1999/xhtml">
-            <p>1.7-1.8 kg (male); 1.5 kg (female); 75kg; 1.7/75 = 0.0227</p>
+            <p>ICRP 89 (Valentin 2002) Table 2.8: 1.8 kg (male, 73 kg); 1.4 kg (female,
+60 kg); 1.7/75 = 0.0227</p>
           </body>
         </notes>
         <annotation>
@@ -2323,28 +2324,28 @@ handling division by zero with very small offset</p>
       </reaction>
     </listOfReactions>
     <comp:listOfSubmodels>
-      <comp:submodel comp:id="LI" comp:name="liver submodel" comp:modelRef="liver"/>
+      <comp:submodel id="LI" name="liver submodel" comp:modelRef="liver"/>
     </comp:listOfSubmodels>
     <comp:listOfPorts>
-      <comp:port metaid="Vre_tissue_port" sboTerm="SBO:0000599" comp:idRef="Vre_tissue" comp:id="Vre_tissue_port" comp:name="Port of Vre_tissue"/>
-      <comp:port metaid="Vre_plasma_port" sboTerm="SBO:0000599" comp:idRef="Vre_plasma" comp:id="Vre_plasma_port" comp:name="Port of Vre_plasma"/>
-      <comp:port metaid="Vgi_tissue_port" sboTerm="SBO:0000599" comp:idRef="Vgi_tissue" comp:id="Vgi_tissue_port" comp:name="Port of Vgi_tissue"/>
-      <comp:port metaid="Vgi_plasma_port" sboTerm="SBO:0000599" comp:idRef="Vgi_plasma" comp:id="Vgi_plasma_port" comp:name="Port of Vgi_plasma"/>
-      <comp:port metaid="Vli_tissue_port" sboTerm="SBO:0000599" comp:idRef="Vli_tissue" comp:id="Vli_tissue_port" comp:name="Port of Vli_tissue"/>
-      <comp:port metaid="Vli_plasma_port" sboTerm="SBO:0000599" comp:idRef="Vli_plasma" comp:id="Vli_plasma_port" comp:name="Port of Vli_plasma"/>
-      <comp:port metaid="Vlu_tissue_port" sboTerm="SBO:0000599" comp:idRef="Vlu_tissue" comp:id="Vlu_tissue_port" comp:name="Port of Vlu_tissue"/>
-      <comp:port metaid="Vlu_plasma_port" sboTerm="SBO:0000599" comp:idRef="Vlu_plasma" comp:id="Vlu_plasma_port" comp:name="Port of Vlu_plasma"/>
-      <comp:port metaid="Cre_plasma_icg_port" sboTerm="SBO:0000599" comp:idRef="Cre_plasma_icg" comp:id="Cre_plasma_icg_port" comp:name="Port of Cre_plasma_icg"/>
-      <comp:port metaid="Cgi_plasma_icg_port" sboTerm="SBO:0000599" comp:idRef="Cgi_plasma_icg" comp:id="Cgi_plasma_icg_port" comp:name="Port of Cgi_plasma_icg"/>
-      <comp:port metaid="Cli_plasma_icg_port" sboTerm="SBO:0000599" comp:idRef="Cli_plasma_icg" comp:id="Cli_plasma_icg_port" comp:name="Port of Cli_plasma_icg"/>
-      <comp:port metaid="Clu_plasma_icg_port" sboTerm="SBO:0000599" comp:idRef="Clu_plasma_icg" comp:id="Clu_plasma_icg_port" comp:name="Port of Clu_plasma_icg"/>
-      <comp:port metaid="Cve_icg_port" sboTerm="SBO:0000599" comp:idRef="Cve_icg" comp:id="Cve_icg_port" comp:name="Port of Cve_icg"/>
-      <comp:port metaid="Car_icg_port" sboTerm="SBO:0000599" comp:idRef="Car_icg" comp:id="Car_icg_port" comp:name="Port of Car_icg"/>
-      <comp:port metaid="Cpo_icg_port" sboTerm="SBO:0000599" comp:idRef="Cpo_icg" comp:id="Cpo_icg_port" comp:name="Port of Cpo_icg"/>
-      <comp:port metaid="Chv_icg_port" sboTerm="SBO:0000599" comp:idRef="Chv_icg" comp:id="Chv_icg_port" comp:name="Port of Chv_icg"/>
+      <comp:port metaid="Vre_tissue_port" sboTerm="SBO:0000599" id="Vre_tissue_port" name="Port of Vre_tissue" comp:idRef="Vre_tissue"/>
+      <comp:port metaid="Vre_plasma_port" sboTerm="SBO:0000599" id="Vre_plasma_port" name="Port of Vre_plasma" comp:idRef="Vre_plasma"/>
+      <comp:port metaid="Vgi_tissue_port" sboTerm="SBO:0000599" id="Vgi_tissue_port" name="Port of Vgi_tissue" comp:idRef="Vgi_tissue"/>
+      <comp:port metaid="Vgi_plasma_port" sboTerm="SBO:0000599" id="Vgi_plasma_port" name="Port of Vgi_plasma" comp:idRef="Vgi_plasma"/>
+      <comp:port metaid="Vli_tissue_port" sboTerm="SBO:0000599" id="Vli_tissue_port" name="Port of Vli_tissue" comp:idRef="Vli_tissue"/>
+      <comp:port metaid="Vli_plasma_port" sboTerm="SBO:0000599" id="Vli_plasma_port" name="Port of Vli_plasma" comp:idRef="Vli_plasma"/>
+      <comp:port metaid="Vlu_tissue_port" sboTerm="SBO:0000599" id="Vlu_tissue_port" name="Port of Vlu_tissue" comp:idRef="Vlu_tissue"/>
+      <comp:port metaid="Vlu_plasma_port" sboTerm="SBO:0000599" id="Vlu_plasma_port" name="Port of Vlu_plasma" comp:idRef="Vlu_plasma"/>
+      <comp:port metaid="Cre_plasma_icg_port" sboTerm="SBO:0000599" id="Cre_plasma_icg_port" name="Port of Cre_plasma_icg" comp:idRef="Cre_plasma_icg"/>
+      <comp:port metaid="Cgi_plasma_icg_port" sboTerm="SBO:0000599" id="Cgi_plasma_icg_port" name="Port of Cgi_plasma_icg" comp:idRef="Cgi_plasma_icg"/>
+      <comp:port metaid="Cli_plasma_icg_port" sboTerm="SBO:0000599" id="Cli_plasma_icg_port" name="Port of Cli_plasma_icg" comp:idRef="Cli_plasma_icg"/>
+      <comp:port metaid="Clu_plasma_icg_port" sboTerm="SBO:0000599" id="Clu_plasma_icg_port" name="Port of Clu_plasma_icg" comp:idRef="Clu_plasma_icg"/>
+      <comp:port metaid="Cve_icg_port" sboTerm="SBO:0000599" id="Cve_icg_port" name="Port of Cve_icg" comp:idRef="Cve_icg"/>
+      <comp:port metaid="Car_icg_port" sboTerm="SBO:0000599" id="Car_icg_port" name="Port of Car_icg" comp:idRef="Car_icg"/>
+      <comp:port metaid="Cpo_icg_port" sboTerm="SBO:0000599" id="Cpo_icg_port" name="Port of Cpo_icg" comp:idRef="Cpo_icg"/>
+      <comp:port metaid="Chv_icg_port" sboTerm="SBO:0000599" id="Chv_icg_port" name="Port of Chv_icg" comp:idRef="Chv_icg"/>
     </comp:listOfPorts>
   </model>
   <comp:listOfExternalModelDefinitions>
-    <comp:externalModelDefinition comp:id="liver" comp:name="liver model definition" comp:source="icg_liver.xml" comp:modelRef="icg_liver"/>
+    <comp:externalModelDefinition id="liver" name="liver model definition" comp:source="icg_liver.xml" comp:modelRef="icg_liver"/>
   </comp:listOfExternalModelDefinitions>
 </sbml>

@@ -74,10 +74,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-03T07:30:18Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T11:53:11Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-03T07:30:18Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-03T11:53:11Z</dcterms:W3CDTF>
           </dcterms:modified>
           <bqbiol:occursIn>
             <rdf:Bag>
@@ -313,7 +313,7 @@ FVbi = 0.00071 [l/kg]</p>
     <listOfParameters>
       <parameter sboTerm="SBO:0000186" id="ICGIM_Vmax" name="Vmax for icg import" value="0.0981895740883823" units="mmole_per_min_l" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGIM_Vmax</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -333,9 +333,9 @@ FVbi = 0.00071 [l/kg]</p>
 | distribution of the draws | <code>lognormal(-2.320855239437576, 0.6058591615189385, 0.001, 10.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.0545126592160488" distrib:valueUpper="0.586021938419176"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0247511963020662" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.0545126592160488" distrib:valueUpper="0.586021938419176"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0247511963020662" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -379,7 +379,7 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
       </parameter>
       <parameter sboTerm="SBO:0000153" id="ICGEX_k" name="rate of the icg reflux into plasma" value="0.0375437305083155" units="per_min" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGEX_k</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -399,9 +399,9 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
 | distribution of the draws | <code>lognormal(-3.282248878538489, 0.7606642746655308, 0.0001, 0.5)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.011735322818742" distrib:valueUpper="0.231447369780626"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.0132343831218051" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.011735322818742" distrib:valueUpper="0.231447369780626"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.0132343831218051" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -420,7 +420,7 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
       </parameter>
       <parameter sboTerm="SBO:0000186" id="ICGLI2CA_Vmax" name="Vmax bile export icg" value="0.000649489174364763" units="mmole_per_min_l" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGLI2CA_Vmax</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -440,9 +440,9 @@ the serum bilirubin: 0.02 mmole/l = 1.17 mg/dl
 | distribution of the draws | <code>lognormal(-7.339324389637234, 0.5936245666554367, 1e-05, 0.01)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.000234037428201246" distrib:valueUpper="0.00239813491173393"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00014401913581595" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="mmole_per_min_l" distrib:type="confidenceInterval" distrib:valueLower="0.000234037428201246" distrib:valueUpper="0.00239813491173393"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00014401913581595" distrib:units="mmole_per_min_l" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -469,7 +469,7 @@ phase of the plasma curve.</p>
           </body>
         </notes>
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGLI2CA_Km</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -489,9 +489,9 @@ phase of the plasma curve.</p>
 | distribution of the draws | <code>lognormal(-5.0534587821643235, 1.2384052306417257, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="0.0723507737196763"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00643403237484415" distrib:units="mM" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="mM" distrib:type="confidenceInterval" distrib:valueLower="0.001" distrib:valueUpper="0.0723507737196763"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00643403237484415" distrib:units="mM" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -510,7 +510,7 @@ phase of the plasma curve.</p>
       </parameter>
       <parameter sboTerm="SBO:0000153" id="ICGLI2BI_k" name="rate of the icg bile transport" value="0.00578221865569546" units="per_min" constant="true">
         <distrib:listOfUncertainties>
-          <distrib:uncertainty distrib:name="fit PK_20261020_010006__506c2">
+          <distrib:uncertainty name="fit PK_20261020_010006__506c2">
             <notes>
               <body xmlns="http://www.w3.org/1999/xhtml">
                 <p>The value of <code>LI__ICGLI2BI_k</code> is the result of the fit <code>PK_20261020_010006__506c2</code>, its uncertainty is the profile likelihood of the fit.</p>
@@ -530,9 +530,9 @@ phase of the plasma curve.</p>
 | distribution of the draws | <code>lognormal(-5.152967819483252, 0.668291775601454, 0.001, 1.0)</code> |</p>
               </body>
             </notes>
-            <distrib:uncertSpan distrib:name="95 % confidence interval (profile likelihood)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00284272394912975" distrib:valueUpper="0.039033425852725"/>
-            <distrib:uncertParameter distrib:name="standard error (Fisher information)" distrib:value="0.00104331518527697" distrib:units="per_min" distrib:type="standardError"/>
-            <distrib:uncertParameter distrib:name="distribution of the draws" distrib:type="distribution">
+            <distrib:uncertSpan name="95 % confidence interval (profile likelihood)" distrib:units="per_min" distrib:type="confidenceInterval" distrib:valueLower="0.00284272394912975" distrib:valueUpper="0.039033425852725"/>
+            <distrib:uncertParameter name="standard error (Fisher information)" distrib:value="0.00104331518527697" distrib:units="per_min" distrib:type="standardError"/>
+            <distrib:uncertParameter name="distribution of the draws" distrib:type="distribution">
               <math xmlns="http://www.w3.org/1998/Math/MathML">
                 <apply>
                   <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/distrib/lognormal"> lognormal </csymbol>
@@ -724,12 +724,12 @@ with the bile; as simplification directly into the feces.</p>
       </reaction>
     </listOfReactions>
     <comp:listOfPorts>
-      <comp:port metaid="Vext_port" sboTerm="SBO:0000599" comp:idRef="Vext" comp:id="Vext_port" comp:name="Port of Vext"/>
-      <comp:port metaid="Vli_port" sboTerm="SBO:0000599" comp:idRef="Vli" comp:id="Vli_port" comp:name="Port of Vli"/>
-      <comp:port metaid="Vbi_port" sboTerm="SBO:0000599" comp:idRef="Vbi" comp:id="Vbi_port" comp:name="Port of Vbi"/>
-      <comp:port metaid="Vfeces_port" sboTerm="SBO:0000599" comp:idRef="Vfeces" comp:id="Vfeces_port" comp:name="Port of Vfeces"/>
-      <comp:port metaid="icg_ext_port" sboTerm="SBO:0000599" comp:idRef="icg_ext" comp:id="icg_ext_port" comp:name="Port of icg_ext"/>
-      <comp:port metaid="icg_feces_port" sboTerm="SBO:0000599" comp:idRef="icg_feces" comp:id="icg_feces_port" comp:name="Port of icg_feces"/>
+      <comp:port metaid="Vext_port" sboTerm="SBO:0000599" id="Vext_port" name="Port of Vext" comp:idRef="Vext"/>
+      <comp:port metaid="Vli_port" sboTerm="SBO:0000599" id="Vli_port" name="Port of Vli" comp:idRef="Vli"/>
+      <comp:port metaid="Vbi_port" sboTerm="SBO:0000599" id="Vbi_port" name="Port of Vbi" comp:idRef="Vbi"/>
+      <comp:port metaid="Vfeces_port" sboTerm="SBO:0000599" id="Vfeces_port" name="Port of Vfeces" comp:idRef="Vfeces"/>
+      <comp:port metaid="icg_ext_port" sboTerm="SBO:0000599" id="icg_ext_port" name="Port of icg_ext" comp:idRef="icg_ext"/>
+      <comp:port metaid="icg_feces_port" sboTerm="SBO:0000599" id="icg_feces_port" name="Port of icg_feces" comp:idRef="icg_feces"/>
     </comp:listOfPorts>
   </model>
 </sbml>
