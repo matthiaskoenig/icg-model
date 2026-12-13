@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -251,18 +267,18 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Soons1991_fig1.svg">svg</a><a href="Soons1991_fig1.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig1">
-  <img loading="lazy" src="Soons1991_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (venous plasma)","legend":"Sim: ICG (venous plasma)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0514138,0.116456,0.514771,0.870879,1.33193,1.85317,2.36768,2.92786,3.50839,4.13729,4.74241,5.39624,6.05006,6.4133,6.77653,7.14085,7.57889,7.90743,8.34547,8.78352,9.22156,9.65961,10.101,10.4329,10.9308,11.4287,11.9265,12.4244,12.9223,13.4201,13.918,14.4159,15.0797,15.5776,16.2414,16.9052,17.569,18.2328,18.8967,19.5605,20.3111,21.0618,22.0626,23.8141,24.814952634844694,26.066,28.5681,31.4483,35.2287,40.0019,40.0518,40.1124,40.6002,40.8391,41.1333,41.4641,41.8274,42.1703,42.5492,42.919,43.3426,43.6961,44.0961,44.4962,44.8962,45.2963,45.8296,46.2297,46.7631,47.1631,47.6965,48.2299,48.7633,49.2966,49.9634,50.4968,51.1635,51.8302,52.497,53.1637,53.9638,54.3638,54.8985,55.7013,56.504,57.3067,58.1095,59.1129,60.1163,61.1197,62.3238,63.5279,64.9327,66.3375,69.6532,73.8731,80.0061,80.0569,80.1189,80.508,80.8574,81.3006,81.8111,82.3338,82.8742,83.4413,84.0739,84.6207,85.3042,85.9876,86.6711,87.3546,87.7647,88.1748,88.99501134463944,89.5428,89.9538,90.7759,91.598,92.6256,93.6533,94.6809,95.914,97.1472,98.5859,100.025,101.669,103.52,105.679,111.231,120.0],"y":[0.0,0.0134626,0.0566072,0.427978,0.706132,1.01858,1.33537,1.61637,1.89034,2.14298,2.38503,2.59062,2.78647,2.95847,3.04489,3.12539,3.20063,3.28438,3.34276,3.41516,3.48186,3.54337,3.60014,3.65298,3.69007,3.74181,3.78929,3.83294,3.87314,3.91024,3.94455,3.97635,4.00588,4.04212,4.0672,4.0982,4.12672,4.1531,4.1776,4.20048,4.22194,4.24473,4.26616,4.29297,4.33603,4.35894,4.38625,4.43764,4.49331,4.56319,4.648819190344219,4.63947,4.61079,4.28469,4.1511,4.00203,3.84704,3.68915,3.5509,3.40943,3.28194,3.14772,3.0446,2.93691,2.83799,2.74714,2.66369,2.5629,2.49445,2.41175,2.35557,2.28768,2.22702,2.1728,2.12433,2.07089,2.03318,1.99157,1.95533,1.92375,1.89619,1.86771,1.8551,1.83975,1.81957,1.80232,1.78756,1.77488,1.76147,1.75027,1.74086,1.73145,1.72364,1.71608,1.70977,1.69815,1.68699,1.67373,1.67763,1.6881,1.7782,1.84612,1.92084,1.99814,2.06925,2.13509,2.19673,2.25754,2.30413,2.35555,2.40037,2.439495492545516,2.47369,2.49213,2.50917,2.53952,2.55733,2.56957,2.59149,2.61045,2.63071,2.64786,2.66251,2.67749,2.69024,2.703,2.71404,2.72514,2.73625,2.74798,2.77486,2.81378]},{"id":"e1","kind":"curve","label":"Soons 1991 \u00b1 SD (n=6)","legend":"Soons 1991 \u00b1 SD (n=6)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[35.0,75.0,115.0],"y":[3.7744415092435224,0.9244166743562616,1.9267942012980257],"yerr":[0.4209601118246771,0.14627437097569307,0.13978214677022224],"error_cap":3.0}]}]}</script></figure>
-  </div>
+<figure data-figure="fig1" data-figure-spec-src="Soons1991_fig1.spec.js">
+  <img loading="lazy" src="Soons1991_fig1.svg" alt="fig1" width="432" height="432">
+<figcaption>ICG [μmol/l] over Time [min]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_tab3_blood_clearance</span>
       <span class="exp">
 <a href="Soons1991_fig_tab3_blood_clearance.svg">svg</a><a href="Soons1991_fig_tab3_blood_clearance.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_tab3_blood_clearance">
-  <img loading="lazy" src="Soons1991_fig_tab3_blood_clearance.svg" alt="fig_tab3_blood_clearance" width="432" height="432">  <script type="application/json" data-figure-spec="fig_tab3_blood_clearance">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Infusion rate [mg/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-blood clearance [ml/min/kg]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"legend_loc":"lower_right","elements":[{"id":"e0","kind":"curve","label":"Sim: ICG blood clearance","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.5,1.0,2.0],"y":[9.668786180632878,11.6791,14.313654960850828]},{"id":"e1","kind":"curve","label":"Soons 1991 (n=6)","legend":"Soons 1991 (n=6)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[0.5,1.0,2.0],"y":[17.0,16.1,16.5],"yerr":[2.3,2.1,1.8],"error_width":1.5}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_tab3_blood_clearance" data-figure-spec-src="Soons1991_fig_tab3_blood_clearance.spec.js">
+  <img loading="lazy" src="Soons1991_fig_tab3_blood_clearance.svg" alt="fig_tab3_blood_clearance" width="432" height="432">
+</figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

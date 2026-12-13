@@ -11,22 +11,7 @@
 
 This repository provides the indocyanine green (ICG) physiologically based pharmacokinetic (PBPK) model of the ICG liver function tests: the distribution of ICG in the plasma, its hepatic uptake, its reflux into the plasma and its biliary excretion, with the effects of cirrhosis, hepatectomy, hepatic blood flow and bilirubin.
 
-The model as an app, simulated in your browser. [Open the app on its own page](app.md) for a larger view.
-
-<iframe id="model-app" src="icg_app.html" title="Physiologically based pharmacokinetic (PBPK) model of indocyanine green, app" style="width: 100%; height: 1200px; border: 0;"></iframe>
-<script>
-(() => {
-  const frame = document.getElementById("model-app");
-  const fit = () => {
-    const page = frame.contentDocument?.body;
-    if (page) frame.style.height = `${page.scrollHeight}px`;
-  };
-  frame.addEventListener("load", () => {
-    fit();
-    if (frame.contentDocument) new ResizeObserver(fit).observe(frame.contentDocument.body);
-  });
-})();
-</script>
+**[Open the app of the model](icg_app.html)**: the model as an app of interactive panels, simulated in your browser ([about the app](app.md)).
 
 ![model overview](images/icg_model.png)
 

@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -251,9 +267,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Niemann2000_fig2b.svg">svg</a><a href="Niemann2000_fig2b.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig2b">
-  <img loading="lazy" src="Niemann2000_fig2b.svg" alt="fig2b" width="432" height="432">  <script type="application/json" data-figure-spec="fig2b">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"log","min":0.1,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: control (arterial plasma)","legend":"Sim: control (arterial plasma)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[-0.05,-0.05,-0.0493392,-0.0479779,-0.0452139,-0.0407662,-0.0338789,-0.0268173,-0.0174163,-0.00598583,0.00752291,0.0242071,0.0430275,0.0665531,0.0932352,0.10741,0.123947,0.140484,0.159383,0.178283,0.199545,0.220807,0.245618,0.270429,0.29524,0.323595,0.337773,0.355495,0.369673,0.387395,0.405117,0.422839,0.440561,0.461828,0.4795498179634465,0.500816,0.514994,0.532722,0.564637,0.601872,0.639107,0.708258,0.905287,1.02529,1.0893,1.1533,1.22531,1.30137,1.45808,1.65096,1.92282,2.37664,3.48585,4.49965,5.51681,6.47565,7.43449,8.29744,9.1604,10.0],"y":[0.0,1.9732424675431254e-32,6.28919e-06,0.000153924,0.0015438,0.0077312,0.0270878,0.0582662,0.115428,0.205403,0.335115,0.521544,0.75526,1.06603,1.42423,1.6112,1.82313,2.02625,2.24553,2.44953,2.65962,2.84862,3.0427,3.20921,3.34969,3.48087,3.53566,3.59482,3.63521,3.67769,3.712,3.73888,3.75906,3.77539,3.78316,3.7863758360538027,3.78525,3.78061,3.76458,3.73608,3.69999,3.62098,3.38108,3.25211,3.19054,3.13355,3.0742,3.01609,2.90751,2.78742,2.63261,2.39689,1.90922,1.55407,1.2671,1.04787,0.868924,0.73607,0.625228,0.534955]},{"id":"e1","kind":"curve","label":"Niemann 2000 control (n=1)","legend":"Niemann 2000 control (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[2.2917325,2.78816,3.28402,3.79131,4.79471,5.77548,7.79368,9.78955],"y":[1.7122861473043876,1.54482,1.50703,1.34208,1.12858,1.10237,0.711625,0.5131435431536238]},{"id":"e2","kind":"curve","label":"Sim: propranolol (arterial plasma)","legend":"Sim: propranolol (arterial plasma)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#d62728","edge":"#000000","edge_width":1.0}},"x":[-0.05,-0.05,-0.0492935,-0.0478577,-0.0450938,-0.0405856,-0.0336056,-0.026189,-0.0163547,-0.00471031,0.00962204,0.0271394,0.0462492,0.0701364,0.0836841,0.0980861,0.112488,0.12929,0.146093,0.165295,0.184498,0.206101,0.230104,0.25413,0.27936,0.30459,0.333425,0.347842,0.365864,0.380281,0.398303,0.416324,0.434346,0.452367,0.473993,0.495619,0.517245,0.5443,0.576875,0.6094496632282727,0.647454,0.712603,0.867449,0.957455,1.05564,1.16201,1.26839,1.38311,1.51861,1.69105,2.63552,3.87957,4.97264,6.01212,7.08482,8.06,9.0872,10.0],"y":[0.0,1.9732424675431254e-32,7.643e-06,0.000180624,0.00164474,0.00808928,0.0280891,0.0615531,0.122897,0.216659,0.357164,0.556623,0.796984,1.11429,1.29661,1.48892,1.67750250747454,1.89043,2.09373,2.31236,2.51496,2.72277,2.92836,3.1079,3.26942,3.40504,3.53108,3.58353,3.64005,3.67857,3.71902,3.75168,3.77731,3.79663,3.81245,3.82126,3.824052392522654,3.82045,3.80768,3.78788,3.75844,3.69849,3.54557,3.46404,3.385,3.31011,3.24404,3.17986,3.11029,3.02767,2.62474,2.17778,1.85045,1.58665,1.35545,1.176,1.01394,0.889833]},{"id":"e3","kind":"curve","label":"Niemann 2000 propranolol (n=1)","legend":"Niemann 2000 propranolol (n=1)","axis":"y","style":{"color":"#d62728","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#d62728","edge":"#000000","edge_width":1.0}},"x":[2.2368789,2.70042,3.20711,3.72499,4.7066,5.70841,7.70455,9.7006035],"y":[1.9629980454175426,1.91482,1.85592,1.69645,1.47373,1.54651,1.07243,0.7534243010380944]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig2b" data-figure-spec-src="Niemann2000_fig2b.spec.js">
+  <img loading="lazy" src="Niemann2000_fig2b.svg" alt="fig2b" width="432" height="432">
+<figcaption>ICG [μmol/l] over Time [min]. Lines are the simulations of the model and markers the measured data.</figcaption></figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

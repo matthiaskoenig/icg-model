@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -254,18 +270,18 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Martin1975_fig_kel.svg">svg</a><a href="Martin1975_fig_kel.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_kel">
-  <img loading="lazy" src="Martin1975_fig_kel.svg" alt="fig_kel" width="432" height="432">  <script type="application/json" data-figure-spec="fig_kel">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Dose [mg/kg]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-kel [1/min]","scale":"linear","min":0.0,"max":0.4,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: dose","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.1,0.410526,0.721053,1.03158,1.34211,1.65263,1.96316,2.27368,2.58421,2.89474,3.20526,3.51579,3.82632,4.13684,4.44737,4.75789,5.06842,5.37895,5.68947,6.0],"y":[0.19008042857103347,0.185358,0.183915,0.181972,0.181763,0.181193,0.181179,0.180423,0.179507,0.179276,0.178583,0.177068,0.175976,0.17614,0.174564,0.174236,0.172313,0.17115413149547523,0.17168,0.171469]},{"id":"e1","kind":"curve","label":"Martin 1975 women (n=33)","legend":"Martin 1975 women (n=33)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[0.5],"y":[0.243],"yerr":[0.006],"error_width":1.5},{"id":"e2","kind":"curve","label":"Martin 1975 men (n=18)","legend":"Martin 1975 men (n=18)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"star","size":6.0,"edge_width":1.0}},"x":[0.5],"y":[0.205],"yerr":[0.005],"error_width":1.5},{"id":"e3","kind":"curve","label":"Martin 1975 women (n=10)","legend":"Martin 1975 women (n=10)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"diamond","size":6.0,"edge_width":1.0}},"x":[2.0,3.5,5.0],"y":[0.204,0.172,0.178],"yerr":[0.009,0.007,0.005],"error_width":1.5},{"id":"e4","kind":"curve","label":"Martin 1975 men (n=9)","legend":"Martin 1975 men (n=9)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"triangle","size":6.0,"edge_width":1.0}},"x":[2.0,3.5,5.0],"y":[0.179,0.181,0.179],"yerr":[0.007,0.011,0.008],"error_width":1.5}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_kel" data-figure-spec-src="Martin1975_fig_kel.spec.js">
+  <img loading="lazy" src="Martin1975_fig_kel.svg" alt="fig_kel" width="432" height="432">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl</span>
       <span class="exp">
 <a href="Martin1975_fig_cl.svg">svg</a><a href="Martin1975_fig_cl.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_cl">
-  <img loading="lazy" src="Martin1975_fig_cl.svg" alt="fig_cl" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Dose [mg/kg]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance/BW [ml/min/kg]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: dose","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":4.0,"edge_width":1.0}},"x":[0.1,0.410526,0.721053,1.03158,1.34211,1.65263,1.96316,2.27368,2.58421,2.89474,3.20526,3.51579,3.82632,4.13684,4.44737,4.75789,5.06842,5.37895,5.68947,6.0],"y":[8.788070464851417,8.76004,8.70262,8.67173,8.57652,8.51517,8.44499,8.38413,8.32982,8.24845,8.1764,8.11643,8.04723,7.95301,7.89324,7.80094,7.73587,7.64313,7.55454,7.4529311391979425]},{"id":"e1","kind":"curve","label":"Martin 1975 (n=51)","legend":"Martin 1975 (n=51)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[0.5],"y":[8.9147625],"yerr":[0.3719665],"error_width":1.5}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_cl" data-figure-spec-src="Martin1975_fig_cl.spec.js">
+  <img loading="lazy" src="Martin1975_fig_cl.svg" alt="fig_cl" width="432" height="432">
+</figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

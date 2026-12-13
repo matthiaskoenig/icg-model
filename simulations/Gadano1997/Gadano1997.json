@@ -1,9 +1,9 @@
 {
   "experiment_id": "Gadano1997",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg",
+  "base_path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/data/icg"
+    "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -4722,6 +4722,7 @@
       "width": 6,
       "height": 6,
       "settings": {},
+      "caption": "ICG extraction ratio [-] over Time [min]. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,

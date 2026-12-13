@@ -153,6 +153,7 @@ FitSettings:
 	data_at_change: before
 	objective: least_squares
 	count_weighting: smallest
+	error_model: None
 Engine: core
 Mappings: 34 (20 training, 11 validation, 3 outlier)
 Data
@@ -240,7 +241,7 @@ PK_20261020_010006__506c2_0    outlier 32  5       NaN 9.265489e-07 0.000963 11.
     experiment                           mapping       kind  n          MSE     RMSE     NRMSE   RMSE_w            R2  within_2fold         GMFE       AFE  within_1.25fold  within_1.5fold  within_1sd  within_2sd
   Andersen1999             fm_Cve_icg_individual   training  6 5.329181e-07 0.000730  0.304811 0.175983      0.911406    100.000000     1.453734  1.453734        16.666667       50.000000         NaN         NaN
      Burns1991             fm_Cve_icg_individual   training  6 9.834793e-07 0.000992  0.364591 0.210497      0.937218     33.333333     2.415320  2.340589        16.666667       33.333333         NaN         NaN
-     Burns1991        fm_Cve_icg_individual_tail validation  9 1.929587e-10 0.000014  0.784669 0.369896     -2.487700     14.285714 25141.328051  0.000042        14.285714       14.285714         NaN         NaN
+     Burns1991        fm_Cve_icg_individual_tail validation  9 1.929587e-10 0.000014  0.784669 0.369896     -2.487700     14.285714 25141.321720  0.000042        14.285714       14.285714         NaN         NaN
     Caesar1961                         fm_er_icg   training  1 8.303754e-04 0.028816  0.046666 0.275464           NaN    100.000000     1.046666  1.046666       100.000000      100.000000  100.000000  100.000000
     Caesar1961                        fm_Chv_icg   training  1 3.310518e-11 0.000006  0.011582 0.039862           NaN    100.000000     1.011582  1.011582       100.000000      100.000000  100.000000  100.000000
     Caesar1961                        fm_Car_icg   training  1 1.235799e-08 0.000111  0.084877 0.331352           NaN    100.000000     1.084877  1.084877       100.000000      100.000000  100.000000  100.000000
@@ -258,7 +259,7 @@ Klockowski1990              fm_Cve_icg_diltiazem validation  5 2.905699e-06 0.00
      Leevy1962                    fm_er_0p25_icg validation  2 2.980665e-03 0.054595  0.075252 0.075252     -0.439761    100.000000     1.064811  1.043644       100.000000      100.000000         NaN         NaN
      Leevy1962                     fm_er_0p5_icg validation  2 5.091902e-03 0.071358  0.096299 0.096299     -0.010098    100.000000     1.100882  1.014295       100.000000      100.000000         NaN         NaN
      Leevy1962                   fm_Car_icg_tab1    outlier  1 7.096193e-06 0.002664  0.690436 5.228315           NaN      0.000000     3.230352  0.309564         0.000000        0.000000    0.000000    0.000000
-     Leevy1962                   fm_Chv_icg_fig1    outlier 14 8.933938e-08 0.000299  8.580841 3.243253 -25146.131913      0.000000     9.577985  9.577985         0.000000        0.000000         NaN         NaN
+     Leevy1962                   fm_Chv_icg_fig1    outlier 14 8.933938e-08 0.000299  8.580841 3.243253 -25146.131912      0.000000     9.577985  9.577985         0.000000        0.000000         NaN         NaN
      Leevy1962                   fm_Car_icg_fig1    outlier 17 1.253095e-06 0.001119 13.407735 4.598815 -66110.893744      0.000000    14.425540 14.425540         0.000000        0.000000         NaN         NaN
     Meijer1988                    fm_Cve_icg_0p5   training  7 2.210139e-06 0.001487  0.275760 0.361054      0.801921     85.714286     1.571368  0.636388        14.285714       57.142857         NaN         NaN
     Meijer1988          fm_Cve_icg_0p5_secondary   training  3 2.335751e-07 0.000483  0.691918 1.383835    -22.200971      0.000000     3.316117  0.301557         0.000000        0.000000         NaN         NaN

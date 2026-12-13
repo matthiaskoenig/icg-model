@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -251,18 +267,18 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Keiding1993_fig_hv_ar.svg">svg</a><a href="Keiding1993_fig_hv_ar.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_hv_ar">
-  <img loading="lazy" src="Keiding1993_fig_hv_ar.svg" alt="fig_hv_ar" width="432" height="432">  <script type="application/json" data-figure-spec="fig_hv_ar">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","min":0.0,"max":160.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (arterial plasma)","legend":"Sim: ICG (arterial plasma)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.04258,0.0762149,0.142634,0.281404,1.04564,1.36268,1.74593,2.4446,3.16581,3.60161,3.97783,4.44811,4.91839,5.38867,5.95301,6.42329,6.98763,7.55196,8.11706,8.68215,9.38852,10.0949,10.8013,11.5076,12.214,13.0638,13.9158,14.7678,15.6198,16.6849,17.7499,18.3889,19.0279,20.2008,21.4847,22.7685,23.4105,24.3733,25.9781,27.5829,29.5087,30.4716,31.764,33.7068,35.6496,38.0781,40.5066,43.4208,46.33504875376358,49.2689,52.2027,55.1365,58.0704,61.7377,65.40495212823093,69.0722,73.473,77.8748,87.7789,99.8838,114.19,132.429,160.0],"y":[0.0,3.26357e-05,0.000175608,0.000940437,0.00462353,0.0370056,0.0486308,0.0613085,0.0816599,0.0996857,0.109325,0.116972,0.125733,0.133691,0.140927,0.148757,0.154646,0.161036,0.166768,0.171925,0.176566,0.181733,0.186286,0.190311,0.193881,0.197057,0.200431,0.203397,0.20601,0.208323,0.210862,0.213074,0.214268,0.215376,0.217211,0.218973,0.220522,0.221229,0.222215,0.223687,0.224979,0.226336,0.226947,0.227706,0.228731,0.229637,0.230628,0.231485,0.232368,0.233118,0.233761,0.23431,0.234779,0.23518,0.235602,0.235951,0.236239,0.23652,0.236745,0.237098,0.237347,0.237498,0.237584,0.23762687777241545]},{"id":"e1","kind":"curve","label":"Sim: ICG (hepatic venous plasma)","legend":"Sim: ICG (hepatic venous plasma)","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#0000ff","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0661244,0.10687,0.178849,0.257737,0.336626,1.1902,1.58168,2.03351,2.79429,3.60161,4.07189,4.54217,5.01245,5.57678,6.14112,6.70546,7.26979,7.83451,8.3996,9.10597,9.81234,10.5187,11.2251,12.0727,13.0638,13.9158,14.7678,15.8328,16.8979,17.9629,19.2409,20.5218,21.8056,23.0895,24.3733,25.9781,27.5829,29.5087,31.2783,33.2211,35.1639,37.5924,39.5352,41.9637,44.3922,47.0685,50.0023,52.9362,55.87,59.5373,62.4711,66.1384,73.473,82.2766,92.1807,103.185,117.506,135.745,160.0],"y":[0.0,9.32881e-06,6.06209e-05,0.000378603,0.00117244,0.00240514,0.0214413,0.0288817,0.0365941,0.0480251,0.0584084,0.0637487,0.0686306,0.0730988,0.0779704,0.0823652,0.0863372,0.089934,0.0931997,0.0961706,0.0995158,0.102503,0.10518,0.107587,0.110167,0.112821,0.114839,0.11665033524078501,0.118666,0.12045017184051454,0.122039,0.123731,0.125231,0.12657,0.12777,0.128852,0.130064,0.131143,0.13229,0.133223,0.134134,0.134944,0.135834,0.136461,0.137154,0.137759,0.13834,0.138887,0.139355,0.139755,0.140177,0.14046,0.140759,0.141212,0.141572,0.141824,0.14199,0.142104,0.142169,0.14219972891611268]},{"id":"e2","kind":"curve","label":"Keiding 1993 ar cirrhosis (n=1)","legend":"Keiding 1993 ar cirrhosis (n=1)","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[90.01,95.05,100.07,104.97,109.97],"y":[0.3336,0.3316,0.3284,0.3422,0.3441]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_hv_ar" data-figure-spec-src="Keiding1993_fig_hv_ar.spec.js">
+  <img loading="lazy" src="Keiding1993_fig_hv_ar.svg" alt="fig_hv_ar" width="432" height="432">
+<figcaption>ICG [μmol/l] over Time [min]. Lines are the simulations of the model and markers the measured data.</figcaption></figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_er</span>
       <span class="exp">
 <a href="Keiding1993_fig_er.svg">svg</a><a href="Keiding1993_fig_er.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_er">
-  <img loading="lazy" src="Keiding1993_fig_er.svg" alt="fig_er" width="432" height="432">  <script type="application/json" data-figure-spec="fig_er">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","min":0.0,"max":160.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG extraction ratio","legend":"Sim: ICG extraction ratio","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00963382,0.194626,0.336626,0.431292,0.535008,0.666771,0.828788,1.00949,1.24441,1.39005,1.5543,1.74593,1.95129,2.19795,2.52682,2.85621,3.28965,3.78972,4.26,4.91839,5.57678,6.98763,8.68215,10.5187,12.3553,14.3418,16.4718,18.6019,20.8428,23.0895,25.3362,27.9039,30.4716,33.2211,36.1353,39.5352,42.9351,46.33504875376358,50.0023,57.3369,66.8719,77.8748,89.9798,106.487,160.0],"y":[0.0,0.9878626746701851,0.752874,0.639725,0.595423,0.563101,0.536628,0.516755,0.503428,0.493093,0.488799,0.485067,0.481669,0.478762,0.475924,0.472854,0.470314,0.467501,0.4647496413573488,0.462487,0.459678,0.457163,0.452421,0.447488,0.442784,0.4386,0.434567,0.430743,0.427374,0.424266,0.421544,0.419167,0.416814,0.414795,0.412946,0.411282,0.409662,0.408323,0.407215,0.406229,0.404754,0.403521,0.402682,0.402171,0.401829,0.401584]},{"id":"e1","kind":"curve","label":"Keiding 1993 cirrhosis (n=1)","legend":"Keiding 1993 cirrhosis (n=1)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[90.01,95.05,100.07,104.97,109.97],"y":[0.2905,0.2859,0.2847,0.2867,0.2909]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_er" data-figure-spec-src="Keiding1993_fig_er.spec.js">
+  <img loading="lazy" src="Keiding1993_fig_er.svg" alt="fig_er" width="432" height="432">
+<figcaption>ICG extraction ratio [-] over Time [min]. Lines are the simulations of the model and markers the measured data.</figcaption></figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

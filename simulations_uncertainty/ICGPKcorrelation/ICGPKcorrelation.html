@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -245,54 +261,54 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg">svg</a><a href="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_icgpdr_vs_thalf_kel">
-  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg" alt="fig_icgpdr_vs_thalf_kel" width="461" height="346">  <script type="application/json" data-figure-spec="fig_icgpdr_vs_thalf_kel">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[3.59241,3.59229,3.58752,3.59547,3.58579,3.58841,3.59221,3.584254528638844,3.58761,3.6022,3.6173,3.64012,3.70062,3.74726,3.79285,3.85888,3.91776,4.01794,4.31471,5.369728741122693],"y":[19.29479,19.29541,19.32125,19.27834,19.33038,19.31632,19.29583,19.338776370925714,19.32062,19.24237,19.16203,19.04188,18.7306,18.49753,18.27515,17.96242,17.69249,17.25133,16.06511,12.909437434319482]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[3.7821669602765757,3.77056,3.7579429684957932],"y":[18.326721565091177,18.38316,18.444875963831826]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_icgpdr_vs_thalf_kel" data-figure-spec-src="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.spec.js">
+  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_thalf_kel.svg" alt="fig_icgpdr_vs_thalf_kel" width="461" height="346">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr_vs_cl_kel</span>
       <span class="exp">
 <a href="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg">svg</a><a href="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_icgpdr_vs_cl_kel">
-  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg" alt="fig_icgpdr_vs_cl_kel" width="461" height="346">  <script type="application/json" data-figure-spec="fig_icgpdr_vs_cl_kel">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[644.827,644.8804291752606,644.852,644.751,644.389,644.4,643.857,643.929,643.593,642.733,642.222,641.596,638.642,633.578,629.285,621.34,609.391,580.495,515.537,385.3610321677577],"y":[19.29479,19.29541,19.32125,19.27834,19.33038,19.31632,19.29583,19.338776370925714,19.32062,19.24237,19.16203,19.04188,18.7306,18.49753,18.27515,17.96242,17.69249,17.25133,16.06511,12.909437434319482]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[567.738826481718,631.488,695.4997436560705],"y":[18.326721565091177,18.38316,18.444875963831826]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_icgpdr_vs_cl_kel" data-figure-spec-src="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.spec.js">
+  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_cl_kel.svg" alt="fig_icgpdr_vs_cl_kel" width="461" height="346">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_icgpdr_vs_icgr15</span>
       <span class="exp">
 <a href="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg">svg</a><a href="ICGPKcorrelation_fig_icgpdr_vs_icgr15.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_icgpdr_vs_icgr15">
-  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg" alt="fig_icgpdr_vs_icgr15" width="461" height="346">  <script type="application/json" data-figure-spec="fig_icgpdr_vs_icgr15">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-PDR [%/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[6.06463,5.9948,5.984625067954486,6.04288,6.0002,6.01876,6.03864,6.05965,6.06989,6.08858,6.17447,6.25486,6.59079,6.93179,7.2477,7.65641,8.04242,8.61362,9.88359,14.53167654546838],"y":[19.29479,19.29541,19.32125,19.27834,19.33038,19.31632,19.29583,19.338776370925714,19.32062,19.24237,19.16203,19.04188,18.7306,18.49753,18.27515,17.96242,17.69249,17.25133,16.06511,12.909437434319482]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[7.196602305669495,7.13862,7.086376983418258],"y":[18.326721565091177,18.38316,18.444875963831826]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_icgpdr_vs_icgr15" data-figure-spec-src="ICGPKcorrelation_fig_icgpdr_vs_icgr15.spec.js">
+  <img loading="lazy" src="ICGPKcorrelation_fig_icgpdr_vs_icgr15.svg" alt="fig_icgpdr_vs_icgr15" width="461" height="346">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_thalf_kel_vs_cl_kel</span>
       <span class="exp">
 <a href="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg">svg</a><a href="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_thalf_kel_vs_cl_kel">
-  <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg" alt="fig_thalf_kel_vs_cl_kel" width="461" height="346">  <script type="application/json" data-figure-spec="fig_thalf_kel_vs_cl_kel">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[644.827,644.8804291752606,644.852,644.751,644.389,644.4,643.857,643.929,643.593,642.733,642.222,641.596,638.642,633.578,629.285,621.34,609.391,580.495,515.537,385.3610321677577],"y":[3.59241,3.59229,3.58752,3.59547,3.58579,3.58841,3.59221,3.584254528638844,3.58761,3.6022,3.6173,3.64012,3.70062,3.74726,3.79285,3.85888,3.91776,4.01794,4.31471,5.369728741122693]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[567.738826481718,631.488,695.4997436560705],"y":[3.7821669602765757,3.77056,3.7579429684957932]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_thalf_kel_vs_cl_kel" data-figure-spec-src="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.spec.js">
+  <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_cl_kel.svg" alt="fig_thalf_kel_vs_cl_kel" width="461" height="346">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_thalf_kel_vs_icgr15</span>
       <span class="exp">
 <a href="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg">svg</a><a href="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_thalf_kel_vs_icgr15">
-  <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg" alt="fig_thalf_kel_vs_icgr15" width="461" height="346">  <script type="application/json" data-figure-spec="fig_thalf_kel_vs_icgr15">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[6.06463,5.9948,5.984625067954486,6.04288,6.0002,6.01876,6.03864,6.05965,6.06989,6.08858,6.17447,6.25486,6.59079,6.93179,7.2477,7.65641,8.04242,8.61362,9.88359,14.53167654546838],"y":[3.59241,3.59229,3.58752,3.59547,3.58579,3.58841,3.59221,3.584254528638844,3.58761,3.6022,3.6173,3.64012,3.70062,3.74726,3.79285,3.85888,3.91776,4.01794,4.31471,5.369728741122693]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[7.196602305669495,7.13862,7.086376983418258],"y":[3.7821669602765757,3.77056,3.7579429684957932]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_thalf_kel_vs_icgr15" data-figure-spec-src="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.spec.js">
+  <img loading="lazy" src="ICGPKcorrelation_fig_thalf_kel_vs_icgr15.svg" alt="fig_thalf_kel_vs_icgr15" width="461" height="346">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl_kel_vs_icgr15</span>
       <span class="exp">
 <a href="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg">svg</a><a href="ICGPKcorrelation_fig_cl_kel_vs_icgr15.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_cl_kel_vs_icgr15">
-  <img loading="lazy" src="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg" alt="fig_cl_kel_vs_icgr15" width="461" height="346">  <script type="application/json" data-figure-spec="fig_cl_kel_vs_icgr15">{"contract":"figure/1","width":460.8,"height":345.59999999999997,"fonts":{"label":18.0,"label_weight":"bold","tick":10.0,"legend":10.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Scan: Dose","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[6.06463,5.9948,5.984625067954486,6.04288,6.0002,6.01876,6.03864,6.05965,6.06989,6.08858,6.17447,6.25486,6.59079,6.93179,7.2477,7.65641,8.04242,8.61362,9.88359,14.53167654546838],"y":[644.827,644.8804291752606,644.852,644.751,644.389,644.4,643.857,643.929,643.593,642.733,642.222,641.596,638.642,633.578,629.285,621.34,609.391,580.495,515.537,385.3610321677577]},{"id":"e1","kind":"curve","label":"Scan: Bodyweight","axis":"y","style":{"color":"#ff7f0e","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[7.196602305669495,7.13862,7.086376983418258],"y":[567.738826481718,631.488,695.4997436560705]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_cl_kel_vs_icgr15" data-figure-spec-src="ICGPKcorrelation_fig_cl_kel_vs_icgr15.spec.js">
+  <img loading="lazy" src="ICGPKcorrelation_fig_cl_kel_vs_icgr15.svg" alt="fig_cl_kel_vs_icgr15" width="461" height="346">
+</figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

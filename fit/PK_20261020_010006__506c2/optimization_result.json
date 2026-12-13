@@ -10410,7 +10410,8 @@
     "initial_time_step": 0.0,
     "data_at_change": "before",
     "objective": "least_squares",
-    "count_weighting": "smallest"
+    "count_weighting": "smallest",
+    "error_model": null
   },
   "provenance": {
     "created": "2026-10-19T23:00:07+00:00",
@@ -10762,7 +10763,9 @@
       "LI__ICGLI2BI_k": 0.025
     },
     "fixed_values": {},
-    "sources": null
+    "sources": null,
+    "draw_seed": null
   },
-  "optimizer_of": "python"
+  "optimizer_of": "python",
+  "error_groups": []
 }
