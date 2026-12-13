@@ -1,9 +1,9 @@
 {
   "experiment_id": "ICGPKLiverVolumeScan",
   "engine": "core",
-  "base_path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg",
+  "base_path": "../../../src/pkdb_models/models/icg",
   "data_path": [
-    "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/data/icg"
+    "../../../src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,

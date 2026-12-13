@@ -130,10 +130,12 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   border-radius: 6px; border: 1px solid var(--line);
   background: var(--bg); color: var(--fg); box-shadow: 0 4px 16px rgb(0 0 0 / 18%);
   font-size: 12px; font-weight: 400; line-height: 1.45; text-align: left;
-  white-space: normal; opacity: 0; visibility: hidden; transition: opacity .12s;
-  z-index: 20; pointer-events: none;
+  white-space: normal; z-index: 20; pointer-events: none;
+  /* not drawn until it is asked for: a hidden tooltip near the right edge of
+     the page would widen the page and give it a horizontal scrollbar */
+  display: none;
 }
-.hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+.hint:hover::after, .hint:focus::after { display: block; }
 /* a table wider than its card, e.g. the metrics with a column per criterion,
    scrolls inside the card and not out of it; the tooltips of its header open
    downwards, into the table, since the card clips what leaves it */
@@ -150,6 +152,11 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
     var(--bg-card);
 }
 .card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
+/* a matrix, e.g. the correlation of the parameters with a column per
+   parameter, scrolls inside its card and not the page, its heading and its
+   text stay in place; the tooltips of its header open downwards */
+.matrix { overflow-x: auto; }
+.matrix th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -335,7 +342,7 @@ figcaption .files a + a { margin-left: 4px; }
 </section>
 <section>
 <h3>Provenance</h3>
-<p>The fit PK_20261020_010006__506c2 was run on 2026-10-19 23:00:07 UTC with sbmlsim 0.10.0 [<a href="#ref-Koenig2026_sbmlsim">1</a>], sbmlsim-core not recorded, libRoadRunner 2.10.0 [<a href="#ref-Welsh2023">12</a>], SciPy 1.18.1 [<a href="#ref-Virtanen2020">3</a>], NumPy 2.5.3 [<a href="#ref-Harris2020">13</a>] and Python 3.14.4 (seed 1234). The models and data were those of commit <code>4dd2aa394d4f4f06a355551073bdbe13a71be564</code> of <code>/home/mkoenig/git/pkdb_models-icg</code>; their SHA-256 checksums are listed in <a href="#tab:checksums:PK_20261020_010006__506c2">Table 1</a>.</p>
+<p>The fit PK_20261020_010006__506c2 was run on 2026-10-19 23:00:07 UTC with sbmlsim 0.10.0 [<a href="#ref-Koenig2026_sbmlsim">1</a>], sbmlsim-core not recorded, libRoadRunner 2.10.0 [<a href="#ref-Welsh2023">12</a>], SciPy 1.18.1 [<a href="#ref-Virtanen2020">3</a>], NumPy 2.5.3 [<a href="#ref-Harris2020">13</a>] and Python 3.14.4 (seed 1234). The models and data were those of commit <code>4dd2aa394d4f4f06a355551073bdbe13a71be564</code> of <code>https://github.com/matthiaskoenig/pkdb_models</code>; their SHA-256 checksums are listed in <a href="#tab:checksums:PK_20261020_010006__506c2">Table 1</a>.</p>
 <table id="tab:checksums:PK_20261020_010006__506c2">
 <caption>Table 1. SHA-256 checksums of the models and data of the fit PK_20261020_010006__506c2, their first 12 characters; the full checksums are in the provenance of the result (optimization_result.json).</caption>
 <thead><tr><th style="text-align: left">File</th><th style="text-align: left">SHA-256</th></tr></thead>
@@ -722,7 +729,7 @@ figcaption .files a + a { margin-left: 4px; }
 <tr><td style="text-align: left">libRoadRunner</td><td style="text-align: left">2.10.0</td></tr>
 <tr><td style="text-align: left">SciPy</td><td style="text-align: left">1.18.1</td></tr>
 <tr><td style="text-align: left">NumPy</td><td style="text-align: left">2.5.3</td></tr>
-<tr><td style="text-align: left">Repository</td><td style="text-align: left"><code>/home/mkoenig/git/pkdb_models-icg</code></td></tr>
+<tr><td style="text-align: left">Repository</td><td style="text-align: left"><code>https://github.com/matthiaskoenig/pkdb_models</code></td></tr>
 <tr><td style="text-align: left">Commit</td><td style="text-align: left"><code>4dd2aa394d4f4f06a355551073bdbe13a71be564</code></td></tr>
 <tr><td style="text-align: left">Uncommitted changes</td><td style="text-align: left">no</td></tr>
 </tbody>
@@ -760,8 +767,8 @@ figcaption .files a + a { margin-left: 4px; }
       <dt>parameter sets</dt><dd class="mono">PK_20261020_010006__506c2_0</dd>
       <dt>fit mappings</dt><dd class="mono">20 training, 11 validation, 3 outlier</dd>
       <dt>experiments</dt><dd class="mono">Andersen1999, Burns1991, Caesar1961, Chijiiwa2000, Gadano1997, Grainger1983, Grundmann1992, Kamimori2000, Klockowski1990, Leevy1962, Meijer1988, Niemann2000, Soons1991</dd>
-      <dt>base path</dt><dd class="mono">/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg</dd>
-      <dt>data path</dt><dd class="mono">/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/data/icg</dd>
+      <dt>base path</dt><dd class="mono">../../../src/pkdb_models/models/icg</dd>
+      <dt>data path</dt><dd class="mono">../../../src/pkdb_models/models/icg/data/icg</dd>
       <dt>optimization</dt><dd class="mono">3 runs, the optimizer in python</dd>
     </dl>
   </div>
@@ -992,16 +999,18 @@ figcaption .files a + a { margin-left: 4px; }
 
   <div class="card">
     <h3>Correlation<span class="hint" tabindex="0" data-tip="Correlation of the parameters from the covariance. A pair at plus or minus one is a pair the data only determines together, i.e. the fit trades one against the other.">?</span></h3>
-    <table>
-      <thead><tr><th></th><th class="num">LI__ICGIM_Vmax</th><th class="num">LI__ICGEX_k</th><th class="num">LI__ICGLI2CA_Vmax</th><th class="num">LI__ICGLI2CA_Km</th><th class="num">LI__ICGLI2BI_k</th></tr></thead>
-      <tbody>
-      <tr><td>LI__ICGIM_Vmax</td><td class="num mono">1.000</td><td class="num mono">0.887</td><td class="num mono">0.179</td><td class="num mono">0.420</td><td class="num mono">0.147</td></tr>
-      <tr><td>LI__ICGEX_k</td><td class="num mono">0.887</td><td class="num mono">1.000</td><td class="num mono">0.322</td><td class="num mono">0.285</td><td class="num mono">-0.113</td></tr>
-      <tr><td>LI__ICGLI2CA_Vmax</td><td class="num mono">0.179</td><td class="num mono">0.322</td><td class="num mono">1.000</td><td class="num mono">0.705</td><td class="num mono">-0.521</td></tr>
-      <tr><td>LI__ICGLI2CA_Km</td><td class="num mono">0.420</td><td class="num mono">0.285</td><td class="num mono">0.705</td><td class="num mono">1.000</td><td class="num mono">0.029</td></tr>
-      <tr><td>LI__ICGLI2BI_k</td><td class="num mono">0.147</td><td class="num mono">-0.113</td><td class="num mono">-0.521</td><td class="num mono">0.029</td><td class="num mono">1.000</td></tr>
-      </tbody>
-    </table>
+    <div class="matrix">
+      <table>
+        <thead><tr><th></th><th class="num">LI__ICGIM_Vmax</th><th class="num">LI__ICGEX_k</th><th class="num">LI__ICGLI2CA_Vmax</th><th class="num">LI__ICGLI2CA_Km</th><th class="num">LI__ICGLI2BI_k</th></tr></thead>
+        <tbody>
+        <tr><td>LI__ICGIM_Vmax</td><td class="num mono">1.000</td><td class="num mono">0.887</td><td class="num mono">0.179</td><td class="num mono">0.420</td><td class="num mono">0.147</td></tr>
+        <tr><td>LI__ICGEX_k</td><td class="num mono">0.887</td><td class="num mono">1.000</td><td class="num mono">0.322</td><td class="num mono">0.285</td><td class="num mono">-0.113</td></tr>
+        <tr><td>LI__ICGLI2CA_Vmax</td><td class="num mono">0.179</td><td class="num mono">0.322</td><td class="num mono">1.000</td><td class="num mono">0.705</td><td class="num mono">-0.521</td></tr>
+        <tr><td>LI__ICGLI2CA_Km</td><td class="num mono">0.420</td><td class="num mono">0.285</td><td class="num mono">0.705</td><td class="num mono">1.000</td><td class="num mono">0.029</td></tr>
+        <tr><td>LI__ICGLI2BI_k</td><td class="num mono">0.147</td><td class="num mono">-0.113</td><td class="num mono">-0.521</td><td class="num mono">0.029</td><td class="num mono">1.000</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 
   <style>
@@ -1976,7 +1985,7 @@ figcaption .files a + a { margin-left: 4px; }
 </main>
 
 <footer>
-<a href="report.txt">report.txt</a> · <a href="parameters.json">parameters.json</a> · <a href="metrics.tsv">metrics.tsv</a> · <a href="metrics_mappings.tsv">metrics_mappings.tsv</a> · <a href="metrics_observables.tsv">metrics_observables.tsv</a> · <a href="datapoints.tsv">datapoints.tsv</a> · <a href="optimization_result.json">optimization_result.json</a> · <a href="fisher.tsv">fisher.tsv</a> · <a href="identifiability.json">identifiability.json</a> · <a href="identifiability.tsv">identifiability.tsv</a><br>created by sbmlsim 0.77.0 on 2026-12-13 12:43</footer>
+<a href="report.txt">report.txt</a> · <a href="parameters.json">parameters.json</a> · <a href="metrics.tsv">metrics.tsv</a> · <a href="metrics_mappings.tsv">metrics_mappings.tsv</a> · <a href="metrics_observables.tsv">metrics_observables.tsv</a> · <a href="datapoints.tsv">datapoints.tsv</a> · <a href="optimization_result.json">optimization_result.json</a> · <a href="fisher.tsv">fisher.tsv</a> · <a href="identifiability.json">identifiability.json</a> · <a href="identifiability.tsv">identifiability.tsv</a><br>created by sbmlsim 0.79.2 on 2026-12-13 21:57</footer>
 
 <div id="lightbox"></div>
 <script src="figures.js" defer></script>
