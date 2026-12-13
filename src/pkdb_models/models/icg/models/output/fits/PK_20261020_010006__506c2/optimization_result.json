@@ -10444,9 +10444,9 @@
       "numpy": "2.5.3"
     },
     "git": {
-      "root": "/home/mkoenig/git/pkdb_models-icg",
       "sha": "4dd2aa394d4f4f06a355551073bdbe13a71be564",
-      "dirty": false
+      "dirty": false,
+      "repository": "https://github.com/matthiaskoenig/pkdb_models"
     },
     "files": {
       "pkdb_models/models/icg/data/icg/Andersen1999/.Andersen1999_Fig1.tsv": "6762cf169ea5de79bfbbdfa7ab5e440f7ee06959076e124c1b7b4c57834da3a9",
