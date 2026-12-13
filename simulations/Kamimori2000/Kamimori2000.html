@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -252,9 +268,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Kamimori2000_fig1.svg">svg</a><a href="Kamimori2000_fig1.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig1">
-  <img loading="lazy" src="Kamimori2000_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (venous plasma)","legend":"Sim: ICG (venous plasma)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0236064,0.0490227,0.0759166,0.105046,0.137485,0.173169,0.191848,0.213779,0.235709,0.247893,0.260077,0.267387,0.277134,0.296628,0.340533,0.38446,0.541863,0.600431,0.659,0.717599,0.778163,0.844233,0.921315,1.01491,1.12241,1.25474,1.42016,1.64015,1.88924,2.14508,2.4073,2.70861,2.99365,3.31066,3.61399,3.94052,4.26807,4.59562,4.92317,5.1197,5.31623,5.67996,5.97818,6.17699,6.3758,6.57461,6.77342,6.97223,7.17104,7.36985,7.56866,7.76747,7.96629,8.264501786433033,8.66212,9.05975,9.45737,9.85499,10.2526,10.6502,11.1473,11.5449,12.0419,12.5389,13.036,13.533,14.1294,14.7259,15.2734,15.871,16.4685,17.0661,17.813,18.4106,19.1575,19.9045,20.8008,21.6971,22.5935,23.6392,24.6849,25.88,27.0751,30.0],"y":[0.0,4.55022,8.3527,11.3839,13.7628,15.5655,16.7875,17.1878,17.4958,17.6632,17.7066,17.72031882230991,17.716,17.6971,17.6206,17.3104,16.8867,15.2246,14.69,14.2229,13.8198,13.4623,13.1292,12.7996,12.4616,12.1295,11.7703,11.3634,10.8593,10.3197,9.79368,9.28263,8.72914,8.23709,7.72375,7.26392,6.80099,6.36783,5.96383,5.58704,5.37325,5.16822,4.81065,4.53744,4.36469,4.1991,4.04036,3.88818,3.74231,3.60246,3.4684,3.33988,3.21667,3.09855,2.93045,2.72223,2.53082,2.35486,2.19307,2.04431,1.907497996648409,1.75182,1.63845,1.5094,1.39307,1.28818,1.19356,1.09214,1.00241,0.92914,0.857948,0.794836,0.738831,0.677523,0.634532,0.587309,0.546321,0.504077,0.468149,0.437435,0.406985,0.381225,0.356334,0.335251,0.294829]},{"id":"e1","kind":"curve","label":"Kamimori 2000 follicular \u00b1 SD","legend":"Kamimori 2000 follicular \u00b1 SD","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#0000ff","edge":"#000000","edge_width":1.0}},"x":[5.0,10.0,15.0],"y":[6.658365817921594,2.2452628920898396,0.7355171543052923],"yerr":[1.3607509466517926,1.9771717341514026,0.8115084206518547],"error_cap":3.0},{"id":"e2","kind":"curve","label":"Kamimori 2000 ovulatory \u00b1 SD","legend":"Kamimori 2000 ovulatory \u00b1 SD","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ff0000","edge":"#000000","edge_width":1.0}},"x":[5.0,10.0,15.0],"y":[6.426097242877818,1.987186697596755,0.42582572091359033],"yerr":[0.8927988102039316,0.6894410602635155,0.26913853844061314],"error_cap":3.0},{"id":"e3","kind":"curve","label":"Kamimori 2000 luteal \u00b1 SD","legend":"Kamimori 2000 luteal \u00b1 SD","axis":"y","style":{"color":"#008000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#008000","edge":"#000000","edge_width":1.0}},"x":[5.0,10.0,15.0],"y":[6.735788676269519,2.0775133656693345,0.619382866783404],"yerr":[0.9966857533950679,0.814690668447051,0.35319754904734857],"error_cap":3.0}]}]}</script></figure>
-  </div>
+<figure data-figure="fig1" data-figure-spec-src="Kamimori2000_fig1.spec.js">
+  <img loading="lazy" src="Kamimori2000_fig1.svg" alt="fig1" width="432" height="432">
+<figcaption>ICG [μmol/l] over Time [min]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -250,9 +266,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="DOnofrio2014_fig_icgr15.svg">svg</a><a href="DOnofrio2014_fig_icgr15.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_icgr15">
-  <img loading="lazy" src="DOnofrio2014_fig_icgr15.svg" alt="fig_icgr15" width="432" height="432">  <script type="application/json" data-figure-spec="fig_icgr15">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Plasma bilirubin [mmole/l]","scale":"log","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-R15 [%]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"rule","axis":"y","style":{"color":"#808080","opacity":1.0,"line":{"type":"dashed","width":1.5}},"orientation":"vertical","value":0.02052466868481173},{"id":"e1","kind":"curve","label":"Control","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[5.3914720488965795,5.52706,5.56919,5.68015,5.73974,5.98953,6.17175,6.49973,6.97964,7.65735,8.42411,9.44741,11.0205,13.0059,15.4835,18.9461,22.9955,28.2784,34.3236,41.24433380174411]},{"id":"e2","kind":"curve","label":"Mild cirrhosis","axis":"y","style":{"color":"#0000ff","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[16.233667497235675,16.3286,16.3644,16.7023,16.7311,17.3291,17.5962,18.2425,18.8778,19.9007,20.906,22.6109,24.8609,27.666,30.9976,35.0745,39.9038,45.7025,51.7356,57.775029919898394]},{"id":"e3","kind":"curve","label":"Moderate cirrhosis","axis":"y","style":{"color":"#800080","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[39.757612750686114,39.8829,40.0415,40.2538,40.537,40.9135,41.4465,41.6316,42.4937,43.4796,44.9275,46.5844,48.8981,51.7626,54.5764,58.3163,62.5736,66.7342,71.2213,75.77774200639666]},{"id":"e4","kind":"curve","label":"Severe cirrhosis","axis":"y","style":{"color":"#ff0000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.001,0.00135388,0.00183298,0.00248163,0.00335982,0.00454878,0.00615848,0.00833782,0.0112884,0.0152831,0.0206914,0.0280136,0.0379269,0.0513483,0.0695193,0.0941205,0.127427,0.172521,0.233572,0.31622776601683794],"y":[56.6445,56.298107377178155,56.8033,56.9848,57.2281,57.1278,57.5643,58.1422,58.9082,59.8103,61.07495658348747,62.2872,64.2175,66.2327,68.5799,71.6046,74.4296,77.748,81.0244,84.03772812764988]},{"id":"e5","kind":"curve","label":"D'Onofrio 2014 liver tumours","axis":"y","style":{"color":"#ffffff","opacity":1.0,"line":{"type":"none","width":2.0},"marker":{"type":"square","size":6.0,"edge":"#000000","edge_width":1.0}},"x":[0.0268531,0.0152225,0.0114596,0.0205247,0.0109465,0.0328395,0.012999,0.0236034,0.0143673,0.0140252,0.00820987,0.00598636,0.0111175,0.0198405,0.00735467,0.0229192,0.0092361,0.03386570332993935,0.013341,0.003933894831255582,0.00992026,0.0135121,0.00547324,0.01317,0.0128279,0.0167618,0.026169,0.00769675,0.0107755,0.0167618,0.0162487],"y":[23.3,2.5,1.6,3.8,3.9,9.9,14.4,3.3,5.9,9.6,3.7,19.2,2.2,40.1,7.7,3.4,13.4,20.1,0.8,2.9,4.0,12.4,6.8,4.2,7.0,3.9,12.6,2.4,1.9,17.8,2.2]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_icgr15" data-figure-spec-src="DOnofrio2014_fig_icgr15.spec.js">
+  <img loading="lazy" src="DOnofrio2014_fig_icgr15.svg" alt="fig_icgr15" width="432" height="432">
+</figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

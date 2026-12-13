@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -245,9 +261,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="DoseDependencyExperiment_Fig_application_IV.svg">svg</a><a href="DoseDependencyExperiment_Fig_application_IV.json">spec</a>      </span>
     </header>
-    <figure data-figure="Fig_application_IV">
-  <img loading="lazy" src="DoseDependencyExperiment_Fig_application_IV.svg" alt="Fig_application_IV" width="504" height="1080">  <script type="application/json" data-figure-spec="Fig_application_IV">{"contract":"figure/1","width":504.0,"height":1080.0,"title":"ICG's PK dose dependency (IV)","fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":3,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"row","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG plasma","unit":"mmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"37.5 mg IV","legend":"37.5 mg IV","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00431967,0.0137484,0.0280423,0.0638879,0.0838524,0.106715,0.126721,0.14961,0.173223,0.20113,0.231183,0.267677,0.286997,0.308464,0.332077,0.359984,0.383597,0.409357,0.438392,0.473879,0.512592,0.557757,0.612601,0.685552,0.787684,0.899819,1.00227,1.10634,1.20342,1.30288,1.40234,1.51009,1.75875,2.16592,7.87931,24.0],"y":[0.0,0.017720232517700978,0.0132212,0.0107655,0.0069495030241541415,0.00546849,0.00417704,0.00331808,0.00256953,0.00199455,0.00150304,0.00113456,0.000837093,0.000725465,0.000627995,0.000545292,0.000471809,0.000424502,0.000384054,0.000348475,0.000314851,0.000286222,0.000259342,0.000232193,0.000201142,0.000162854,0.000125475,9.53679e-05,6.91666e-05,4.90907e-05,3.30363e-05,2.12903e-05,1.26782e-05,3.41029e-06,3.4079e-07,-2.8155428697186017e-21,-1.9654200000000002e-46]}]},{"id":"p1","row":1,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG feces","unit":"mmol","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":false,"elements":[{"id":"e1","kind":"curve","label":"37.5 mg IV","legend":"37.5 mg IV","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0438158,0.0824234,0.121005,0.160343,0.198983,0.237623,0.276264,0.3170504241419074,0.398624,0.480331,0.56421,0.651508,0.782821,0.929092,1.08385,1.48523,1.70073,1.94705,2.07076,2.19446,2.34672,2.49425,2.63736,2.79478,2.94514,3.11763,3.26856,3.44176,3.60525,3.80144,3.96898,4.17327,4.37755,4.53672,4.6959,4.93465,5.09382,5.33258,5.57134,5.81009,6.04885,6.2876,6.52636,6.76512,7.00387,7.24263,7.48138,7.64056,7.79973,8.03848,8.35682,8.67517,8.99351,9.31185,9.63019,9.94853,10.3465,10.7444,11.1423,11.5402,11.9382,12.3361,12.8136,13.2911,13.7686,14.3257,14.8828,15.4399,16.0766,16.7929,17.5091,19.1804,21.2497,24.0],"y":[0.0,6.02787e-06,3.10513e-05,7.82399e-05,0.000149977,0.00024376,0.000360459,0.000499734,0.00067076,0.00108448,0.00159032,0.00219879,0.00292088,0.00415943,0.00571956,0.0075222,0.0124495,0.0149965,0.0177183,0.0190045,0.0202379,0.0216857,0.0230178,0.0242466,0.0255298,0.0266916,0.027952,0.0289946,0.0301257,0.0311328,0.0322682,0.0331786,0.0342193,0.0351888,0.035898,0.0365691,0.0375087,0.0380933,0.0389118,0.0396652,0.0403587,0.0409971,0.0415847,0.0421256,0.0426236,0.0430819,0.0435038,0.0438922,0.0441338,0.0443624,0.0446825,0.0450701,0.0454172,0.045728,0.0460062,0.0462554,0.0464785,0.0467249,0.0469395,0.0471265,0.0472893,0.0474312,0.0475547,0.0476821,0.0477901,0.0478816,0.0479708,0.0480443,0.0481049650938903,0.0481613,0.0482115,0.0482506,0.0483116,0.0483514,0.04837469653382303]}]},{"id":"p2","row":2,"column":0,"row_span":1,"column_span":1,"x":{"label":"time","unit":"h","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG dose IV","unit":"mg","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":false,"elements":[{"id":"e2","kind":"curve","label":"37.5 mg IV","legend":"37.5 mg IV","axis":"y","style":{"color":"#1f77b4","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#1f77b4","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00265423,0.00740633,0.010014,0.0146289,0.0171937,0.0216463,0.0809945,24.0],"y":[37.5,9.97404,0.931348,0.253534,0.0253516,0.00705085,0.000764501,-4.2076351317921507e-16,1.43001e-162]}]}]}</script></figure>
-  </div>
+<figure data-figure="Fig_application_IV" data-figure-spec-src="DoseDependencyExperiment_Fig_application_IV.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment_Fig_application_IV.svg" alt="Fig_application_IV" width="504" height="1080">
+<figcaption>ICG plasma [mmol/l], ICG feces [mmol] and ICG dose IV [mg] over time [h] in 3 panels. Lines are the simulations of the model.</figcaption></figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

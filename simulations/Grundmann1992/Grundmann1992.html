@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -254,27 +270,27 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Grundmann1992_fig1.svg">svg</a><a href="Grundmann1992_fig1.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig1">
-  <img loading="lazy" src="Grundmann1992_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG","unit":"\u03bcmol/l","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG (venous plasma)","legend":"Sim: ICG (venous plasma)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.0236016,0.0485351,0.075709,0.104574,0.135656,0.171646,0.190499,0.212635,0.234771,0.247069,0.259366,0.266745,0.276583,0.29626,0.341818,0.541378,0.600507,0.655941,0.718895,0.780111,0.846891,0.919236,1.01384,1.12283,1.24858,1.40787,1.62589,1.86489,2.12372,2.37039,2.65583,2.9734,3.28125,3.59099,3.87994,4.21846,4.55699,4.89552,5.23405,5.43717,5.64028,5.94725,6.15189,6.35653,6.66349,6.86814,7.07278,7.27742,7.48206,7.68671,7.89135,8.19831,8.6076,9.01688,9.42616,9.83545,10.2447,10.654,11.0633,11.4726,11.9842,12.4958,13.0074,13.519,14.0306,14.6445,15.2074,15.8218,16.4361,17.0504,17.6648,18.2791,19.0471,19.814977972348437,20.7365,21.658,22.5795,23.6546,24.7297,25.9584,27.1871,30.0],"y":[0.0,2.72964,4.97341,6.81828,8.23832,9.29008,10.049,10.2981,10.4901,10.59501812217299,10.6227,10.632048183903619,10.6299,10.6189,10.5733,10.3791,9.13555,8.81096,8.54422,8.2831,8.06661,7.8652,7.6792,7.47295,7.27021,7.06436,6.82748,6.52581,6.21312,5.8916,5.60083,5.28271,4.95074,4.64971,4.36615,4.118,3.84606,3.59307,3.35769,3.1387,3.01468,2.89591,2.72589,2.61856,2.51579,2.36979,2.27761,2.18935,2.10483,2.02391,1.94642,1.87222,1.76677,1.63641,1.51683,1.40713,1.30649,1.21412,1.12934,1.05151,0.980044,0.89884,0.825791,0.760048,0.700848,0.64751,0.590387,0.54386,0.498693,0.458681,0.423187,0.391653,0.36359,0.332747,0.305944,0.278259,0.254637,0.234358,0.214141,0.196917,0.180137,0.165791,0.139456]},{"id":"e1","kind":"curve","label":"Grundmann 1992 bolus 1","legend":"Grundmann 1992 bolus 1","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#ffffff","edge":"#000000","edge_width":1.0}},"x":[1.9553828,3.92946,5.91066,7.94072,9.91493,11.9264,13.947989],"y":[6.689062690875574,4.52966,3.08068,1.88368,1.32492,0.874224,0.7562828681808867]},{"id":"e2","kind":"curve","label":"Grundmann 1992 bolus 2","legend":"Grundmann 1992 bolus 2","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"dashed","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[1.9750153,3.913501,5.91066,7.88967,9.90215,11.9391,13.93521],"y":[5.807882170874495,4.94324,3.08068,1.91046,1.33387,0.874273,0.7652249502438776]}]}]}</script></figure>
-  </div>
+<figure data-figure="fig1" data-figure-spec-src="Grundmann1992_fig1.spec.js">
+  <img loading="lazy" src="Grundmann1992_fig1.svg" alt="fig1" width="432" height="432">
+<figcaption>ICG [μmol/l] over Time [min]. Lines are the simulations of the model and markers the measured data.</figcaption></figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_cl</span>
       <span class="exp">
 <a href="Grundmann1992_fig_cl.svg">svg</a><a href="Grundmann1992_fig_cl.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_cl">
-  <img loading="lazy" src="Grundmann1992_fig_cl.svg" alt="fig_cl" width="432" height="432">  <script type="application/json" data-figure-spec="fig_cl">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Hepatic blood flow [l/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-clearance [ml/min]","scale":"linear","min":0.0,"max":1200.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Blood flow scan","legend":"Blood flow scan","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1434375,0.286875,0.430312,0.57375,0.717188,0.860625,1.00406,1.1475,1.29094,1.43437,1.57781,1.72125,1.86469,2.00812,2.15156,2.295,2.43844,2.58188,2.72531,2.86875],"y":[77.14199565219869,150.751,221.001,288.137,352.298,413.773,472.939,530.084,585.389,638.824,691.633,743.522,795.125,846.556,897.563,949.983,1004.73,1058.84,1114.05,1168.7949787179032]},{"id":"e1","kind":"curve","label":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","legend":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[1.3],"y":[762.0],"xerr":[0.3],"yerr":[178.0],"error_width":1.5}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_cl" data-figure-spec-src="Grundmann1992_fig_cl.spec.js">
+  <img loading="lazy" src="Grundmann1992_fig_cl.svg" alt="fig_cl" width="432" height="432">
+</figure>  </div>
   <div class="card mapping" data-filter="card">
     <header>
       <span class="name mono">fig_thalf</span>
       <span class="exp">
 <a href="Grundmann1992_fig_thalf.svg">svg</a><a href="Grundmann1992_fig_thalf.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig_thalf">
-  <img loading="lazy" src="Grundmann1992_fig_thalf.svg" alt="fig_thalf" width="432" height="432">  <script type="application/json" data-figure-spec="fig_thalf">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"label":18.0,"label_weight":"bold","title":18.0,"title_weight":"bold","plot_title":18.0,"tick":15.0,"legend":13.0},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Hepatic blood flow [l/min]","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG-thalf [min]","scale":"linear","min":0.0,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Blood flow scan","legend":"Blood flow scan","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":1.5},"marker":{"type":"circle","size":6.0,"edge_width":1.0}},"x":[0.1434375,0.286875,0.430312,0.57375,0.717188,0.860625,1.00406,1.1475,1.29094,1.43437,1.57781,1.72125,1.86469,2.00812,2.15156,2.295,2.43844,2.58188,2.72531,2.86875],"y":[28.358242261788757,14.5193,9.92046,7.63124,6.26973,5.37265,4.7391,4.27286,3.91765,3.65687,3.4429,3.27287,3.1345030569987355,3.02947,2.93818,2.87003,2.80977,2.76252,2.72526,2.696374507136975]},{"id":"e1","kind":"curve","label":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","legend":"Grundmann 1992 (n=40)\nat CL/(1 - Hct)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.5},"marker":{"type":"square","size":6.0,"edge_width":1.0}},"x":[1.3],"y":[3.3],"xerr":[0.3],"yerr":[0.5],"error_width":1.5}]}]}</script></figure>
-  </div>
+<figure data-figure="fig_thalf" data-figure-spec-src="Grundmann1992_fig_thalf.spec.js">
+  <img loading="lazy" src="Grundmann1992_fig_thalf.svg" alt="fig_thalf" width="432" height="432">
+</figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

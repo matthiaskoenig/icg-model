@@ -134,6 +134,22 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   z-index: 20; pointer-events: none;
 }
 .hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -251,9 +267,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">
 <a href="Grainger1983_fig1.svg">svg</a><a href="Grainger1983_fig1.json">spec</a>      </span>
     </header>
-    <figure data-figure="fig1">
-  <img loading="lazy" src="Grainger1983_fig1.svg" alt="fig1" width="432" height="432">  <script type="application/json" data-figure-spec="fig1">{"contract":"figure/1","width":432.0,"height":432.0,"fonts":{"title":25.0,"label":18.0,"tick":15.0,"tick_y":15.0,"legend":10.0,"title_weight":"bold","label_weight":"bold"},"grid":{"rows":1,"columns":1,"wspace":0.3,"hspace":0.3},"legend":{"scope":"plot","position":"inside"},"plots":[{"id":"p0","row":0,"column":0,"row_span":1,"column_span":1,"x":{"label":"Time","unit":"min","scale":"linear","reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"y":{"label":"ICG extraction ratio","unit":"-","scale":"linear","min":0.0,"max":1.05,"reverse":false,"grid":false,"label_visible":true,"ticks_visible":true,"tick_rotation":0.0},"legend":true,"elements":[{"id":"e0","kind":"curve","label":"Sim: ICG extraction ratio","legend":"Sim: ICG extraction ratio","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"solid","width":2.0},"marker":{"type":"none","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[0.0,0.00120121,0.0114866,0.0300185,0.0911854,0.240504,0.301872,0.360074,0.42151,0.460312,0.502346,0.544381,0.589722,0.638344,0.691829,0.745314,0.808523,0.886339,0.981283,1.06162,1.30272,1.45668,1.63264,1.84792,2.36217,2.9684,3.57253,4.19924,4.79757,5.39659,5.99561,6.50905,7.022498715672724,7.53594,7.96464,8.47974,8.99484,9.50993,10.025031211636346,10.4114,10.7977,11.3128,11.6991,12.2142,12.7293,13.2444,13.6307,14.1458,14.6609,15.176,16.0774,17.8803,18.6529,19.4256,20.0694,20.8421,21.2284,21.6147,22.0011,22.3878,22.9679,23.548,23.9347,24.3214,24.7082,25.0949,25.4816,25.8684,26.4485,26.8352,27.2219,27.6086,28.1887,28.5755,29.1556,29.5423,30.0],"y":[0.0,0.9999652692968793,0.998502,0.9936,0.974287,0.916669,0.894976,0.877409,0.862248,0.854376,0.847203,0.841297,0.836169,0.831893,0.828394,0.825903,0.823945,0.822569,0.821834,0.821637,0.821558,0.821298,0.820697,0.819656,0.816543,0.812350393294018,0.807696,0.80233,0.796656,0.790402,0.783536,0.777138,0.770243,0.762832,0.756234,0.7478,0.738798,0.729219,0.719055,0.711046,0.702708,0.691082,0.681988,0.669377,0.656233,0.642585,0.632041,0.617605,0.602784,0.587633,0.560512,0.50528,0.481825,0.458856,0.440252,0.41874989418595754,0.408389,0.398316,0.388547,0.379087,0.365526,0.352746,0.344673,0.336962,0.329616,0.322635,0.316018,0.309761,0.301044,0.29567,0.290637,0.285937,0.279493,0.275588,0.270291,0.267119,0.263719]},{"id":"e1","kind":"curve","label":"Grainger 1983 individuals","legend":"Grainger 1983 individuals","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"circle","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[6.0,7.0,7.0,9.0,10.0],"y":[0.73,0.73,0.82,0.69,0.79]},{"id":"e2","kind":"curve","label":"Grainger 1983 \u00b1 SD (n=5)","legend":"Grainger 1983 \u00b1 SD (n=5)","axis":"y","style":{"color":"#000000","opacity":1.0,"line":{"type":"none","width":1.0},"marker":{"type":"square","size":6.0,"fill":"#000000","edge":"#000000","edge_width":1.0}},"x":[8.0],"y":[0.752],"yerr":[0.0521536192416212],"error_cap":3.0}]}]}</script></figure>
-  </div>
+<figure data-figure="fig1" data-figure-spec-src="Grainger1983_fig1.spec.js">
+  <img loading="lazy" src="Grainger1983_fig1.svg" alt="fig1" width="432" height="432">
+<figcaption>ICG extraction ratio [-] over Time [min]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>  </div>
   <p class="empty hidden" data-empty>No figure matches the search.</p>
 </section>
 

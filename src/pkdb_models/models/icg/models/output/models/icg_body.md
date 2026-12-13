@@ -1,6 +1,6 @@
 # whole-body PBPK model of ICG
 
-Model `icg_body`, SBML Level 3 Version 2, read from icg\_body.xml, written by sbmlsim-core 0.66.1.
+Model `icg_body`, SBML Level 3 Version 2, read from icg\_body.xml, written by sbmlsim-core 0.87.0.
 
 Whole-body PBPK model of ICG
 

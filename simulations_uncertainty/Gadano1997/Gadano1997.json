@@ -1,9 +1,9 @@
 {
   "experiment_id": "Gadano1997",
   "engine": "core",
-  "base_path": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg",
+  "base_path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg",
   "data_path": [
-    "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/data/icg"
+    "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/home/mkoenig/git/icg-model-release-1.4.0/repository/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -10502,6 +10502,7 @@
       "width": 6,
       "height": 6,
       "settings": {},
+      "caption": "ICG extraction ratio [-] over Time [min]. Bands are the 5% to 95% quantiles of the simulations across the uncertainty and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -10659,7 +10660,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 0
+                "order": 0,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band1",
@@ -10677,7 +10679,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 1
+                "order": 1,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band2",
@@ -10695,7 +10698,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 2
+                "order": 2,
+                "noise": null
               },
               {
                 "sid": "Tab3__plot0_band3",
@@ -10713,7 +10717,8 @@
                 "fill": null,
                 "alpha": null,
                 "yaxis_position": null,
-                "order": 3
+                "order": 3,
+                "noise": null
               }
             ],
             "rules": [],
