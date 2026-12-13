@@ -1,9 +1,9 @@
 {
   "experiment_id": "ClassificationData",
   "engine": "core",
-  "base_path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg",
+  "base_path": "../../../src/pkdb_models/models/icg",
   "data_path": [
-    "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/data/icg"
+    "../../../src/pkdb_models/models/icg/data/icg"
   ],
   "models": {
     "model": {
@@ -12,8 +12,8 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
-        "path": "/datam2/worktrees/icg-model-core-0.87/src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "source": "../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/icg/models/output/models/icg_body_flat.xml",
         "content": null
       },
       "base_path": null,
@@ -59188,13 +59188,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.16969533012509552
+                0.16074571026077933
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.16969533012509552
+                0.16074571026077933
               ],
               "unit": "dimensionless"
             }
@@ -59240,13 +59240,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.11205715211584799
+                0.10233178085609129
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.11205715211584799
+                0.10233178085609129
               ],
               "unit": "dimensionless"
             }
@@ -59292,13 +59292,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.09364581256637527
+                0.08367264335670532
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.09364581256637527
+                0.08367264335670532
               ],
               "unit": "dimensionless"
             }
@@ -59344,13 +59344,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.15540955365488862
+                0.14626766173384753
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.15540955365488862
+                0.14626766173384753
               ],
               "unit": "dimensionless"
             }
@@ -59448,13 +59448,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.07149995837564382
+                0.061228728438084024
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.07149995837564382
+                0.061228728438084024
               ],
               "unit": "dimensionless"
             }
@@ -59500,13 +59500,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4064082291203369
+                0.4006445247040217
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4064082291203369
+                0.4006445247040217
               ],
               "unit": "dimensionless"
             }
@@ -59552,13 +59552,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.055331462558419475
+                0.044842621071959354
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.055331462558419475
+                0.044842621071959354
               ],
               "unit": "dimensionless"
             }
@@ -59604,13 +59604,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.15683986728014687
+                0.14771722592928394
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.15683986728014687
+                0.14771722592928394
               ],
               "unit": "dimensionless"
             }
@@ -59656,13 +59656,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2992768288929887
+                0.2920712445267466
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2992768288929887
+                0.2920712445267466
               ],
               "unit": "dimensionless"
             }
@@ -59708,13 +59708,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3529781593412471
+                0.3464953403966594
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3529781593412471
+                0.3464953403966594
               ],
               "unit": "dimensionless"
             }
@@ -59760,13 +59760,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.39353766605036433
+                0.3876007369137946
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.39353766605036433
+                0.3876007369137946
               ],
               "unit": "dimensionless"
             }
@@ -59812,13 +59812,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.39353766605036433
+                0.3876007369137946
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.39353766605036433
+                0.3876007369137946
               ],
               "unit": "dimensionless"
             }
@@ -59864,13 +59864,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6961590895853085
+                0.6942951377652617
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6961590895853085
+                0.6942951377652617
               ],
               "unit": "dimensionless"
             }
@@ -59916,13 +59916,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.7406412082940931
+                0.7393759406596385
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.7406412082940931
+                0.7393759406596385
               ],
               "unit": "dimensionless"
             }
@@ -59968,13 +59968,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.7217218610791345
+                0.7202019582270214
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.7217218610791345
+                0.7202019582270214
               ],
               "unit": "dimensionless"
             }
@@ -60020,13 +60020,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.5511863575873697
+                0.5473712198861495
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.5511863575873697
+                0.5473712198861495
               ],
               "unit": "dimensionless"
             }
@@ -60072,13 +60072,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.47384868654500534
+                0.4689926622595215
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.47384868654500534
+                0.4689926622595215
               ],
               "unit": "dimensionless"
             }
@@ -60124,13 +60124,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6646132329925494
+                0.6623247059496655
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6646132329925494
+                0.6623247059496655
               ],
               "unit": "dimensionless"
             }
@@ -60176,13 +60176,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.42621162769597976
+                0.420714456931666
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.42621162769597976
+                0.420714456931666
               ],
               "unit": "dimensionless"
             }
@@ -60228,13 +60228,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6007834770551552
+                0.5976358662599865
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6007834770551552
+                0.5976358662599865
               ],
               "unit": "dimensionless"
             }
@@ -60280,13 +60280,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3180533123306206
+                0.31110044038054596
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3180533123306206
+                0.31110044038054596
               ],
               "unit": "dimensionless"
             }
@@ -60332,13 +60332,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2937330646941151
+                0.2864528668865428
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2937330646941151
+                0.2864528668865428
               ],
               "unit": "dimensionless"
             }
@@ -60384,13 +60384,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3623818558253752
+                0.3560256010943317
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3623818558253752
+                0.3560256010943317
               ],
               "unit": "dimensionless"
             }
@@ -60436,13 +60436,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3715533809844447
+                0.36532056567647453
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3715533809844447
+                0.36532056567647453
               ],
               "unit": "dimensionless"
             }
@@ -60488,13 +60488,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.41830860806463055
+                0.4127050706746016
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.41830860806463055
+                0.4127050706746016
               ],
               "unit": "dimensionless"
             }
@@ -60540,13 +60540,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.23320491501095675
+                0.2251100697214221
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.23320491501095675
+                0.2251100697214221
               ],
               "unit": "dimensionless"
             }
@@ -60592,13 +60592,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3180533123306206
+                0.31110044038054596
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3180533123306206
+                0.31110044038054596
               ],
               "unit": "dimensionless"
             }
@@ -60696,13 +60696,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.010254828616874878
+                0.0
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.010254828616874878
+                0.0
               ],
               "unit": "dimensionless"
             }
@@ -60748,13 +60748,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3154283753935164
+                0.30844017445556904
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3154283753935164
+                0.30844017445556904
               ],
               "unit": "dimensionless"
             }
@@ -60800,13 +60800,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.42621162769597976
+                0.420714456931666
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.42621162769597976
+                0.420714456931666
               ],
               "unit": "dimensionless"
             }
@@ -60852,13 +60852,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.17649664187663283
+                0.16763856076777883
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.17649664187663283
+                0.16763856076777883
               ],
               "unit": "dimensionless"
             }
@@ -60956,13 +60956,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.13608435319826584
+                0.12668236368671815
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.13608435319826584
+                0.12668236368671815
               ],
               "unit": "dimensionless"
             }
@@ -61008,13 +61008,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.31497248886572293
+                0.3079781521576608
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.31497248886572293
+                0.3079781521576608
               ],
               "unit": "dimensionless"
             }
@@ -61060,13 +61060,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.03637472743612502
+                0.025630747528707976
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.03637472743612502
+                0.025630747528707976
               ],
               "unit": "dimensionless"
             }
@@ -61112,13 +61112,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2812237285100906
+                0.2737751677296424
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2812237285100906
+                0.2737751677296424
               ],
               "unit": "dimensionless"
             }
@@ -61164,13 +61164,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2053565858877785
+                0.1968869303435804
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2053565858877785
+                0.1968869303435804
               ],
               "unit": "dimensionless"
             }
@@ -61216,13 +61216,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.30267404253686325
+                0.29551418121940354
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.30267404253686325
+                0.29551418121940354
               ],
               "unit": "dimensionless"
             }
@@ -61268,13 +61268,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.44974530813212055
+                0.4445648768288504
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.44974530813212055
+                0.4445648768288504
               ],
               "unit": "dimensionless"
             }
@@ -61320,13 +61320,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3837644983171027
+                0.3776960322588464
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3837644983171027
+                0.3776960322588464
               ],
               "unit": "dimensionless"
             }
@@ -61372,13 +61372,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.31015371368317657
+                0.3030945211503593
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.31015371368317657
+                0.3030945211503593
               ],
               "unit": "dimensionless"
             }
@@ -61424,13 +61424,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.33177471522434354
+                0.32500651943527625
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.33177471522434354
+                0.32500651943527625
               ],
               "unit": "dimensionless"
             }
@@ -61476,13 +61476,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.34175183456595914
+                0.33511792068029433
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.34175183456595914
+                0.33511792068029433
               ],
               "unit": "dimensionless"
             }
@@ -61528,13 +61528,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.21911685105188727
+                0.2108323947154256
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.21911685105188727
+                0.2108323947154256
               ],
               "unit": "dimensionless"
             }
@@ -61580,13 +61580,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4233107077296796
+                0.41777449352593665
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4233107077296796
+                0.41777449352593665
               ],
               "unit": "dimensionless"
             }
@@ -61632,13 +61632,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.45699873984539474
+                0.4519159323735441
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.45699873984539474
+                0.4519159323735441
               ],
               "unit": "dimensionless"
             }
@@ -61684,13 +61684,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.1874555472885142
+                0.1787449619274336
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.1874555472885142
+                0.1787449619274336
               ],
               "unit": "dimensionless"
             }
@@ -61788,13 +61788,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.12481294025648959
+                0.11525924896289108
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.12481294025648959
+                0.11525924896289108
               ],
               "unit": "dimensionless"
             }
@@ -61840,13 +61840,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2051819049096717
+                0.19670989833674224
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2051819049096717
+                0.19670989833674224
               ],
               "unit": "dimensionless"
             }
@@ -61892,13 +61892,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.059295858276023794
+                0.048860373533587076
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.059295858276023794
+                0.048860373533587076
               ],
               "unit": "dimensionless"
             }
@@ -61996,13 +61996,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.03814433275591411
+                0.027424169940633236
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.03814433275591411
+                0.027424169940633236
               ],
               "unit": "dimensionless"
             }
@@ -62048,13 +62048,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.06305371383250624
+                0.05266880601308288
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.06305371383250624
+                0.05266880601308288
               ],
               "unit": "dimensionless"
             }
@@ -62100,13 +62100,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.24271051208360128
+                0.23474360248614246
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.24271051208360128
+                0.23474360248614246
               ],
               "unit": "dimensionless"
             }
@@ -62152,13 +62152,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.27777493074353643
+                0.2702799526443527
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.27777493074353643
+                0.2702799526443527
               ],
               "unit": "dimensionless"
             }
@@ -62204,13 +62204,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3189708661379572
+                0.31203034353116543
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3189708661379572
+                0.31203034353116543
               ],
               "unit": "dimensionless"
             }
@@ -62256,13 +62256,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.27663954167294214
+                0.26912928238885103
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.27663954167294214
+                0.26912928238885103
               ],
               "unit": "dimensionless"
             }
@@ -62308,13 +62308,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.12222829243528477
+                0.11263981440443549
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.12222829243528477
+                0.11263981440443549
               ],
               "unit": "dimensionless"
             }
@@ -62360,13 +62360,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.07517448668883908
+                0.06495271217414311
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.07517448668883908
+                0.06495271217414311
               ],
               "unit": "dimensionless"
             }
@@ -62464,13 +62464,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.27084715987423313
+                0.26325894100816927
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.27084715987423313
+                0.26325894100816927
               ],
               "unit": "dimensionless"
             }
@@ -62516,13 +62516,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.09285873246600362
+                0.08287496995676602
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.09285873246600362
+                0.08287496995676602
               ],
               "unit": "dimensionless"
             }
@@ -62568,13 +62568,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2302581549185866
+                0.22212364922803585
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2302581549185866
+                0.22212364922803585
               ],
               "unit": "dimensionless"
             }
@@ -62620,13 +62620,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2196186956672681
+                0.21134099365015035
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2196186956672681
+                0.21134099365015035
               ],
               "unit": "dimensionless"
             }
@@ -62672,13 +62672,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.07694916706012866
+                0.06675127794261282
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.07694916706012866
+                0.06675127794261282
               ],
               "unit": "dimensionless"
             }
@@ -62724,13 +62724,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.03850074321445207
+                0.027785377322323668
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.03850074321445207
+                0.027785377322323668
               ],
               "unit": "dimensionless"
             }
@@ -63088,13 +63088,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.25353862134267624
+                0.24571744710948162
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.25353862134267624
+                0.24571744710948162
               ],
               "unit": "dimensionless"
             }
@@ -63140,13 +63140,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.33429865115880497
+                0.3275644249865921
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.33429865115880497
+                0.3275644249865921
               ],
               "unit": "dimensionless"
             }
@@ -63192,13 +63192,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.44077118969910967
+                0.435469975867007
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.44077118969910967
+                0.435469975867007
               ],
               "unit": "dimensionless"
             }
@@ -63244,13 +63244,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.45979551001455854
+                0.4547503442315397
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.45979551001455854
+                0.4547503442315397
               ],
               "unit": "dimensionless"
             }
@@ -63296,13 +63296,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2626965524660173
+                0.254998634693968
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2626965524660173
+                0.254998634693968
               ],
               "unit": "dimensionless"
             }
@@ -63348,13 +63348,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.14506558273936743
+                0.1357844714649521
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.14506558273936743
+                0.1357844714649521
               ],
               "unit": "dimensionless"
             }
@@ -63400,13 +63400,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.04102907898915986
+                0.030347741931271432
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.04102907898915986
+                0.030347741931271432
               ],
               "unit": "dimensionless"
             }
@@ -63452,13 +63452,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.0624677137936287
+                0.052074919008246456
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.0624677137936287
+                0.052074919008246456
               ],
               "unit": "dimensionless"
             }
@@ -63504,13 +63504,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2644077315800145
+                0.25673284454265144
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2644077315800145
+                0.25673284454265144
               ],
               "unit": "dimensionless"
             }
@@ -63556,13 +63556,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2615474223895867
+                0.2538340384926333
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2615474223895867
+                0.2538340384926333
               ],
               "unit": "dimensionless"
             }
@@ -63608,13 +63608,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2744503619200651
+                0.26691063849767505
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2744503619200651
+                0.26691063849767505
               ],
               "unit": "dimensionless"
             }
@@ -63660,13 +63660,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.31513755295946067
+                0.3081454378466236
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.31513755295946067
+                0.3081454378466236
               ],
               "unit": "dimensionless"
             }
@@ -63712,13 +63712,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4016097068494212
+                0.3957814191919924
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4016097068494212
+                0.3957814191919924
               ],
               "unit": "dimensionless"
             }
@@ -63764,13 +63764,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.16334699072557968
+                0.15431192865406673
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.16334699072557968
+                0.15431192865406673
               ],
               "unit": "dimensionless"
             }
@@ -63816,13 +63816,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.10170644063087264
+                0.09184175929651606
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.10170644063087264
+                0.09184175929651606
               ],
               "unit": "dimensionless"
             }
@@ -63868,13 +63868,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.06500039852659945
+                0.05464169110802297
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.06500039852659945
+                0.05464169110802297
               ],
               "unit": "dimensionless"
             }
@@ -63920,13 +63920,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.09864511440791957
+                0.08873923072866985
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.09864511440791957
+                0.08873923072866985
               ],
               "unit": "dimensionless"
             }
@@ -63972,13 +63972,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.03471513969311679
+                0.02394882341852167
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.03471513969311679
+                0.02394882341852167
               ],
               "unit": "dimensionless"
             }
@@ -64024,13 +64024,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.13336677897606009
+                0.12392821367277329
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.13336677897606009
+                0.12392821367277329
               ],
               "unit": "dimensionless"
             }
@@ -64076,13 +64076,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.31557664339294667
+                0.3085904379918365
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.31557664339294667
+                0.3085904379918365
               ],
               "unit": "dimensionless"
             }
@@ -64128,13 +64128,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3715683520043578
+                0.36533573819112586
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3715683520043578
+                0.36533573819112586
               ],
               "unit": "dimensionless"
             }
@@ -64180,13 +64180,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.44067556680767794
+                0.435373065988477
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.44067556680767794
+                0.435373065988477
               ],
               "unit": "dimensionless"
             }
@@ -64232,13 +64232,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.46212036888043484
+                0.45710649333891384
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.46212036888043484
+                0.45710649333891384
               ],
               "unit": "dimensionless"
             }
@@ -64284,13 +64284,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4931080964518081
+                0.48851128428278234
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4931080964518081
+                0.48851128428278234
               ],
               "unit": "dimensionless"
             }
@@ -64336,13 +64336,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3838485018387081
+                0.3777811663826215
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3838485018387081
+                0.3777811663826215
               ],
               "unit": "dimensionless"
             }
@@ -64388,13 +64388,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.32981691675772196
+                0.3230223709877057
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.32981691675772196
+                0.3230223709877057
               ],
               "unit": "dimensionless"
             }
@@ -64440,13 +64440,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3621197376779164
+                0.3557599551025571
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3621197376779164
+                0.3557599551025571
               ],
               "unit": "dimensionless"
             }
@@ -64492,13 +64492,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.38305390899082037
+                0.376975879121207
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.38305390899082037
+                0.376975879121207
               ],
               "unit": "dimensionless"
             }
@@ -64544,13 +64544,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.24908801297258565
+                0.24120693806638405
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.24908801297258565
+                0.24120693806638405
               ],
               "unit": "dimensionless"
             }
@@ -64596,13 +64596,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.23125646822587365
+                0.22313539881953537
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.23125646822587365
+                0.22313539881953537
               ],
               "unit": "dimensionless"
             }
@@ -64648,13 +64648,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.35613275527556565
+                0.3496923939915533
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.35613275527556565
+                0.3496923939915533
               ],
               "unit": "dimensionless"
             }
@@ -64700,13 +64700,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2864232956672361
+                0.2790447157851639
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2864232956672361
+                0.2790447157851639
               ],
               "unit": "dimensionless"
             }
@@ -64752,13 +64752,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.44052756646293134
+                0.4352230737092535
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.44052756646293134
+                0.4352230737092535
               ],
               "unit": "dimensionless"
             }
@@ -64804,13 +64804,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4727025553765356
+                0.4678311053284062
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4727025553765356
+                0.4678311053284062
               ],
               "unit": "dimensionless"
             }
@@ -64856,13 +64856,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4332155810526438
+                0.4278126763941942
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4332155810526438
+                0.4278126763941942
               ],
               "unit": "dimensionless"
             }
@@ -64908,13 +64908,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.7223216496961378
+                0.720809819390255
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.7223216496961378
+                0.720809819390255
               ],
               "unit": "dimensionless"
             }
@@ -64960,13 +64960,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6958626312443568
+                0.6939946893958319
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6958626312443568
+                0.6939946893958319
               ],
               "unit": "dimensionless"
             }
@@ -65012,13 +65012,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6715979028889743
+                0.6694033824161452
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6715979028889743
+                0.6694033824161452
               ],
               "unit": "dimensionless"
             }
@@ -65064,13 +65064,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.04999325184634407
+                0.039432563459928516
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.04999325184634407
+                0.039432563459928516
               ],
               "unit": "dimensionless"
             }
@@ -65116,13 +65116,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.42060384446686294
+                0.4150311986300267
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.42060384446686294
+                0.4150311986300267
               ],
               "unit": "dimensionless"
             }
@@ -65168,13 +65168,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.13126307435653894
+                0.12179619532352381
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.13126307435653894
+                0.12179619532352381
               ],
               "unit": "dimensionless"
             }
@@ -65220,13 +65220,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.03488564710618336
+                0.02412162568836873
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.03488564710618336
+                0.02412162568836873
               ],
               "unit": "dimensionless"
             }
@@ -65272,13 +65272,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.07835364062209171
+                0.06817465429371983
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.07835364062209171
+                0.06817465429371983
               ],
               "unit": "dimensionless"
             }
@@ -65324,13 +65324,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3444488310526651
+                0.33785121600329804
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3444488310526651
+                0.33785121600329804
               ],
               "unit": "dimensionless"
             }
@@ -65376,13 +65376,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.1628431159192989
+                0.15380127220413242
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.1628431159192989
+                0.15380127220413242
               ],
               "unit": "dimensionless"
             }
@@ -65428,13 +65428,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.2610125014477457
+                0.25329191805765405
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.2610125014477457
+                0.25329191805765405
               ],
               "unit": "dimensionless"
             }
@@ -65480,13 +65480,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3788264410662683
+                0.3726915137676431
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3788264410662683
+                0.3726915137676431
               ],
               "unit": "dimensionless"
             }
@@ -65532,13 +65532,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.4778674979687586
+                0.4730655628074919
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.4778674979687586
+                0.4730655628074919
               ],
               "unit": "dimensionless"
             }
@@ -65584,13 +65584,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.48885520046916386
+                0.4842011486352641
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.48885520046916386
+                0.4842011486352641
               ],
               "unit": "dimensionless"
             }
@@ -65636,13 +65636,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.31316097094801165
+                0.30614225304677045
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.31316097094801165
+                0.30614225304677045
               ],
               "unit": "dimensionless"
             }
@@ -65688,13 +65688,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.33687720936281895
+                0.3301776879677881
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.33687720936281895
+                0.3301776879677881
               ],
               "unit": "dimensionless"
             }
@@ -65740,13 +65740,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.5336511735446294
+                0.529600030057656
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.5336511735446294
+                0.529600030057656
               ],
               "unit": "dimensionless"
             }
@@ -65792,13 +65792,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.560611976174884
+                0.5569236977364771
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.560611976174884
+                0.5569236977364771
               ],
               "unit": "dimensionless"
             }
@@ -65844,13 +65844,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.5634236789231506
+                0.5597732431509395
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.5634236789231506
+                0.5597732431509395
               ],
               "unit": "dimensionless"
             }
@@ -65896,13 +65896,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6788894311115583
+                0.6767930472105106
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6788894311115583
+                0.6767930472105106
               ],
               "unit": "dimensionless"
             }
@@ -65948,13 +65948,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.7395773739336717
+                0.7382977881681083
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.7395773739336717
+                0.7382977881681083
               ],
               "unit": "dimensionless"
             }
@@ -66000,13 +66000,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.7050007858190123
+                0.7032558342593529
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.7050007858190123
+                0.7032558342593529
               ],
               "unit": "dimensionless"
             }
@@ -66052,13 +66052,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6296936601678798
+                0.6269351511047008
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6296936601678798
+                0.6269351511047008
               ],
               "unit": "dimensionless"
             }
@@ -66104,13 +66104,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.6285044033992453
+                0.6257298881465985
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.6285044033992453
+                0.6257298881465985
               ],
               "unit": "dimensionless"
             }
@@ -66156,13 +66156,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.5647468754292019
+                0.5611142485394269
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.5647468754292019
+                0.5611142485394269
               ],
               "unit": "dimensionless"
             }
@@ -66208,13 +66208,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3982125811404964
+                0.3923385716178004
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3982125811404964
+                0.3923385716178004
               ],
               "unit": "dimensionless"
             }
@@ -66260,13 +66260,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.3826386791020421
+                0.37655506065942423
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.3826386791020421
+                0.37655506065942423
               ],
               "unit": "dimensionless"
             }
@@ -66312,13 +66312,13 @@
           "values": {
             "f_tissue_loss": {
               "value": [
-                0.5208629001208411
+                0.5166396394487583
               ],
               "unit": "dimensionless"
             },
             "f_shunts": {
               "value": [
-                0.5208629001208411
+                0.5166396394487583
               ],
               "unit": "dimensionless"
             }

@@ -85,7 +85,7 @@ with the number $n$ of data points of the training data and the number $n_p$ of 
 
 == Provenance
 
-The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sbmlsim 0.10.0 #cite(<Koenig2026_sbmlsim>), sbmlsim-core not recorded, libRoadRunner 2.10.0 #cite(<Welsh2023>), SciPy 1.18.1 #cite(<Virtanen2020>), NumPy 2.5.3 #cite(<Harris2020>) and Python 3.14.4 (seed 1234). The models and data were those of commit #raw("4dd2aa394d4f4f06a355551073bdbe13a71be564") of #raw("/home/mkoenig/git/pkdb_models-icg"); their SHA-256 checksums are listed in #ref(<tab:checksums:PK_20261020_010006__506c2>).
+The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sbmlsim 0.10.0 #cite(<Koenig2026_sbmlsim>), sbmlsim-core not recorded, libRoadRunner 2.10.0 #cite(<Welsh2023>), SciPy 1.18.1 #cite(<Virtanen2020>), NumPy 2.5.3 #cite(<Harris2020>) and Python 3.14.4 (seed 1234). The models and data were those of commit #raw("4dd2aa394d4f4f06a355551073bdbe13a71be564") of #raw("https://github.com/matthiaskoenig/pkdb_models"); their SHA-256 checksums are listed in #ref(<tab:checksums:PK_20261020_010006__506c2>).
 
 #figure(
   table(
@@ -925,7 +925,7 @@ The fit PK\_20261020\_010006\_\_506c2 was run on 2026-10-19 23:00:07 UTC with sb
   [NumPy],
   [2.5.3],
   [Repository],
-  raw("/home/mkoenig/git/pkdb_models-icg"),
+  raw("https://github.com/matthiaskoenig/pkdb_models"),
   [Commit],
   raw("4dd2aa394d4f4f06a355551073bdbe13a71be564"),
   [Uncommitted changes],

@@ -10444,7 +10444,7 @@
       "numpy": "2.5.3"
     },
     "git": {
-      "root": "/home/mkoenig/git/pkdb_models-icg",
+      "repository": "https://github.com/matthiaskoenig/pkdb_models",
       "sha": "4dd2aa394d4f4f06a355551073bdbe13a71be564",
       "dirty": false
     },
